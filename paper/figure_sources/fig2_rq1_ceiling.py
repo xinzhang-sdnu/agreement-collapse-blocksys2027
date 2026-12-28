@@ -29,7 +29,7 @@ clean_axes(ax, grid="x")
 # ceiling band 99.3-100
 ax.axvspan(99.3, 100.0, color=BLUE_L, lw=0, zorder=1)
 ax.axvline(100.0, color=BLUE, lw=0.7, ls=(0, (3, 2)), zorder=2)
-ax.text(99.65, 1.60, "ceiling band\n99.3–100%", ha="center", va="bottom",
+ax.text(99.20, 1.62, "ceiling band\n99.3–100%", ha="right", va="bottom",
         fontsize=6.2, color=BLUE_D, linespacing=1.05)
 
 # curated (143): answered-and-flagged rate per model
@@ -60,8 +60,8 @@ ax.text(95.05, 1.36, "Curated (143)", fontsize=7.4, color=INK, fontweight="bold"
 ax.text(95.05, 1.21, "6 models, 142–143 answered", fontsize=6.1, color=MUTED, va="center")
 ax.text(95.05, 0.36, "SolidiFI (350)", fontsize=7.4, color=INK, fontweight="bold", va="center")
 ax.text(95.05, 0.21, "3 full-coverage models at 99.7–100%", fontsize=6.1, color=MUTED, va="center")
-ax.text(95.05, -0.44, "◊ coverage-adjusted (Qwen 335/350, Doubao 345/350)",
-        fontsize=6.0, color=MUTED, va="center")
+ax.text(95.05, -0.26, "◊ coverage-adjusted\n(Qwen 335/350, Doubao 345/350)",
+        fontsize=6.0, color=MUTED, va="top", linespacing=1.05)
 
 ax.set_xlim(94.9, 101.0)
 ax.set_ylim(-0.62, 1.98)

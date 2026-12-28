@@ -14,7 +14,7 @@ from figlib import (STAGE, INK, MUTED, BLUE_D, RED_D, C, MODELS5, COST,
 
 set_style()
 
-W, H = 4.78, 2.70
+W, H = 4.78, 2.80
 fig = plt.figure(figsize=(W, H))
 ax = fig.add_axes([0, 0, 1, 1])
 ax.set_xlim(0, W)
@@ -22,33 +22,33 @@ ax.set_ylim(0, H)
 ax.axis("off")
 
 # ---------------------------------------------------------------- header band
-rounded(ax, 0.02, 2.20, 4.74, 0.46, fc="#FBF7EE", ec="#CDBD97", lw=0.6, r=0.06)
-ax.text(0.12, 2.555, "Systems under test", fontsize=7.4, fontweight="bold", color=INK, va="center")
-ax.text(0.12, 2.395,
+rounded(ax, 0.02, 2.30, 4.74, 0.46, fc="#FBF7EE", ec="#CDBD97", lw=0.6, r=0.06)
+ax.text(0.12, 2.655, "Systems under test", fontsize=7.4, fontweight="bold", color=INK, va="center")
+ax.text(0.12, 2.495,
         "DeepSeek · Qwen · GLM · Kimi · ERNIE · Doubao — 6 Chinese-hosted vendors, "
         "7 model versions, first-party APIs  +  Slither 0.11.6",
         fontsize=6.0, color=INK, va="center")
-ax.text(0.12, 2.290,
+ax.text(0.12, 2.390,
         "one identical Chinese prompt (p1-zh-json) · thinking modes disabled · "
         "temperature 0 (Kimi 0.6)",
         fontsize=6.0, color=MUTED, va="center")
 
 # ---------------------------------------------------------------- three panels
-PY0, PH = 0.05, 2.05
+PY0, PH = 0.05, 2.15
 panels = [(0.02, 1.30, 1), (1.40, 1.96, 2), (3.44, 1.32, 3)]
 for x0, w, k in panels:
     st = STAGE[k]
     rounded(ax, x0, PY0, w, PH, fc=st["fill"], ec=st["edge"], lw=0.8, r=0.07, z=1)
-    ax.add_patch(plt.Circle((x0 + 0.16, PY0 + PH - 0.17), 0.09, fc=st["edge"], ec="none", zorder=4))
-    ax.text(x0 + 0.16, PY0 + PH - 0.172, str(k), ha="center", va="center",
+    ax.add_patch(plt.Circle((x0 + 0.16, PY0 + PH - 0.195), 0.085, fc=st["edge"], ec="none", zorder=4))
+    ax.text(x0 + 0.16, PY0 + PH - 0.198, str(k), ha="center", va="center",
             fontsize=7.2, fontweight="bold", color="white", zorder=5)
-    ax.text(x0 + 0.29, PY0 + PH - 0.172, ["Realism", "Verified ground truth",
+    ax.text(x0 + 0.29, PY0 + PH - 0.198, ["Realism", "Verified ground truth",
                                           "Cost accounting"][k - 1],
             fontsize=8.0, fontweight="bold", color=st["text"], va="center", zorder=5)
 
 # ---------------- panel 1: datasets
 x, cw = 0.09, 1.16
-ax.text(x, 1.815, "three datasets of increasing realism", fontsize=6.0, color=MUTED, va="center")
+ax.text(x, 1.845, "three datasets of increasing realism", fontsize=6.0, color=MUTED, va="center")
 cards = [
     (1.40, 0.36, "SmartBugs curated", "143 contracts · 10 categories", "public benchmark"),
     (1.00, 0.36, "SolidiFI", "350 injected-bug contracts", "50 seeds × 7 bug classes"),
@@ -68,7 +68,7 @@ arrow(ax, (x + cw / 2, 0.525), (x + cw / 2, 0.445), color="#C0705C", lw=0.7, ms=
 
 # ---------------- panel 2: ground truth protocol
 x2, w2 = 1.47, 1.82
-ax.text(x2, 1.815, "built for the wild contracts, which carry no labels", fontsize=6.0,
+ax.text(x2, 1.845, "built for the wild contracts, which carry no labels", fontsize=6.0,
         color=MUTED, va="center")
 
 rounded(ax, x2, 1.36, w2, 0.38, fc="white", ec="#D8B3A8", lw=0.55, r=0.045, z=2)
@@ -99,7 +99,7 @@ ax.text(x2 + 0.07, 0.205, "all conflicts resolved by rule, not averaged", fontsi
 
 # ---------------- panel 3: cost accounting
 x3 = 3.51
-ax.text(x3, 1.815, "every call is metered", fontsize=6.0, color=MUTED, va="center")
+ax.text(x3, 1.845, "every call is metered", fontsize=6.0, color=MUTED, va="center")
 ax.text(x3, 1.600, "$24.9", fontsize=17.5, fontweight="bold", color="#7A5A17", va="center")
 ax.text(x3, 1.390, "total study cost · 4,684 metered calls", fontsize=6.0, color=INK, va="center")
 ax.text(x3, 1.270, "tokens · latency · cost per call", fontsize=6.0, color=MUTED, va="center")
