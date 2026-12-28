@@ -75,7 +75,7 @@ ax.set_yticklabels([p[0] for p in pairs], fontsize=6.7)
 ax.tick_params(axis="y", length=0, pad=3)
 ax.set_xlim(50, 103.5)
 ax.set_xticks([50, 60, 70, 80, 90, 100])
-ax.set_ylim(-0.7, len(pairs) + 1.55)
+ax.set_ylim(-0.45, len(pairs) + 1.85)
 ax.set_xlabel("Pairwise verdict agreement (%)")
 ax.set_title("(a) Every shared model pair collapses", loc="left", pad=6)
 # group brackets (right side)
@@ -87,10 +87,10 @@ ax.annotate("", xy=(101.8, ypos[6] + 0.30), xytext=(101.8, ypos[9] - 0.30),
             arrowprops=dict(arrowstyle="-", lw=0.8, color=PURPLE, shrinkA=0, shrinkB=0))
 ax.text(102.0, (ypos[6] + ypos[9]) / 2, "within-camp", rotation=90, ha="left", va="center",
         fontsize=6.0, color=PURPLE)
-ax.text(50.6, len(pairs) + 1.22,
-        f"shared 10 pairs: mean {mean_c:.1f} → {mean_w:.1f} (−{mean_c - mean_w:.1f} pp) · all 15: 70.7",
+ax.text(50.6, len(pairs) + 1.42,
+        f"shared 10 pairs: {mean_c:.1f}→{mean_w:.1f} (−{mean_c - mean_w:.1f} pp) · all 15: 70.7",
         fontsize=6.3, color=INK, va="center")
-ax.text(50.6, len(pairs) + 0.72, "○ curated   ● wild (cross-camp)   ■ wild (within-camp)",
+ax.text(50.6, len(pairs) + 0.60, "○ curated   ● wild (cross-camp)   ■ wild (within-camp)",
         fontsize=6.0, color=MUTED, va="center")
 
 # ================================================================ (b) heatmap

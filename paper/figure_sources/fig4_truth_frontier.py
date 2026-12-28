@@ -21,7 +21,7 @@ set_style()
 
 W, H = 4.78, 2.50
 fig = plt.figure(figsize=(W, H))
-gs = fig.add_gridspec(1, 2, width_ratios=[1.50, 1.0], wspace=0.50,
+gs = fig.add_gridspec(1, 2, width_ratios=[1.50, 1.0], wspace=0.44,
                       left=0.075, right=0.99, top=0.885, bottom=0.155)
 
 # ================================================================ (a) PR frontier
@@ -42,28 +42,28 @@ for f, lx, ly, rot in ((50, 72.0, 39.0, -16), (60, 75.5, 49.3, -23), (70, 77.5, 
             path_effects=[patheffects.withStroke(linewidth=2.2, foreground="white")])
 
 # pastel tier cards
-def card(x0, y0, w, h, fc, ec, label, lx, ly, col):
+def card(x0, y0, w, h, fc, ec, label, lx, ly, col, ha="left"):
     p = FancyBboxPatch((x0, y0), w, h, boxstyle="round,pad=0,rounding_size=1.6",
                        fc=fc, ec=ec, lw=0.7, ls=(0, (3.5, 2.2)), zorder=2, alpha=0.75)
     ax.add_patch(p)
-    ax.text(lx, ly, label, fontsize=6.2, fontweight="bold", color=col, ha="left", va="top",
+    ax.text(lx, ly, label, fontsize=6.2, fontweight="bold", color=col, ha=ha, va="top",
             zorder=8)
 
-card(81.5, 62.6, 30.0, 11.9, RED_L, "#DBA99C", "top tier", 82.6, 73.7, RED_D)
+card(81.5, 62.6, 30.0, 11.9, RED_L, "#DBA99C", "top tier", 110.4, 73.7, RED_D, ha="right")
 card(86.6, 39.2, 24.9, 20.0, PURPLE_L, "#BEB2D8", "aggressive camp", 87.6, 58.5, PURPLE_D)
 
 # markers: brand icons at the true positions
 for m in ("deepseek-flash", "ernie-5.5-flash-preview", "qwen3.8-flash",
           "kimi-k2.6", "doubao-seed-2-1-lite"):
     s = SCORE[m]
-    place_icon(ax, m, s["r"], s["p"], 10.5, zorder=6)
+    place_icon(ax, m, s["r"], s["p"], 8.6, zorder=6)
 sl = SCORE["slither"]
 ax.plot([sl["r"]], [sl["p"]], marker="o", ms=5.2, color=CHAR, mec="none", zorder=6)
 
 # labels
 lab = {
     "deepseek-flash": (100.2, 64.9, "center", "top", "DeepSeek (80.0)", True),
-    "ernie-5.5-flash-preview": (87.5, 66.4, "center", "top", "ERNIE (76.7)", True),
+    "ernie-5.5-flash-preview": (89.0, 70.2, "center", "bottom", "ERNIE (76.7)", True),
     "qwen3.8-flash": (97.7, 53.5, "right", "center", "Qwen† (69.7)", False),
     "kimi-k2.6": (100.0, 47.1, "center", "bottom", "Kimi (62.1)", False),
     "doubao-seed-2-1-lite": (95.4, 41.6, "center", "top", "Doubao (60.2)", False),

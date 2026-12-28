@@ -28,16 +28,48 @@ xs = {m: COST[m][0] for m in COST}
 xs["slither"] = 0.0004
 ys = {m: SCORE[m]["f1"] for m in list(COST) + ["slither"]}
 
-# Pareto frontier: Slither -> Doubao -> Qwen -> DeepSeek
+# axes limits first: the frontier is trimmed in screen space below
+ax.set_xscale("log")
+ax.set_xlim(0.00032, 0.0205)
+ax.set_ylim(44, 88.5)
+
+# Pareto frontier: Slither -> Doubao -> Qwen -> DeepSeek, drawn as pieces that
+# stop short of every logo so no dash ever runs through an icon
 front = ["slither", "doubao-seed-2-1-lite", "qwen3.8-flash", "deepseek-flash"]
-ax.plot([xs[m] for m in front], [ys[m] for m in front], ls=(0, (4, 2.2)),
-        color=BLUE_D, lw=0.9, alpha=0.75, zorder=2)
-ax.text(0.0044, 70.3, "Pareto frontier", fontsize=6.2, color=BLUE_D, rotation=29,
-        rotation_mode="anchor", ha="left", va="bottom", zorder=3)
+GAP_SLITHER, GAP_ICON = 3.8, 9.2      # pt kept clear of the dot / the 12 pt icons
+
+def trim(a, b, gap_a, gap_b):
+    """segment a->b pulled back by gap_a / gap_b screen points at its ends"""
+    px = fig.dpi / 72.0
+    A = np.array(ax.transData.transform(a), float)
+    B = np.array(ax.transData.transform(b), float)
+    v = B - A
+    u = v / np.hypot(*v)
+    inv = ax.transData.inverted()
+    return (tuple(inv.transform(A + u * gap_a * px)),
+            tuple(inv.transform(B - u * gap_b * px)))
+
+for a, b in zip(front[:-1], front[1:]):
+    (x0, y0), (x1, y1) = trim((xs[a], ys[a]), (xs[b], ys[b]),
+                              GAP_SLITHER if a == "slither" else GAP_ICON,
+                              GAP_SLITHER if b == "slither" else GAP_ICON)
+    ax.plot([x0, x1], [y0, y1], ls=(0, (4, 2.2)), color=BLUE_D, lw=0.9,
+            alpha=0.75, zorder=2)
+
+# "Pareto frontier" runs parallel to, and just below, the Qwen -> DeepSeek piece
+A = np.array(ax.transData.transform((xs["qwen3.8-flash"], ys["qwen3.8-flash"])), float)
+B = np.array(ax.transData.transform((xs["deepseek-flash"], ys["deepseek-flash"])), float)
+u = (B - A) / np.hypot(*(B - A))
+ang = np.degrees(np.arctan2(u[1], u[0]))
+n = np.array([u[1], -u[0]])                       # screen-down normal
+P = A + (B - A) * 0.33 + n * 4.8 * fig.dpi / 72.0
+lx, ly = ax.transData.inverted().transform(P)
+ax.text(lx, ly, "Pareto frontier", fontsize=6.2, color=BLUE_D, rotation=ang,
+        rotation_mode="anchor", ha="left", va="top", zorder=3)
 
 # dominated systems (cheaper, higher-F1 system exists on the frontier)
 ax.text(0.0035, 66.4, "Qwen dominates Kimi", fontsize=6.0, color=PURPLE, ha="left", va="center")
-ax.text(0.01165, 72.0, "DeepSeek dominates ERNIE", fontsize=6.0, color=RED, ha="center", va="top")
+ax.text(0.01165, 71.3, "DeepSeek dominates ERNIE", fontsize=6.0, color=RED, ha="center", va="top")
 
 # markers
 for m in COST:
@@ -46,11 +78,11 @@ ax.plot([xs["slither"]], [ys["slither"]], marker="o", ms=5.4, color=CHAR, zorder
 
 # labels
 lab = {
-    "deepseek-flash": (xs["deepseek-flash"], 82.0, "center", "bottom", FULL["deepseek-flash"]),
+    "deepseek-flash": (xs["deepseek-flash"], 82.5, "center", "bottom", FULL["deepseek-flash"]),
     "ernie-5.5-flash-preview": (xs["ernie-5.5-flash-preview"] + 0.0004, 74.2, "center", "top", FULL["ernie-5.5-flash-preview"]),
-    "qwen3.8-flash": (xs["qwen3.8-flash"] - 0.0001, 71.9, "center", "bottom", FULL["qwen3.8-flash"] + "†"),
+    "qwen3.8-flash": (0.00285, 72.3, "right", "bottom", FULL["qwen3.8-flash"] + "†"),
     "kimi-k2.6": (xs["kimi-k2.6"] + 0.0002, 59.7, "center", "top", FULL["kimi-k2.6"]),
-    "doubao-seed-2-1-lite": (0.00042, 62.4, "left", "bottom", FULL["doubao-seed-2-1-lite"]),
+    "doubao-seed-2-1-lite": (0.00038, 64.0, "left", "bottom", FULL["doubao-seed-2-1-lite"]),
 }
 for m, (lx, ly, ha, va, txt) in lab.items():
     ax.text(lx, ly, txt, fontsize=6.5, color=INK, ha=ha, va=va, zorder=9)
@@ -66,9 +98,6 @@ for xv in (xs["doubao-seed-2-1-lite"], xs["ernie-5.5-flash-preview"]):
 ax.text(0.00237, ytop + 0.9, "23× price range across the five vendors", fontsize=6.2,
         color=MUTED, ha="center", va="bottom")
 
-ax.set_xscale("log")
-ax.set_xlim(0.00032, 0.0205)
-ax.set_ylim(44, 88.5)
 ax.set_xticks([0.0005, 0.001, 0.002, 0.005, 0.01])
 ax.set_xticklabels(["$0.0005", "$0.001", "$0.002", "$0.005", "$0.01"])
 ax.xaxis.set_minor_locator(plt.NullLocator())
