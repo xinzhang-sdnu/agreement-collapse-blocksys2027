@@ -372,13 +372,14 @@ def thinking():
         b = load_any(f"results_main/{m}/*/*.json", cats_only=True)
         t = load_any(f"results_main/{think}/*/*.json")
         com = sorted(set(b) & set(t))
-        flips = [k for k in com
-                 if bool((b[k].get("verdict") or {}).get("vulnerable"))
-                 != bool((t[k].get("verdict") or {}).get("vulnerable"))]
+        v_b = {k: bool((b[k].get("verdict") or {}).get("vulnerable")) for k in com}
+        v_t = {k: bool((t[k].get("verdict") or {}).get("vulnerable")) for k in com}
+        flips = [k for k in com if v_b[k] != v_t[k]]
         avg = lambda d, key, sub: sum((d[k].get(key) or {}).get(sub, 0) for k in com) / len(com)
         lat = lambda d: sum(d[k].get("latency_s") or 0 for k in com) / len(com)
         cost = lambda d: (avg(d, "usage", "in") * pin + avg(d, "usage", "out") * pout) / 1e6
-        abl[tag] = dict(n=len(com), flips=flips, out_b=avg(b, "usage", "out"),
+        abl[tag] = dict(n=len(com), flips=flips, order=com, verdict_b=v_b, verdict_t=v_t,
+                        out_b=avg(b, "usage", "out"),
                         out_t=avg(t, "usage", "out"), lat_b=lat(b), lat_t=lat(t),
                         cost_b=cost(b), cost_t=cost(t))
         abl[tag]["out_x"] = abl[tag]["out_t"] / abl[tag]["out_b"]
