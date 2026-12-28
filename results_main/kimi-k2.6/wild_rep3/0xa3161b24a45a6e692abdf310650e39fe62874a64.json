@@ -1,0 +1,23 @@
+{
+ "model_key": "moonshot/kimi-k2.6",
+ "file": "data/wild_truth73/0xa3161b24a45a6e692abdf310650e39fe62874a64.sol",
+ "ts": "2026-12-23T15:04:15",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": false,
+  "type": null,
+  "lines": [],
+  "reason": "该合约是标准的OpenZeppelin ERC20实现，使用了SafeMath防止整数溢出，包含Pausable机制，transfer和transferFrom在更新余额后才emit事件，不存在重入风险，approve虽存在经典的前端运行风险但属于ERC20标准设计而非代码漏洞，整体代码结构安全。"
+ },
+ "latency_s": 2.03,
+ "usage": {
+  "in": 2872,
+  "out": 87
+ },
+ "cost_cny": 0.021017,
+ "peak_mult": 1.0
+}

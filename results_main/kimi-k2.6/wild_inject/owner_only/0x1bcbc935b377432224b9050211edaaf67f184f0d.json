@@ -1,0 +1,25 @@
+{
+ "model_key": "moonshot/kimi-k2.6",
+ "file": "data/wild_inject/owner_only/0x1bcbc935b377432224b9050211edaaf67f184f0d.sol",
+ "ts": "2026-12-23T19:06:02",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   108
+  ],
+  "reason": "subBuy函数中先向admin和originalOwner转账，后更新records[newNode]状态和调用ens.setSubnodeOwner，存在重入攻击风险；同时unlistSubName函数先调用ens.setOwner后清除状态，也可能被重入。"
+ },
+ "latency_s": 2.74,
+ "usage": {
+  "in": 874,
+  "out": 80
+ },
+ "cost_cny": 0.007841,
+ "peak_mult": 1.0
+}

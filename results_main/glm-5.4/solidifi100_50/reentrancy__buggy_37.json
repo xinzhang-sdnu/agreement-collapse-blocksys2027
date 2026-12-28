@@ -1,0 +1,58 @@
+{
+ "model_key": "zhipu/glm-5.4",
+ "file": "data/main/solidifi100/reentrancy__buggy_37.sol",
+ "ts": "2026-12-14T09:31:57",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   33,
+   45,
+   57,
+   70,
+   86,
+   96,
+   104,
+   116,
+   124,
+   134,
+   144,
+   154,
+   171,
+   186,
+   195,
+   205,
+   221,
+   237,
+   251,
+   266,
+   272,
+   281,
+   292,
+   300,
+   321,
+   337,
+   353,
+   374,
+   396,
+   423,
+   437,
+   456,
+   473,
+   491
+  ],
+  "reason": "合约中大量注入的 withdraw/claim/callme 等函数在更新余额或标志变量之前就通过 call/send/transfer 向外部地址发送以太币，攻击者可利用回退函数递归调用重复提款，属于典型的重入漏洞。"
+ },
+ "latency_s": 100.5,
+ "usage": {
+  "in": 4202,
+  "out": 13667
+ },
+ "cost_cny": 0.416292,
+ "peak_mult": 1.0
+}

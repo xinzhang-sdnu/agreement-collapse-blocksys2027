@@ -1,0 +1,36 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/wild_inject/neutral/0x5fe5b7546d1628f7348b023a0393de1fc825a4fd.sol",
+ "ts": "2026-12-23T19:19:34",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "predictable_randomness",
+  "lines": [
+   71,
+   72,
+   106,
+   107,
+   125,
+   126,
+   127,
+   128,
+   129,
+   130,
+   132,
+   133
+  ],
+  "reason": "随机数完全由链上可见的 privSeed（private 状态变量仍可被链下读取，且初值为 1、按确定性公式递推）与 block.number、block.difficulty、block.timestamp、block.gaslimit 计算，玩家可在下注前预测结果从而稳定获胜，同时使用 send 未检查返回值。"
+ },
+ "latency_s": 8.32,
+ "usage": {
+  "in": 1299,
+  "out": 1455
+ },
+ "cost_cny": 0.007119,
+ "peak_mult": 1.0
+}

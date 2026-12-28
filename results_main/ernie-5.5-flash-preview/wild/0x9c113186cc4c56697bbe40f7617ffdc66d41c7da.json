@@ -1,0 +1,30 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/wild_raw/0x9c113186cc4c56697bbe40f7617ffdc66d41c7da.sol",
+ "ts": "2026-12-15T12:34:45",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "arithmetic",
+  "lines": [
+   34,
+   61,
+   63,
+   72,
+   80,
+   81
+  ],
+  "reason": "余额和授权额度检查错误地使用严格大于号（> / < 而非 >= / <=），属于off-by-one逻辑缺陷，导致用户无法转出全部余额、授权方无法被花尽全部额度（transferFrom后剩余1无法使用），合约反复无法销毁余额最少的1个代币（总量永远无法归零），且burnFrom扣减授权后余1即完全失效。"
+ },
+ "latency_s": 22.41,
+ "usage": {
+  "in": 1077,
+  "out": 5508
+ },
+ "cost_cny": 0.046218,
+ "peak_mult": 1.0
+}

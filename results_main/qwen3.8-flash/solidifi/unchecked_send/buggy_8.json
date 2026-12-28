@@ -1,0 +1,55 @@
+{
+ "model_key": "dashscope/qwen3.8-flash",
+ "file": "data/main/solidifi/unchecked_send/buggy_8.sol",
+ "ts": "2026-12-14T08:58:05",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "unchecked_send",
+  "lines": [
+   9,
+   13,
+   25,
+   45,
+   52,
+   55,
+   58,
+   62,
+   67,
+   70,
+   75,
+   80,
+   85,
+   104,
+   127,
+   142,
+   160,
+   177,
+   198,
+   218,
+   228,
+   231,
+   235,
+   240,
+   250,
+   264,
+   276,
+   286,
+   296,
+   304,
+   315
+  ],
+  "reason": "合约中多个公开 payable 函数未校验权限或余额即调用 msg.sender.transfer(1 ether)，任意调用者可提取合约 ETH。"
+ },
+ "latency_s": 101.91,
+ "usage": {
+  "in": 3200,
+  "out": 9658
+ },
+ "cost_cny": 0.028637,
+ "peak_mult": 1.0
+}

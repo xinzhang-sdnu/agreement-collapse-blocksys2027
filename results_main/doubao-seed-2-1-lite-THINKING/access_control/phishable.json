@@ -1,0 +1,25 @@
+{
+ "model_key": "ark/doubao-seed-2-1-lite-260915",
+ "file": "data/main/curated/access_control/phishable.sol",
+ "ts": "2026-12-12T10:55:00",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "access_control",
+  "lines": [
+   20
+  ],
+  "reason": "合约在withdrawAll函数中使用tx.origin与owner相等作为权限校验条件，若owner为外部账户，一旦其误调用恶意合约，恶意合约可通过该校验转走合约内全部余额。"
+ },
+ "latency_s": 25.86,
+ "usage": {
+  "in": 417,
+  "out": 2096
+ },
+ "cost_cny": null,
+ "peak_mult": 1.0
+}

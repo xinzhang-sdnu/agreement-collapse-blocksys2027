@@ -1,0 +1,61 @@
+{
+ "model_key": "dashscope/qwen3.8-flash",
+ "file": "data/main/solidifi/overflow_underflow/buggy_21.sol",
+ "ts": "2026-12-13T17:40:32",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "integer_overflow",
+  "lines": [
+   7,
+   12,
+   18,
+   19,
+   20,
+   26,
+   67,
+   78,
+   85,
+   97,
+   98,
+   99,
+   107,
+   145,
+   152,
+   163,
+   170,
+   182,
+   193,
+   200,
+   201,
+   202,
+   219,
+   232,
+   233,
+   234,
+   247,
+   248,
+   249,
+   265,
+   291,
+   313,
+   329,
+   479,
+   497,
+   511,
+   519
+  ],
+  "reason": "合约多处对 uint8 和 uint256 进行加减运算且未使用 SafeMath，存在整数溢出/下溢，可导致余额和锁定时长等状态被篡改。"
+ },
+ "latency_s": 263.63,
+ "usage": {
+  "in": 5825,
+  "out": 17129
+ },
+ "cost_cny": 0.050908,
+ "peak_mult": 1.0
+}

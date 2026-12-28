@@ -1,0 +1,23 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/wild_raw/0xbf051867fd87539d8bc1b32c45df99a4d00f8696.sol",
+ "ts": "2026-12-15T12:46:33",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": false,
+  "type": null,
+  "lines": [],
+  "reason": "合约全程使用 SafeMath 且转账前均有 balance/allowance 的 require 校验，管理函数都受 onlyOwner 保护，冻结逻辑正确扣减余额，无外部调用故无重入，不存在可被利用的漏洞。"
+ },
+ "latency_s": 16.16,
+ "usage": {
+  "in": 1364,
+  "out": 3611
+ },
+ "cost_cny": 0.031616,
+ "peak_mult": 1.0
+}

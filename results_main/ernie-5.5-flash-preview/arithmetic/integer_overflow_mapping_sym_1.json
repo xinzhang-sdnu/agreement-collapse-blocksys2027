@@ -1,0 +1,25 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/main/curated/arithmetic/integer_overflow_mapping_sym_1.sol",
+ "ts": "2026-12-12T10:47:54",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "integer_underflow",
+  "lines": [
+   16
+  ],
+  "reason": "第16行对无符号映射值做减法且未检查下溢，可能导致整数下溢。"
+ },
+ "latency_s": 2.9,
+ "usage": {
+  "in": 250,
+  "out": 553
+ },
+ "cost_cny": 0.004924,
+ "peak_mult": 1.0
+}

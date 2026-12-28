@@ -1,0 +1,26 @@
+{
+ "model_key": "ark/doubao-seed-2-1-lite-260915",
+ "file": "data/wild_inject/owner_only/0x0dd88f1d1cbc9bcdda5ddd9e9fc86e8183f8f3b9.sol",
+ "ts": "2026-12-23T19:05:00",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "integer overflow",
+  "lines": [
+   130,
+   131
+  ],
+  "reason": "合约使用的Solidity版本^0.4.24未内置整数溢出检查，add函数仅通过assert校验溢出，存在整数溢出漏洞风险。"
+ },
+ "latency_s": 2.56,
+ "usage": {
+  "in": 3258,
+  "out": 65
+ },
+ "cost_cny": 0.002782,
+ "peak_mult": 1.0
+}

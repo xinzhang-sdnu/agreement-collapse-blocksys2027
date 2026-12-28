@@ -1,0 +1,30 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/main/curated/arithmetic/overflow_single_tx.sol",
+ "ts": "2026-12-12T09:38:51",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "integer_overflow",
+  "lines": [
+   18,
+   24,
+   30,
+   36,
+   42,
+   48
+  ],
+  "reason": "合约使用 Solidity 0.4.23 且未使用 SafeMath，相关加减乘运算会发生整数上溢或下溢。"
+ },
+ "latency_s": 2.22,
+ "usage": {
+  "in": 513,
+  "out": 652
+ },
+ "cost_cny": 0.003121,
+ "peak_mult": 1.0
+}

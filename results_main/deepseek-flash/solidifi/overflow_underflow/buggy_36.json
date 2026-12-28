@@ -1,0 +1,48 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/main/solidifi/overflow_underflow/buggy_36.sol",
+ "ts": "2026-12-13T17:26:30",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "integer_underflow",
+  "lines": [
+   64,
+   65,
+   66,
+   134,
+   135,
+   136,
+   242,
+   243,
+   244,
+   262,
+   263,
+   264,
+   271,
+   272,
+   273,
+   389,
+   390,
+   391,
+   519,
+   520,
+   521,
+   554,
+   555,
+   556
+  ],
+  "reason": "多个公开转账函数未使用 SafeMath，余额检查因无符号减法下溢恒为真，可被利用伪造或盗取余额。"
+ },
+ "latency_s": 26.87,
+ "usage": {
+  "in": 5640,
+  "out": 9082
+ },
+ "cost_cny": 0.041968,
+ "peak_mult": 1.0
+}

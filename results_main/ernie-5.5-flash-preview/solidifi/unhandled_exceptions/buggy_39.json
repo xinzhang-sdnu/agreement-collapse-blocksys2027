@@ -1,0 +1,34 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/main/solidifi/unhandled_exceptions/buggy_39.sol",
+ "ts": "2026-12-14T11:11:41",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "unchecked_external_call",
+  "lines": [
+   14,
+   20,
+   23,
+   27,
+   36,
+   46,
+   65,
+   69,
+   79,
+   93
+  ],
+  "reason": "多个公开函数使用 send/call 转账但未检查返回值，允许任意地址提取合约余额并造成资金损失。"
+ },
+ "latency_s": 26.39,
+ "usage": {
+  "in": 962,
+  "out": 5588
+ },
+ "cost_cny": 0.046628,
+ "peak_mult": 1.0
+}

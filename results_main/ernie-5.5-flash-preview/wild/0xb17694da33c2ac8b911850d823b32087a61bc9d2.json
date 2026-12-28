@@ -1,0 +1,23 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/wild_raw/0xb17694da33c2ac8b911850d823b32087a61bc9d2.sol",
+ "ts": "2026-12-15T12:39:53",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": false,
+  "type": null,
+  "lines": [],
+  "reason": "回退函数遵循先更新状态(amountRaised/totalSupply/balance)后进行外部send的CEI模式且受2300 gas限制，众筹路径使用SafeMath，管理函数均有onlyOwner保护，转账含溢出与短地址检查，未发现可被外部利用的重入或溢出漏洞。"
+ },
+ "latency_s": 33.5,
+ "usage": {
+  "in": 2117,
+  "out": 8011
+ },
+ "cost_cny": 0.068322,
+ "peak_mult": 1.0
+}

@@ -1,0 +1,25 @@
+{
+ "model_key": "ark/doubao-seed-2-1-lite-260915",
+ "file": "data/wild_raw/0x7777777189c4e413bbe6ea9df6c2b4f34f53cdd3.sol",
+ "ts": "2026-12-15T12:24:09",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "integer overflow",
+  "lines": [
+   427
+  ],
+  "reason": "VanityToken合约distribute函数中，当OWNER_TOKENS_PERCENT为70时，100 - OWNER_TOKENS_PERCENT的计算结果为30，若distributedTokens数值较大，乘以70后除以30可能触发整数溢出，导致ownerTokens计算错误，进而引发后续mint操作异常。"
+ },
+ "latency_s": 2.28,
+ "usage": {
+  "in": 4201,
+  "out": 100
+ },
+ "cost_cny": null,
+ "peak_mult": 1.0
+}

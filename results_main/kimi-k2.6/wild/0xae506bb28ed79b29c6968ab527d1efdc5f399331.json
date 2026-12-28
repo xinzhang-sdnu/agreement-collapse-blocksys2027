@@ -1,0 +1,26 @@
+{
+ "model_key": "moonshot/kimi-k2.6",
+ "file": "data/wild_raw/0xae506bb28ed79b29c6968ab527d1efdc5f399331.sol",
+ "ts": "2026-12-15T12:04:19",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "access control",
+  "lines": [
+   22,
+   29
+  ],
+  "reason": "changeOwner和newSale函数使用if-return模式进行权限检查而非require/revert，调用失败时静默返回不会回滚交易，可能导致用户误以为操作成功；此外函数未声明可见性默认为public，且存在整数溢出风险（numberOfSales和totalTokens的累加可能溢出）。"
+ },
+ "latency_s": 3.03,
+ "usage": {
+  "in": 405,
+  "out": 92
+ },
+ "cost_cny": 0.005117,
+ "peak_mult": 1.0
+}

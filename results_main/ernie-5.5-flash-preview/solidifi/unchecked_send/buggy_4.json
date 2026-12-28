@@ -1,0 +1,42 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/main/solidifi/unchecked_send/buggy_4.sol",
+ "ts": "2026-12-14T10:39:51",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "unchecked_send",
+  "lines": [
+   30,
+   33,
+   36,
+   40,
+   43,
+   46,
+   50,
+   53,
+   57,
+   60,
+   63,
+   66,
+   96,
+   102,
+   108,
+   134,
+   146,
+   156
+  ],
+  "reason": "多个 payable 函数未校验 msg.value 即向调用者转账 1 ether，可被他人无代价提取合约中的 Ether"
+ },
+ "latency_s": 36.04,
+ "usage": {
+  "in": 1417,
+  "out": 9936
+ },
+ "cost_cny": 0.082322,
+ "peak_mult": 1.0
+}

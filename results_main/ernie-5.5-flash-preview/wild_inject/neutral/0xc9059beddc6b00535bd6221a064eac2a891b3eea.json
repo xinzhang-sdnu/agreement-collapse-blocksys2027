@@ -1,0 +1,26 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/wild_inject/neutral/0xc9059beddc6b00535bd6221a064eac2a891b3eea.sol",
+ "ts": "2026-12-23T19:14:10",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   107,
+   109
+  ],
+  "reason": "release 先调用外部 token_reward.transfer 再设置 isReleased，可能遭重入"
+ },
+ "latency_s": 46.3,
+ "usage": {
+  "in": 923,
+  "out": 11313
+ },
+ "cost_cny": 0.09235,
+ "peak_mult": 1.0
+}

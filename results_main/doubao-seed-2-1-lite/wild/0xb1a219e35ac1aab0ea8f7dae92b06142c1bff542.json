@@ -1,0 +1,25 @@
+{
+ "model_key": "ark/doubao-seed-2-1-lite-260915",
+ "file": "data/wild_raw/0xb1a219e35ac1aab0ea8f7dae92b06142c1bff542.sol",
+ "ts": "2026-12-15T12:30:09",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "unchecked return value",
+  "lines": [
+   152
+  ],
+  "reason": "transferFrom函数未检查transfer操作的返回值，若转账失败可能导致代币丢失或状态不一致。"
+ },
+ "latency_s": 1.84,
+ "usage": {
+  "in": 2730,
+  "out": 50
+ },
+ "cost_cny": null,
+ "peak_mult": 1.0
+}

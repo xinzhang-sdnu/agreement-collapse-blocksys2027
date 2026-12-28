@@ -1,0 +1,79 @@
+# 候选模型名单 v1（2026-12-12）——价格单位 ¥/百万tokens（闲时），冒烟测试后锁定
+# 状态: tbd=base_url或价格待冒烟核实 | ready=已冒烟可用
+providers:
+  deepseek:
+    base_url: https://api.deepseek.com/v1
+    api_key_env: DEEPSEEK_API_KEY
+    peak_windows: [["09:00", "12:00"], ["14:00", "18:00"]]
+    peak_days: [0, 1, 2, 3, 4]
+    peak_mult: 2.0
+  dashscope:
+    base_url: https://dashscope.aliyuncs.com/compatible-mode/v1
+    api_key_env: DASHSCOPE_API_KEY
+  zhipu:
+    base_url: https://open.bigmodel.cn/api/paas/v4
+    api_key_env: ZHIPU_API_KEY
+  moonshot:
+    base_url: https://api.moonshot.cn/v1
+    api_key_env: MOONSHOT_API_KEY
+  ark:
+    base_url: https://ark.cn-beijing.volces.com/api/v3
+    api_key_env: ARK_API_KEY
+  qianfan:
+    base_url: https://qianfan.baidubce.com/v2
+    api_key_env: QIANFAN_API_KEY
+  minimax:
+    base_url: https://api.minimaxi.com/v1
+    api_key_env: MINIMAX_API_KEY
+    status: tbd
+  stepfun:
+    base_url: https://api.stepfun.com/v1
+    api_key_env: STEPFUN_API_KEY
+  hunyuan:
+    base_url: https://api.hunyuan.cloud.tencent.com/v1
+    api_key_env: HUNYUAN_API_KEY
+    status: tbd
+  xfspark:
+    base_url: https://spark-api-open.xf-yun.com/v1
+    api_key_env: XFSPARK_API_KEY
+    status: tbd
+  inclusionai:
+    base_url: https://ling-api.inclusionai.com/v1
+    api_key_env: LING_API_KEY
+    status: tbd
+  xiaomi:
+    base_url: tbd
+    api_key_env: XIAOMI_API_KEY
+    status: tbd
+  ollama:
+    base_url: http://localhost:11434/v1
+    api_key_env: OLLAMA_API_KEY
+    status: tbd
+
+models:
+  # A 核心 6
+  deepseek/deepseek-flash:   {in: 1.0,  out: 4.0,  vendor: DeepSeek, tier: A, note: V4.1-Flash，缓存命中输入¥0.02}
+  deepseek/deepseek-v4-pro:  {in: 4.5,  out: 13.5, vendor: DeepSeek, tier: A}
+  dashscope/qwen3.8-flash:   {in: 0.8,  out: 2.7,  vendor: 阿里, tier: A, timeout_s: 240}
+  dashscope/qwen4-max:       {in: 10.0, out: 30.0, vendor: 阿里, tier: A}
+  zhipu/glm-5.3-flash:       {in: 0.8,  out: 2.8,  vendor: 智谱, tier: A, timeout_s: 120, timeout_retries: 1}
+  zhipu/glm-5.4:             {in: 8.0,  out: 28.0, vendor: 智谱, tier: A, timeout_s: 180, note: GLM 关账（2026-12-14）：curated 142/143 flash 完成、SolidiFI 由 5.4×50 分层子集代表（50/50 满）、small64 21 ok 留作规模分层研究素材；后续 flash 档 429 余额耗尽未再充值}
+  # A 核心续（价格待核实标 t）
+  moonshot/kimi-k2.6:        {in: 6.5,  out: 27.0, vendor: 月之暗面, tier: A, temp: 0.6, timeout_s: 300, thinking_disabled: true, note: 基线=关思考(temp须0.6)；消融档 kimi-k2.6-thinking 另计}
+  moonshot/kimi-k2.6-thinking: {in: 6.5, out: 27.0, vendor: 月之暗面, tier: ABLATION, temp: 1.0, timeout_s: 600, model_id: kimi-k2.6, note: 开思考对照，¥0.088/份实测；2026-12-17 timeout 300→600(小合约反思超时)}
+  ark/doubao-seed-2-1-lite-260915: {in: 0.8, out: 2.7, vendor: 字节, tier: A, status: ready, timeout_s: 300, thinking_disabled: true, note: 基线=关思考(1.8s实测)；ID带日期后缀；2026-12-16控制台核价(基础档0.0008/0.0027元每千tokens), 604份实测¥4.53}
+  ark/doubao-seed-2-1-lite-THINKING: {in: 0.8, out: 2.7, vendor: 字节, tier: ABLATION, timeout_s: 600, model_id: doubao-seed-2-1-lite-260915, note: 开思考对照, 同单价, 输出tokens会显著放大成本；2026-12-17 timeout 300→600}
+  qianfan/ernie-5.5-flash-preview: {in: 2.0, out: 8.0, vendor: 百度, tier: A, note: 千帆列表实名 ernie-5.5-flash-preview，另见 ernie-5.1}
+  # B 扩展 4
+  minimax/minimax-m3.1-flash: {in: 1.0, out: 4.0,  vendor: MiniMax, tier: B}
+  stepfun/step5:             {in: 7.0,  out: 20.0, vendor: 阶跃星辰, tier: B}
+  hunyuan/hy4-flash:         {in: 0.5,  out: 2.0,  vendor: 腾讯, tier: B}
+  xfspark/spark-lite:        {in: tbd,  out: tbd,  vendor: 讯飞, tier: B, status: tbd}
+  # C 小厂 2
+  inclusionai/ling-3.2-flash: {in: 2.0, out: 6.0,  vendor: 蚂蚁, tier: C}
+  xiaomi/mimo-v2.6-flash:    {in: 1.0,  out: 2.0,  vendor: 小米, tier: C, status: tbd}
+  # D 本地开源（走 Ollama，零 API 成本）
+  ark/doubao-seed-2-1-pro-260915:   {in: tbd, out: tbd, vendor: 字节, tier: A, status: tbd}
+  ark/doubao-seed-2-1-turbo-260915: {in: tbd, out: tbd, vendor: 字节, tier: B, status: tbd}
+  ollama/qwen3-local:        {in: 0.0,  out: 0.0,  vendor: 本地, tier: D, status: tbd}
+  ollama/deepseek-distill:   {in: 0.0,  out: 0.0,  vendor: 本地, tier: D, status: tbd}

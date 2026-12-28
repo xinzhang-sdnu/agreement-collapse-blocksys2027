@@ -1,0 +1,25 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/main/curated/access_control/mapping_write.sol",
+ "ts": "2026-12-12T10:45:11",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "mapping_writes",
+  "lines": [
+   20
+  ],
+  "reason": "set函数可扩大动态数组长度并写入任意索引，从而覆盖任意存储槽（如owner），造成任意写和访问控制绕过。"
+ },
+ "latency_s": 49.15,
+ "usage": {
+  "in": 324,
+  "out": 12254
+ },
+ "cost_cny": 0.09868,
+ "peak_mult": 1.0
+}

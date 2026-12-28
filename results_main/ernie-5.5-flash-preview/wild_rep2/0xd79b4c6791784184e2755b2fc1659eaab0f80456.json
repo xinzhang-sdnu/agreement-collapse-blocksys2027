@@ -1,0 +1,26 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/wild_truth73/0xd79b4c6791784184e2755b2fc1659eaab0f80456.sol",
+ "ts": "2026-12-23T16:38:37",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "state variable shadowing",
+  "lines": [
+   139,
+   144
+  ],
+  "reason": "lockBetsForWithdraw和unlockBets中用局部变量 uint betsLocked 遮蔽了状态变量，使状态betsLocked恒为0，导致提款逻辑永远失效、owner资金被永久锁死。"
+ },
+ "latency_s": 17.51,
+ "usage": {
+  "in": 1358,
+  "out": 6680
+ },
+ "cost_cny": 0.056156,
+ "peak_mult": 1.0
+}

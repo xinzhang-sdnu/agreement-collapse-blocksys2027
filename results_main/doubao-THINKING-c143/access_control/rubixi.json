@@ -1,0 +1,26 @@
+{
+ "model_key": "ark/doubao-seed-2-1-lite-THINKING",
+ "file": "data/main/curated/access_control/rubixi.sol",
+ "ts": "2026-12-17T13:25:44",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "access_control",
+  "lines": [
+   23,
+   24
+  ],
+  "reason": "该合约基于Solidity ^0.4.15版本开发，此版本要求构造函数需与合约名称完全一致，开发者误将设置creator的函数命名为DynamicPyramid，使其成为公开可调用的普通函数，任何人都可调用该函数将自己设为合约creator，篡夺所有者权限，进而可调用所有onlyowner修饰的函数转移合约资金、修改合约参数。"
+ },
+ "latency_s": 24.38,
+ "usage": {
+  "in": 1752,
+  "out": 2039
+ },
+ "cost_cny": 0.006907,
+ "peak_mult": 1.0
+}

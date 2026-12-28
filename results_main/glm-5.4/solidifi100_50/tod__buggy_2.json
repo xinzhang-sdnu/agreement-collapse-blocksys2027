@@ -1,0 +1,29 @@
+{
+ "model_key": "zhipu/glm-5.4",
+ "file": "data/main/solidifi100_50/tod__buggy_2.sol",
+ "ts": "2026-12-14T10:57:13",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "transaction order dependence",
+  "lines": [
+   11,
+   19,
+   90,
+   92,
+   94
+  ],
+  "reason": "合约被注入大量TOD(交易顺序依赖)后门函数：任何人可用代码中硬编码公开的'hello'作为答案成为winner并通过getReward_TOD获取资金，且claimReward_TOD系列仅要求submission<10即可无条件领走奖励，缺乏真实访问控制与防抢先交易机制。"
+ },
+ "latency_s": 79.82,
+ "usage": {
+  "in": 3123,
+  "out": 4049
+ },
+ "cost_cny": 0.138356,
+ "peak_mult": 1.0
+}

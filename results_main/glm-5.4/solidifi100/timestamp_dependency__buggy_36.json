@@ -1,0 +1,44 @@
+{
+ "model_key": "zhipu/glm-5.4",
+ "file": "data/main/solidifi100/timestamp_dependency__buggy_36.sol",
+ "ts": "2026-12-14T09:38:40",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "timestamp dependence",
+  "lines": [
+   208,
+   211,
+   212,
+   213,
+   214,
+   347,
+   350,
+   351,
+   352,
+   353,
+   420,
+   423,
+   424,
+   425,
+   426,
+   487,
+   490,
+   491,
+   492,
+   493
+  ],
+  "reason": "合约中多个payable抽奖函数（bug_tmstmp12/8/36/40）用局部变量pastBlockTime导致'每区块一次下注'限制完全失效，且以矿工可操纵的block.timestamp（now % 15 == 0）作为中奖条件，矿工可操纵时间戳转走合约全部余额，同时大量play_tmstmp/bug_tmstmp函数也依赖block.timestamp进行判断，属于典型的时间戳依赖漏洞。"
+ },
+ "latency_s": 110.11,
+ "usage": {
+  "in": 4862,
+  "out": 14265
+ },
+ "cost_cny": 0.438316,
+ "peak_mult": 1.0
+}

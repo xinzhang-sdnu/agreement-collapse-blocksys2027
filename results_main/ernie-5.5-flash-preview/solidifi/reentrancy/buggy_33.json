@@ -1,0 +1,36 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/main/solidifi/reentrancy/buggy_33.sol",
+ "ts": "2026-12-13T20:36:36",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   21,
+   23,
+   143,
+   145,
+   182,
+   186,
+   267,
+   269,
+   313,
+   317,
+   329,
+   333
+  ],
+  "reason": "提款或领取奖励函数先向外部地址转账再更新余额或状态，攻击者可在回调中重复调用导致重复提款"
+ },
+ "latency_s": 26.95,
+ "usage": {
+  "in": 3146,
+  "out": 7239
+ },
+ "cost_cny": 0.064204,
+ "peak_mult": 1.0
+}

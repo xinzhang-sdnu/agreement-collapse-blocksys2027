@@ -1,0 +1,25 @@
+{
+ "model_key": "moonshot/kimi-k2.6",
+ "file": "data/wild_truth73/0x1e6b7d459af96e916548d27b0e72ce17ccb7db74.sol",
+ "ts": "2026-12-23T15:01:40",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "access control",
+  "lines": [
+   116
+  ],
+  "reason": "addBallotAndVoter函数为internal但无访问控制修饰符，submitBallot调用时虽有限制，但任何继承合约可直接调用addBallotAndVoter绕过notBanned和ballotOpen检查；更严重的是revealSeckey函数中allowSeckeyBeforeEndTime为false时仅检查block.timestamp > endTime，但modifier中无onlyOwner检查（虽然写了onlyOwner但实际代码中if条件写反了，owner判断条件错误导致非owner也能执行）—— 实际上仔细看onlyOwner modifier是正确的，但关键漏洞在于addBallotAndVoter可被重入且voterToBallotID会被覆盖，同一地址可多次投票覆盖之前投票，且nVotesCast递增导致投票总数虚高。"
+ },
+ "latency_s": 3.97,
+ "usage": {
+  "in": 1482,
+  "out": 181
+ },
+ "cost_cny": 0.01452,
+ "peak_mult": 1.0
+}

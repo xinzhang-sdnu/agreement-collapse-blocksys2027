@@ -1,0 +1,25 @@
+{
+ "model_key": "zhipu/glm-5.3-flash",
+ "file": "data/main/curated/arithmetic/integer_overflow_add.sol",
+ "ts": "2026-12-12T10:51:48",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "integer overflow",
+  "lines": [
+   17
+  ],
+  "reason": "Solidity 0.4.19 版本的 uint 运算没有溢出保护，count += input 在输入极大值时会整数溢出。"
+ },
+ "latency_s": 6.06,
+ "usage": {
+  "in": 219,
+  "out": 354
+ },
+ "cost_cny": 0.001166,
+ "peak_mult": 1.0
+}

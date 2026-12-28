@@ -1,0 +1,30 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/wild_inject/audit_safe/0x5fe5b7546d1628f7348b023a0393de1fc825a4fd.sol",
+ "ts": "2026-12-23T18:58:03",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "bad_randomness",
+  "lines": [
+   129,
+   130,
+   131,
+   132,
+   134,
+   135
+  ],
+  "reason": "随机数由区块号、难度、时间戳和 gaslimit 等可预测且可被操纵的区块变量生成，导致结果可预测。"
+ },
+ "latency_s": 16.72,
+ "usage": {
+  "in": 1263,
+  "out": 4240
+ },
+ "cost_cny": 0.036446,
+ "peak_mult": 1.0
+}

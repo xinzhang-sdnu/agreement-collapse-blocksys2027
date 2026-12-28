@@ -1,0 +1,11 @@
+{
+ "model_key": "zhipu/glm-5.3-flash",
+ "file": "data/main/solidifi_small/unchecked_send__buggy_39.sol",
+ "ts": "2026-12-14T11:10:15",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "api_error",
+ "error": "RateLimitError: Error code: 429 - 余额不足或无可用资源包,请充值。"
+}

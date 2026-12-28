@@ -1,0 +1,27 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/wild_truth73/0x17683235257f2089e3e4acc9497f25386a529507.sol",
+ "ts": "2026-12-23T15:02:54",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "access_control",
+  "lines": [
+   19,
+   20,
+   21
+  ],
+  "reason": "构造函数名 MyTestWallet7 与合约名 HelpMeSave 不一致，导致该函数可被任何人公开调用：调用者先将 me 改写成自己，再以新身份通过 noone_else 检查，从而夺取所有权并调用 withdraw 取走全部余额。"
+ },
+ "latency_s": 4.49,
+ "usage": {
+  "in": 691,
+  "out": 713
+ },
+ "cost_cny": 0.007086,
+ "peak_mult": 2.0
+}

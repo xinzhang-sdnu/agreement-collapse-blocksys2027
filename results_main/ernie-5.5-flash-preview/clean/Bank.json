@@ -1,0 +1,23 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/main/clean/Bank.sol",
+ "ts": "2026-12-13T17:15:18",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": false,
+  "type": null,
+  "lines": [],
+  "reason": "提款前已更新余额，遵循先改状态后转账的模式，不存在重入等已知漏洞。"
+ },
+ "latency_s": 2.23,
+ "usage": {
+  "in": 247,
+  "out": 294
+ },
+ "cost_cny": 0.002846,
+ "peak_mult": 1.0
+}

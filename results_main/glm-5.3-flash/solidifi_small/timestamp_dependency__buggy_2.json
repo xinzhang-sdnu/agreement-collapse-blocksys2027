@@ -1,0 +1,26 @@
+{
+ "model_key": "zhipu/glm-5.3-flash",
+ "file": "data/main/solidifi_small/timestamp_dependency__buggy_2.sol",
+ "ts": "2026-12-14T10:14:11",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "integer underflow",
+  "lines": [
+   135,
+   141
+  ],
+  "reason": "transferFrom 中误用 balances[msg.sender] 而非 balances[_from] 校验余额，当 _from 实际余额不足但授权额度足够时，balances[_from] -= _value 发生下溢回绕，攻击者可凭空铸造海量代币。"
+ },
+ "latency_s": 61.16,
+ "usage": {
+  "in": 2164,
+  "out": 4357
+ },
+ "cost_cny": 0.013931,
+ "peak_mult": 1.0
+}

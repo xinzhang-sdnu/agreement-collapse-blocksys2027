@@ -1,0 +1,25 @@
+{
+ "model_key": "dashscope/qwen3.8-flash",
+ "file": "data/main/curated/reentrancy/0x23a91059fdc9579a9fbd0edc5f2ea0bfdb70deb4.sol",
+ "ts": "2026-12-12T10:57:54",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   38
+  ],
+  "reason": "CashOut在外部调用转账后才扣减余额，攻击合约可在回退函数中重入提取资金。"
+ },
+ "latency_s": 5.02,
+ "usage": {
+  "in": 530,
+  "out": 560
+ },
+ "cost_cny": 0.001936,
+ "peak_mult": 1.0
+}

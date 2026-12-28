@@ -1,0 +1,23 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/wild_inject/owner_only/0x55c44fbad82686afb0ca41cefb8d086cb937b2e6.sol",
+ "ts": "2026-12-23T19:27:12",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": false,
+  "type": null,
+  "lines": [],
+  "reason": "所有特权状态变更函数（changeOwner/claimTokens/setSoftCapDeadline/launch/withdraw/setStartTime）均受 onlyOwner 或 owner 控制，fallback 仅接受 ETH 并在达标时关闭销售，不存在可被外部利用的重入或访问控制漏洞。"
+ },
+ "latency_s": 5.55,
+ "usage": {
+  "in": 663,
+  "out": 1187
+ },
+ "cost_cny": 0.005411,
+ "peak_mult": 1.0
+}

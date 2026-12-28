@@ -1,0 +1,31 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/main/solidifi/timestamp_dependency/buggy_47.sol",
+ "ts": "2026-12-13T21:14:33",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "block_timestamp_dependence",
+  "lines": [
+   29,
+   30,
+   31,
+   32,
+   33,
+   34,
+   35
+  ],
+  "reason": "bug_tmstmp 等 payable 函数把 pastBlockTime 声明为局部变量导致限频校验失效，并以 block.timestamp 是否整除 15 作为中奖条件，任何人可在对应区块转走合约全部 ETH 余额。"
+ },
+ "latency_s": 12.15,
+ "usage": {
+  "in": 3816,
+  "out": 2465
+ },
+ "cost_cny": 0.027352,
+ "peak_mult": 1.0
+}

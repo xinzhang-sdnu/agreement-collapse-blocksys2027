@@ -1,0 +1,28 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/main/solidifi/overflow_underflow/buggy_16.sol",
+ "ts": "2026-12-13T17:17:27",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "access_control",
+  "lines": [
+   71,
+   72,
+   73,
+   74
+  ],
+  "reason": "多个 withdraw_intou 函数为 public 且无权限控制，任何人可重复调用从合约提取 ETH。"
+ },
+ "latency_s": 30.44,
+ "usage": {
+  "in": 5193,
+  "out": 9677
+ },
+ "cost_cny": 0.043901,
+ "peak_mult": 1.0
+}

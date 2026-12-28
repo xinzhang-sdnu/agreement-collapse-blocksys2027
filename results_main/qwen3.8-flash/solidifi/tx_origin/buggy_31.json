@@ -1,0 +1,40 @@
+{
+ "model_key": "dashscope/qwen3.8-flash",
+ "file": "data/main/solidifi/tx_origin/buggy_31.sol",
+ "ts": "2026-12-14T06:03:57",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "tx_origin",
+  "lines": [
+   96,
+   102,
+   115,
+   126,
+   145,
+   156,
+   169,
+   188,
+   198,
+   220,
+   225,
+   231,
+   241,
+   250,
+   264,
+   274
+  ],
+  "reason": "合约多处使用 tx.origin 进行权限校验并转账，攻击者可诱导用户通过恶意合约调用这些函数，绕过鉴权盗取资金。"
+ },
+ "latency_s": 60.0,
+ "usage": {
+  "in": 2836,
+  "out": 7823
+ },
+ "cost_cny": 0.023391,
+ "peak_mult": 1.0
+}

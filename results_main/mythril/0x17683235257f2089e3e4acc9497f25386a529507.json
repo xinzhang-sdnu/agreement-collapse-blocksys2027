@@ -1,0 +1,21 @@
+{
+ "contract": "0x17683235257f2089e3e4acc9497f25386a529507",
+ "solc": "0.4.11",
+ "state": "ok",
+ "issues": [
+  {
+   "severity": "Medium",
+   "title": "Exception State",
+   "swc-id": "110",
+   "function": "constructor",
+   "lineno": 13
+  },
+  {
+   "severity": "Medium",
+   "title": "Exception State",
+   "swc-id": "110",
+   "function": "MyTestWallet7()",
+   "lineno": 19
+  }
+ ]
+}

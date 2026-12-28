@@ -1,0 +1,30 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/main/solidifi/timestamp_dependency/buggy_12.sol",
+ "ts": "2026-12-13T20:50:40",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "bad_randomness",
+  "lines": [
+   197,
+   198,
+   200,
+   201,
+   202,
+   203
+  ],
+  "reason": "抽奖函数 pastBlockTime_tmstmp20 是函数内局部变量，每次调用重置为0使“每区块一次”校验失效，且用可被矿工操纵的 now % 15 决定奖金发放，存在可预测/可操纵的伪随机漏洞。"
+ },
+ "latency_s": 7.74,
+ "usage": {
+  "in": 4316,
+  "out": 2564
+ },
+ "cost_cny": 0.029144,
+ "peak_mult": 1.0
+}

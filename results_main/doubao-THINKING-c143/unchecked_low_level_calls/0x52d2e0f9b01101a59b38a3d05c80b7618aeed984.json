@@ -1,0 +1,25 @@
+{
+ "model_key": "ark/doubao-seed-2-1-lite-THINKING",
+ "file": "data/main/curated/unchecked_low_level_calls/0x52d2e0f9b01101a59b38a3d05c80b7618aeed984.sol",
+ "ts": "2026-12-17T14:44:42",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "unchecked_low_level_call",
+  "lines": [
+   27
+  ],
+  "reason": "第27行使用低级别call调用未检查返回值，且getTokens函数无权限控制，可被任意用户调用触发任意地址的fallback函数，调用失败时不会回滚交易。"
+ },
+ "latency_s": 74.25,
+ "usage": {
+  "in": 503,
+  "out": 7191
+ },
+ "cost_cny": 0.019818,
+ "peak_mult": 1.0
+}

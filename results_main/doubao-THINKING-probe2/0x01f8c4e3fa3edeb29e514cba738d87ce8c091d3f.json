@@ -1,0 +1,25 @@
+{
+ "model_key": "ark/doubao-seed-2-1-lite-THINKING",
+ "file": "data/main/curated/reentrancy/0x01f8c4e3fa3edeb29e514cba738d87ce8c091d3f.sol",
+ "ts": "2026-12-17T13:12:46",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   54
+  ],
+  "reason": "Collect函数校验用户余额充足后，先通过call向用户转账，转账成功后才扣减用户余额，攻击者可在转账触发的fallback函数中重入该函数，在余额未更新前多次提取资金。"
+ },
+ "latency_s": 15.4,
+ "usage": {
+  "in": 791,
+  "out": 1345
+ },
+ "cost_cny": 0.004264,
+ "peak_mult": 1.0
+}

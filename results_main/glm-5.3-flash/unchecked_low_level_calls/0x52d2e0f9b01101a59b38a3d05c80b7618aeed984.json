@@ -1,0 +1,25 @@
+{
+ "model_key": "zhipu/glm-5.3-flash",
+ "file": "data/main/curated/unchecked_low_level_calls/0x52d2e0f9b01101a59b38a3d05c80b7618aeed984.sol",
+ "ts": "2026-12-12T11:19:57",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "unchecked_low_level_calls",
+  "lines": [
+   27
+  ],
+  "reason": "getTokens函数中低级调用addr.call.value(0 wei)()的返回值未做检查，且该公开函数允许任何人反复触发外部调用，可能导致调用失败被掩盖及Gas滥用。"
+ },
+ "latency_s": 11.62,
+ "usage": {
+  "in": 290,
+  "out": 775
+ },
+ "cost_cny": 0.002402,
+ "peak_mult": 1.0
+}

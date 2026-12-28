@@ -1,0 +1,29 @@
+{
+ "model_key": "zhipu/glm-5.3-flash",
+ "file": "data/main/curated/bad_randomness/lucky_doubler.sol",
+ "ts": "2026-12-12T10:55:51",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "bad randomness",
+  "lines": [
+   127,
+   128,
+   129,
+   130,
+   132
+  ],
+  "reason": "rand函数使用block.blockhash(block.number - 1)生成随机数，上一区块哈希是公开可知的，攻击者或矿工可预先计算并选择有利时机交易操纵中奖结果。"
+ },
+ "latency_s": 23.41,
+ "usage": {
+  "in": 1406,
+  "out": 2121
+ },
+ "cost_cny": 0.007064,
+ "peak_mult": 1.0
+}

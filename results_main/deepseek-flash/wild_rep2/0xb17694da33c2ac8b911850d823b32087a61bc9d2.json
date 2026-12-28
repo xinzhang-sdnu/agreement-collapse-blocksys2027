@@ -1,0 +1,28 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/wild_truth73/0xb17694da33c2ac8b911850d823b32087a61bc9d2.sol",
+ "ts": "2026-12-23T16:11:50",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "integer_overflow",
+  "lines": [
+   85,
+   88,
+   89,
+   90
+  ],
+  "reason": "mintToken 用 mintedAmount 而不是实际增发的 mintedAmount*multiplier 做溢出检查，因此当 multiplier 大于 1 时可绕过该检查；对 balance 和 totalSupply 的 += 运算及乘法均未使用 SafeMath，可能导致余额和总量溢出。"
+ },
+ "latency_s": 102.86,
+ "usage": {
+  "in": 2181,
+  "out": 9841
+ },
+ "cost_cny": 0.08309,
+ "peak_mult": 2.0
+}

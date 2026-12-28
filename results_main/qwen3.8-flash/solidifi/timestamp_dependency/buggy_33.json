@@ -1,0 +1,48 @@
+{
+ "model_key": "dashscope/qwen3.8-flash",
+ "file": "data/main/solidifi/timestamp_dependency/buggy_33.sol",
+ "ts": "2026-12-14T01:22:48",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "timestamp",
+  "lines": [
+   87,
+   88,
+   89,
+   90,
+   116,
+   117,
+   118,
+   119,
+   126,
+   127,
+   128,
+   129,
+   142,
+   143,
+   144,
+   145,
+   175,
+   176,
+   177,
+   178,
+   209,
+   210,
+   211,
+   212
+  ],
+  "reason": "多个函数使用 block.timestamp/now 作为胜负与限制条件，且 pastBlockTime 为局部变量导致每块一次限制失效，矿工可操控时间戳。"
+ },
+ "latency_s": 119.1,
+ "usage": {
+  "in": 3006,
+  "out": 12217
+ },
+ "cost_cny": 0.035391,
+ "peak_mult": 1.0
+}

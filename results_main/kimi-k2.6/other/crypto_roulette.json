@@ -1,0 +1,27 @@
+{
+ "model_key": "moonshot/kimi-k2.6",
+ "file": "data/main/curated/other/crypto_roulette.sol",
+ "ts": "2026-12-12T11:27:04",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "uninitialized storage pointer",
+  "lines": [
+   40,
+   41,
+   42
+  ],
+  "reason": "Game game声明为未初始化的storage指针，会默认指向storage slot 0（即secretNumber），导致game.player写入覆盖ownerAddr，game.number写入覆盖secretNumber，攻击者可控制secretNumber从而确保获胜。"
+ },
+ "latency_s": 2.47,
+ "usage": {
+  "in": 510,
+  "out": 81
+ },
+ "cost_cny": 0.005502,
+ "peak_mult": 1.0
+}

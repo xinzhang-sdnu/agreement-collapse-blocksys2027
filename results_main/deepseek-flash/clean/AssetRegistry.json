@@ -1,0 +1,23 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/main/clean/AssetRegistry.sol",
+ "ts": "2026-12-13T17:15:09",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": false,
+  "type": null,
+  "lines": [],
+  "reason": "合约无外部调用或重入风险，register/release权限检查正确，forceRelease仅管理员可调用，未发现明显漏洞。"
+ },
+ "latency_s": 1.06,
+ "usage": {
+  "in": 338,
+  "out": 123
+ },
+ "cost_cny": 0.00083,
+ "peak_mult": 1.0
+}

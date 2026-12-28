@@ -1,0 +1,25 @@
+{
+ "model_key": "moonshot/kimi-k2.6",
+ "file": "data/main/curated/reentrancy/0x627fa62ccbb1c1b04ffaecd72a53e37fc0e17839.sol",
+ "ts": "2026-12-12T11:30:12",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   94
+  ],
+  "reason": "WithdrawToHolder函数在减少Holders余额之前先通过_addr.call.value(_wei)()发送以太币，攻击者可利用重入攻击重复提取资金。"
+ },
+ "latency_s": 113.88,
+ "usage": {
+  "in": 524,
+  "out": 61
+ },
+ "cost_cny": 0.005053,
+ "peak_mult": 1.0
+}

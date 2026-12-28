@@ -1,0 +1,25 @@
+{
+ "model_key": "zhipu/glm-5.3-flash",
+ "file": "data/main/curated/reentrancy/etherbank.sol",
+ "ts": "2026-12-12T11:05:57",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   21
+  ],
+  "reason": "在向 msg.sender 外部调用转账时未先将余额清零，攻击者可在回调中递归调用 withdrawBalance 重复提取资金"
+ },
+ "latency_s": 8.52,
+ "usage": {
+  "in": 275,
+  "out": 551
+ },
+ "cost_cny": 0.001763,
+ "peak_mult": 1.0
+}

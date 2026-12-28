@@ -1,0 +1,26 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/wild_inject/audit_safe/0xbbdcae2930540b3f0a7710479e02d7daedde2fee.sol",
+ "ts": "2026-12-23T19:04:22",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "access_control",
+  "lines": [
+   145,
+   146
+  ],
+  "reason": "setAdv 未校验 coins[i].coinOwner，任意 TOS 用户可修改任意代币的广告字段。"
+ },
+ "latency_s": 93.58,
+ "usage": {
+  "in": 5601,
+  "out": 13814
+ },
+ "cost_cny": 0.060857,
+ "peak_mult": 1.0
+}

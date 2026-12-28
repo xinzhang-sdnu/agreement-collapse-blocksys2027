@@ -1,0 +1,44 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/main/solidifi/timestamp_dependency/buggy_4.sol",
+ "ts": "2026-12-13T21:10:56",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "block_timestamp_dependence",
+  "lines": [
+   32,
+   33,
+   34,
+   42,
+   48,
+   54,
+   59,
+   65,
+   66,
+   67,
+   76,
+   82,
+   83,
+   84,
+   93,
+   99,
+   100,
+   101,
+   113,
+   147
+  ],
+  "reason": "多处使用 block.timestamp/now 决定中奖，可被矿工或用户预测/操纵，存在区块时间依赖漏洞。"
+ },
+ "latency_s": 27.92,
+ "usage": {
+  "in": 2045,
+  "out": 6634
+ },
+ "cost_cny": 0.057162,
+ "peak_mult": 1.0
+}

@@ -1,0 +1,25 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/main/curated/access_control/arbitrary_location_write_simple.sol",
+ "ts": "2026-12-12T10:44:26",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "arbitrary-location-write",
+  "lines": [
+   27
+  ],
+  "reason": "数组长度检查恒为真导致下溢，UpdateBonusCodeAt 可写入任意存储位置。"
+ },
+ "latency_s": 25.43,
+ "usage": {
+  "in": 374,
+  "out": 6321
+ },
+ "cost_cny": 0.051316,
+ "peak_mult": 1.0
+}

@@ -1,0 +1,35 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/main/solidifi/overflow_underflow/buggy_48.sol",
+ "ts": "2026-12-13T17:30:47",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "access_control",
+  "lines": [
+   49,
+   50,
+   52,
+   120,
+   121,
+   122,
+   234,
+   237,
+   244,
+   245,
+   246
+  ],
+  "reason": "合约中插入多个未受保护的withdraw函数，允许任意用户提取合约以太币，且transfer_intou系列函数存在整数下溢漏洞。"
+ },
+ "latency_s": 25.66,
+ "usage": {
+  "in": 4344,
+  "out": 8585
+ },
+ "cost_cny": 0.038684,
+ "peak_mult": 1.0
+}

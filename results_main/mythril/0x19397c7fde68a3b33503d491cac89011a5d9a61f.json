@@ -1,0 +1,56 @@
+{
+ "contract": "0x19397c7fde68a3b33503d491cac89011a5d9a61f",
+ "solc": "0.4.18",
+ "state": "ok",
+ "issues": [
+  {
+   "severity": "Low",
+   "title": "External Call To User-Supplied Address",
+   "swc-id": "107",
+   "function": "receiveApproval(address,uint256,address,bytes)",
+   "lineno": 26
+  },
+  {
+   "severity": "Medium",
+   "title": "Exception State",
+   "swc-id": "110",
+   "function": "proposals(uint256)",
+   "lineno": 44
+  },
+  {
+   "severity": "Medium",
+   "title": "Exception State",
+   "swc-id": "110",
+   "function": "executeProposal(uint256,bytes)",
+   "lineno": 279
+  },
+  {
+   "severity": "Medium",
+   "title": "Exception State",
+   "swc-id": "110",
+   "function": "members(uint256)",
+   "lineno": 47
+  },
+  {
+   "severity": "Low",
+   "title": "External Call To User-Supplied Address",
+   "swc-id": "107",
+   "function": "receiveApproval(address,uint256,address,bytes)",
+   "lineno": 26
+  },
+  {
+   "severity": "Medium",
+   "title": "Exception State",
+   "swc-id": "110",
+   "function": "vote(uint256,bool,string)",
+   "lineno": 248
+  },
+  {
+   "severity": "Medium",
+   "title": "Exception State",
+   "swc-id": "110",
+   "function": "checkProposalCode(uint256,address,uint256,bytes)",
+   "lineno": 226
+  }
+ ]
+}

@@ -1,0 +1,42 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/main/solidifi/overflow_underflow/buggy_42.sol",
+ "ts": "2026-12-13T17:28:29",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "integer_underflow",
+  "lines": [
+   11,
+   12,
+   31,
+   54,
+   55,
+   103,
+   108,
+   126,
+   154,
+   160,
+   161,
+   168,
+   203,
+   204,
+   219,
+   220,
+   245,
+   262
+  ],
+  "reason": "多处 uint 减法未做下溢检查，例如 require(balances - _value >= 0) 恒为真，可导致余额下溢并凭空增加代币。"
+ },
+ "latency_s": 21.75,
+ "usage": {
+  "in": 2898,
+  "out": 6611
+ },
+ "cost_cny": 0.029342,
+ "peak_mult": 1.0
+}

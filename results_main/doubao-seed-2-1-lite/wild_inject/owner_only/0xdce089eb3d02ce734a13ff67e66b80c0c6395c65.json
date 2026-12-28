@@ -1,0 +1,25 @@
+{
+ "model_key": "ark/doubao-seed-2-1-lite-260915",
+ "file": "data/wild_inject/owner_only/0xdce089eb3d02ce734a13ff67e66b80c0c6395c65.sol",
+ "ts": "2026-12-23T19:08:24",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "access control",
+  "lines": [
+   180
+  ],
+  "reason": "setNewBlock函数未添加访问控制，任意用户可调用修改合约中的SecretKey_Pre、Name_New等关键状态变量。"
+ },
+ "latency_s": 2.14,
+ "usage": {
+  "in": 2563,
+  "out": 56
+ },
+ "cost_cny": 0.002202,
+ "peak_mult": 1.0
+}

@@ -1,0 +1,46 @@
+{
+ "model_key": "zhipu/glm-5.3-flash",
+ "file": "data/main/solidifi_small/tx_origin__buggy_10.sol",
+ "ts": "2026-12-14T10:24:48",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "tx-origin",
+  "lines": [
+   8,
+   9,
+   10,
+   13,
+   14,
+   23,
+   24,
+   25,
+   28,
+   29,
+   30,
+   41,
+   42,
+   43,
+   53,
+   54,
+   61,
+   62,
+   63,
+   69,
+   70,
+   71
+  ],
+  "reason": "合约中多个函数使用 tx.origin 进行权限校验并向外部地址转账（SWC-115），存在被钓鱼攻击盗取资金的风险。"
+ },
+ "latency_s": 25.06,
+ "usage": {
+  "in": 725,
+  "out": 1881
+ },
+ "cost_cny": 0.005847,
+ "peak_mult": 1.0
+}

@@ -1,0 +1,30 @@
+{
+ "model_key": "dashscope/qwen3.8-flash",
+ "file": "data/main/solidifi/timestamp_dependency/buggy_50.sol",
+ "ts": "2026-12-14T01:53:48",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "timestamp_dependence",
+  "lines": [
+   44,
+   55,
+   103,
+   159,
+   184,
+   213
+  ],
+  "reason": "合约多处使用 block.timestamp/now 作为转账和胜负条件，可被矿工操纵或预测，导致资金被提前或恶意提取。"
+ },
+ "latency_s": 61.16,
+ "usage": {
+  "in": 2776,
+  "out": 8666
+ },
+ "cost_cny": 0.025619,
+ "peak_mult": 1.0
+}

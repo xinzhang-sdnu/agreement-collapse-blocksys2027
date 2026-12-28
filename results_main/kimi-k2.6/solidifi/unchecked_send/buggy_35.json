@@ -1,0 +1,28 @@
+{
+ "model_key": "moonshot/kimi-k2.6",
+ "file": "data/main/solidifi/unchecked_send/buggy_35.sol",
+ "ts": "2026-12-14T11:30:56",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   311,
+   312,
+   313,
+   314
+  ],
+  "reason": "withdraw函数在更新余额前通过msg.sender.transfer(amount)发送Ether，存在重入攻击风险；多个bug_unchk_send函数无条件向msg.sender转账1 ether，是明显的重入漏洞测试代码。"
+ },
+ "latency_s": 4.11,
+ "usage": {
+  "in": 4228,
+  "out": 81
+ },
+ "cost_cny": 0.029669,
+ "peak_mult": 1.0
+}

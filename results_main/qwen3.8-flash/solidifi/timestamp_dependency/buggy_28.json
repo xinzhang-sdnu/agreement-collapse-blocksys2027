@@ -1,0 +1,48 @@
+{
+ "model_key": "dashscope/qwen3.8-flash",
+ "file": "data/main/solidifi/timestamp_dependency/buggy_28.sol",
+ "ts": "2026-12-14T01:03:27",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "timestamp_dependence",
+  "lines": [
+   77,
+   78,
+   79,
+   80,
+   137,
+   138,
+   139,
+   140,
+   147,
+   148,
+   149,
+   150,
+   174,
+   175,
+   176,
+   177,
+   196,
+   197,
+   198,
+   199,
+   233,
+   234,
+   235,
+   236
+  ],
+  "reason": "多个 payable 函数使用 now/block.timestamp 作为转账中奖条件，时间戳可被矿工操纵导致合约资金被提前套取。"
+ },
+ "latency_s": 104.92,
+ "usage": {
+  "in": 3641,
+  "out": 15678
+ },
+ "cost_cny": 0.045243,
+ "peak_mult": 1.0
+}

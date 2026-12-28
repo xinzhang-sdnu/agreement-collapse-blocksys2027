@@ -1,0 +1,23 @@
+{
+ "model_key": "ark/doubao-seed-2-1-lite-260915",
+ "file": "data/main/solidifi/timestamp_dependency/buggy_10.sol",
+ "ts": "2026-12-14T00:48:27",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": false,
+  "type": null,
+  "lines": [],
+  "reason": "合约无重入、权限控制、整数溢出等安全漏洞，核心文档提交、签名、查询逻辑符合安全规范。"
+ },
+ "latency_s": 2.2,
+ "usage": {
+  "in": 975,
+  "out": 47
+ },
+ "cost_cny": null,
+ "peak_mult": 1.0
+}

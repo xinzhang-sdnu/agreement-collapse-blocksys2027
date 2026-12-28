@@ -1,0 +1,26 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/main/curated/access_control/FibonacciBalance.sol",
+ "ts": "2026-12-12T09:37:17",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "access_control",
+  "lines": [
+   31,
+   38
+  ],
+  "reason": "fallback 和 withdraw 对任意 msg.data/外部库执行 delegatecall，且未限制调用者，攻击者可覆盖 fibonacciLibrary 指针并操控 calculatedFibNumber 盗取资金。"
+ },
+ "latency_s": 4.77,
+ "usage": {
+  "in": 569,
+  "out": 1190
+ },
+ "cost_cny": 0.005329,
+ "peak_mult": 1.0
+}

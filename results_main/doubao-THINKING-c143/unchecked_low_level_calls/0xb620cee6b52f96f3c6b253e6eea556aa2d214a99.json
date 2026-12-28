@@ -1,0 +1,27 @@
+{
+ "model_key": "ark/doubao-seed-2-1-lite-THINKING",
+ "file": "data/main/curated/unchecked_low_level_calls/0xb620cee6b52f96f3c6b253e6eea556aa2d214a99.sol",
+ "ts": "2026-12-17T15:10:52",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "unchecked_low_level_call",
+  "lines": [
+   100,
+   106,
+   133
+  ],
+  "reason": "合约中callFirstTarget、callSecondTarget、winPrize函数使用低级call转账时未检查返回值，调用失败不会回滚交易，造成用户资金损失。"
+ },
+ "latency_s": 220.85,
+ "usage": {
+  "in": 1261,
+  "out": 12214
+ },
+ "cost_cny": 0.033987,
+ "peak_mult": 1.0
+}

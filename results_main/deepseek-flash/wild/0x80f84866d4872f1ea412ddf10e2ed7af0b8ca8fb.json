@@ -1,0 +1,23 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/wild_raw/0x80f84866d4872f1ea412ddf10e2ed7af0b8ca8fb.sol",
+ "ts": "2026-12-15T10:42:31",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": false,
+  "type": null,
+  "lines": [],
+  "reason": "未发现重入、访问控制绕过或未检查外部调用等漏洞，addDoc 仅管理员可调用且合约无外部调用。"
+ },
+ "latency_s": 6.05,
+ "usage": {
+  "in": 992,
+  "out": 620
+ },
+ "cost_cny": 0.006944,
+ "peak_mult": 2.0
+}

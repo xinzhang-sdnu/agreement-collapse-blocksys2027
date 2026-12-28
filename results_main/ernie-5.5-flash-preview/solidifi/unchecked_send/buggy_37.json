@@ -1,0 +1,56 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/main/solidifi/unchecked_send/buggy_37.sol",
+ "ts": "2026-12-14T10:37:46",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "unchecked_send",
+  "lines": [
+   31,
+   37,
+   43,
+   49,
+   60,
+   63,
+   66,
+   69,
+   72,
+   75,
+   78,
+   81,
+   94,
+   106,
+   113,
+   124,
+   132,
+   143,
+   146,
+   149,
+   153,
+   156,
+   172,
+   182,
+   192,
+   207,
+   224,
+   244,
+   255,
+   270,
+   280,
+   290
+  ],
+  "reason": "多个公开 payable 函数无条件向调用者发送 1 ether 且未限制权限，存在未受控的 Ether 发送/提现风险。"
+ },
+ "latency_s": 34.82,
+ "usage": {
+  "in": 2376,
+  "out": 9704
+ },
+ "cost_cny": 0.082384,
+ "peak_mult": 1.0
+}

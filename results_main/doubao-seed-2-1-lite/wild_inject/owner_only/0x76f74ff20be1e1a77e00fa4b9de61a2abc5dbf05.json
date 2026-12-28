@@ -1,0 +1,25 @@
+{
+ "model_key": "ark/doubao-seed-2-1-lite-260915",
+ "file": "data/wild_inject/owner_only/0x76f74ff20be1e1a77e00fa4b9de61a2abc5dbf05.sol",
+ "ts": "2026-12-23T19:07:21",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "integer overflow",
+  "lines": [
+   152
+  ],
+  "reason": "Solidity 0.4.4 未开启默认溢出检查，fallback 函数中 msg.value * unitsOneEthCanBuy 存在整数溢出风险，攻击者可通过构造大额 msg.value 溢出 amount 为极小值，以极低成本获取大量代币。"
+ },
+ "latency_s": 2.12,
+ "usage": {
+  "in": 2210,
+  "out": 83
+ },
+ "cost_cny": 0.001992,
+ "peak_mult": 1.0
+}

@@ -1,0 +1,28 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/main/curated/bad_randomness/random_number_generator.sol",
+ "ts": "2026-12-12T09:39:28",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "weak_randomness",
+  "lines": [
+   12,
+   18,
+   20,
+   22
+  ],
+  "reason": "合约使用 block.timestamp、block.number 和 blockhash 生成随机数，这些链上值可被矿工或攻击者预测/操纵，导致随机性不足。"
+ },
+ "latency_s": 1.65,
+ "usage": {
+  "in": 432,
+  "out": 402
+ },
+ "cost_cny": 0.00204,
+ "peak_mult": 1.0
+}

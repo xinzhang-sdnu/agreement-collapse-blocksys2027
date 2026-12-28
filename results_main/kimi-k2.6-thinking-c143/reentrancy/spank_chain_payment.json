@@ -1,0 +1,26 @@
+{
+ "model_key": "moonshot/kimi-k2.6-thinking",
+ "file": "data/main/curated/reentrancy/spank_chain_payment.sol",
+ "ts": "2026-12-17T14:13:02",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   426,
+   430
+  ],
+  "reason": "LCOpenTimeout函数在删除通道状态前执行ETH和ERC20代币转账，且合约允许使用任意token地址，恶意token可通过回调重入重复提取资金。"
+ },
+ "latency_s": 65.18,
+ "usage": {
+  "in": 8849,
+  "out": 2835
+ },
+ "cost_cny": 0.134064,
+ "peak_mult": 1.0
+}

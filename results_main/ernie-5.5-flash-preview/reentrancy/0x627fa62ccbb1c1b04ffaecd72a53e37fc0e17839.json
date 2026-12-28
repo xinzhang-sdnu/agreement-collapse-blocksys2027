@@ -1,0 +1,25 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/main/curated/reentrancy/0x627fa62ccbb1c1b04ffaecd72a53e37fc0e17839.sol",
+ "ts": "2026-12-12T10:51:50",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   94
+  ],
+  "reason": "在更新 Holders 之前通过 _addr.call.value(_wei)() 向外部地址转账，可能被重入攻击。"
+ },
+ "latency_s": 12.48,
+ "usage": {
+  "in": 569,
+  "out": 2847
+ },
+ "cost_cny": 0.023914,
+ "peak_mult": 1.0
+}

@@ -1,0 +1,25 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/main/curated/unchecked_low_level_calls/0xbaa3de6504690efb064420d89e871c27065cdd52.sol",
+ "ts": "2026-12-12T09:45:11",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "unchecked_low_level_call",
+  "lines": [
+   14
+  ],
+  "reason": "proxy 中忽略了 target.call 的返回值，且任意用户可传入 target/data 执行未检查的低级调用。"
+ },
+ "latency_s": 5.81,
+ "usage": {
+  "in": 413,
+  "out": 1398
+ },
+ "cost_cny": 0.006005,
+ "peak_mult": 1.0
+}

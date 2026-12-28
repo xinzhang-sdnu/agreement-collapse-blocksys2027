@@ -1,0 +1,26 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/wild_raw/0x1bcbc935b377432224b9050211edaaf67f184f0d.sol",
+ "ts": "2026-12-15T12:01:25",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   93,
+   95
+  ],
+  "reason": "subBuy 在更新 records 状态前先向用户控制的 originalOwner 转账，存在重入风险。"
+ },
+ "latency_s": 102.22,
+ "usage": {
+  "in": 870,
+  "out": 23951
+ },
+ "cost_cny": 0.193348,
+ "peak_mult": 1.0
+}

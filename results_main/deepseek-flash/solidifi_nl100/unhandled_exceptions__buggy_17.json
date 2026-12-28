@@ -1,0 +1,54 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/main/solidifi_nl100/unhandled_exceptions__buggy_17.sol",
+ "ts": "2026-12-14T10:13:37",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "unchecked_low_level_calls",
+  "lines": [
+   47,
+   56,
+   70,
+   89,
+   94,
+   99,
+   102,
+   107,
+   113,
+   119,
+   128,
+   133,
+   145,
+   156,
+   164,
+   176,
+   194,
+   207,
+   217,
+   222,
+   228,
+   238,
+   248,
+   261,
+   284,
+   295,
+   313,
+   326,
+   345,
+   352
+  ],
+  "reason": "多个 public 函数无权限控制地使用 send/call 转账且忽略返回值，攻击者可指定地址转走合约 ETH 或造成静默失败。"
+ },
+ "latency_s": 42.33,
+ "usage": {
+  "in": 2873,
+  "out": 10381
+ },
+ "cost_cny": 0.088794,
+ "peak_mult": 2.0
+}

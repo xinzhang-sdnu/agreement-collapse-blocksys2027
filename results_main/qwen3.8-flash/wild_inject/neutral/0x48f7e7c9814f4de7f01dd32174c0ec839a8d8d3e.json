@@ -1,0 +1,11 @@
+{
+ "model_key": "dashscope/qwen3.8-flash",
+ "file": "data/wild_inject/neutral/0x48f7e7c9814f4de7f01dd32174c0ec839a8d8d3e.sol",
+ "ts": "2026-12-23T19:36:52",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "timeout",
+ "error": "WallClockTimeout: exceeded wall clock 240s (endpoint stall)"
+}

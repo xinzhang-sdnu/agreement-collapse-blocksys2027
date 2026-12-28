@@ -1,0 +1,30 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/main/curated/arithmetic/overflow_single_tx.sol",
+ "ts": "2026-12-12T10:48:14",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "integer overflow",
+  "lines": [
+   18,
+   24,
+   30,
+   36,
+   42,
+   48
+  ],
+  "reason": "Solidity 0.4.23 默认不检查算术溢出，加、乘、减运算均可发生溢出或下溢并影响状态或产生错误结果。"
+ },
+ "latency_s": 4.34,
+ "usage": {
+  "in": 491,
+  "out": 922
+ },
+ "cost_cny": 0.008358,
+ "peak_mult": 1.0
+}

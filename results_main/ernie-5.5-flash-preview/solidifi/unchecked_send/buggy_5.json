@@ -1,0 +1,56 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/main/solidifi/unchecked_send/buggy_5.sol",
+ "ts": "2026-12-14T10:46:51",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "unchecked_transfer",
+  "lines": [
+   9,
+   13,
+   24,
+   44,
+   51,
+   54,
+   57,
+   61,
+   66,
+   69,
+   74,
+   79,
+   84,
+   103,
+   126,
+   141,
+   159,
+   176,
+   197,
+   217,
+   227,
+   230,
+   234,
+   239,
+   249,
+   263,
+   275,
+   285,
+   295,
+   303,
+   311,
+   314
+  ],
+  "reason": "大量 payable 函数（bug_unchk_send*）以及 sell() 中直接调用 msg.sender.transfer(...) 却未检查其返回的布尔结果，转账失败会被静默忽略，属于未检查转账返回值漏洞。"
+ },
+ "latency_s": 14.97,
+ "usage": {
+  "in": 2921,
+  "out": 5222
+ },
+ "cost_cny": 0.047618,
+ "peak_mult": 1.0
+}

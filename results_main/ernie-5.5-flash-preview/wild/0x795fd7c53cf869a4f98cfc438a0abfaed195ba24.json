@@ -1,0 +1,27 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/wild_raw/0x795fd7c53cf869a4f98cfc438a0abfaed195ba24.sol",
+ "ts": "2026-12-15T12:27:02",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "tx_origin",
+  "lines": [
+   6,
+   20,
+   21
+  ],
+  "reason": "Try 使用 tx.origin 做身份校验可被钓鱼合约绕过，且 set_game 无访问控制，任何人可抢先设置答案并成为 questionSender 后转走全部余额。"
+ },
+ "latency_s": 4.13,
+ "usage": {
+  "in": 380,
+  "out": 986
+ },
+ "cost_cny": 0.008648,
+ "peak_mult": 1.0
+}

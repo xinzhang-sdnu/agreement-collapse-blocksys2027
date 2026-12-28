@@ -1,0 +1,27 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/wild_raw/0x55c44fbad82686afb0ca41cefb8d086cb937b2e6.sol",
+ "ts": "2026-12-15T10:31:48",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "cap_exceeded",
+  "lines": [
+   65,
+   67,
+   68
+  ],
+  "reason": "回退函数先收下 ETH 才用 this.balance > capAmount 判断上限，单笔超额转账仍被接受且无退款/找零机制，公开募集金额可被单笔交易直接突破 capAmount。"
+ },
+ "latency_s": 15.33,
+ "usage": {
+  "in": 625,
+  "out": 3534
+ },
+ "cost_cny": 0.029522,
+ "peak_mult": 2.0
+}

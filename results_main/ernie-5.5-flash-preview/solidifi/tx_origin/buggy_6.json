@@ -1,0 +1,54 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/main/solidifi/tx_origin/buggy_6.sol",
+ "ts": "2026-12-14T10:21:51",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "tx_origin",
+  "lines": [
+   10,
+   15,
+   20,
+   25,
+   29,
+   34,
+   38,
+   52,
+   61,
+   70,
+   97,
+   106,
+   115,
+   124,
+   133,
+   142,
+   151,
+   161,
+   171,
+   181,
+   190,
+   198,
+   204,
+   209,
+   214,
+   224,
+   233,
+   246,
+   263,
+   275
+  ],
+  "reason": "使用 tx.origin 作为权限校验且校验地址由调用方传入，可被调用者直接绕过授权并转移资产。"
+ },
+ "latency_s": 24.77,
+ "usage": {
+  "in": 2017,
+  "out": 7962
+ },
+ "cost_cny": 0.06773,
+ "peak_mult": 1.0
+}

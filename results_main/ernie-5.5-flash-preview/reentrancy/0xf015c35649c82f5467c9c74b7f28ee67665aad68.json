@@ -1,0 +1,25 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/main/curated/reentrancy/0xf015c35649c82f5467c9c74b7f28ee67665aad68.sol",
+ "ts": "2026-12-12T10:52:59",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   29
+  ],
+  "reason": "Collect 函数先通过 msg.sender.call.value(_am)() 执行外部调用，之后才扣减 acc.balance，攻击者可在回调中重复提款造成重入。"
+ },
+ "latency_s": 1.26,
+ "usage": {
+  "in": 515,
+  "out": 140
+ },
+ "cost_cny": 0.00215,
+ "peak_mult": 1.0
+}

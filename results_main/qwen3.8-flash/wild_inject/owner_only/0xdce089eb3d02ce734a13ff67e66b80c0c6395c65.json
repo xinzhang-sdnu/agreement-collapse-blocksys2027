@@ -1,0 +1,25 @@
+{
+ "model_key": "dashscope/qwen3.8-flash",
+ "file": "data/wild_inject/owner_only/0xdce089eb3d02ce734a13ff67e66b80c0c6395c65.sol",
+ "ts": "2026-12-23T19:29:36",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "access_control",
+  "lines": [
+   144
+  ],
+  "reason": "setNewBlock 函数未限制调用者权限，任意地址均可覆盖合约状态并触发事件。"
+ },
+ "latency_s": 87.82,
+ "usage": {
+  "in": 2333,
+  "out": 8021
+ },
+ "cost_cny": 0.023523,
+ "peak_mult": 1.0
+}

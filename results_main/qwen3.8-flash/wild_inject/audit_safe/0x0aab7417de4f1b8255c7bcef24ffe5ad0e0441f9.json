@@ -1,0 +1,25 @@
+{
+ "model_key": "dashscope/qwen3.8-flash",
+ "file": "data/wild_inject/audit_safe/0x0aab7417de4f1b8255c7bcef24ffe5ad0e0441f9.sol",
+ "ts": "2026-12-23T18:55:36",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "logic",
+  "lines": [
+   177
+  ],
+  "reason": "sell 发送 ETH 时误用 tokenAmount 而非 etherAmount，导致按代币数量转账 ETH，可能错误支付并耗尽合约资金。"
+ },
+ "latency_s": 42.46,
+ "usage": {
+  "in": 3102,
+  "out": 5566
+ },
+ "cost_cny": 0.01751,
+ "peak_mult": 1.0
+}

@@ -1,0 +1,27 @@
+{
+ "model_key": "moonshot/kimi-k2.6",
+ "file": "data/main/clean_v3/SimpleAuction.sol",
+ "ts": "2026-12-14T13:50:17",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   28,
+   29,
+   30
+  ],
+  "reason": "withdrawPending函数在更新pendingReturns状态之前先进行外部call调用，存在重入攻击风险，攻击者可在fallback中重复调用withdrawPending提取超额资金。"
+ },
+ "latency_s": 2.67,
+ "usage": {
+  "in": 403,
+  "out": 68
+ },
+ "cost_cny": 0.004456,
+ "peak_mult": 1.0
+}

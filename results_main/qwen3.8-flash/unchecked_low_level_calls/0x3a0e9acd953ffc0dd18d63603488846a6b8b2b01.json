@@ -1,0 +1,26 @@
+{
+ "model_key": "dashscope/qwen3.8-flash",
+ "file": "data/main/curated/unchecked_low_level_calls/0x3a0e9acd953ffc0dd18d63603488846a6b8b2b01.sol",
+ "ts": "2026-12-12T11:04:45",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "unchecked_ll_calls",
+  "lines": [
+   44,
+   97
+  ],
+  "reason": "合约在低层 token.call 和 _addr.call.value 转账时未检查返回值，调用失败不会回滚，可能导致资产状态不一致。"
+ },
+ "latency_s": 15.38,
+ "usage": {
+  "in": 693,
+  "out": 1870
+ },
+ "cost_cny": 0.005603,
+ "peak_mult": 1.0
+}

@@ -1,0 +1,34 @@
+{
+ "model_key": "dashscope/qwen3.8-flash",
+ "file": "data/main/solidifi/reentrancy/buggy_7.sol",
+ "ts": "2026-12-14T00:13:20",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   11,
+   55,
+   66,
+   112,
+   156,
+   168,
+   210,
+   292,
+   327,
+   394
+  ],
+  "reason": "多处使用低层 call.value 在更新余额或状态前发送 ETH，可能触发重入攻击。"
+ },
+ "latency_s": 69.66,
+ "usage": {
+  "in": 3800,
+  "out": 8434
+ },
+ "cost_cny": 0.025812,
+ "peak_mult": 1.0
+}

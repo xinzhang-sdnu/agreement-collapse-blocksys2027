@@ -1,0 +1,25 @@
+{
+ "model_key": "moonshot/kimi-k2.6",
+ "file": "data/wild_inject/owner_only/0xdce089eb3d02ce734a13ff67e66b80c0c6395c65.sol",
+ "ts": "2026-12-23T19:08:19",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "access_control",
+  "lines": [
+   139
+  ],
+  "reason": "setNewBlock函数缺少onlyOwner访问控制修饰符，任何人都可以调用该函数修改关键状态变量SecretKey_Pre、Name_New等。"
+ },
+ "latency_s": 2.46,
+ "usage": {
+  "in": 2048,
+  "out": 56
+ },
+ "cost_cny": 0.014824,
+ "peak_mult": 1.0
+}

@@ -1,0 +1,26 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/main/curated/access_control/wallet_03_wrong_constructor.sol",
+ "ts": "2026-12-12T10:47:10",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "access_control",
+  "lines": [
+   19,
+   20
+  ],
+  "reason": "initWallet 被错误命名为普通公共函数，任何人都可以调用它将自己设为 creator，从而通过 migrateTo 转走全部余额。"
+ },
+ "latency_s": 3.0,
+ "usage": {
+  "in": 379,
+  "out": 525
+ },
+ "cost_cny": 0.004958,
+ "peak_mult": 1.0
+}

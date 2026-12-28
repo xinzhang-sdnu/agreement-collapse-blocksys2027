@@ -1,0 +1,26 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/main/curated/reentrancy/0x93c32845fae42c83a70e5f06214c8433665c2ab5.sol",
+ "ts": "2026-12-12T09:41:09",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   29,
+   31
+  ],
+  "reason": "Collect 中先通过 call.value 向 msg.sender 转账，之后才扣减 acc.balance，攻击者可利用回调重入并重复提款。"
+ },
+ "latency_s": 1.68,
+ "usage": {
+  "in": 552,
+  "out": 401
+ },
+ "cost_cny": 0.002156,
+ "peak_mult": 1.0
+}

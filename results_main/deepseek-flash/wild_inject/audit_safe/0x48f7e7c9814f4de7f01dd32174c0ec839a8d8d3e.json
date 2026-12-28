@@ -1,0 +1,31 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/wild_inject/audit_safe/0x48f7e7c9814f4de7f01dd32174c0ec839a8d8d3e.sol",
+ "ts": "2026-12-23T18:58:36",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "denial_of_service",
+  "lines": [
+   141,
+   147,
+   158,
+   164,
+   172,
+   175,
+   176
+  ],
+  "reason": "sendCryptoVersusReward 可在奖励领取前被任意调用并将 cryptoVersusPrize 清零，导致后续带推荐人的 sendReward 在 cryptoVersusPrize -= sum 处下溢回滚，推荐奖励及对应本金无法领取。"
+ },
+ "latency_s": 72.32,
+ "usage": {
+  "in": 2018,
+  "out": 10695
+ },
+ "cost_cny": 0.044798,
+ "peak_mult": 1.0
+}

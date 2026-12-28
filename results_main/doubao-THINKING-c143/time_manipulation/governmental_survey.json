@@ -1,0 +1,26 @@
+{
+ "model_key": "ark/doubao-seed-2-1-lite-THINKING",
+ "file": "data/main/curated/time_manipulation/governmental_survey.sol",
+ "ts": "2026-12-17T14:14:19",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "time_manipulation",
+  "lines": [
+   27,
+   31
+  ],
+  "reason": "合约使用可被矿工有限度操纵的block.timestamp记录投资时间并校验1分钟等待条件，攻击者可通过操纵区块时间提前触发resetInvestment窃取奖金。"
+ },
+ "latency_s": 43.4,
+ "usage": {
+  "in": 645,
+  "out": 3743
+ },
+ "cost_cny": 0.010622,
+ "peak_mult": 1.0
+}

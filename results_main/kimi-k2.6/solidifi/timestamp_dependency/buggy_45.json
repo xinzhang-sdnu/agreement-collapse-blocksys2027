@@ -1,0 +1,29 @@
+{
+ "model_key": "moonshot/kimi-k2.6",
+ "file": "data/main/solidifi/timestamp_dependency/buggy_45.sol",
+ "ts": "2026-12-13T22:08:45",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "bad_randomness",
+  "lines": [
+   114,
+   132,
+   150,
+   168,
+   186
+  ],
+  "reason": "合约中多个函数（bug_tmstmp20、bug_tmstmp32、bug_tmstmp4、bug_tmstmp8、bug_tmstmp36、bug_tmstmp40）使用block.timestamp（now）取模作为随机数生成方式，矿工可以操纵区块时间戳来影响结果，属于可预测/可操纵的伪随机数漏洞。"
+ },
+ "latency_s": 3.06,
+ "usage": {
+  "in": 2500,
+  "out": 117
+ },
+ "cost_cny": 0.019409,
+ "peak_mult": 1.0
+}

@@ -1,0 +1,56 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/main/solidifi/unchecked_send/buggy_47.sol",
+ "ts": "2026-12-13T21:52:32",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "backdoor",
+  "lines": [
+   13,
+   16,
+   19,
+   24,
+   27,
+   30,
+   61,
+   68,
+   81,
+   97,
+   103,
+   109,
+   121,
+   132,
+   137,
+   142,
+   146,
+   150,
+   156,
+   159,
+   164,
+   174,
+   185,
+   192,
+   199,
+   208,
+   224,
+   254,
+   261,
+   272,
+   280,
+   287
+  ],
+  "reason": "存在多个无访问控制的payable后门函数，任何人都可调用并提取合约中的ETH。"
+ },
+ "latency_s": 14.22,
+ "usage": {
+  "in": 2407,
+  "out": 4744
+ },
+ "cost_cny": 0.021383,
+ "peak_mult": 1.0
+}

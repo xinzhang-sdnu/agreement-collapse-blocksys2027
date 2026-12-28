@@ -1,0 +1,26 @@
+{
+ "model_key": "moonshot/kimi-k2.6",
+ "file": "data/wild_truth73/0xd2d111c0f3cf09777815b71dd3cac9d435bd760c.sol",
+ "ts": "2026-12-23T15:05:41",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "access control",
+  "lines": [
+   70,
+   71
+  ],
+  "reason": "onlyOwner修饰符缺少require/assert验证，当msg.sender不是owner时直接跳过函数体执行而不回滚，导致非所有者调用被静默忽略而非拒绝"
+ },
+ "latency_s": 1.53,
+ "usage": {
+  "in": 690,
+  "out": 63
+ },
+ "cost_cny": 0.006186,
+ "peak_mult": 1.0
+}

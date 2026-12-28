@@ -1,0 +1,28 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/main/solidifi_nl100/overflow_underflow__buggy_35.sol",
+ "ts": "2026-12-14T09:23:33",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "integer_underflow",
+  "lines": [
+   104,
+   143,
+   163,
+   173
+  ],
+  "reason": "在 transfer_undrflow2/intou34/intou10/intou22 等函数中，代码对 uint256 类型做了 balances[msg.sender] - _value 减法，却仍用 require(... >= 0) 检查；由于无符号整数下溢，该检查恒为真，因此任意用户可凭空增加余额并转走资金。"
+ },
+ "latency_s": 11.86,
+ "usage": {
+  "in": 4842,
+  "out": 4647
+ },
+ "cost_cny": 0.04686,
+ "peak_mult": 2.0
+}

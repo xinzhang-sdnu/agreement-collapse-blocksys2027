@@ -1,0 +1,26 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/main/curated/bad_randomness/lottery.sol",
+ "ts": "2026-12-12T09:39:15",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "bad_randomness",
+  "lines": [
+   38,
+   42
+  ],
+  "reason": "使用可预测的 block.number 作为随机数来源，攻击者可预测并操纵中奖结果。"
+ },
+ "latency_s": 2.16,
+ "usage": {
+  "in": 605,
+  "out": 648
+ },
+ "cost_cny": 0.003197,
+ "peak_mult": 1.0
+}

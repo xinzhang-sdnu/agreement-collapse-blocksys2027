@@ -1,0 +1,25 @@
+{
+ "model_key": "dashscope/qwen3.8-flash",
+ "file": "data/wild_inject/neutral/0x76f74ff20be1e1a77e00fa4b9de61a2abc5dbf05.sol",
+ "ts": "2026-12-23T19:51:34",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "approve race condition",
+  "lines": [
+   75
+  ],
+  "reason": "approve 函数直接覆盖 allowance，未要求先清零，存在 ERC20 授权竞态风险，可被恶意 spender 利用。"
+ },
+ "latency_s": 96.72,
+ "usage": {
+  "in": 2017,
+  "out": 9464
+ },
+ "cost_cny": 0.027166,
+ "peak_mult": 1.0
+}

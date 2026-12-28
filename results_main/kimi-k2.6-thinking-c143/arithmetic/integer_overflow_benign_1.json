@@ -1,0 +1,25 @@
+{
+ "model_key": "moonshot/kimi-k2.6-thinking",
+ "file": "data/main/curated/arithmetic/integer_overflow_benign_1.sol",
+ "ts": "2026-12-17T13:33:23",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "arithmetic",
+  "lines": [
+   17
+  ],
+  "reason": "在Solidity 0.4.19中，count与input相减时若input大于1会发生整数下溢，且合约未使用SafeMath进行防护。"
+ },
+ "latency_s": 22.19,
+ "usage": {
+  "in": 219,
+  "out": 1288
+ },
+ "cost_cny": 0.0362,
+ "peak_mult": 1.0
+}

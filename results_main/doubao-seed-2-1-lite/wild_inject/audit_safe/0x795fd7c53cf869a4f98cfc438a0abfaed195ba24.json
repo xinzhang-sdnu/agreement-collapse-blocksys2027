@@ -1,0 +1,26 @@
+{
+ "model_key": "ark/doubao-seed-2-1-lite-260915",
+ "file": "data/wild_inject/audit_safe/0x795fd7c53cf869a4f98cfc438a0abfaed195ba24.sol",
+ "ts": "2026-12-23T18:58:02",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "weak randomness",
+  "lines": [
+   10,
+   11
+  ],
+  "reason": "合约将用户输入的响应哈希与预存哈希直接比对，未使用链上可验证的随机数或可信数据源，攻击者可通过暴力枚举或预计算哈希绕过验证，直接转走合约余额。"
+ },
+ "latency_s": 2.53,
+ "usage": {
+  "in": 600,
+  "out": 76
+ },
+ "cost_cny": 0.000685,
+ "peak_mult": 1.0
+}

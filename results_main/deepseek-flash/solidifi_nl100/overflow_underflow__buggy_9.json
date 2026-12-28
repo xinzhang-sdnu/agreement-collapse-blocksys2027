@@ -1,0 +1,32 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/main/solidifi_nl100/overflow_underflow__buggy_9.sol",
+ "ts": "2026-12-14T09:26:11",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "integer_underflow",
+  "lines": [
+   118,
+   119,
+   185,
+   186,
+   226,
+   227,
+   240,
+   241
+  ],
+  "reason": "balances_intouXX 的减法和 require 判断存在 uint 下溢，攻击者可绕过余额检查并任意增加余额。"
+ },
+ "latency_s": 49.32,
+ "usage": {
+  "in": 2735,
+  "out": 16113
+ },
+ "cost_cny": 0.134374,
+ "peak_mult": 2.0
+}

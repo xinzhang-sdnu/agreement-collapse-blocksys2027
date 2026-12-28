@@ -1,0 +1,27 @@
+{
+ "model_key": "moonshot/kimi-k2.6",
+ "file": "data/wild_truth73/0xf2956001f8cf0ff7ec7742a32f2040c81c65d4f2.sol",
+ "ts": "2026-12-23T15:06:01",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "integer overflow",
+  "lines": [
+   298,
+   309,
+   318
+  ],
+  "reason": "mint函数中_am * (10 ** uint256(decimals))、lockEx和unlockEx中_value[i] * D存在整数溢出风险，乘法运算前未检查溢出可能导致代币数量异常。"
+ },
+ "latency_s": 1.81,
+ "usage": {
+  "in": 2957,
+  "out": 74
+ },
+ "cost_cny": 0.021219,
+ "peak_mult": 1.0
+}

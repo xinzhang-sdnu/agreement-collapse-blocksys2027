@@ -1,0 +1,31 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/main/solidifi/tx_origin/buggy_43.sol",
+ "ts": "2026-12-14T10:17:42",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "tx_origin",
+  "lines": [
+   12,
+   21,
+   37,
+   55,
+   66,
+   74,
+   90
+  ],
+  "reason": "大量函数使用 tx.origin 进行身份验证，可被钓鱼攻击绕过（攻击者经中间合约调用即可冒充受害者转出资金）"
+ },
+ "latency_s": 2.46,
+ "usage": {
+  "in": 2965,
+  "out": 506
+ },
+ "cost_cny": 0.009978,
+ "peak_mult": 1.0
+}

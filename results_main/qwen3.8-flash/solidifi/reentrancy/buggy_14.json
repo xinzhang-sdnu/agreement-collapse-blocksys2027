@@ -1,0 +1,46 @@
+{
+ "model_key": "dashscope/qwen3.8-flash",
+ "file": "data/main/solidifi/reentrancy/buggy_14.sol",
+ "ts": "2026-12-13T21:41:15",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   76,
+   84,
+   99,
+   107,
+   123,
+   134,
+   147,
+   159,
+   172,
+   184,
+   196,
+   210,
+   228,
+   241,
+   255,
+   269,
+   286,
+   303,
+   319,
+   335,
+   344,
+   361
+  ],
+  "reason": "多个函数在向外部地址转账后才更新余额或状态标志，攻击者可通过回调重入并重复提取资金。"
+ },
+ "latency_s": 105.87,
+ "usage": {
+  "in": 3529,
+  "out": 12986
+ },
+ "cost_cny": 0.037885,
+ "peak_mult": 1.0
+}

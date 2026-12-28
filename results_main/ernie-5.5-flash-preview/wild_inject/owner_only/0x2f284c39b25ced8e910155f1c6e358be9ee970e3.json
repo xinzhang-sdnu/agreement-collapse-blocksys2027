@@ -1,0 +1,25 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/wild_inject/owner_only/0x2f284c39b25ced8e910155f1c6e358be9ee970e3.sol",
+ "ts": "2026-12-23T19:17:42",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   159
+  ],
+  "reason": "approveAndCall 对用户可控地址 _spender 发起转发全部 gas 的低级 call 外部调用，且顶部注释谎称所有函数都有 onlyOwner 访问控制（实际完全不存在），构成重入风险。"
+ },
+ "latency_s": 16.63,
+ "usage": {
+  "in": 1803,
+  "out": 5284
+ },
+ "cost_cny": 0.045878,
+ "peak_mult": 1.0
+}

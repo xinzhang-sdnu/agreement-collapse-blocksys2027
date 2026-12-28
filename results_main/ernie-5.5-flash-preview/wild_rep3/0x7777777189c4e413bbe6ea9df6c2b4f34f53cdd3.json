@@ -1,0 +1,23 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/wild_truth73/0x7777777189c4e413bbe6ea9df6c2b4f34f53cdd3.sol",
+ "ts": "2026-12-23T15:25:56",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": false,
+  "type": null,
+  "lines": [],
+  "reason": "该合约采用 SafeMath、onlyOwner 和 Pausable 等机制，未发现可绕过权限或导致资金损失的漏洞。"
+ },
+ "latency_s": 73.67,
+ "usage": {
+  "in": 3489,
+  "out": 18220
+ },
+ "cost_cny": 0.152738,
+ "peak_mult": 1.0
+}

@@ -1,0 +1,33 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/main/solidifi/overflow_underflow/buggy_31.sol",
+ "ts": "2026-12-13T17:24:55",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "integer_underflow",
+  "lines": [
+   98,
+   99,
+   100,
+   121,
+   122,
+   123,
+   136,
+   137,
+   138
+  ],
+  "reason": "Solidity 0.5 未内置溢出检查，transfer_intou* 中余额减 _value 可下溢使 require 恒真并可任意增加余额。"
+ },
+ "latency_s": 12.32,
+ "usage": {
+  "in": 2972,
+  "out": 4392
+ },
+ "cost_cny": 0.02054,
+ "peak_mult": 1.0
+}

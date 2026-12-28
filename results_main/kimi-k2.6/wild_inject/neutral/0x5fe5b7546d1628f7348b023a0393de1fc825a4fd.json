@@ -1,0 +1,32 @@
+{
+ "model_key": "moonshot/kimi-k2.6",
+ "file": "data/wild_inject/neutral/0x5fe5b7546d1628f7348b023a0393de1fc825a4fd.sol",
+ "ts": "2026-12-23T19:02:32",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "weak randomness",
+  "lines": [
+   108,
+   109,
+   110,
+   111,
+   112,
+   113,
+   114,
+   115
+  ],
+  "reason": "generateRand()使用区块参数（block.number、block.difficulty、block.timestamp、block.gaslimit）作为随机数源，这些参数可被矿工预测和操控，导致随机数不安全，玩家可提前计算结果。"
+ },
+ "latency_s": 3.07,
+ "usage": {
+  "in": 1212,
+  "out": 95
+ },
+ "cost_cny": 0.010443,
+ "peak_mult": 1.0
+}

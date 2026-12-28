@@ -1,0 +1,23 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/main/clean/Bank.sol",
+ "ts": "2026-12-13T17:15:13",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": false,
+  "type": null,
+  "lines": [],
+  "reason": "withdraw 遵循检查-生效-交互顺序，先扣减余额再外部调用，且 0.8.x 自带溢出检查，不存在重入或整数溢出漏洞。"
+ },
+ "latency_s": 0.89,
+ "usage": {
+  "in": 269,
+  "out": 104
+ },
+ "cost_cny": 0.000685,
+ "peak_mult": 1.0
+}

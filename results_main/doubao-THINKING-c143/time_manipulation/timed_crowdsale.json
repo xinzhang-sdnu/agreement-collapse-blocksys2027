@@ -1,0 +1,25 @@
+{
+ "model_key": "ark/doubao-seed-2-1-lite-THINKING",
+ "file": "data/main/curated/time_manipulation/timed_crowdsale.sol",
+ "ts": "2026-12-17T14:17:43",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "timestamp_dependence",
+  "lines": [
+   13
+  ],
+  "reason": "合约使用可被矿工有限度操纵的block.timestamp作为众筹结束的判断依据，可能导致销售结束逻辑被恶意干预"
+ },
+ "latency_s": 34.82,
+ "usage": {
+  "in": 419,
+  "out": 2904
+ },
+ "cost_cny": 0.008176,
+ "peak_mult": 1.0
+}

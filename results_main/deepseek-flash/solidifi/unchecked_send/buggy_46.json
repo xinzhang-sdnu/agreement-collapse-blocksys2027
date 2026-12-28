@@ -1,0 +1,38 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/main/solidifi/unchecked_send/buggy_46.sol",
+ "ts": "2026-12-13T21:52:25",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "access_control",
+  "lines": [
+   19,
+   20,
+   45,
+   46,
+   69,
+   70,
+   84,
+   85,
+   96,
+   97,
+   118,
+   119,
+   139,
+   140
+  ],
+  "reason": "多个 public payable 函数没有访问控制，任何人都能调用并向 msg.sender 转账 1 ether，可能耗尽合约余额。"
+ },
+ "latency_s": 6.71,
+ "usage": {
+  "in": 1386,
+  "out": 2099
+ },
+ "cost_cny": 0.009782,
+ "peak_mult": 1.0
+}

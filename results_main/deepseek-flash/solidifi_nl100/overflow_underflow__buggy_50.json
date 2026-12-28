@@ -1,0 +1,28 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/main/solidifi_nl100/overflow_underflow__buggy_50.sol",
+ "ts": "2026-12-14T09:26:01",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "integer_underflow",
+  "lines": [
+   11,
+   128,
+   163,
+   204
+  ],
+  "reason": "在 transfer_* 系列函数中，`balances[...] - _value >= 0` 对 uint 恒为真，减法下溢使得任何人都能凭空增加任意账户余额；另外，withdraw_intou* 函数由于默认 lockTime 为 0，每次都会无条件向调用者转出 10 wei，可以被持续盗取合约余额。"
+ },
+ "latency_s": 10.12,
+ "usage": {
+  "in": 2614,
+  "out": 3252
+ },
+ "cost_cny": 0.031244,
+ "peak_mult": 2.0
+}

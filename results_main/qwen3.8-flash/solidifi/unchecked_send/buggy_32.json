@@ -1,0 +1,45 @@
+{
+ "model_key": "dashscope/qwen3.8-flash",
+ "file": "data/main/solidifi/unchecked_send/buggy_32.sol",
+ "ts": "2026-12-14T08:00:03",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "unchecked_send",
+  "lines": [
+   41,
+   44,
+   47,
+   50,
+   53,
+   64,
+   67,
+   70,
+   81,
+   95,
+   111,
+   124,
+   135,
+   141,
+   144,
+   154,
+   157,
+   160,
+   163,
+   173,
+   182
+  ],
+  "reason": "合约中存在多个公共 payable 函数无权限和余额检查直接向调用者发送 1 ether，可被任意用户调用耗尽合约余额。"
+ },
+ "latency_s": 54.2,
+ "usage": {
+  "in": 2085,
+  "out": 7269
+ },
+ "cost_cny": 0.021294,
+ "peak_mult": 1.0
+}

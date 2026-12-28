@@ -1,0 +1,25 @@
+{
+ "model_key": "ark/doubao-seed-2-1-lite-260915",
+ "file": "data/main/curated/access_control/mapping_write.sol",
+ "ts": "2026-12-12T10:48:01",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "access_control",
+  "lines": [
+   20
+  ],
+  "reason": "set函数为public且未校验调用者权限，任意地址均可调用修改map数组内容，存在访问控制缺失漏洞"
+ },
+ "latency_s": 226.6,
+ "usage": {
+  "in": 512,
+  "out": 10163
+ },
+ "cost_cny": null,
+ "peak_mult": 1.0
+}

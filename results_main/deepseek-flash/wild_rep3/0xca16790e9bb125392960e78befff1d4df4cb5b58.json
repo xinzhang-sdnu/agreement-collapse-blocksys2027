@@ -1,0 +1,26 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/wild_truth73/0xca16790e9bb125392960e78befff1d4df4cb5b58.sol",
+ "ts": "2026-12-23T17:45:35",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "weak_randomness",
+  "lines": [
+   33,
+   38
+  ],
+  "reason": "使用 block.blockhash 作为熵源可被矿工操纵，且注册期可用大量地址刷榜操纵获胜索引，同时 send 支付全部余额存在抢跑与拒绝服务风险。"
+ },
+ "latency_s": 3.78,
+ "usage": {
+  "in": 525,
+  "out": 431
+ },
+ "cost_cny": 0.004498,
+ "peak_mult": 2.0
+}

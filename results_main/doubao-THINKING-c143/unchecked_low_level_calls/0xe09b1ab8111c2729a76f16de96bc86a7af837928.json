@@ -1,0 +1,25 @@
+{
+ "model_key": "ark/doubao-seed-2-1-lite-THINKING",
+ "file": "data/main/curated/unchecked_low_level_calls/0xe09b1ab8111c2729a76f16de96bc86a7af837928.sol",
+ "ts": "2026-12-17T15:22:42",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   150
+  ],
+  "reason": "wager函数在更新投注状态（设置bet.player等字段）前调用未检查返回值的低级call，若whale为恶意合约可在回调中重入wager函数，利用未更新的投注状态重复使用同一ticketID下注，且call失败时不会回滚状态导致资金统计错误。"
+ },
+ "latency_s": 227.88,
+ "usage": {
+  "in": 3626,
+  "out": 10994
+ },
+ "cost_cny": 0.032585,
+ "peak_mult": 1.0
+}

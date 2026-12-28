@@ -1,0 +1,25 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/wild_raw/0x1bcbc935b377432224b9050211edaaf67f184f0d.sol",
+ "ts": "2026-12-15T10:22:02",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "integer_overflow",
+  "lines": [
+   95
+  ],
+  "reason": "subExpiry 由列表者任意设置且未做上限校验，now + subExpiry 可溢出使 regPeriod 变小，从而允许同一子域名被重复购买并覆盖原所有者。"
+ },
+ "latency_s": 30.85,
+ "usage": {
+  "in": 915,
+  "out": 5656
+ },
+ "cost_cny": 0.047078,
+ "peak_mult": 2.0
+}

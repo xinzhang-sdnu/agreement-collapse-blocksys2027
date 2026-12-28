@@ -1,0 +1,28 @@
+{
+ "model_key": "moonshot/kimi-k2.6",
+ "file": "data/wild_truth73/0x2169cce281717d204fa0ecf846a6171e96234d72.sol",
+ "ts": "2026-12-23T14:53:21",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "access control",
+  "lines": [
+   78,
+   79,
+   80,
+   81
+  ],
+  "reason": "Claimable合约中的transferOwnership函数缺少对newOwner是否为address(0)的检查，可能导致所有权意外丢失；同时该函数没有emit OwnershipTransferred事件，与父合约Ownable的行为不一致。"
+ },
+ "latency_s": 5.82,
+ "usage": {
+  "in": 2917,
+  "out": 76
+ },
+ "cost_cny": 0.021012,
+ "peak_mult": 1.0
+}

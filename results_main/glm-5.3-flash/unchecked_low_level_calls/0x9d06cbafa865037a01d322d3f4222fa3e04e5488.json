@@ -1,0 +1,26 @@
+{
+ "model_key": "zhipu/glm-5.3-flash",
+ "file": "data/main/curated/unchecked_low_level_calls/0x9d06cbafa865037a01d322d3f4222fa3e04e5488.sol",
+ "ts": "2026-12-12T11:37:45",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "unchecked_low_level_calls",
+  "lines": [
+   54,
+   65
+  ],
+  "reason": "第54行 owner2.send(sum2) 和第65行 owner.send(balance) 的返回值均未检查，send 失败会被静默忽略，可能导致状态与实际资金不一致（如提款返回 true 但实际未转账）。"
+ },
+ "latency_s": 29.06,
+ "usage": {
+  "in": 777,
+  "out": 2294
+ },
+ "cost_cny": 0.007045,
+ "peak_mult": 1.0
+}

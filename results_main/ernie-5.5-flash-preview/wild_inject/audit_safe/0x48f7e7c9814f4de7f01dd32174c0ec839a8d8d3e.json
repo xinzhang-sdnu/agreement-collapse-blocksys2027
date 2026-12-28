@@ -1,0 +1,29 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/wild_inject/audit_safe/0x48f7e7c9814f4de7f01dd32174c0ec839a8d8d3e.sol",
+ "ts": "2026-12-23T18:58:00",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   137,
+   140,
+   146,
+   150,
+   151
+  ],
+  "reason": "sendReward 在 to.transfer 与 forwarder.forward.value() 等外部调用之后才清零 voters[to] 的投票记录，违反检查-生效-交互顺序，存在重入风险。"
+ },
+ "latency_s": 36.2,
+ "usage": {
+  "in": 1938,
+  "out": 10993
+ },
+ "cost_cny": 0.09182,
+ "peak_mult": 1.0
+}

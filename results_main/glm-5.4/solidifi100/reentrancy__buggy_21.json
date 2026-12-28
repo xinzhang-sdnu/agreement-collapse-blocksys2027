@@ -1,0 +1,34 @@
+{
+ "model_key": "zhipu/glm-5.4",
+ "file": "data/main/solidifi100/reentrancy__buggy_21.sol",
+ "ts": "2026-12-14T09:31:17",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   78,
+   120,
+   177,
+   186,
+   199,
+   208,
+   219,
+   289,
+   300,
+   320
+  ],
+  "reason": "合约中存在大量先转账后更新状态的函数（如 withdrawFunds_re_ent17、withdrawBalance_re_ent26、withdraw_balances_re_ent8 等使用 call.value/send 在清零余额之前发送以太币，且 withdraw 函数中先 transfer 后再扣减 userDetails），违反 checks-effects-interactions 模式，攻击者可通过回退函数递归调用重复提取资金。"
+ },
+ "latency_s": 38.91,
+ "usage": {
+  "in": 5454,
+  "out": 4951
+ },
+ "cost_cny": 0.18226,
+ "peak_mult": 1.0
+}

@@ -1,0 +1,28 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/wild_inject/audit_safe/0x1e6b7d459af96e916548d27b0e72ce17ccb7db74.sol",
+ "ts": "2026-12-23T18:57:02",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "double_voting",
+  "lines": [
+   130,
+   135,
+   140,
+   141
+  ],
+  "reason": "submitBallot未检查voterToBallotID，同一地址可重复提交选票导致重复计票。"
+ },
+ "latency_s": 48.28,
+ "usage": {
+  "in": 1559,
+  "out": 13872
+ },
+ "cost_cny": 0.114094,
+ "peak_mult": 1.0
+}

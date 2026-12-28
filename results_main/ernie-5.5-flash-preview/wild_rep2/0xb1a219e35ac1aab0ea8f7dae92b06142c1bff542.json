@@ -1,0 +1,23 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/wild_truth73/0xb1a219e35ac1aab0ea8f7dae92b06142c1bff542.sol",
+ "ts": "2026-12-23T16:29:47",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": false,
+  "type": null,
+  "lines": [],
+  "reason": "该 ERC20 实现使用 SafeMath 且无外部调用，未发现明显漏洞。"
+ },
+ "latency_s": 3.69,
+ "usage": {
+  "in": 2265,
+  "out": 653
+ },
+ "cost_cny": 0.009754,
+ "peak_mult": 1.0
+}

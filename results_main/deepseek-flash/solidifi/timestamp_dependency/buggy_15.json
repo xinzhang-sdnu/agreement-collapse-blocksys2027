@@ -1,0 +1,50 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/main/solidifi/timestamp_dependency/buggy_15.sol",
+ "ts": "2026-12-13T20:35:39",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "timestamp_dependence",
+  "lines": [
+   15,
+   16,
+   21,
+   26,
+   33,
+   34,
+   35,
+   36,
+   44,
+   45,
+   51,
+   52,
+   53,
+   54,
+   88,
+   89,
+   115,
+   116,
+   117,
+   118,
+   135,
+   155,
+   156,
+   175,
+   176,
+   198
+  ],
+  "reason": "多个 play_tmstmp/bug_tmstmp 函数使用 block.timestamp/now 作为中奖或转账条件，且 startTime 和 now%15 可被调用者或矿工预测操纵，存在时间戳依赖/弱随机性漏洞。"
+ },
+ "latency_s": 13.07,
+ "usage": {
+  "in": 2516,
+  "out": 4377
+ },
+ "cost_cny": 0.020024,
+ "peak_mult": 1.0
+}

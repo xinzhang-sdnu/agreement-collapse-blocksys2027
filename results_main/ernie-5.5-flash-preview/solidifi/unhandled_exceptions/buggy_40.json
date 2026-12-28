@@ -1,0 +1,44 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/main/solidifi/unhandled_exceptions/buggy_40.sol",
+ "ts": "2026-12-14T11:12:43",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "unchecked_low_level_call",
+  "lines": [
+   220,
+   225,
+   243,
+   254,
+   272,
+   304,
+   325,
+   375,
+   402,
+   421,
+   443,
+   472,
+   488,
+   502,
+   511,
+   522,
+   540,
+   550,
+   584,
+   593
+  ],
+  "reason": "多处公开函数调用 send/call 未正确处理返回值，可向任意地址发送 Ether，导致资金丢失或重入。"
+ },
+ "latency_s": 65.85,
+ "usage": {
+  "in": 4898,
+  "out": 18821
+ },
+ "cost_cny": 0.160364,
+ "peak_mult": 1.0
+}

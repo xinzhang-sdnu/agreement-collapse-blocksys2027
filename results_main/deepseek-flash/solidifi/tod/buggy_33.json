@@ -1,0 +1,28 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/main/solidifi/tod/buggy_33.sol",
+ "ts": "2026-12-13T21:09:15",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   391,
+   392,
+   394,
+   395
+  ],
+  "reason": "redeem() 在更新 redeem/tokens 状态前调用外部 token.transfer/transferFrom，恶意代币可回调重入并重复提款。"
+ },
+ "latency_s": 19.98,
+ "usage": {
+  "in": 3814,
+  "out": 6369
+ },
+ "cost_cny": 0.02929,
+ "peak_mult": 1.0
+}

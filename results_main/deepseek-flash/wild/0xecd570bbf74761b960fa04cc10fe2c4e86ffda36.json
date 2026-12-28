@@ -1,0 +1,26 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/wild_raw/0xecd570bbf74761b960fa04cc10fe2c4e86ffda36.sol",
+ "ts": "2026-12-15T12:07:43",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "integer_underflow",
+  "lines": [
+   345,
+   346
+  ],
+  "reason": "multiDistribute 中用未受 SafeMath 保护的 `balances[sale] -= amount` 与 `balances[addr] += amount`，当 amount 超出 sale 余额时下溢成极大值并可凭空增发代币（此外 distributeAdviserBounty 的 `frozenAccount[addr] = freeze && ...` 也会在 freeze=false 时解除创始人冻结）。"
+ },
+ "latency_s": 15.46,
+ "usage": {
+  "in": 4133,
+  "out": 5354
+ },
+ "cost_cny": 0.025549,
+ "peak_mult": 1.0
+}

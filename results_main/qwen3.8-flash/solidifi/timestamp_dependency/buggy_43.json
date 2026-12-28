@@ -1,0 +1,48 @@
+{
+ "model_key": "dashscope/qwen3.8-flash",
+ "file": "data/main/solidifi/timestamp_dependency/buggy_43.sol",
+ "ts": "2026-12-14T01:36:55",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "timestamp_dependence",
+  "lines": [
+   78,
+   81,
+   83,
+   84,
+   93,
+   96,
+   98,
+   99,
+   116,
+   119,
+   121,
+   122,
+   260,
+   263,
+   265,
+   266,
+   314,
+   317,
+   319,
+   320,
+   336,
+   339,
+   341,
+   342
+  ],
+  "reason": "多个 payable 函数使用未初始化局部变量和 now/block.timestamp 判断胜负并转账全部余额，可被矿工操纵或预测触发导致资金被盗。"
+ },
+ "latency_s": 85.76,
+ "usage": {
+  "in": 3951,
+  "out": 13187
+ },
+ "cost_cny": 0.038766,
+ "peak_mult": 1.0
+}

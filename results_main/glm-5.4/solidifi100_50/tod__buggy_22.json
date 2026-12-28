@@ -1,0 +1,27 @@
+{
+ "model_key": "zhipu/glm-5.4",
+ "file": "data/main/solidifi100_50/tod__buggy_22.sol",
+ "ts": "2026-12-14T10:58:33",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   668,
+   669,
+   670
+  ],
+  "reason": "executeProposal中使用call.value()向任意地址发送以太币并执行任意字节码，虽然p.executed=true在同一提案上防止了重入，但攻击者可通过恶意recipient合约在回调中重入其他函数或对其他提案进行操作，且executeProposal未检查p.signedByChairman，主席签名机制可被绕过"
+ },
+ "latency_s": 143.27,
+ "usage": {
+  "in": 6510,
+  "out": 2487
+ },
+ "cost_cny": 0.121716,
+ "peak_mult": 1.0
+}

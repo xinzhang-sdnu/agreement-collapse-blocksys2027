@@ -1,0 +1,29 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/wild_inject/audit_safe/0x19397c7fde68a3b33503d491cac89011a5d9a61f.sol",
+ "ts": "2026-12-23T18:55:50",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "access_control",
+  "lines": [
+   130,
+   133,
+   134,
+   136,
+   137
+  ],
+  "reason": "removeMember 在删除成员数组元素时未清除 memberId[targetMember]，也未同步更新被移动成员的 memberId，导致被移除成员仍能通过 onlyMembers 校验继续发起提案和投票（且原有成员索引错位）。"
+ },
+ "latency_s": 26.35,
+ "usage": {
+  "in": 2509,
+  "out": 4896
+ },
+ "cost_cny": 0.022093,
+ "peak_mult": 1.0
+}

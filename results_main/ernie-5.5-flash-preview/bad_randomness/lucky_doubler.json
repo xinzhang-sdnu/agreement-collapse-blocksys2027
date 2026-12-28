@@ -1,0 +1,29 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/main/curated/bad_randomness/lucky_doubler.sol",
+ "ts": "2026-12-12T10:48:54",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "bad randomness",
+  "lines": [
+   127,
+   128,
+   129,
+   130,
+   132
+  ],
+  "reason": "rand 函数用上一区块的 blockhash 作为随机数来源，攻击者可在同一区块内预测结果并择机参与抽奖，从而操纵 payout 顺序。"
+ },
+ "latency_s": 1.13,
+ "usage": {
+  "in": 1418,
+  "out": 124
+ },
+ "cost_cny": 0.003828,
+ "peak_mult": 1.0
+}

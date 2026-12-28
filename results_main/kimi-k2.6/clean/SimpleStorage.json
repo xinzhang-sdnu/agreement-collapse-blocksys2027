@@ -1,0 +1,23 @@
+{
+ "model_key": "moonshot/kimi-k2.6",
+ "file": "data/main/clean/SimpleStorage.sol",
+ "ts": "2026-12-13T17:22:06",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": false,
+  "type": null,
+  "lines": [],
+  "reason": "该合约是一个简单的存储合约，仅包含基本的读写功能，无外部调用、无权限控制需求、无资金流转，不存在已知安全漏洞。"
+ },
+ "latency_s": 2.16,
+ "usage": {
+  "in": 176,
+  "out": 54
+ },
+ "cost_cny": 0.002602,
+ "peak_mult": 1.0
+}

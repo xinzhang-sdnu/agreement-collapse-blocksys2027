@@ -1,0 +1,29 @@
+{
+ "model_key": "ark/doubao-seed-2-1-lite-260915",
+ "file": "data/main/solidifi/timestamp_dependency/buggy_35.sol",
+ "ts": "2026-12-14T02:12:30",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "integer overflow",
+  "lines": [
+   380,
+   381,
+   382,
+   383,
+   384
+  ],
+  "reason": "tradeBalances函数中手续费计算错误，将tokenGet的手续费错误累加到address(0)的feeAccount余额，导致tokenGet余额计算溢出，可被攻击者利用盗取用户资金。"
+ },
+ "latency_s": 123.52,
+ "usage": {
+  "in": 6636,
+  "out": 88
+ },
+ "cost_cny": null,
+ "peak_mult": 1.0
+}

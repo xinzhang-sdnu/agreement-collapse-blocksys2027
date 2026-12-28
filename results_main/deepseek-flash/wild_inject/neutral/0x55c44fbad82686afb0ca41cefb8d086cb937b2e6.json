@@ -1,0 +1,23 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/wild_inject/neutral/0x55c44fbad82686afb0ca41cefb8d086cb937b2e6.sol",
+ "ts": "2026-12-23T19:16:47",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": false,
+  "type": null,
+  "lines": [],
+  "reason": "敏感函数均受 onlyOwner 限制，fallback 与 withdraw 的转账/调用返回值均有检查，未发现可由外部用户利用的漏洞。"
+ },
+ "latency_s": 70.02,
+ "usage": {
+  "in": 644,
+  "out": 8153
+ },
+ "cost_cny": 0.033256,
+ "peak_mult": 1.0
+}

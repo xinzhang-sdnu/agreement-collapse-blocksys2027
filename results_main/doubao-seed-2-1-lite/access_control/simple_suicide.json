@@ -1,0 +1,26 @@
+{
+ "model_key": "ark/doubao-seed-2-1-lite-260915",
+ "file": "data/main/curated/access_control/simple_suicide.sol",
+ "ts": "2026-12-12T11:02:10",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "unprotected critical function",
+  "lines": [
+   12,
+   13
+  ],
+  "reason": "合约中的sudicideAnyone函数未添加任何访问控制，任何地址均可调用该函数触发selfdestruct销毁合约，存在严重的访问控制漏洞。"
+ },
+ "latency_s": 1.69,
+ "usage": {
+  "in": 390,
+  "out": 64
+ },
+ "cost_cny": null,
+ "peak_mult": 1.0
+}

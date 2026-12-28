@@ -1,0 +1,26 @@
+{
+ "model_key": "ark/doubao-seed-2-1-lite-THINKING",
+ "file": "data/main/curated/unchecked_low_level_calls/0x9d06cbafa865037a01d322d3f4222fa3e04e5488.sol",
+ "ts": "2026-12-17T15:05:51",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "unchecked_low_level_calls",
+  "lines": [
+   54,
+   65
+  ],
+  "reason": "合约中两处send低级调用的返回值未被校验，转账失败时不会触发异常，可能导致资金分配错误或资金滞留合约"
+ },
+ "latency_s": 49.16,
+ "usage": {
+  "in": 1069,
+  "out": 4404
+ },
+ "cost_cny": 0.012746,
+ "peak_mult": 1.0
+}

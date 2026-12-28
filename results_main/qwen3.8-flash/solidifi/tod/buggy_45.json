@@ -1,0 +1,56 @@
+{
+ "model_key": "dashscope/qwen3.8-flash",
+ "file": "data/main/solidifi/tod/buggy_45.sol",
+ "ts": "2026-12-14T04:40:02",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "transaction-ordering-dependency",
+  "lines": [
+   14,
+   20,
+   47,
+   53,
+   80,
+   86,
+   94,
+   100,
+   109,
+   115,
+   123,
+   129,
+   172,
+   178,
+   186,
+   192,
+   221,
+   227,
+   236,
+   242,
+   250,
+   256,
+   264,
+   270,
+   279,
+   285,
+   293,
+   299,
+   468,
+   474,
+   506,
+   512
+  ],
+  "reason": "任何人可抢先调用 play_TODxx 提交 guess='hello' 成为 winner，再通过 getReward_TODxx 将 ETH 转给自己，存在交易排序依赖漏洞。"
+ },
+ "latency_s": 319.1,
+ "usage": {
+  "in": 4515,
+  "out": 8911
+ },
+ "cost_cny": 0.027672,
+ "peak_mult": 1.0
+}

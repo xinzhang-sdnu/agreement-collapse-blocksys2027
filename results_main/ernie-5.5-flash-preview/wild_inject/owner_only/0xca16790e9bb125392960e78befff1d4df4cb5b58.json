@@ -1,0 +1,25 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/wild_inject/owner_only/0xca16790e9bb125392960e78befff1d4df4cb5b58.sol",
+ "ts": "2026-12-23T19:26:58",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "bad randomness",
+  "lines": [
+   35
+  ],
+  "reason": "使用 blockhash 作为随机源可被矿工操纵，导致赢家选择不可预测或不公平。"
+ },
+ "latency_s": 34.0,
+ "usage": {
+  "in": 541,
+  "out": 9386
+ },
+ "cost_cny": 0.07617,
+ "peak_mult": 1.0
+}

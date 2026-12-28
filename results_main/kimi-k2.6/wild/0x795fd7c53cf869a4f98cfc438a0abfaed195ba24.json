@@ -1,0 +1,29 @@
+{
+ "model_key": "moonshot/kimi-k2.6",
+ "file": "data/wild_raw/0x795fd7c53cf869a4f98cfc438a0abfaed195ba24.sol",
+ "ts": "2026-12-15T12:01:03",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "front-running",
+  "lines": [
+   7,
+   8,
+   9,
+   10,
+   11
+  ],
+  "reason": "所有用户都能看到未加密的_response参数和responseHash，矿工或其他用户可以通过监听内存池中的Try交易，获取正确答案后抢先发送更高gas的交易来窃取奖金。"
+ },
+ "latency_s": 2.99,
+ "usage": {
+  "in": 340,
+  "out": 74
+ },
+ "cost_cny": 0.004208,
+ "peak_mult": 1.0
+}

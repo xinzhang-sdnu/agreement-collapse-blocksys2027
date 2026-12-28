@@ -1,0 +1,25 @@
+{
+ "model_key": "moonshot/kimi-k2.6",
+ "file": "data/main/curated/access_control/incorrect_constructor_name2.sol",
+ "ts": "2026-12-12T10:46:13",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "incorrect-constructor-name",
+  "lines": [
+   18
+  ],
+  "reason": "函数 missing 与合约名 Missing 大小写不一致，导致该函数成为普通 public 函数而非构造函数，任何用户都可调用此函数将 owner 设为自己并盗取合约资金。"
+ },
+ "latency_s": 16.52,
+ "usage": {
+  "in": 229,
+  "out": 1274
+ },
+ "cost_cny": 0.035887,
+ "peak_mult": 1.0
+}

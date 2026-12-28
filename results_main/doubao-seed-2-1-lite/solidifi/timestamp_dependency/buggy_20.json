@@ -1,0 +1,25 @@
+{
+ "model_key": "ark/doubao-seed-2-1-lite-260915",
+ "file": "data/main/solidifi/timestamp_dependency/buggy_20.sol",
+ "ts": "2026-12-14T10:59:06",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "integer overflow",
+  "lines": [
+   224
+  ],
+  "reason": "MAX_SWAP_AMOUNT_LIMIT 常量定义为 1 << 240，在 Solidity 0.5.10 中移位操作存在整数溢出风险，可能导致常量值异常，进而影响后续限额校验逻辑的正确性。"
+ },
+ "latency_s": 2.5,
+ "usage": {
+  "in": 4791,
+  "out": 82
+ },
+ "cost_cny": null,
+ "peak_mult": 1.0
+}

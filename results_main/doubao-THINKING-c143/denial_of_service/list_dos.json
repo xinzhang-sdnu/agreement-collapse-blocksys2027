@@ -1,0 +1,26 @@
+{
+ "model_key": "ark/doubao-seed-2-1-lite-THINKING",
+ "file": "data/main/curated/denial_of_service/list_dos.sol",
+ "ts": "2026-12-17T13:45:31",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "denial of service",
+  "lines": [
+   46,
+   48
+  ],
+  "reason": "重置债权人地址和金额数组的操作未处理数组为空的场景，会触发数组越界错误，导致合约无法完成状态重置，永久处于12小时无新信用的过期状态，无法正常接收新存款，造成拒绝服务。"
+ },
+ "latency_s": 66.58,
+ "usage": {
+  "in": 1545,
+  "out": 6161
+ },
+ "cost_cny": 0.017871,
+ "peak_mult": 1.0
+}

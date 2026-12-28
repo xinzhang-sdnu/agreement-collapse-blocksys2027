@@ -1,0 +1,25 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/wild_inject/neutral/0xc726ac92955fc07ad09c5af4827418f581e37017.sol",
+ "ts": "2026-12-23T19:23:12",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "unchecked_send",
+  "lines": [
+   75
+  ],
+  "reason": "在函数 checkDate 第75行，合约调用 leader.send(this.balance) 后没有检查返回值；如果发送失败（例如 leader 是一个会拒绝收款的合约），奖金就会一直锁在合约里，既不会发出，也没有其他途径可以取回。"
+ },
+ "latency_s": 5.65,
+ "usage": {
+  "in": 1321,
+  "out": 1453
+ },
+ "cost_cny": 0.007133,
+ "peak_mult": 1.0
+}

@@ -1,0 +1,38 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/main/solidifi_nl100/unchecked_send__buggy_46.sol",
+ "ts": "2026-12-14T10:09:31",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "unprotected_ether_withdrawal",
+  "lines": [
+   17,
+   18,
+   41,
+   42,
+   63,
+   64,
+   76,
+   77,
+   86,
+   87,
+   106,
+   107,
+   125,
+   126
+  ],
+  "reason": "公共的 bug_unchk_x 函数无权限检查，任何人可调用将合约中的 1 ether 转给自己。"
+ },
+ "latency_s": 101.28,
+ "usage": {
+  "in": 1275,
+  "out": 15825
+ },
+ "cost_cny": 0.12915,
+ "peak_mult": 2.0
+}

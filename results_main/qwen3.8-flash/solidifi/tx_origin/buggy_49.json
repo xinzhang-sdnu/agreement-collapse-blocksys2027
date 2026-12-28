@@ -1,0 +1,43 @@
+{
+ "model_key": "dashscope/qwen3.8-flash",
+ "file": "data/main/solidifi/tx_origin/buggy_49.sol",
+ "ts": "2026-12-14T06:33:06",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "tx_origin",
+  "lines": [
+   9,
+   10,
+   15,
+   16,
+   20,
+   24,
+   25,
+   31,
+   32,
+   41,
+   42,
+   53,
+   57,
+   58,
+   63,
+   76,
+   77,
+   94,
+   95
+  ],
+  "reason": "合约多处使用调用者可传入的 tx.origin 进行鉴权，导致任意用户可绕过权限转移 ETH，且低层 call 未检查返回值。"
+ },
+ "latency_s": 60.26,
+ "usage": {
+  "in": 1037,
+  "out": 6076
+ },
+ "cost_cny": 0.017235,
+ "peak_mult": 1.0
+}

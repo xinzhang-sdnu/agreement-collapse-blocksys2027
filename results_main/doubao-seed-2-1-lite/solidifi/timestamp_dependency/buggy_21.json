@@ -1,0 +1,29 @@
+{
+ "model_key": "ark/doubao-seed-2-1-lite-260915",
+ "file": "data/main/solidifi/timestamp_dependency/buggy_21.sol",
+ "ts": "2026-12-14T01:27:18",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "business logic",
+  "lines": [
+   155,
+   166,
+   177,
+   188,
+   230
+  ],
+  "reason": "多个bug_tmstmp系列函数中，局部变量pastBlockTime_tmstmp_每次函数调用都会被重置为初始值0，导致require(now != pastBlockTime_tmstmp_)的限制完全失效，攻击者可重复调用该函数，当block.timestamp满足now%15==0时，可转走合约内全部ETH，造成合约资金损失。"
+ },
+ "latency_s": 123.43,
+ "usage": {
+  "in": 5930,
+  "out": 129
+ },
+ "cost_cny": null,
+ "peak_mult": 1.0
+}

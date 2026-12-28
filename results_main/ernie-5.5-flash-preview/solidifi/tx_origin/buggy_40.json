@@ -1,0 +1,57 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/main/solidifi/tx_origin/buggy_40.sol",
+ "ts": "2026-12-14T10:16:27",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "tx_origin",
+  "lines": [
+   215,
+   216,
+   217,
+   221,
+   222,
+   223,
+   227,
+   228,
+   229,
+   239,
+   240,
+   241,
+   276,
+   277,
+   278,
+   313,
+   314,
+   315,
+   334,
+   335,
+   336,
+   357,
+   358,
+   359,
+   384,
+   385,
+   386,
+   427,
+   428,
+   429,
+   466,
+   467,
+   468
+  ],
+  "reason": "大量公开函数用 tx.origin 作为身份校验且攻击者可直接传入自身地址，任意人即可把合约 ETH 全部转出，同时低层 call.value 未校验返回值。"
+ },
+ "latency_s": 15.05,
+ "usage": {
+  "in": 4690,
+  "out": 5419
+ },
+ "cost_cny": 0.052732,
+ "peak_mult": 1.0
+}

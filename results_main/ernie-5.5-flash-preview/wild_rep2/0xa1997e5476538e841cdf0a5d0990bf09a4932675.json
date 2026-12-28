@@ -1,0 +1,23 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/wild_truth73/0xa1997e5476538e841cdf0a5d0990bf09a4932675.sol",
+ "ts": "2026-12-23T16:26:12",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": false,
+  "type": null,
+  "lines": [],
+  "reason": "所有对外转账均使用 transfer（仅转发2300 gas），且 isHuman 修饰器要求 msg.sender==tx.origin 且地址无合约代码，重入无法实施，未发现其他可利用漏洞。"
+ },
+ "latency_s": 22.48,
+ "usage": {
+  "in": 2562,
+  "out": 5345
+ },
+ "cost_cny": 0.047884,
+ "peak_mult": 1.0
+}

@@ -1,0 +1,30 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/main/curated/bad_randomness/etheraffle.sol",
+ "ts": "2026-12-12T09:39:04",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "bad_randomness",
+  "lines": [
+   49,
+   99,
+   101,
+   103,
+   114,
+   158
+  ],
+  "reason": "赢家由 block.coinbase、msg.sender、block.difficulty 和 block.number 等可预测或可影响的链上值决定，存在弱随机性可被操纵。"
+ },
+ "latency_s": 7.7,
+ "usage": {
+  "in": 1434,
+  "out": 2410
+ },
+ "cost_cny": 0.011074,
+ "peak_mult": 1.0
+}

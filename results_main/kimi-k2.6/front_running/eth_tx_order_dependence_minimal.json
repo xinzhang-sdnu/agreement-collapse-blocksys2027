@@ -1,0 +1,26 @@
+{
+ "model_key": "moonshot/kimi-k2.6",
+ "file": "data/main/curated/front_running/eth_tx_order_dependence_minimal.sol",
+ "ts": "2026-12-12T11:25:09",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "front_running",
+  "lines": [
+   23,
+   31
+  ],
+  "reason": "setReward和claimReward函数存在交易顺序依赖漏洞，攻击者可通过监控内存池抢先调用claimReward获取奖励，或抢先调用setReward改变奖励金额。"
+ },
+ "latency_s": 1.79,
+ "usage": {
+  "in": 285,
+  "out": 63
+ },
+ "cost_cny": 0.003553,
+ "peak_mult": 1.0
+}

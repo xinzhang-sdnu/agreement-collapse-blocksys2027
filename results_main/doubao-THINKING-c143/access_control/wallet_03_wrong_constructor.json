@@ -1,0 +1,26 @@
+{
+ "model_key": "ark/doubao-seed-2-1-lite-THINKING",
+ "file": "data/main/curated/access_control/wallet_03_wrong_constructor.sol",
+ "ts": "2026-12-17T13:28:50",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "access_control",
+  "lines": [
+   19,
+   20
+  ],
+  "reason": "本应作为构造函数的初始化逻辑被错误实现为公共可调用的initWallet函数，任何人都可调用该函数将自己设为creator，进而调用migrateTo转走合约全部资金"
+ },
+ "latency_s": 27.93,
+ "usage": {
+  "in": 570,
+  "out": 2258
+ },
+ "cost_cny": 0.006553,
+ "peak_mult": 1.0
+}

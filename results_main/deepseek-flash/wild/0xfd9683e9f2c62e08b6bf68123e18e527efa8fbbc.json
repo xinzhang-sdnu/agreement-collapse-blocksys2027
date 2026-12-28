@@ -1,0 +1,26 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/wild_raw/0xfd9683e9f2c62e08b6bf68123e18e527efa8fbbc.sol",
+ "ts": "2026-12-15T12:10:28",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "fund_theft",
+  "lines": [
+   620,
+   621
+  ],
+  "reason": "returnWei() 直接向 owner 转账 this.balance，未扣除 pendingWithdrawals 中属于用户的多付退款/阶段奖励，owner 可在用户领取前转走其资金，导致 withdraw() 失败、用户资金被窃取。"
+ },
+ "latency_s": 82.64,
+ "usage": {
+  "in": 6700,
+  "out": 25322
+ },
+ "cost_cny": 0.107988,
+ "peak_mult": 1.0
+}

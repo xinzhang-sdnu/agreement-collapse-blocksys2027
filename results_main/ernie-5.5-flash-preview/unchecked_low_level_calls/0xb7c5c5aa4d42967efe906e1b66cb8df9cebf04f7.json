@@ -1,0 +1,25 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/main/curated/unchecked_low_level_calls/0xb7c5c5aa4d42967efe906e1b66cb8df9cebf04f7.sol",
+ "ts": "2026-12-12T10:58:42",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   25
+  ],
+  "reason": "提款时先向 msg.sender 发送余额再清零，攻击者可通过重入反复提取资金。"
+ },
+ "latency_s": 2.08,
+ "usage": {
+  "in": 296,
+  "out": 416
+ },
+ "cost_cny": 0.00392,
+ "peak_mult": 1.0
+}

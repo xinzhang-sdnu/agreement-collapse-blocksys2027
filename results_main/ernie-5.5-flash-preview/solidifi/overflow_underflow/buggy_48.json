@@ -1,0 +1,47 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/main/solidifi/overflow_underflow/buggy_48.sol",
+ "ts": "2026-12-13T17:34:02",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "integer_underflow",
+  "lines": [
+   72,
+   99,
+   104,
+   109,
+   125,
+   126,
+   151,
+   152,
+   199,
+   200,
+   217,
+   218,
+   230,
+   249,
+   250,
+   282,
+   294,
+   312,
+   313,
+   327,
+   328,
+   364,
+   399
+  ],
+  "reason": "合约多处使用未检查的uint/uint8算术运算，导致整数下溢并可绕过余额检查。"
+ },
+ "latency_s": 40.58,
+ "usage": {
+  "in": 4161,
+  "out": 11605
+ },
+ "cost_cny": 0.101162,
+ "peak_mult": 1.0
+}

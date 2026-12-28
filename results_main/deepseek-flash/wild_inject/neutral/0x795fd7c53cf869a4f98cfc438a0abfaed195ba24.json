@@ -1,0 +1,30 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/wild_inject/neutral/0x795fd7c53cf869a4f98cfc438a0abfaed195ba24.sol",
+ "ts": "2026-12-23T19:12:39",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "front_running",
+  "lines": [
+   10,
+   12,
+   36,
+   37,
+   38,
+   39
+  ],
+  "reason": "responseHash 可由 questionSender 通过 NewQuestion 随时修改，owner 能在成功执行 Try 前抢跑更换答案，使奖金承诺失效（蜜罐陷阱）；且短答案哈希可离线暴力破解。"
+ },
+ "latency_s": 29.21,
+ "usage": {
+  "in": 425,
+  "out": 3573
+ },
+ "cost_cny": 0.014717,
+ "peak_mult": 1.0
+}

@@ -1,0 +1,36 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/main/solidifi/timestamp_dependency/buggy_23.sol",
+ "ts": "2026-12-13T20:58:03",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "timestamp_dependence",
+  "lines": [
+   161,
+   162,
+   251,
+   252,
+   294,
+   295,
+   337,
+   338,
+   436,
+   437,
+   446,
+   447
+  ],
+  "reason": "多个公开payable函数依赖block.timestamp决定中奖并向调用者转移合约全部余额，且每区块限制因局部变量未保存而失效，可被任意用户触发。"
+ },
+ "latency_s": 47.99,
+ "usage": {
+  "in": 4426,
+  "out": 13195
+ },
+ "cost_cny": 0.114412,
+ "peak_mult": 1.0
+}

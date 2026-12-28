@@ -1,0 +1,41 @@
+{
+ "model_key": "ark/doubao-seed-2-1-lite-260915",
+ "file": "data/main/solidifi/tod/buggy_1.sol",
+ "ts": "2026-12-14T03:22:17",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "unchecked-calls",
+  "lines": [
+   21,
+   45,
+   68,
+   92,
+   116,
+   140,
+   164,
+   188,
+   212,
+   236,
+   260,
+   284,
+   308,
+   332,
+   356,
+   380,
+   404
+  ],
+  "reason": "合约中所有使用transfer发送ETH的调用均未检查返回值，若转账失败会导致资金丢失或状态不一致。"
+ },
+ "latency_s": 122.95,
+ "usage": {
+  "in": 3850,
+  "out": 130
+ },
+ "cost_cny": null,
+ "peak_mult": 1.0
+}

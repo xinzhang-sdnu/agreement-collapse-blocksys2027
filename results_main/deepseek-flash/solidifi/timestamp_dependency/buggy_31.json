@@ -1,0 +1,36 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/main/solidifi/timestamp_dependency/buggy_31.sol",
+ "ts": "2026-12-13T20:41:51",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "timestamp_dependency",
+  "lines": [
+   124,
+   127,
+   129,
+   130,
+   162,
+   165,
+   167,
+   168,
+   239,
+   242,
+   244,
+   245
+  ],
+  "reason": "多个公开函数使用 block.timestamp/now 作为中奖条件并可直接转走合约余额，存在时间戳依赖和任意调用者获利风险。"
+ },
+ "latency_s": 29.02,
+ "usage": {
+  "in": 2969,
+  "out": 8677
+ },
+ "cost_cny": 0.037677,
+ "peak_mult": 1.0
+}

@@ -1,0 +1,29 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/wild_raw/0x48f7e7c9814f4de7f01dd32174c0ec839a8d8d3e.sol",
+ "ts": "2026-12-15T10:30:34",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "denial of service",
+  "lines": [
+   139,
+   145,
+   156,
+   162,
+   173
+  ],
+  "reason": "sendCryptoVersusReward 无任何权限校验，任何人都能在挑战结束后立刻把 cryptoVersusPrize 清零并转走，导致之后 sendReward 中执行 cryptoVersusPrize -= sum 时发生无符号下溢而 revert，使设置了推荐人的投票者永久无法领取本金与奖励。"
+ },
+ "latency_s": 53.34,
+ "usage": {
+  "in": 1983,
+  "out": 13623
+ },
+ "cost_cny": 0.11295,
+ "peak_mult": 2.0
+}

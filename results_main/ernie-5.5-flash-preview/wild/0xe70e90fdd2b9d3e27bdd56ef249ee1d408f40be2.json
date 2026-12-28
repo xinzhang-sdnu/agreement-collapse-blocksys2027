@@ -1,0 +1,23 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/wild_raw/0xe70e90fdd2b9d3e27bdd56ef249ee1d408f40be2.sol",
+ "ts": "2026-12-15T13:03:13",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": false,
+  "type": null,
+  "lines": [],
+  "reason": "合约仅通过事件日志存储数据、无资金流转与外部调用，写操作均由 exists/isOwner/isUpdatable 等修饰器校验权限与状态，未发现重入、越权或整数处理类漏洞。"
+ },
+ "latency_s": 9.89,
+ "usage": {
+  "in": 7579,
+  "out": 2134
+ },
+ "cost_cny": 0.03223,
+ "peak_mult": 1.0
+}

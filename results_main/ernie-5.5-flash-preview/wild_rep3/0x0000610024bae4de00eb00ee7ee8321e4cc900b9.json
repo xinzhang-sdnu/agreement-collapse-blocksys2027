@@ -1,0 +1,23 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/wild_truth73/0x0000610024bae4de00eb00ee7ee8321e4cc900b9.sol",
+ "ts": "2026-12-23T15:00:07",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": false,
+  "type": null,
+  "lines": [],
+  "reason": "未发现明显漏洞，所有权转移和升级均有权限控制，fallback委托调用逻辑未发现可利用问题"
+ },
+ "latency_s": 81.74,
+ "usage": {
+  "in": 1418,
+  "out": 19044
+ },
+ "cost_cny": 0.155188,
+ "peak_mult": 1.0
+}

@@ -1,0 +1,27 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/main/curated/denial_of_service/dos_address.sol",
+ "ts": "2026-12-12T09:39:36",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "denial_of_service",
+  "lines": [
+   16,
+   17,
+   18
+  ],
+  "reason": "creditorAddresses 可被无限增长，清空时可能因循环/拷贝消耗超过区块 gas limit 而导致拒绝服务。"
+ },
+ "latency_s": 3.25,
+ "usage": {
+  "in": 360,
+  "out": 695
+ },
+ "cost_cny": 0.00314,
+ "peak_mult": 1.0
+}

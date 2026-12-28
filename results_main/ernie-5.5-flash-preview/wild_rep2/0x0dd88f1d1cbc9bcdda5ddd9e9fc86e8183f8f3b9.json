@@ -1,0 +1,23 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/wild_truth73/0x0dd88f1d1cbc9bcdda5ddd9e9fc86e8183f8f3b9.sol",
+ "ts": "2026-12-23T14:54:57",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": false,
+  "type": null,
+  "lines": [],
+  "reason": "合约关键计算均使用 SafeMath 防溢出，onlyOwner 访问控制完善，转账路径无外部调用，未发现可被第三方利用的经典漏洞"
+ },
+ "latency_s": 19.93,
+ "usage": {
+  "in": 2625,
+  "out": 5157
+ },
+ "cost_cny": 0.046506,
+ "peak_mult": 1.0
+}

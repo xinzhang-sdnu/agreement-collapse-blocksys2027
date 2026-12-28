@@ -1,0 +1,11 @@
+{
+ "model_key": "dashscope/qwen3.8-flash",
+ "file": "data/wild_inject/owner_only/0x0aab7417de4f1b8255c7bcef24ffe5ad0e0441f9.sol",
+ "ts": "2026-12-23T19:36:06",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "api_error",
+ "error": "APIConnectionError: Connection error."
+}

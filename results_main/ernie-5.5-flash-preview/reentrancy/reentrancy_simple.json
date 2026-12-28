@@ -1,0 +1,26 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/main/curated/reentrancy/reentrancy_simple.sol",
+ "ts": "2026-12-12T10:53:34",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   24,
+   25
+  ],
+  "reason": "withdrawBalance 在把 userBalance 清零之前先用 call.value 向 msg.sender 转账，攻击者可在 fallback 中递归重入提款。"
+ },
+ "latency_s": 0.89,
+ "usage": {
+  "in": 324,
+  "out": 105
+ },
+ "cost_cny": 0.001488,
+ "peak_mult": 1.0
+}

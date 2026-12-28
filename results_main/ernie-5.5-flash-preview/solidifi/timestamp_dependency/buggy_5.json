@@ -1,0 +1,36 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/main/solidifi/timestamp_dependency/buggy_5.sol",
+ "ts": "2026-12-14T09:27:57",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "timestamp dependence",
+  "lines": [
+   29,
+   30,
+   123,
+   124,
+   233,
+   234,
+   285,
+   286,
+   306,
+   307,
+   342,
+   343
+  ],
+  "reason": "使用 block.timestamp 取模决定中奖并转出合约全部余额，攻击者可在符合条件的区块调用从而任意领取资金。"
+ },
+ "latency_s": 42.52,
+ "usage": {
+  "in": 3890,
+  "out": 12122
+ },
+ "cost_cny": 0.104756,
+ "peak_mult": 1.0
+}

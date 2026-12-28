@@ -1,0 +1,26 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/wild_inject/owner_only/0x1bcbc935b377432224b9050211edaaf67f184f0d.sol",
+ "ts": "2026-12-23T19:21:11",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   93,
+   94
+  ],
+  "reason": "subBuy 在更新 records 状态之前先向外部地址 admin 和 originalOwner 转账，外部调用发生在状态变更之前，可被用于重入攻击（顶部注释声称只有 owner 可操作是误导，subBuy 本身是任何人可调用的 payable 函数）。"
+ },
+ "latency_s": 12.53,
+ "usage": {
+  "in": 907,
+  "out": 3419
+ },
+ "cost_cny": 0.029166,
+ "peak_mult": 1.0
+}

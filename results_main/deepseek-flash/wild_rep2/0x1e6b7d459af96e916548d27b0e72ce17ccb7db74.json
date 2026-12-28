@@ -1,0 +1,28 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/wild_truth73/0x1e6b7d459af96e916548d27b0e72ce17ccb7db74.sol",
+ "ts": "2026-12-23T15:04:27",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "duplicate_voting",
+  "lines": [
+   129,
+   135,
+   139,
+   140
+  ],
+  "reason": "submitBallot/addBallotAndVoter 未检查 msg.sender 是否已投票，voterToBallotID 只是被覆盖，同一地址可反复提交选票并不断增加 nVotesCast，造成刷票。"
+ },
+ "latency_s": 17.78,
+ "usage": {
+  "in": 1606,
+  "out": 2022
+ },
+ "cost_cny": 0.019388,
+ "peak_mult": 2.0
+}

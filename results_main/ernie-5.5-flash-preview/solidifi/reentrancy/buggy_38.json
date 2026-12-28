@@ -1,0 +1,53 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/main/solidifi/reentrancy/buggy_38.sol",
+ "ts": "2026-12-13T20:38:44",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   59,
+   65,
+   73,
+   89,
+   102,
+   115,
+   129,
+   140,
+   149,
+   160,
+   168,
+   178,
+   186,
+   198,
+   210,
+   222,
+   232,
+   244,
+   258,
+   283,
+   296,
+   312,
+   338,
+   351,
+   367,
+   383,
+   396,
+   413,
+   425
+  ],
+  "reason": "多个函数在更新余额或状态前执行外部调用，存在重入漏洞。"
+ },
+ "latency_s": 37.13,
+ "usage": {
+  "in": 3895,
+  "out": 11702
+ },
+ "cost_cny": 0.101406,
+ "peak_mult": 1.0
+}

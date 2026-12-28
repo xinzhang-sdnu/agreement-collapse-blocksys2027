@@ -1,0 +1,29 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/main/solidifi/tod/buggy_18.sol",
+ "ts": "2026-12-13T20:56:16",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "honeypot",
+  "lines": [
+   101,
+   103,
+   105,
+   109,
+   111
+  ],
+  "reason": "存在多处 play_TOD/getReward_TOD 后门，用户调用 getReward_TOD 时 msg.value 会被转给 winner（默认零地址），且 play_TOD 条件不可满足，属于蜜罐/资金损失漏洞。"
+ },
+ "latency_s": 62.88,
+ "usage": {
+  "in": 8016,
+  "out": 20736
+ },
+ "cost_cny": 0.09096,
+ "peak_mult": 1.0
+}

@@ -1,0 +1,41 @@
+{
+ "model_key": "zhipu/glm-5.4",
+ "file": "data/main/solidifi100/reentrancy__buggy_15.sol",
+ "ts": "2026-12-14T09:30:44",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   16,
+   27,
+   35,
+   45,
+   54,
+   63,
+   74,
+   86,
+   95,
+   121,
+   150,
+   170,
+   195,
+   215,
+   240,
+   264,
+   292
+  ],
+  "reason": "合约中存在大量重入漏洞函数（如 withdrawFunds_re_ent38、claimReward_re_ent32、bug_re_ent13、withdrawBalance_re_ent40、buyTicket_re_ent23 等），它们在清零或更新余额/计数器之前就通过 msg.sender.send/transfer/call.value 向外部地址转账，攻击者可利用回调函数重入合约重复提取资金。"
+ },
+ "latency_s": 104.06,
+ "usage": {
+  "in": 2739,
+  "out": 12983
+ },
+ "cost_cny": 0.385436,
+ "peak_mult": 1.0
+}

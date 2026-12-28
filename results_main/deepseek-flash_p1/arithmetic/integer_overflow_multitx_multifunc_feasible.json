@@ -1,0 +1,25 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/main/curated/arithmetic/integer_overflow_multitx_multifunc_feasible.sol",
+ "ts": "2026-12-12T09:38:45",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "integer_underflow",
+  "lines": [
+   25
+  ],
+  "reason": "count -= input 未做减法下溢检查，当 input 大于 count 时会下溢成极大值，且合约在 0.4.23 版本无 SafeMath 保护。"
+ },
+ "latency_s": 1.35,
+ "usage": {
+  "in": 305,
+  "out": 337
+ },
+ "cost_cny": 0.001653,
+ "peak_mult": 1.0
+}

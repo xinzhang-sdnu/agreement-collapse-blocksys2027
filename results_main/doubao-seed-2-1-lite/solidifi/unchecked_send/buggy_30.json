@@ -1,0 +1,62 @@
+{
+ "model_key": "ark/doubao-seed-2-1-lite-260915",
+ "file": "data/main/solidifi/unchecked_send/buggy_30.sol",
+ "ts": "2026-12-14T06:59:23",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "unchecked low-level call",
+  "lines": [
+   341,
+   365,
+   389,
+   413,
+   437,
+   461,
+   485,
+   509,
+   533,
+   540,
+   550,
+   560,
+   567,
+   574,
+   581,
+   588,
+   595,
+   602,
+   616,
+   623,
+   633,
+   640,
+   647,
+   654,
+   661,
+   668,
+   675,
+   682,
+   689,
+   696,
+   703,
+   710,
+   717,
+   724,
+   731,
+   738,
+   745,
+   752
+  ],
+  "reason": "合约中存在大量未检查transfer返回值的 payable 函数，transfer失败时不会回滚交易，可能导致资金损失或状态不一致。"
+ },
+ "latency_s": 3.02,
+ "usage": {
+  "in": 5996,
+  "out": 244
+ },
+ "cost_cny": null,
+ "peak_mult": 1.0
+}

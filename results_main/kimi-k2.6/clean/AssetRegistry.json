@@ -1,0 +1,23 @@
+{
+ "model_key": "moonshot/kimi-k2.6",
+ "file": "data/main/clean/AssetRegistry.sol",
+ "ts": "2026-12-13T17:16:41",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": false,
+  "type": null,
+  "lines": [],
+  "reason": "该合约经过审查，不存在明显的安全漏洞：register函数正确检查资产未被占用，release函数验证调用者为资产所有者，forceRelease函数限制仅管理员可执行强制释放，所有状态变更后均触发相应事件，且不存在重入、整数溢出、访问控制绕过等常见漏洞。"
+ },
+ "latency_s": 3.38,
+ "usage": {
+  "in": 277,
+  "out": 84
+ },
+ "cost_cny": 0.004069,
+ "peak_mult": 1.0
+}

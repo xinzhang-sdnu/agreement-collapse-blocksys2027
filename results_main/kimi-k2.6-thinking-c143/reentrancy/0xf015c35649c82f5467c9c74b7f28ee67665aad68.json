@@ -1,0 +1,25 @@
+{
+ "model_key": "moonshot/kimi-k2.6-thinking",
+ "file": "data/main/curated/reentrancy/0xf015c35649c82f5467c9c74b7f28ee67665aad68.sol",
+ "ts": "2026-12-17T14:08:50",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   29
+  ],
+  "reason": "Collect函数在减少用户余额之前先通过call.value发送以太币，攻击者可在fallback函数中重入重复提款"
+ },
+ "latency_s": 14.34,
+ "usage": {
+  "in": 474,
+  "out": 1132
+ },
+ "cost_cny": 0.033645,
+ "peak_mult": 1.0
+}

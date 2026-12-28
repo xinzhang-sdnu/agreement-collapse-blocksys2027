@@ -1,0 +1,27 @@
+{
+ "model_key": "moonshot/kimi-k2.6",
+ "file": "data/wild_truth73/0x90fc38eb9592940e6d5bae221313d749ee26369b.sol",
+ "ts": "2026-12-23T15:03:27",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   385,
+   425,
+   455
+  ],
+  "reason": "合约在ProcessGame和emergencyFixGameResult中先更新wheelResult再发送以太币，但getGameResult中调用外部合约winMatrix.getCoeff，且多处使用send/transfer后未遵循checks-effects-interactions模式，存在重入攻击风险；更严重的是preliminaryGameResult函数为constant却修改了状态变量gambles[gambleIndex].wheelResult，违反view函数语义。"
+ },
+ "latency_s": 2.87,
+ "usage": {
+  "in": 5634,
+  "out": 117
+ },
+ "cost_cny": 0.03978,
+ "peak_mult": 1.0
+}

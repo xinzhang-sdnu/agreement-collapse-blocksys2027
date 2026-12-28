@@ -1,0 +1,25 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/main/curated/arithmetic/integer_overflow_minimal.sol",
+ "ts": "2026-12-12T09:38:40",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "integer_underflow",
+  "lines": [
+   17
+  ],
+  "reason": "Solidity 0.4.19 中 count -= input 未做下溢检查，当 input 大于 count 时 uint 会回绕成极大值。"
+ },
+ "latency_s": 1.72,
+ "usage": {
+  "in": 272,
+  "out": 393
+ },
+ "cost_cny": 0.001844,
+ "peak_mult": 1.0
+}

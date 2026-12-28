@@ -1,0 +1,29 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/wild_truth73/0x17683235257f2089e3e4acc9497f25386a529507.sol",
+ "ts": "2026-12-23T16:45:37",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "access_control",
+  "lines": [
+   19,
+   20,
+   25,
+   47,
+   48
+  ],
+  "reason": "MyTestWallet7 不是构造函数且可被任意调用以覆盖 me，noone_else 在调用者非 me 时也不回滚，导致攻击者可夺取控制权并在余额达标后转走资金。"
+ },
+ "latency_s": 16.5,
+ "usage": {
+  "in": 656,
+  "out": 4358
+ },
+ "cost_cny": 0.036176,
+ "peak_mult": 1.0
+}

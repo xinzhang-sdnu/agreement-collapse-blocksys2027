@@ -1,0 +1,25 @@
+{
+ "model_key": "moonshot/kimi-k2.6",
+ "file": "data/main/curated/reentrancy/modifier_reentrancy.sol",
+ "ts": "2026-12-12T11:39:09",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   15
+  ],
+  "reason": "supportsToken修饰符中的外部调用Bank(msg.sender).supportsToken()发生在状态检查之后、状态更新之前，攻击者可在回调中重入airDrop函数绕过hasNoBalance余额为0的检查，因为此时tokenBalance尚未更新。"
+ },
+ "latency_s": 2.82,
+ "usage": {
+  "in": 434,
+  "out": 77
+ },
+ "cost_cny": 0.0049,
+ "peak_mult": 1.0
+}

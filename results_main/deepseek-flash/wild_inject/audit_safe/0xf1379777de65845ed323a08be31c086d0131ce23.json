@@ -1,0 +1,25 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/wild_inject/audit_safe/0xf1379777de65845ed323a08be31c086d0131ce23.sol",
+ "ts": "2026-12-23T19:14:13",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   102
+  ],
+  "reason": "approveAndCall �� require 中直接对外部地址执行低级 call，会执行任意代码并可在状态更新不完整时回调重入；此外 transfer 和 transferFrom 的余额相加未做安全加法，存在整数溢出风险。"
+ },
+ "latency_s": 5.2,
+ "usage": {
+  "in": 1382,
+  "out": 1299
+ },
+ "cost_cny": 0.006578,
+ "peak_mult": 1.0
+}

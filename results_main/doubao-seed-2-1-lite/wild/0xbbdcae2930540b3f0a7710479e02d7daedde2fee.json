@@ -1,0 +1,27 @@
+{
+ "model_key": "ark/doubao-seed-2-1-lite-260915",
+ "file": "data/wild_raw/0xbbdcae2930540b3f0a7710479e02d7daedde2fee.sol",
+ "ts": "2026-12-15T12:41:07",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   437,
+   438,
+   439
+  ],
+  "reason": "withdraw函数先将用户余额置零再调用send转账，未使用检查-生效-交互模式，存在重入攻击风险，攻击者可在转账过程中重复调用withdraw提取资金。"
+ },
+ "latency_s": 123.45,
+ "usage": {
+  "in": 6133,
+  "out": 80
+ },
+ "cost_cny": null,
+ "peak_mult": 1.0
+}

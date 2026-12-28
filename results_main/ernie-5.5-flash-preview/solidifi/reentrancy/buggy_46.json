@@ -1,0 +1,34 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/main/solidifi/reentrancy/buggy_46.sol",
+ "ts": "2026-12-13T20:43:29",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   70,
+   71,
+   72,
+   73,
+   74,
+   88,
+   89,
+   90,
+   91,
+   92
+  ],
+  "reason": "withdrawBalance_re_ent40 和 withdrawBalance_re_ent33 等函数在将余额清零之前就用 msg.sender.call.value 向外部地址转账，违反检查-生效-交互模式，存在重入漏洞。"
+ },
+ "latency_s": 2.23,
+ "usage": {
+  "in": 1667,
+  "out": 481
+ },
+ "cost_cny": 0.007182,
+ "peak_mult": 1.0
+}

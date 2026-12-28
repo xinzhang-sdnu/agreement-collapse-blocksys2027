@@ -1,0 +1,23 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/wild_raw/0x7714365713c0167e07d1c19a168ba9a2c392d84b.sol",
+ "ts": "2026-12-15T10:38:53",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": false,
+  "type": null,
+  "lines": [],
+  "reason": "合约仅由 onlyOwner 保护的 addHash 写入时间戳，并检查哈希未重复且时间戳不会为 0，Ownable 权限控制正确，未见明显漏洞。"
+ },
+ "latency_s": 2.25,
+ "usage": {
+  "in": 654,
+  "out": 233
+ },
+ "cost_cny": 0.003172,
+ "peak_mult": 2.0
+}

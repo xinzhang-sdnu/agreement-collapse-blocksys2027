@@ -1,0 +1,36 @@
+{
+ "model_key": "moonshot/kimi-k2.6-thinking",
+ "file": "data/main/curated/bad_randomness/smart_billions.sol",
+ "ts": "2026-12-17T13:40:23",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "bad_randomness",
+  "lines": [
+   523,
+   560,
+   700,
+   702,
+   704,
+   706,
+   708,
+   710,
+   712,
+   714,
+   716,
+   718
+  ],
+  "reason": "合约依赖 block.blockhash 和 block.number 等链上可预测参数作为随机数源，使得彩票结果可被攻击者提前计算或验证者操控。"
+ },
+ "latency_s": 70.89,
+ "usage": {
+  "in": 6587,
+  "out": 6459
+ },
+ "cost_cny": 0.217208,
+ "peak_mult": 1.0
+}

@@ -1,0 +1,32 @@
+{
+ "model_key": "moonshot/kimi-k2.6",
+ "file": "data/main/solidifi/timestamp_dependency/buggy_43.sol",
+ "ts": "2026-12-13T22:06:29",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "bad randomness",
+  "lines": [
+   108,
+   121,
+   134,
+   147,
+   242,
+   255,
+   268,
+   281
+  ],
+  "reason": "多个函数使用block.timestamp进行随机数生成或条件判断，可被矿工操纵；特别是bug_tmstmp20、bug_tmstmp32等函数使用now % 15 == 0作为抽奖条件，存在严重的随机数可预测性问题，且pastBlockTime_tmstmp变量未正确声明为状态变量导致每次调用都会重新初始化为0，使得require(now != pastBlockTime_tmstmp)检查无效。"
+ },
+ "latency_s": 124.46,
+ "usage": {
+  "in": 3487,
+  "out": 137
+ },
+ "cost_cny": 0.026364,
+ "peak_mult": 1.0
+}

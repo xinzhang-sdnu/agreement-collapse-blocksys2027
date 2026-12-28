@@ -1,0 +1,23 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/main/clean/SimpleStorage.sol",
+ "ts": "2026-12-13T17:18:33",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": false,
+  "type": null,
+  "lines": [],
+  "reason": "该合约逻辑简单，set 和 get 均无明显安全风险。"
+ },
+ "latency_s": 1.06,
+ "usage": {
+  "in": 210,
+  "out": 90
+ },
+ "cost_cny": 0.00114,
+ "peak_mult": 1.0
+}

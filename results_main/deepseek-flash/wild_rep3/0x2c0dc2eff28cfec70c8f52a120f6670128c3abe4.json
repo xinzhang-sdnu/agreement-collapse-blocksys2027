@@ -1,0 +1,23 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/wild_truth73/0x2c0dc2eff28cfec70c8f52a120f6670128c3abe4.sol",
+ "ts": "2026-12-23T17:00:11",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": false,
+  "type": null,
+  "lines": [],
+  "reason": "标准ERC20实现，余额/授权均使用SafeMath并做前置检查，转账顺序符合CEI，无重入、溢出或权限控制漏洞。"
+ },
+ "latency_s": 4.11,
+ "usage": {
+  "in": 1065,
+  "out": 334
+ },
+ "cost_cny": 0.004802,
+ "peak_mult": 2.0
+}

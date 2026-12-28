@@ -1,0 +1,25 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/main/curated/denial_of_service/auction.sol",
+ "ts": "2026-12-12T10:49:26",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "denial_of_service",
+  "lines": [
+   23
+  ],
+  "reason": "退款失败会导致整个交易回滚，恶意出价者可通过始终拒绝接收退款来阻止后续出价。"
+ },
+ "latency_s": 3.53,
+ "usage": {
+  "in": 345,
+  "out": 757
+ },
+ "cost_cny": 0.006746,
+ "peak_mult": 1.0
+}

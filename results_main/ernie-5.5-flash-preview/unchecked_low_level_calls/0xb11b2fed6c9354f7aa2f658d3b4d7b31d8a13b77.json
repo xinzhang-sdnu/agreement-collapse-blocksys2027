@@ -1,0 +1,25 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/main/curated/unchecked_low_level_calls/0xb11b2fed6c9354f7aa2f658d3b4d7b31d8a13b77.sol",
+ "ts": "2026-12-12T10:58:31",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "unchecked_ll_calls",
+  "lines": [
+   14
+  ],
+  "reason": "proxy 函数直接执行 target.call.value(msg.value)(data) 且未检查调用返回值，外部调用失败时不会回滚，攻击者可借机造成资金丢失或状态不一致。"
+ },
+ "latency_s": 1.77,
+ "usage": {
+  "in": 385,
+  "out": 402
+ },
+ "cost_cny": 0.003986,
+ "peak_mult": 1.0
+}

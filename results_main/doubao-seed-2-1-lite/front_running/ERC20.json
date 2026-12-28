@@ -1,0 +1,26 @@
+{
+ "model_key": "ark/doubao-seed-2-1-lite-260915",
+ "file": "data/main/curated/front_running/ERC20.sol",
+ "ts": "2026-12-12T11:03:37",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "front-running",
+  "lines": [
+   110,
+   113
+  ],
+  "reason": "approve函数直接覆盖授权额度，存在交易顺序依赖漏洞，恶意spender可在新授权交易被打包前转移旧授权额度的代币"
+ },
+ "latency_s": 1.89,
+ "usage": {
+  "in": 1391,
+  "out": 63
+ },
+ "cost_cny": null,
+ "peak_mult": 1.0
+}

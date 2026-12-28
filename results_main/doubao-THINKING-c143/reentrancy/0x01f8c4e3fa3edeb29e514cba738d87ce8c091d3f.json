@@ -1,0 +1,26 @@
+{
+ "model_key": "ark/doubao-seed-2-1-lite-THINKING",
+ "file": "data/main/curated/reentrancy/0x01f8c4e3fa3edeb29e514cba738d87ce8c091d3f.sol",
+ "ts": "2026-12-17T13:54:23",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   54,
+   56
+  ],
+  "reason": "Collect函数未遵循检查-生效-交互模式，先执行外部转账调用，成功后才扣减用户余额，攻击者可通过fallback函数重入反复提取资金"
+ },
+ "latency_s": 22.02,
+ "usage": {
+  "in": 791,
+  "out": 1870
+ },
+ "cost_cny": 0.005682,
+ "peak_mult": 1.0
+}

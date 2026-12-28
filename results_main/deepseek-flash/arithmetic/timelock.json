@@ -1,0 +1,25 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/main/curated/arithmetic/timelock.sol",
+ "ts": "2026-12-12T09:38:54",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "integer_overflow",
+  "lines": [
+   22
+  ],
+  "reason": "increaseLockTime 中的加法未防溢出，攻击者可传入极大值使 lockTime 回绕变小，从而绕过锁仓时间提前取款。"
+ },
+ "latency_s": 2.36,
+ "usage": {
+  "in": 364,
+  "out": 607
+ },
+ "cost_cny": 0.002792,
+ "peak_mult": 1.0
+}

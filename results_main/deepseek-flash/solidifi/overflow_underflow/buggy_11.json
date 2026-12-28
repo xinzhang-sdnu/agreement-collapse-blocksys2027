@@ -1,0 +1,45 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/main/solidifi/overflow_underflow/buggy_11.sol",
+ "ts": "2026-12-13T17:15:34",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "integer_underflow",
+  "lines": [
+   75,
+   76,
+   77,
+   107,
+   108,
+   109,
+   116,
+   117,
+   118,
+   154,
+   155,
+   156,
+   199,
+   200,
+   201,
+   260,
+   261,
+   262,
+   281,
+   282,
+   283
+  ],
+  "reason": "多个 transfer_* 函数用 balances[...] - _value >= 0 检查无符号减法，发生下溢后可任意增发余额。"
+ },
+ "latency_s": 29.55,
+ "usage": {
+  "in": 3644,
+  "out": 5502
+ },
+ "cost_cny": 0.025652,
+ "peak_mult": 1.0
+}

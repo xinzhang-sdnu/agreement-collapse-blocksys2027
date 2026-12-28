@@ -1,0 +1,52 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/main/solidifi/unchecked_send/buggy_19.sol",
+ "ts": "2026-12-14T10:27:46",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "unchecked_send",
+  "lines": [
+   59,
+   69,
+   87,
+   94,
+   101,
+   108,
+   122,
+   132,
+   143,
+   150,
+   157,
+   164,
+   171,
+   178,
+   185,
+   192,
+   199,
+   206,
+   213,
+   220,
+   227,
+   234,
+   241,
+   248,
+   255,
+   262,
+   269,
+   276
+  ],
+  "reason": " numerous payable 且无权限控制的 bug_unchk_send 函数未检查转账结果便向调用者发送 1 ether，攻击者可反复调用掏空合约余额。"
+ },
+ "latency_s": 15.44,
+ "usage": {
+  "in": 2172,
+  "out": 5594
+ },
+ "cost_cny": 0.049096,
+ "peak_mult": 1.0
+}

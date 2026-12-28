@@ -1,0 +1,26 @@
+{
+ "model_key": "ark/doubao-seed-2-1-lite-260915",
+ "file": "data/wild_raw/0xd79b4c6791784184e2755b2fc1659eaab0f80456.sol",
+ "ts": "2026-12-15T12:44:51",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "integer overflow",
+  "lines": [
+   100,
+   101
+  ],
+  "reason": "calcWinnings函数中value乘以99/100再乘以256/chance的计算存在整数溢出风险，可能导致赔付金额计算错误，引发合约资金损失。"
+ },
+ "latency_s": 3.77,
+ "usage": {
+  "in": 1674,
+  "out": 71
+ },
+ "cost_cny": null,
+ "peak_mult": 1.0
+}

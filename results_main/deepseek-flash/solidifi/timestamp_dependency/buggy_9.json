@@ -1,0 +1,36 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/main/solidifi/timestamp_dependency/buggy_9.sol",
+ "ts": "2026-12-13T20:49:16",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "timestamp_dependence",
+  "lines": [
+   101,
+   102,
+   111,
+   112,
+   128,
+   129,
+   222,
+   223,
+   260,
+   261,
+   302,
+   303
+  ],
+  "reason": "合约使用 now/block.timestamp 作为中奖条件并向 msg.sender 转账全部余额，时间戳可被矿工操纵且中奖条件可预测。"
+ },
+ "latency_s": 14.24,
+ "usage": {
+  "in": 3759,
+  "out": 5310
+ },
+ "cost_cny": 0.024999,
+ "peak_mult": 1.0
+}

@@ -1,0 +1,23 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/wild_truth73/0x80f84866d4872f1ea412ddf10e2ed7af0b8ca8fb.sol",
+ "ts": "2026-12-23T15:30:12",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": false,
+  "type": null,
+  "lines": [],
+  "reason": "合约的 addDoc 有 manager 权限校验，无外部调用和重入风险，状态修改安全。"
+ },
+ "latency_s": 33.09,
+ "usage": {
+  "in": 958,
+  "out": 7867
+ },
+ "cost_cny": 0.064852,
+ "peak_mult": 1.0
+}

@@ -1,0 +1,25 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/main/curated/reentrancy/0x7b368c4e805c3870b6c49a3f1f49f69af8662cf3.sol",
+ "ts": "2026-12-12T10:52:16",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   29
+  ],
+  "reason": "Collect 先使用 msg.sender.call.value 外部调用并在成功后才扣减余额，攻击者可在回退函数中重入重复取款，导致余额耗尽。"
+ },
+ "latency_s": 1.07,
+ "usage": {
+  "in": 519,
+  "out": 94
+ },
+ "cost_cny": 0.00179,
+ "peak_mult": 1.0
+}

@@ -1,0 +1,25 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/wild_truth73/0x0aab7417de4f1b8255c7bcef24ffe5ad0e0441f9.sol",
+ "ts": "2026-12-23T15:01:57",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "logic_error",
+  "lines": [
+   175
+  ],
+  "reason": "卖出时误将应发送的 etherAmount 写成 tokenAmount，导致 ETH 支付金额错误，可能被利用超额提取合约中的 ETH。"
+ },
+ "latency_s": 23.83,
+ "usage": {
+  "in": 2750,
+  "out": 5165
+ },
+ "cost_cny": 0.04682,
+ "peak_mult": 2.0
+}

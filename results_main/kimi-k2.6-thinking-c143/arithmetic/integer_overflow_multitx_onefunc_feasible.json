@@ -1,0 +1,25 @@
+{
+ "model_key": "moonshot/kimi-k2.6-thinking",
+ "file": "data/main/curated/arithmetic/integer_overflow_multitx_onefunc_feasible.sol",
+ "ts": "2026-12-17T13:34:51",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "integer_overflow",
+  "lines": [
+   22
+  ],
+  "reason": "第二次调用run函数时，count减去input未做安全检查，当input大于count会导致整数下溢，变为极大值。"
+ },
+ "latency_s": 21.56,
+ "usage": {
+  "in": 239,
+  "out": 1325
+ },
+ "cost_cny": 0.037329,
+ "peak_mult": 1.0
+}

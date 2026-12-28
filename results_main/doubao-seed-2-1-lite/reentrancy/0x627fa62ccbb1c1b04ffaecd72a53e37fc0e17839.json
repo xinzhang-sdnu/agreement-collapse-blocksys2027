@@ -1,0 +1,25 @@
+{
+ "model_key": "ark/doubao-seed-2-1-lite-260915",
+ "file": "data/main/curated/reentrancy/0x627fa62ccbb1c1b04ffaecd72a53e37fc0e17839.sol",
+ "ts": "2026-12-12T11:04:06",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   94
+  ],
+  "reason": "WithdrawToHolder函数在更新用户余额前先通过call.value发送以太币，攻击者可通过恶意合约的fallback函数重入该函数，在余额更新前多次提取资金。"
+ },
+ "latency_s": 2.02,
+ "usage": {
+  "in": 777,
+  "out": 67
+ },
+ "cost_cny": null,
+ "peak_mult": 1.0
+}

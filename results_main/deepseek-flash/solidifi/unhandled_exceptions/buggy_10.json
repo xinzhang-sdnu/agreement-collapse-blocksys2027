@@ -1,0 +1,28 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/main/solidifi/unhandled_exceptions/buggy_10.sol",
+ "ts": "2026-12-13T21:55:01",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "arbitrary_call",
+  "lines": [
+   35,
+   36,
+   75,
+   76
+  ],
+  "reason": "callnotchecked_unchk13 和 bug_unchk27 允许任意用户指定地址并转出合约 ETH，且未检查调用返回值。"
+ },
+ "latency_s": 21.79,
+ "usage": {
+  "in": 837,
+  "out": 5590
+ },
+ "cost_cny": 0.023197,
+ "peak_mult": 1.0
+}

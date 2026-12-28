@@ -1,0 +1,25 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/main/solidifi/tod/buggy_9.sol",
+ "ts": "2026-12-13T21:28:01",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "short_address_attack",
+  "lines": [
+   419
+  ],
+  "reason": "approve函数缺少onlyPayloadSize修饰符，存在短地址攻击漏洞。"
+ },
+ "latency_s": 61.63,
+ "usage": {
+  "in": 4647,
+  "out": 19457
+ },
+ "cost_cny": 0.082475,
+ "peak_mult": 1.0
+}

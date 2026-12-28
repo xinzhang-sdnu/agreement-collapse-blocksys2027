@@ -1,0 +1,25 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/main/curated/reentrancy/0x4e73b32ed6c35f570686b89848e5f39f20ecc106.sol",
+ "ts": "2026-12-12T10:51:42",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   54
+  ],
+  "reason": "Collect 在更新余额前对 msg.sender 发起外部调用，可被重入以重复提取资金。"
+ },
+ "latency_s": 3.02,
+ "usage": {
+  "in": 543,
+  "out": 799
+ },
+ "cost_cny": 0.007478,
+ "peak_mult": 1.0
+}

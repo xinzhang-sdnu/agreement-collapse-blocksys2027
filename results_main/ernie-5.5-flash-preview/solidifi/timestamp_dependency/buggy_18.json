@@ -1,0 +1,29 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/main/solidifi/timestamp_dependency/buggy_18.sol",
+ "ts": "2026-12-13T20:54:52",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "bad randomness",
+  "lines": [
+   68,
+   70,
+   71,
+   72,
+   73
+  ],
+  "reason": "抽奖函数 bug_tmstmp 系列用可预测的区块时间 now % 15 作随机源且 pastBlockTime 是未持久化的局部变量使防重复限制失效，攻击者可操控时间并领取合约全部余额"
+ },
+ "latency_s": 11.25,
+ "usage": {
+  "in": 6013,
+  "out": 3074
+ },
+ "cost_cny": 0.036618,
+ "peak_mult": 1.0
+}

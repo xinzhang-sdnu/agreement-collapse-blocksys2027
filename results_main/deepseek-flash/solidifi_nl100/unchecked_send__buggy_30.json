@@ -1,0 +1,56 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/main/solidifi_nl100/unchecked_send__buggy_30.sol",
+ "ts": "2026-12-14T10:06:57",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "unprotected_ether_withdrawal",
+  "lines": [
+   417,
+   441,
+   465,
+   489,
+   508,
+   520,
+   539,
+   561,
+   592,
+   595,
+   604,
+   615,
+   621,
+   627,
+   634,
+   641,
+   648,
+   651,
+   660,
+   671,
+   677,
+   683,
+   690,
+   697,
+   703,
+   708,
+   718,
+   725,
+   745,
+   753,
+   767,
+   774
+  ],
+  "reason": "合约中多处公开的 bug_unchk_x 函数没有权限控制，任何人可调用将合约 ETH 转给 msg.sender。"
+ },
+ "latency_s": 32.02,
+ "usage": {
+  "in": 5114,
+  "out": 10221
+ },
+ "cost_cny": 0.091996,
+ "peak_mult": 2.0
+}

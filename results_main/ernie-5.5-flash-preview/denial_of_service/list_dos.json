@@ -1,0 +1,26 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/main/curated/denial_of_service/list_dos.sol",
+ "ts": "2026-12-12T10:49:51",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "denial_of_service",
+  "lines": [
+   46,
+   48
+  ],
+  "reason": "崩溃分支中将债权人数组重置为空数组，导致依赖这些数组的后续逻辑失效或交易回滚，造成拒绝服务。"
+ },
+ "latency_s": 10.84,
+ "usage": {
+  "in": 1219,
+  "out": 2649
+ },
+ "cost_cny": 0.02363,
+ "peak_mult": 1.0
+}

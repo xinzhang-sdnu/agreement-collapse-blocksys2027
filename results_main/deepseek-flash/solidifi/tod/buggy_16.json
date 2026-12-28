@@ -1,0 +1,60 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/main/solidifi/tod/buggy_16.sol",
+ "ts": "2026-12-13T20:54:06",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "backdoor",
+  "lines": [
+   91,
+   99,
+   162,
+   170,
+   200,
+   208,
+   294,
+   302,
+   366,
+   374,
+   381,
+   389,
+   430,
+   438,
+   448,
+   456,
+   465,
+   473,
+   493,
+   501,
+   515,
+   523,
+   532,
+   540,
+   686,
+   694,
+   703,
+   711,
+   796,
+   804,
+   834,
+   842,
+   848,
+   856,
+   862,
+   870
+  ],
+  "reason": "合约中注入大量play_TOD/getReward_TOD后门函数，可让任何人设置winner并将msg.value转给winner，存在资金被诱导转移的风险。"
+ },
+ "latency_s": 73.94,
+ "usage": {
+  "in": 6585,
+  "out": 24225
+ },
+ "cost_cny": 0.103485,
+ "peak_mult": 1.0
+}

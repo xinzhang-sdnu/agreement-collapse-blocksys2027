@@ -1,0 +1,27 @@
+{
+ "model_key": "ark/doubao-seed-2-1-lite-260915",
+ "file": "data/wild_raw/0xb04cfa8a26d602fb50232cee0daf29060264e04b.sol",
+ "ts": "2026-12-15T12:30:01",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "integer overflow",
+  "lines": [
+   142,
+   143,
+   144
+  ],
+  "reason": "SafeMath库的assert函数在旧版Solidity中使用throw触发的是回退异常，会消耗所有gas而非仅剩余gas，且SafeMath的溢出检查依赖assert，若assert触发throw，可能导致交易回滚但无法正确处理溢出场景，同时addApproval和subApproval函数未对输入值进行溢出前的边界检查，可能导致授权金额溢出。"
+ },
+ "latency_s": 3.66,
+ "usage": {
+  "in": 4674,
+  "out": 119
+ },
+ "cost_cny": null,
+ "peak_mult": 1.0
+}

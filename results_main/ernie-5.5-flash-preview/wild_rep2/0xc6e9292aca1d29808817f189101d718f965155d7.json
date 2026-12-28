@@ -1,0 +1,29 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/wild_truth73/0xc6e9292aca1d29808817f189101d718f965155d7.sol",
+ "ts": "2026-12-23T16:33:34",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "infinite_loop",
+  "lines": [
+   80,
+   81,
+   82,
+   83,
+   84
+  ],
+  "reason": "当 IERC20.transfer 返回 false 时 i 不会增加，导致 multisend 陷入无限循环并拒绝服务。"
+ },
+ "latency_s": 4.27,
+ "usage": {
+  "in": 613,
+  "out": 1246
+ },
+ "cost_cny": 0.011194,
+ "peak_mult": 1.0
+}

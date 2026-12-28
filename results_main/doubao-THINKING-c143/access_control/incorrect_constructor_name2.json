@@ -1,0 +1,25 @@
+{
+ "model_key": "ark/doubao-seed-2-1-lite-THINKING",
+ "file": "data/main/curated/access_control/incorrect_constructor_name2.sol",
+ "ts": "2026-12-17T13:16:18",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "access_control",
+  "lines": [
+   18
+  ],
+  "reason": "合约中本应作为构造函数的missing()函数因与合约名Missing大小写不匹配，未被识别为构造函数，成为任意地址可调用的公共函数，攻击者可调用该函数将owner设置为自身，进而提走合约内的所有资金。"
+ },
+ "latency_s": 55.27,
+ "usage": {
+  "in": 440,
+  "out": 4886
+ },
+ "cost_cny": 0.013544,
+ "peak_mult": 1.0
+}

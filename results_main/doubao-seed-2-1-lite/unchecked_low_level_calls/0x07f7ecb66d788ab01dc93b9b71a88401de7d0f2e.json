@@ -1,0 +1,26 @@
+{
+ "model_key": "ark/doubao-seed-2-1-lite-260915",
+ "file": "data/main/curated/unchecked_low_level_calls/0x07f7ecb66d788ab01dc93b9b71a88401de7d0f2e.sol",
+ "ts": "2026-12-12T11:05:29",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "unchecked low-level call",
+  "lines": [
+   201,
+   213
+  ],
+  "reason": "合约中两处使用 whale.call.value(amount)(...) 进行以太币转账时，未检查该底层调用的返回值，若转账失败不会触发回滚，可能导致资金状态与实际转账不一致。"
+ },
+ "latency_s": 2.45,
+ "usage": {
+  "in": 1942,
+  "out": 78
+ },
+ "cost_cny": null,
+ "peak_mult": 1.0
+}

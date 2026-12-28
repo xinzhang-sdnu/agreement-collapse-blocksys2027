@@ -1,0 +1,25 @@
+{
+ "model_key": "ark/doubao-seed-2-1-lite-THINKING",
+ "file": "data/main/curated/arithmetic/timelock.sol",
+ "ts": "2026-12-17T13:36:30",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "integer_overflow",
+  "lines": [
+   22
+  ],
+  "reason": "合约使用的Solidity 0.4.10版本无内置整数溢出检查，第22行对lockTime的加法操作可被攻击者传入超大参数触发溢出，使lockTime变为小于当前区块时间的值，从而绕过时间锁限制提前提取资金"
+ },
+ "latency_s": 44.27,
+ "usage": {
+  "in": 509,
+  "out": 3918
+ },
+ "cost_cny": 0.010986,
+ "peak_mult": 1.0
+}

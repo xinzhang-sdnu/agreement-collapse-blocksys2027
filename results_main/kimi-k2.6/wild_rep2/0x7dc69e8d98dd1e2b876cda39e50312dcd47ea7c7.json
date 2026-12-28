@@ -1,0 +1,25 @@
+{
+ "model_key": "moonshot/kimi-k2.6",
+ "file": "data/wild_truth73/0x7dc69e8d98dd1e2b876cda39e50312dcd47ea7c7.sol",
+ "ts": "2026-12-23T14:55:43",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "integer overflow",
+  "lines": [
+   148
+  ],
+  "reason": "decimals为18，INITIAL_SUPPLY计算中10 ** uint256(decimals)在Solidity 0.4.11中可能因指数运算导致溢出，且合约使用0.4.11版本不支持view/pure等关键字，存在编译器版本相关风险；更关键的是整个合约继承链中transfer、transferFrom、approve等函数缺少public可见性声明（默认public但存在风险），且最核心漏洞是INITIAL_SUPPLY的常量计算在旧版本Solidity中10**18可能溢出为0或其他值，导致代币总量异常。"
+ },
+ "latency_s": 3.65,
+ "usage": {
+  "in": 1705,
+  "out": 140
+ },
+ "cost_cny": 0.014863,
+ "peak_mult": 1.0
+}

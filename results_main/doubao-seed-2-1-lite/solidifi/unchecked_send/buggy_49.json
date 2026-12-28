@@ -1,0 +1,35 @@
+{
+ "model_key": "ark/doubao-seed-2-1-lite-260915",
+ "file": "data/main/solidifi/unchecked_send/buggy_49.sol",
+ "ts": "2026-12-14T07:02:37",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "unchecked ether transfer",
+  "lines": [
+   10,
+   14,
+   18,
+   22,
+   26,
+   34,
+   46,
+   50,
+   54,
+   66,
+   86
+  ],
+  "reason": "合约中多个公开 payable 函数未检查 transfer 返回值，直接向调用者转账 1 以太，若转账失败会导致资金损失或合约状态异常。"
+ },
+ "latency_s": 1.83,
+ "usage": {
+  "in": 994,
+  "out": 102
+ },
+ "cost_cny": null,
+ "peak_mult": 1.0
+}

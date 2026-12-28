@@ -1,0 +1,34 @@
+{
+ "model_key": "moonshot/kimi-k2.6",
+ "file": "data/wild_truth73/0x5fe5b7546d1628f7348b023a0393de1fc825a4fd.sol",
+ "ts": "2026-12-23T15:02:45",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "weak randomness",
+  "lines": [
+   126,
+   127,
+   128,
+   129,
+   130,
+   131,
+   132,
+   133,
+   134,
+   135
+  ],
+  "reason": "generateRand()使用区块参数和可预测的privSeed生成伪随机数，攻击者可以预先计算结果，完全控制赌博输赢。"
+ },
+ "latency_s": 2.09,
+ "usage": {
+  "in": 1193,
+  "out": 83
+ },
+ "cost_cny": 0.009995,
+ "peak_mult": 1.0
+}

@@ -1,0 +1,25 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/main/curated/unchecked_low_level_calls/0xf70d589d76eebdd7c12cc5eec99f8f6fa4233b9e.sol",
+ "ts": "2026-12-12T09:46:09",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "unchecked_low_level_calls",
+  "lines": [
+   44
+  ],
+  "reason": "Command 中的 adr.call.value(msg.value)(data) 未检查低级调用返回值，可能导致调用失败被忽略或资金执行异常。"
+ },
+ "latency_s": 4.75,
+ "usage": {
+  "in": 489,
+  "out": 1126
+ },
+ "cost_cny": 0.004993,
+ "peak_mult": 1.0
+}

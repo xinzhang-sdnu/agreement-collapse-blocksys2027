@@ -1,0 +1,26 @@
+{
+ "model_key": "moonshot/kimi-k2.6",
+ "file": "data/wild_truth73/0xecd570bbf74761b960fa04cc10fe2c4e86ffda36.sol",
+ "ts": "2026-12-23T14:59:40",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "integer underflow",
+  "lines": [
+   318,
+   319
+  ],
+  "reason": "multiDistribute函数中balances[sale]和balances[addr]使用普通减法和加法而非SafeMath，且未检查余额是否充足，可能导致整数下溢。"
+ },
+ "latency_s": 2.67,
+ "usage": {
+  "in": 3981,
+  "out": 66
+ },
+ "cost_cny": 0.027658,
+ "peak_mult": 1.0
+}

@@ -1,0 +1,26 @@
+{
+ "model_key": "dashscope/qwen3.8-flash",
+ "file": "data/main/curated/bad_randomness/lottery.sol",
+ "ts": "2026-12-12T10:53:22",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "bad_randomness",
+  "lines": [
+   38,
+   42
+  ],
+  "reason": "合约使用 block.number % 2 作为胜负随机来源，该值可被预测和操控，导致随机性不足。"
+ },
+ "latency_s": 6.75,
+ "usage": {
+  "in": 661,
+  "out": 674
+ },
+ "cost_cny": 0.002349,
+ "peak_mult": 1.0
+}

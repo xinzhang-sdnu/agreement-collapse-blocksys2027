@@ -1,0 +1,25 @@
+{
+ "model_key": "ark/doubao-seed-2-1-lite-260915",
+ "file": "data/main/curated/unchecked_low_level_calls/0x4051334adc52057aca763453820cb0e045076ef3.sol",
+ "ts": "2026-12-12T11:05:49",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "unchecked low-level call",
+  "lines": [
+   16
+  ],
+  "reason": "合约中对caddress.call的返回值未进行检查，若转账调用失败，合约仍会返回true，导致空投操作实际未执行但被误判为成功。"
+ },
+ "latency_s": 2.14,
+ "usage": {
+  "in": 442,
+  "out": 65
+ },
+ "cost_cny": null,
+ "peak_mult": 1.0
+}

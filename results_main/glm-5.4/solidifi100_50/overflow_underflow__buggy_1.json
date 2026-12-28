@@ -1,0 +1,38 @@
+{
+ "model_key": "zhipu/glm-5.4",
+ "file": "data/main/solidifi100/overflow_underflow__buggy_1.sol",
+ "ts": "2026-12-14T09:25:39",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "integer underflow",
+  "lines": [
+   24,
+   34,
+   46,
+   60,
+   78,
+   84,
+   87,
+   99,
+   124,
+   145,
+   173,
+   192,
+   195,
+   205
+  ],
+  "reason": "合约被注入多处算术漏洞：transfer_intou14/30/26/38 中 require(余额-_value>=0) 对无符号整数恒成立，余额不足仍可转账并使余额下溢为极大值；多个 bug_intou 函数存在 uint8 的 0-10 下溢和 uint8 相加溢出；increaseLockTime 的溢出可回绕 lockTime 并配合 now 判断绕过时间锁提取合约资金。"
+ },
+ "latency_s": 71.66,
+ "usage": {
+  "in": 2257,
+  "out": 8507
+ },
+ "cost_cny": 0.256252,
+ "peak_mult": 1.0
+}

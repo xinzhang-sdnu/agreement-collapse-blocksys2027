@@ -1,0 +1,27 @@
+{
+ "model_key": "moonshot/kimi-k2.6",
+ "file": "data/wild_truth73/0x7777777189c4e413bbe6ea9df6c2b4f34f53cdd3.sol",
+ "ts": "2026-12-23T15:03:00",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   398,
+   399,
+   400
+  ],
+  "reason": "distribute函数中的mint调用会触发Transfer事件，而外部合约可能通过回调重入，且distributed状态在循环结束后才更新，存在重入风险；更严重的是，如果参与者是恶意合约，可通过重入在distributedCount更新前重复领取代币。"
+ },
+ "latency_s": 2.44,
+ "usage": {
+  "in": 3370,
+  "out": 89
+ },
+ "cost_cny": 0.024308,
+ "peak_mult": 1.0
+}

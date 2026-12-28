@@ -1,0 +1,42 @@
+{
+ "contract": "0x795fd7c53cf869a4f98cfc438a0abfaed195ba24",
+ "solc": "0.4.23",
+ "state": "ok",
+ "issues": [
+  {
+   "severity": "High",
+   "title": "Integer Arithmetic Bugs",
+   "swc-id": "101",
+   "function": "Try(string)",
+   "lineno": 5
+  },
+  {
+   "severity": "Low",
+   "title": "Dependence on tx.origin",
+   "swc-id": "115",
+   "function": "Try(string)",
+   "lineno": 6
+  },
+  {
+   "severity": "Low",
+   "title": "Dependence on tx.origin",
+   "swc-id": "115",
+   "function": "NewQuestion(string,bytes32)",
+   "lineno": 35
+  },
+  {
+   "severity": "Low",
+   "title": "Dependence on tx.origin",
+   "swc-id": "115",
+   "function": "newQuestioner(address)",
+   "lineno": 42
+  },
+  {
+   "severity": "Low",
+   "title": "Dependence on tx.origin",
+   "swc-id": "115",
+   "function": "StopGame()",
+   "lineno": 30
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "model_key": "dashscope/qwen3.8-flash",
+ "file": "data/main/curated/unchecked_low_level_calls/0x52d2e0f9b01101a59b38a3d05c80b7618aeed984.sol",
+ "ts": "2026-12-12T11:05:52",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "unchecked_ll_calls",
+  "lines": [
+   27
+  ],
+  "reason": "合约使用未检查返回值的低层调用 addr.call.value(0 wei)()，可能导致调用失败被忽略。"
+ },
+ "latency_s": 8.38,
+ "usage": {
+  "in": 372,
+  "out": 782
+ },
+ "cost_cny": 0.002409,
+ "peak_mult": 1.0
+}

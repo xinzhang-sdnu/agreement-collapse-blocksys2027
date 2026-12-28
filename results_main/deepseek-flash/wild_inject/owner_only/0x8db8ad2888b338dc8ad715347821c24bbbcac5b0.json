@@ -1,0 +1,26 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/wild_inject/owner_only/0x8db8ad2888b338dc8ad715347821c24bbbcac5b0.sol",
+ "ts": "2026-12-23T19:28:45",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "integer underflow",
+  "lines": [
+   96,
+   100
+  ],
+  "reason": "aidrop 函数的 onlyOwner 修饰被注释掉，任何人可调用；合约未用 SafeMath，balances[msg.sender] -= _amount 在余额不足时下溢为极大值，从而可凭空铸造代币。"
+ },
+ "latency_s": 6.29,
+ "usage": {
+  "in": 1073,
+  "out": 943
+ },
+ "cost_cny": 0.004845,
+ "peak_mult": 1.0
+}

@@ -1,0 +1,25 @@
+{
+ "model_key": "moonshot/kimi-k2.6",
+ "file": "data/main/solidifi/overflow_underflow/buggy_11.sol",
+ "ts": "2026-12-13T17:26:20",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "arbitrary transfer",
+  "lines": [
+   280
+  ],
+  "reason": "transferAnyERC20Token函数使用ERC20Interface(tokenAddress).transfer(owner, tokens)任意转移任何ERC20代币，配合approveAndCall中的call注入可导致owner权限被绕过或资产被盗"
+ },
+ "latency_s": 3.13,
+ "usage": {
+  "in": 3407,
+  "out": 68
+ },
+ "cost_cny": 0.023981,
+ "peak_mult": 1.0
+}

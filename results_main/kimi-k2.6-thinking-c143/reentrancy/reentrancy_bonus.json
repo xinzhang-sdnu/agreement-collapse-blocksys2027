@@ -1,0 +1,25 @@
+{
+ "model_key": "moonshot/kimi-k2.6-thinking",
+ "file": "data/main/curated/reentrancy/reentrancy_bonus.sol",
+ "ts": "2026-12-17T14:11:15",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   28
+  ],
+  "reason": "在 claimedBonus 状态更新前调用外部函数进行 ETH 转账，导致攻击者可重入 getFirstWithdrawalBonus 重复领取奖励"
+ },
+ "latency_s": 39.09,
+ "usage": {
+  "in": 337,
+  "out": 1995
+ },
+ "cost_cny": 0.056056,
+ "peak_mult": 1.0
+}

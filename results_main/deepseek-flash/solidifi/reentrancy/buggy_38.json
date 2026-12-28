@@ -1,0 +1,52 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/main/solidifi/reentrancy/buggy_38.sol",
+ "ts": "2026-12-13T17:44:23",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   59,
+   65,
+   73,
+   89,
+   102,
+   115,
+   129,
+   140,
+   149,
+   160,
+   168,
+   178,
+   186,
+   198,
+   210,
+   222,
+   232,
+   244,
+   258,
+   283,
+   296,
+   312,
+   338,
+   351,
+   367,
+   396,
+   413,
+   425
+  ],
+  "reason": "存在多处重入漏洞：在更新用户余额或状态之前执行外部调用（transfer/send/call.value），攻击者可重入提取资金。"
+ },
+ "latency_s": 46.07,
+ "usage": {
+  "in": 4263,
+  "out": 6679
+ },
+ "cost_cny": 0.030979,
+ "peak_mult": 1.0
+}

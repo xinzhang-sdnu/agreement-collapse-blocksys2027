@@ -1,0 +1,25 @@
+{
+ "model_key": "ark/doubao-seed-2-1-lite-260915",
+ "file": "data/wild_raw/0x97683a370239817cf33ec2c2ad3b3a1884571f69.sol",
+ "ts": "2026-12-15T12:29:43",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "event mistyped",
+  "lines": [
+   305
+  ],
+  "reason": "TextChanged事件的indexedKey参数赋值为key，与参数名不符，属于事件参数错误。"
+ },
+ "latency_s": 1.86,
+ "usage": {
+  "in": 3966,
+  "out": 51
+ },
+ "cost_cny": null,
+ "peak_mult": 1.0
+}

@@ -1,0 +1,40 @@
+{
+ "model_key": "dashscope/qwen3.8-flash",
+ "file": "data/main/solidifi/unhandled_exceptions/buggy_29.sol",
+ "ts": "2026-12-14T10:16:04",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "unchecked-send",
+  "lines": [
+   18,
+   39,
+   169,
+   177,
+   185,
+   194,
+   215,
+   278,
+   282,
+   310,
+   343,
+   361,
+   379,
+   390,
+   407,
+   417
+  ],
+  "reason": "合约多处使用 send/call 转账但未检查或处理返回值，失败时仍继续执行或标记已支付，可能导致资金丢失或状态不一致。"
+ },
+ "latency_s": 114.4,
+ "usage": {
+  "in": 3786,
+  "out": 12140
+ },
+ "cost_cny": 0.035807,
+ "peak_mult": 1.0
+}

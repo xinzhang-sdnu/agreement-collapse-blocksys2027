@@ -1,0 +1,31 @@
+{
+ "model_key": "ark/doubao-seed-2-1-lite-THINKING",
+ "file": "data/main/curated/unchecked_low_level_calls/0xb11b2fed6c9354f7aa2f658d3b4d7b31d8a13b77.sol",
+ "ts": "2026-12-17T15:08:46",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "unchecked_low_level_call,access_control,constructor_misuse,variable_shadowing",
+  "lines": [
+   12,
+   14,
+   19,
+   22,
+   24,
+   32,
+   37
+  ],
+  "reason": "合约存在多处漏洞：proxy函数无权限控制且未校验低级调用返回值，构造函数误写为公共Vault函数，子类遮蔽父类Owner变量导致权限控制失效，小额存款及直接转账的ETH未被记录，普通用户无法提取自身存款。"
+ },
+ "latency_s": 83.15,
+ "usage": {
+  "in": 571,
+  "out": 7441
+ },
+ "cost_cny": 0.020547,
+ "peak_mult": 1.0
+}

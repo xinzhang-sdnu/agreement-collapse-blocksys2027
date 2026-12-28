@@ -1,0 +1,34 @@
+{
+ "model_key": "ark/doubao-seed-2-1-lite-260915",
+ "file": "data/main/solidifi/reentrancy/buggy_39.sol",
+ "ts": "2026-12-13T23:35:12",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   7,
+   16,
+   24,
+   34,
+   45,
+   56,
+   67,
+   78,
+   89,
+   100
+  ],
+  "reason": "多个函数在完成状态变量更新前，先通过send、transfer或call向外部地址发送以太币，攻击者可通过恶意合约的fallback函数重入这些函数，重复提取资金或绕过状态限制。"
+ },
+ "latency_s": 3.39,
+ "usage": {
+  "in": 1685,
+  "out": 108
+ },
+ "cost_cny": null,
+ "peak_mult": 1.0
+}

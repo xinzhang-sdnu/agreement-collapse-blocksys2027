@@ -1,0 +1,27 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/main/solidifi/tod/buggy_25.sol",
+ "ts": "2026-12-14T09:39:21",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   385,
+   390,
+   392
+  ],
+  "reason": "givePrizeMoney 在循环内先向玩家 transfer 转账，之后才更新 open_status 与 isDone 状态，违反 Checks-Effects-Interactions 顺序，存在重入风险"
+ },
+ "latency_s": 27.89,
+ "usage": {
+  "in": 4570,
+  "out": 9157
+ },
+ "cost_cny": 0.082396,
+ "peak_mult": 1.0
+}

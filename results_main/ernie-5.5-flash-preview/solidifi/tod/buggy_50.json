@@ -1,0 +1,35 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/main/solidifi/tod/buggy_50.sol",
+ "ts": "2026-12-14T09:59:10",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   25,
+   195,
+   220,
+   243,
+   268,
+   291,
+   351,
+   375,
+   402,
+   443,
+   503
+  ],
+  "reason": "多个 claimReward 函数在更新 claimed 状态前先向用户转账，存在重入风险。"
+ },
+ "latency_s": 86.27,
+ "usage": {
+  "in": 3497,
+  "out": 23622
+ },
+ "cost_cny": 0.19597,
+ "peak_mult": 1.0
+}

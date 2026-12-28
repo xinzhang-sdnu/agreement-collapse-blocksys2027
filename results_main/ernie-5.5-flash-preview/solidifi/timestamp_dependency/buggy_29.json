@@ -1,0 +1,34 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/main/solidifi/timestamp_dependency/buggy_29.sol",
+ "ts": "2026-12-13T21:03:02",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "bad randomness",
+  "lines": [
+   16,
+   17,
+   18,
+   19,
+   20,
+   194,
+   195,
+   196,
+   197,
+   198
+  ],
+  "reason": "多个 bug_tmstmp 抽奖函数使用可预测的 block.timestamp/now 取模决定中奖者，且 pastBlockTime 为局部变量导致每区块限一次投注的校验永远失效，攻击者可操纵时间戳确定性中奖并掏空合约余额。"
+ },
+ "latency_s": 6.85,
+ "usage": {
+  "in": 3558,
+  "out": 1589
+ },
+ "cost_cny": 0.019828,
+ "peak_mult": 1.0
+}

@@ -1,0 +1,23 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/wild_truth73/0xa88146aed78cba4a98eb7f6c25158587a9e49544.sol",
+ "ts": "2026-12-23T17:33:43",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": false,
+  "type": null,
+  "lines": [],
+  "reason": "该合约遵循标准 Oraclize 模式：回调函数受 onlyOraclize 限制，资金提取与自毁均受 onlyOwner 限制，safeSend 在外部调用前已检查余额并校验返回值，未发现可利用的重入、越权或未检查低级调用漏洞。"
+ },
+ "latency_s": 33.57,
+ "usage": {
+  "in": 3836,
+  "out": 3575
+ },
+ "cost_cny": 0.036272,
+ "peak_mult": 2.0
+}

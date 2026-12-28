@@ -1,0 +1,26 @@
+{
+ "model_key": "ark/doubao-seed-2-1-lite-260915",
+ "file": "data/main/curated/unchecked_low_level_calls/lotto.sol",
+ "ts": "2026-12-12T11:07:37",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "unchecked low-level call",
+  "lines": [
+   20,
+   27
+  ],
+  "reason": "两处使用send低级转账均未检查返回值，转账失败时不会触发回滚，导致状态与实际资金转移不一致"
+ },
+ "latency_s": 2.2,
+ "usage": {
+  "in": 468,
+  "out": 58
+ },
+ "cost_cny": null,
+ "peak_mult": 1.0
+}

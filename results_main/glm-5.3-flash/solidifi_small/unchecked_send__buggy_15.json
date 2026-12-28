@@ -1,0 +1,41 @@
+{
+ "model_key": "zhipu/glm-5.3-flash",
+ "file": "data/main/solidifi_small/unchecked_send__buggy_15.sol",
+ "ts": "2026-12-14T09:37:25",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "arbitrary_send",
+  "lines": [
+   13,
+   16,
+   19,
+   23,
+   28,
+   31,
+   36,
+   41,
+   46,
+   65,
+   88,
+   103,
+   121,
+   138,
+   159,
+   176,
+   196
+  ],
+  "reason": "多个payable公开函数无条件向任意调用者transfer(1 ether)，既无访问控制也无余额检查，合约一旦持有以太币即可被任意用户提取"
+ },
+ "latency_s": 60.2,
+ "usage": {
+  "in": 1834,
+  "out": 4670
+ },
+ "cost_cny": 0.014543,
+ "peak_mult": 1.0
+}

@@ -1,0 +1,43 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/main/solidifi/reentrancy/buggy_29.sol",
+ "ts": "2026-12-13T20:33:51",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   20,
+   32,
+   41,
+   168,
+   181,
+   194,
+   208,
+   219,
+   231,
+   288,
+   298,
+   305,
+   339,
+   377,
+   401,
+   416,
+   428,
+   443,
+   460
+  ],
+  "reason": "多个函数在转账或外部调用后才更新余额或标志，导致重入攻击。"
+ },
+ "latency_s": 47.63,
+ "usage": {
+  "in": 3890,
+  "out": 14239
+ },
+ "cost_cny": 0.121692,
+ "peak_mult": 1.0
+}

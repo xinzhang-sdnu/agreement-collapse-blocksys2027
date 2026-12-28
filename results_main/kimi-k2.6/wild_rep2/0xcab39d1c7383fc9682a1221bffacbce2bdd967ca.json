@@ -1,0 +1,29 @@
+{
+ "model_key": "moonshot/kimi-k2.6",
+ "file": "data/wild_truth73/0xcab39d1c7383fc9682a1221bffacbce2bdd967ca.sol",
+ "ts": "2026-12-23T14:57:52",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "access control",
+  "lines": [
+   36,
+   37,
+   38,
+   39,
+   40
+  ],
+  "reason": "onlyOracle修饰符在msg.sender不等于oracle时未执行revert/throw，仅触发Error事件后函数继续执行，导致任何地址都能绕过权限检查执行受保护函数。"
+ },
+ "latency_s": 2.16,
+ "usage": {
+  "in": 1008,
+  "out": 77
+ },
+ "cost_cny": 0.008631,
+ "peak_mult": 1.0
+}

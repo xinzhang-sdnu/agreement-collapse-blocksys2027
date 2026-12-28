@@ -1,0 +1,26 @@
+{
+ "model_key": "ark/doubao-seed-2-1-lite-260915",
+ "file": "data/wild_raw/0x90fc38eb9592940e6d5bae221313d749ee26369b.sol",
+ "ts": "2026-12-15T12:29:37",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "integer overflow",
+  "lines": [
+   190,
+   191
+  ],
+  "reason": "changeMaxBet函数中newMaxBet除以2560000000000000000再乘以该值的操作，当newMaxBet小于除数时会因整数溢出导致currentMaxBet被错误设置为0，破坏投注限额逻辑。"
+ },
+ "latency_s": 4.12,
+ "usage": {
+  "in": 6959,
+  "out": 93
+ },
+ "cost_cny": null,
+ "peak_mult": 1.0
+}

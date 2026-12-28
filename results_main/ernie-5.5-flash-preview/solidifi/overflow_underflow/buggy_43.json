@@ -1,0 +1,28 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/main/solidifi/overflow_underflow/buggy_43.sol",
+ "ts": "2026-12-13T17:31:39",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "integer overflow/underflow",
+  "lines": [
+   13,
+   30,
+   50,
+   55
+  ],
+  "reason": "Solidity 0.5 合约未使用 SafeMath，加减运算可溢出/下溢，且 transfer 中用 `- _value >= 0` 判断（uint 恒为真）导致余额下溢。"
+ },
+ "latency_s": 3.54,
+ "usage": {
+  "in": 3851,
+  "out": 886
+ },
+ "cost_cny": 0.01479,
+ "peak_mult": 1.0
+}

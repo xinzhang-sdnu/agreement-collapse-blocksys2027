@@ -1,0 +1,26 @@
+{
+ "model_key": "ark/doubao-seed-2-1-lite-260915",
+ "file": "data/wild_raw/0x1ca4a86bba124426507d1ef67ad271cc5a02820a.sol",
+ "ts": "2026-12-15T12:05:44",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "bad randomness",
+  "lines": [
+   10,
+   13
+  ],
+  "reason": "合约使用block.blockhash作为链判断的依据，该值可被恶意矿工操纵，导致链判断结果不可靠，存在重放攻击风险。"
+ },
+ "latency_s": 2.42,
+ "usage": {
+  "in": 695,
+  "out": 63
+ },
+ "cost_cny": null,
+ "peak_mult": 1.0
+}

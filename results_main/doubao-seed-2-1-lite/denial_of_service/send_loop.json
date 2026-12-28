@@ -1,0 +1,25 @@
+{
+ "model_key": "ark/doubao-seed-2-1-lite-260915",
+ "file": "data/main/curated/denial_of_service/send_loop.sol",
+ "ts": "2026-12-12T11:03:34",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "denial of service",
+  "lines": [
+   24
+  ],
+  "reason": "refundAll函数中使用require校验send返回值，任意一个地址的转账失败会导致整个循环回滚，所有退款无法执行，造成拒绝服务漏洞。"
+ },
+ "latency_s": 2.02,
+ "usage": {
+  "in": 566,
+  "out": 63
+ },
+ "cost_cny": null,
+ "peak_mult": 1.0
+}

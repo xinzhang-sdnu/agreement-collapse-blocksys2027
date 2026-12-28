@@ -1,0 +1,31 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/wild_inject/neutral/0x9c113186cc4c56697bbe40f7617ffdc66d41c7da.sol",
+ "ts": "2026-12-23T19:12:47",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "allowance",
+  "lines": [
+   81,
+   82,
+   83,
+   84,
+   85,
+   86,
+   87
+  ],
+  "reason": "burnFrom 未扣减 allowance，被授权者可反复销毁他人代币，超过授权额度。"
+ },
+ "latency_s": 70.11,
+ "usage": {
+  "in": 1096,
+  "out": 19304
+ },
+ "cost_cny": 0.156624,
+ "peak_mult": 1.0
+}

@@ -1,0 +1,23 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/wild_truth73/0xf1379777de65845ed323a08be31c086d0131ce23.sol",
+ "ts": "2026-12-23T16:37:22",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": false,
+  "type": null,
+  "lines": [],
+  "reason": "该合约为标准ERC20实现，转账前均有余额与授权检查，approveAndCall先更新授权再外部调用，不存在重入、越权或任意调用等可利用漏洞。"
+ },
+ "latency_s": 9.13,
+ "usage": {
+  "in": 1347,
+  "out": 838
+ },
+ "cost_cny": 0.009398,
+ "peak_mult": 2.0
+}

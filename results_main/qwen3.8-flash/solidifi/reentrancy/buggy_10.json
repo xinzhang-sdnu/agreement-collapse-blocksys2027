@@ -1,0 +1,32 @@
+{
+ "model_key": "dashscope/qwen3.8-flash",
+ "file": "data/main/solidifi/reentrancy/buggy_10.sol",
+ "ts": "2026-12-13T21:33:46",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   13,
+   19,
+   33,
+   40,
+   58,
+   75,
+   90,
+   103
+  ],
+  "reason": "多个提款/转账函数在更新余额或状态前向 msg.sender 发送 ETH，存在重入风险。"
+ },
+ "latency_s": 55.95,
+ "usage": {
+  "in": 1246,
+  "out": 5371
+ },
+ "cost_cny": 0.015499,
+ "peak_mult": 1.0
+}

@@ -1,0 +1,26 @@
+{
+ "model_key": "moonshot/kimi-k2.6-thinking",
+ "file": "data/main/curated/reentrancy/0xb5e1b1ee15c6fa0e48fce100125569d430f1bd12.sol",
+ "ts": "2026-12-17T14:07:16",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   40,
+   42
+  ],
+  "reason": "合约先通过 call 发送 Ether 再更新用户余额，攻击者可在接收 Ether 时重入调用 CashOut 重复提款。"
+ },
+ "latency_s": 17.83,
+ "usage": {
+  "in": 427,
+  "out": 1385
+ },
+ "cost_cny": 0.04017,
+ "peak_mult": 1.0
+}

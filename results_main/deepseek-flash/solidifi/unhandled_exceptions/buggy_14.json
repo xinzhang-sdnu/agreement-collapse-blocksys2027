@@ -1,0 +1,46 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/main/solidifi/unhandled_exceptions/buggy_14.sol",
+ "ts": "2026-12-13T21:56:36",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "unchecked_external_call",
+  "lines": [
+   74,
+   79,
+   91,
+   101,
+   112,
+   125,
+   134,
+   143,
+   153,
+   168,
+   176,
+   185,
+   197,
+   213,
+   226,
+   239,
+   252,
+   262,
+   272,
+   286,
+   293,
+   306
+  ],
+  "reason": "多处 public 函数对任意地址执行 send/call 且未检查返回值或未鉴权，可被利用耗尽合约余额或触发未处理失败。"
+ },
+ "latency_s": 11.48,
+ "usage": {
+  "in": 2369,
+  "out": 3567
+ },
+ "cost_cny": 0.016637,
+ "peak_mult": 1.0
+}

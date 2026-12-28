@@ -1,0 +1,31 @@
+{
+ "model_key": "dashscope/qwen3.8-flash",
+ "file": "data/main/solidifi/unchecked_send/buggy_46.sol",
+ "ts": "2026-12-14T08:42:17",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "unchecked_send",
+  "lines": [
+   20,
+   46,
+   70,
+   85,
+   97,
+   119,
+   140
+  ],
+  "reason": "合约多处 payable 函数直接使用 msg.sender.transfer(1 ether) 发送 ETH，但未检查合约余额或转账结果，存在未检查转账/发送漏洞。"
+ },
+ "latency_s": 79.76,
+ "usage": {
+  "in": 1478,
+  "out": 10062
+ },
+ "cost_cny": 0.02835,
+ "peak_mult": 1.0
+}

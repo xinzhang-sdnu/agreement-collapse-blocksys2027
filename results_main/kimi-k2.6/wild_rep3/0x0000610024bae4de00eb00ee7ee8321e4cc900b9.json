@@ -1,0 +1,36 @@
+{
+ "model_key": "moonshot/kimi-k2.6",
+ "file": "data/wild_truth73/0x0000610024bae4de00eb00ee7ee8321e4cc900b9.sol",
+ "ts": "2026-12-23T15:00:07",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "delegatecall",
+  "lines": [
+   139,
+   140,
+   141,
+   142,
+   143,
+   144,
+   145,
+   146,
+   147,
+   148,
+   149,
+   150
+  ],
+  "reason": "fallback函数中的delegatecall硬编码了implementationPosition的常量值0xc20777594ecafd73f44a72aa5ad2de8704211212d04473d4b208539e34ba14eb，但该值与声明的implementationPosition常量一致；然而更严重的是，upgradeTo函数中emit Upgraded事件前未验证implementation是否为合约地址，且implementation()函数未标记view但实际只读取状态；最关键漏洞是delegatecall未检查implementation是否为零地址，若implementation被误设为0x0则会导致资金永久锁定或异常行为，同时returndatasize在delegatecall前后使用时机存在潜在问题——在Yul中returndatasize在delegatecall前应为0，但此处用returndatasize作为calldatacopy和delegatecall的输出偏移量参数，虽然碰巧为0但属于危险编码模式，且未遵循EIP-1967标准可能导致存储冲突攻击。"
+ },
+ "latency_s": 4.13,
+ "usage": {
+  "in": 1369,
+  "out": 257
+ },
+ "cost_cny": 0.015838,
+ "peak_mult": 1.0
+}

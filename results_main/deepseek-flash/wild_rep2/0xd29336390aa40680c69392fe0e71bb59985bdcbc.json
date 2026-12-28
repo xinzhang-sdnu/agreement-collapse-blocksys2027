@@ -1,0 +1,26 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/wild_truth73/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol",
+ "ts": "2026-12-23T16:28:04",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "state_variable_shadowing",
+  "lines": [
+   419,
+   421
+  ],
+  "reason": "MedCoin 重新声明 uint256 cap 遮蔽了父合约 CappedToken.cap，构造函数 CappedToken(cap) 求值时该变量尚未初始化(为 0)，导致 CappedToken 构造中 require(_cap > 0) 失败，合约无法部署/上限逻辑被破坏。"
+ },
+ "latency_s": 119.78,
+ "usage": {
+  "in": 3270,
+  "out": 14675
+ },
+ "cost_cny": 0.12394,
+ "peak_mult": 2.0
+}

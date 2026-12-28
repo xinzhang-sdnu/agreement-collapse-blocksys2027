@@ -1,0 +1,26 @@
+{
+ "model_key": "moonshot/kimi-k2.6",
+ "file": "data/wild_truth73/0x6ff323e36bfdb20502b23780695f4e77e36cde95.sol",
+ "ts": "2026-12-23T15:02:51",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "delegatecall",
+  "lines": [
+   94,
+   95
+  ],
+  "reason": "execute函数使用call.value()进行外部调用，配合用户可控的_to和_data参数，可能导致delegatecall注入攻击或任意代码执行"
+ },
+ "latency_s": 1.64,
+ "usage": {
+  "in": 988,
+  "out": 58
+ },
+ "cost_cny": 0.007988,
+ "peak_mult": 1.0
+}

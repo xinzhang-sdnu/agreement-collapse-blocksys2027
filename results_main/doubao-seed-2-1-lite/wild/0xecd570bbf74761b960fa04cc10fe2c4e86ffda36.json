@@ -1,0 +1,26 @@
+{
+ "model_key": "ark/doubao-seed-2-1-lite-260915",
+ "file": "data/wild_raw/0xecd570bbf74761b960fa04cc10fe2c4e86ffda36.sol",
+ "ts": "2026-12-15T12:53:34",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "integer overflow",
+  "lines": [
+   354,
+   355
+  ],
+  "reason": "multiDistribute函数中使用balances[sale] -= amount和balances[addr] += amount未使用SafeMath库，存在整数溢出风险，可能导致余额计算错误。"
+ },
+ "latency_s": 2.04,
+ "usage": {
+  "in": 5183,
+  "out": 68
+ },
+ "cost_cny": null,
+ "peak_mult": 1.0
+}

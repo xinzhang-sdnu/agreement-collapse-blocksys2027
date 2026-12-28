@@ -1,0 +1,14 @@
+{
+ "contract": "0x1343a86d1837fa3b15d2a3349e48fbcb3d970a88",
+ "solc": "0.4.23",
+ "state": "ok",
+ "issues": [
+  {
+   "severity": "Medium",
+   "title": "Exception State",
+   "swc-id": "110",
+   "function": "cardArray(uint256)",
+   "lineno": 85
+  }
+ ]
+}

@@ -1,0 +1,23 @@
+{
+ "model_key": "zhipu/glm-5.3-flash",
+ "file": "data/main/clean/Bank.sol",
+ "ts": "2026-12-13T17:15:40",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": false,
+  "type": null,
+  "lines": [],
+  "reason": "合约遵循检查-生效-交互模式，在第14行先更新余额再进行外部调用（第15行），有效防止重入攻击，且 Solidity 0.8+ 自带溢出检查，无已知漏洞"
+ },
+ "latency_s": 8.99,
+ "usage": {
+  "in": 214,
+  "out": 669
+ },
+ "cost_cny": 0.002044,
+ "peak_mult": 1.0
+}

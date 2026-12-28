@@ -1,0 +1,26 @@
+{
+ "model_key": "ark/doubao-seed-2-1-lite-THINKING",
+ "file": "data/main/curated/reentrancy/0xb93430ce38ac4a6bb47fb1fc085ea669353fd89e.sol",
+ "ts": "2026-12-17T14:05:31",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   38,
+   40
+  ],
+  "reason": "CashOut函数先执行外部转账调用，后更新用户余额，违反检查-生效-交互顺序，攻击者可通过fallback函数反复调用CashOut提取超出自身余额的资金"
+ },
+ "latency_s": 29.24,
+ "usage": {
+  "in": 651,
+  "out": 2405
+ },
+ "cost_cny": 0.007014,
+ "peak_mult": 1.0
+}

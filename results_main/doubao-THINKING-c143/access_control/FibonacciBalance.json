@@ -1,0 +1,26 @@
+{
+ "model_key": "ark/doubao-seed-2-1-lite-THINKING",
+ "file": "data/main/curated/access_control/FibonacciBalance.sol",
+ "ts": "2026-12-17T13:13:16",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "access_control",
+  "lines": [
+   31,
+   38
+  ],
+  "reason": "合约的fallback函数和withdraw函数中的delegatecall未做访问控制，且FibonacciLib与FibonacciBalance存储布局不匹配，攻击者可通过调用setStart函数修改fibonacciLibrary为恶意地址，进而窃取合约资金。"
+ },
+ "latency_s": 92.93,
+ "usage": {
+  "in": 769,
+  "out": 8342
+ },
+ "cost_cny": 0.023139,
+ "peak_mult": 1.0
+}

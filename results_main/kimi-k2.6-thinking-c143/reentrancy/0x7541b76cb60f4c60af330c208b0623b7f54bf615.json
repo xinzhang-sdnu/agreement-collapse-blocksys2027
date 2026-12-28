@@ -1,0 +1,26 @@
+{
+ "model_key": "moonshot/kimi-k2.6-thinking",
+ "file": "data/main/curated/reentrancy/0x7541b76cb60f4c60af330c208b0623b7f54bf615.sol",
+ "ts": "2026-12-17T14:02:01",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   29,
+   31
+  ],
+  "reason": "Collect函数使用call.value发送以太币后才更新账户余额，违反checks-effects-interactions原则，攻击者可在fallback函数中重入反复提取资金。"
+ },
+ "latency_s": 77.9,
+ "usage": {
+  "in": 474,
+  "out": 3695
+ },
+ "cost_cny": 0.102846,
+ "peak_mult": 1.0
+}

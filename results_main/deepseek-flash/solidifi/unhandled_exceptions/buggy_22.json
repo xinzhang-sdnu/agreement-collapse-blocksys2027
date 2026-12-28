@@ -1,0 +1,52 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/main/solidifi/unhandled_exceptions/buggy_22.sol",
+ "ts": "2026-12-13T21:59:10",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "unchecked_external_call",
+  "lines": [
+   11,
+   21,
+   32,
+   39,
+   48,
+   59,
+   68,
+   76,
+   86,
+   95,
+   105,
+   110,
+   115,
+   193,
+   197,
+   201,
+   206,
+   218,
+   229,
+   247,
+   251,
+   263,
+   267,
+   366,
+   406,
+   470,
+   501,
+   557
+  ],
+  "reason": "多个公开函数使用 send/call 转账且未检查返回值，部分函数还可由任意调用者向任意地址转走合约以太币。"
+ },
+ "latency_s": 57.98,
+ "usage": {
+  "in": 4610,
+  "out": 17684
+ },
+ "cost_cny": 0.075346,
+ "peak_mult": 1.0
+}

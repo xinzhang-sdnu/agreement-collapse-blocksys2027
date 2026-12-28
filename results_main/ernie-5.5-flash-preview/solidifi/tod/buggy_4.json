@@ -1,0 +1,42 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/main/solidifi/tod/buggy_4.sol",
+ "ts": "2026-12-14T09:52:26",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   44,
+   45,
+   96,
+   97,
+   148,
+   149,
+   200,
+   201,
+   250,
+   251,
+   320,
+   321,
+   372,
+   373,
+   424,
+   425,
+   476,
+   477
+  ],
+  "reason": "claimReward_TODxx 函数先执行 msg.sender.transfer 外部转账、后才将 claimed_TODxx 置为 true，违反 checks-effects-interactions 顺序，存在重入风险"
+ },
+ "latency_s": 6.44,
+ "usage": {
+  "in": 2925,
+  "out": 1715
+ },
+ "cost_cny": 0.01957,
+ "peak_mult": 1.0
+}

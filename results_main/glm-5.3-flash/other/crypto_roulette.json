@@ -1,0 +1,27 @@
+{
+ "model_key": "zhipu/glm-5.3-flash",
+ "file": "data/main/curated/other/crypto_roulette.sol",
+ "ts": "2026-12-12T11:00:44",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "uninitialized storage pointer",
+  "lines": [
+   40,
+   41,
+   42
+  ],
+  "reason": "play() 中 Game game; 是未初始化的存储指针，默认指向存储槽 0，对 game.player 和 game.number 的赋值会覆盖 secretNumber 和 lastPlayed，导致玩家永远无法猜中号码，资金最终被所有者通过 kill() 提走。"
+ },
+ "latency_s": 35.27,
+ "usage": {
+  "in": 519,
+  "out": 2521
+ },
+ "cost_cny": 0.007474,
+ "peak_mult": 1.0
+}

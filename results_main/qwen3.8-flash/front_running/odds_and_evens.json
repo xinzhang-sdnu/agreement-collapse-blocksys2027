@@ -1,0 +1,26 @@
+{
+ "model_key": "dashscope/qwen3.8-flash",
+ "file": "data/main/curated/front_running/odds_and_evens.sol",
+ "ts": "2026-12-12T10:56:17",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "front_running",
+  "lines": [
+   25,
+   28
+  ],
+  "reason": "玩家下注信息在链上可见，攻击者可观察待处理交易并抢先提交有利数字以赢得游戏。"
+ },
+ "latency_s": 7.95,
+ "usage": {
+  "in": 496,
+  "out": 846
+ },
+ "cost_cny": 0.002681,
+ "peak_mult": 1.0
+}

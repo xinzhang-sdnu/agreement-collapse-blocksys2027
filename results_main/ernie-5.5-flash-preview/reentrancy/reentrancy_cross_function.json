@@ -1,0 +1,25 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/main/curated/reentrancy/reentrancy_cross_function.sol",
+ "ts": "2026-12-12T10:53:24",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   24
+  ],
+  "reason": "提款函数先调用外部地址后才将余额清零，攻击者可在回调中重入调用 transfer 等函数转移或消耗余额。"
+ },
+ "latency_s": 2.18,
+ "usage": {
+  "in": 345,
+  "out": 426
+ },
+ "cost_cny": 0.004098,
+ "peak_mult": 1.0
+}

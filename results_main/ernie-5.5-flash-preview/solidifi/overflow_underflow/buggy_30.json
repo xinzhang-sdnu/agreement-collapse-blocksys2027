@@ -1,0 +1,27 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/main/solidifi/overflow_underflow/buggy_30.sol",
+ "ts": "2026-12-13T17:24:21",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "integer_overflow",
+  "lines": [
+   311,
+   312,
+   313
+  ],
+  "reason": "使用 Solidity 0.5.11 且 transfer_intou18 等函数未用 SafeMath，`balances[msg.sender] - _value >= 0` 对无符号数恒真且减法下溢，可凭空增发余额，此外大量 increaseLockTime/bug_intou 函数存在整数溢出与下溢。"
+ },
+ "latency_s": 14.67,
+ "usage": {
+  "in": 7023,
+  "out": 4600
+ },
+ "cost_cny": 0.050846,
+ "peak_mult": 1.0
+}

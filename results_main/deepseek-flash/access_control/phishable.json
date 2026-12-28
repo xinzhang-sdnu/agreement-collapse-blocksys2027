@@ -1,0 +1,25 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/main/curated/access_control/phishable.sol",
+ "ts": "2026-12-12T09:37:57",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "access_control",
+  "lines": [
+   20
+  ],
+  "reason": "使用 tx.origin 鉴权可被钓鱼合约绕过，攻击者诱导 owner 调用恶意合约即可通过检查并转走全部余额。"
+ },
+ "latency_s": 1.2,
+ "usage": {
+  "in": 271,
+  "out": 68
+ },
+ "cost_cny": 0.000543,
+ "peak_mult": 1.0
+}

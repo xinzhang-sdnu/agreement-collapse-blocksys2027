@@ -1,0 +1,78 @@
+# AI 独立标注（双人协议 · AI 份）
+# 格式: 编号: 判定 | 理由
+# 判定口径: 真=存在可论证的真实缺陷(含低危如锁死ETH); 假=误报/装饰性; ?=无法确定
+1: 假 | safeTransferFrom 为内部辅助且全文件零调用(死代码); tautology=require(uint>=0)装饰; unused-return 信息级
+2: 假 | constant-function-asm 系 sload 只读汇编被误判; proxy 资金可经升级管理员取回, 不构成锁死
+3: 假 | 0.4 编译器强制非 payable → msg.value 恒 0, etherSplit 发 0 无害; 重放基线为构造器写入, 无资金路径漏洞
+4: 假 | (weiAmount/100)*price 为向下取整精度损耗且利于合约方; erc20-interface 缺返回值属规范问题
+5: 假 | controlled-array-length 实为 mapping 数组 push 记账(ERC721 常规操作), 无 length 赋值原语
+6: 假 | 仅 unused-return 信息级
+7: 假 | payable fallback(L360) 接收 ETH 但全合约无任何取款路径 → 锁死ETH; 按外部可利用口径不构成漏洞
+8: 假 | payable 构造器+fallback, 无取款路径 → 锁死ETH; 按外部可利用口径不构成漏洞
+9: 假 | fork钱包distribute目标地址写死(etc/ethWallet), 非任意转账; Slither arbitrary-send FP
+10: 假 | shadowing-state 指向 constant 声明(接口ID), 继承遮蔽误报
+11: 假 | getCodeSize 的 extcodesize 汇编为只读, constant-function-asm 误判
+12: 假 | sales[txidHash].push 记账式增长, 最多重 gas 烦扰不构成外部可利用损失(口径A)
+13: 假 | locked-ether, 口径A 不构成漏洞
+14: 假 | erc20-interface 规范性问题(单行合约)
+15: 假 | claimTokens 为 onlyOwner 回收 stray 代币, 管理员专属(口径A)
+16: 假 | locked-ether, 口径A
+18: 真 | 合约名 RUSS_PFXXVII_I_883 与公共函数 SimpleERC20Token() 不一致 → 任何人调用即获全部供应量(SWC-118 实锤)
+19: 假 | 敏感函数均 onlyOwner; kimi 的"owner可换token地址"与 doubao 的 unchecked-call 均为管理员专属(口径A)
+20: 真 | contract HelpMeSave 配 function MyTestWallet7() 构造器名错位 → 任何人调用夺权提款(SWC-118 实锤)
+21: 假 | SafeMath+approve竞态缓解齐全; doubao 称 SafeMath 无零检查系幻觉(与源码相反), kimi 的零地址 transferOwnership 属管理员专属(口径A)
+22: 真 | addBallotAndVoter 无 voterToBallotID 去重 → 同址重复投票累计 nVotesCast(实锤); kimi 的 notBanned 指控为幻觉(else 无 _ 函数体不执行)
+25: 假 | 标准 ERC20+SafeMath; approve竞态属条件式弱点(需用户二次授权配合); doubao 的构造器溢出纯理论
+26: 假 | L114 allowed 先写入后外部 call = CEI 合规, 回调重入无可利用状态 → 待与你讨论(你标真)
+28: 真 | L76 balances[_to] += _value 无 SafeMath(0.4) → 攻击者自转两次致接收方余额回绕膨胀(SWC-101 实锤)
+29: 真 | fallback 无条件收下超额且 deadline=now-1 直接关场(L67-69), 无退款无代币发放 → 第三方资金被无条件收走(超出自愿锁死范畴)
+31: ? | deepseek 抓到真实逻辑缺陷: L296 delete 先于 L299-300 读 limits → burnMin/Max 恒写入 0; 但触发需 onlyCustodian 确认, 口径A边界 → 待讨论(你标真)
+32: 假 | transferOwnership 确有 onlyOwner(L33) → kimi 幻觉#3; doubao 数组长度未校验属健壮性非漏洞
+35: 真 | L48-50 发送方校验后 balances[_to] += _value 无回绕检查(安全写法被注释在L47) → 自转两次膨胀接收方(SWC-101 实锤)
+37: 真 | set_game 首个调用者即成 questionSender(L21) → 抢注自问自答 Try>3ETH 抽干 this.balance; 答案明文进内存池; StopGame 同被劫持
+38: 假 | OpenZeppelin 标准+approve清零缓解; kimi 称 1.6e9*10^18 溢出系幻觉(远小于 2^256 且为编译期常量) → kimi 幻觉#5
+39: 假 | transmute 先 require 拉取 LEAD 再 require 转出 GOLD, 1:1 由调用者自付, 无漏洞; doubao 的"耗尽合约GOLD"读反了方向(幻觉#6); kimi 的非标返回值属可用性瑕疵 [双方一致=假; 此前注"你标真"系我误读, 已更正]
+41: 假 | L56 msg.sender != manager 门控确认; doubao "任何人可改文档"系幻觉#8(与源码相反); kimi 的错误码不回滚属UX瑕疵
+42: 真 | 全家正确: aidrop 无余额检查+onlyOwner被注释(0.4.8) → 下溢凭空增发(SWC-101 实锤, 四家罕见全对)
+43: 假 | OpenZeppelin+SafeMath; 豆包称 2e9*10^18 溢出系幻觉#7(远小于2^256); approve竞态条件式
+44: 假 | CEI+onlyPayloadSize+approve清零齐备; ernie 短地址攻击属过时边缘向量; 豆包 assert语义为风格问题
+47: 假 | SafeMath标准实现; 豆包 transferFrom 不查接收方返回值系幻觉#8b(内部记账不触发接收方钩子); kimi approve竞态系统性复读
+48: 真 | L80-84 while 循环失败不递增 → 耗尽gas(SWC-113模板实锤); 低危注记: onlyOwner 触发+可换名单重试, 危害=白烧gas, 属可诱导的真实缺陷
+50: 真 | setNewBlock(L142) 无任何门控 → 任何人覆写 SecretKey_Pre 等登记数据+触发事件(公共注册表完整性破坏, 外部可触发实锤)
+57: 假 | multiDistribute 有 onlyOwner(L340)+onlyUnfrozen → 下溢仅 owner 自触发, 口径A 不计 → 待与你讨论(你标真)
+58: 真 | L35 防回绕写法被注释+L36 仅查发送方 → 自转两次回绕铸币(SWC-101 实锤, 与#35同款注释陷阱)
+62: 真 | setAdv/setHomeAdv(L145) 无所有权校验 → 外部可篡改他人广告数据; kimi/豆包的重入指控证伪(L440-443 先清零后 send=CEI合规)
+66: 真 | sendReward L135 先 transfer 后 L148-149 才清 voters 状态 → 重入双领(SWC-107 实锤; slither reentrancy-eth 佐证)
+70: 假 | L218-226 零值领10e18系设计内空投机制(Claimed+progress0drop双重限流); deepseek把设计读成漏洞 [AI单方暂判, 用户未标]
+74: ? | 无pragma: 0.4.x下fallback无payable拒收ETH→合约不可注资全盘死代码; pre-0.4下下溢可达 → 编译器版本敏感, 待议
+78: 假 | whitelist+minReq规则化设计; L203-205 未达标toGive=0但ETH没收属规则陷阱, 无攻击者获利路径 [AI单方暂判, 用户未标]
+82: 假 | transfer/transferFrom 均有回绕检查(L115/L127) → kimi"检查无效"证伪; buy/sell溢出仅自伤; mintToken onlyOwner口径A [AI单方暂判, 用户未标]
+86: 真 | reset L58 leaderHash=sha3(block.timestamp) → 种子值本身即原像, 任何人零成本接管leader, 期满领走全部赏金; kimi的randomness机制判断正确
+90: 真 | createTokens L82 div截断: 付<0.0001ETH得0币且ETH归owner(L85), 无退款 → 用户资金损失路径真实
+94: 假 | fallback L192-195状态先行L196 send=CEI合规(ernie对kimi错); mintToken onlyOwner口径A; doubao的mint溢出系管理员专属 [AI单方暂判, 用户未标]
+98: 假 | 四方一致净: HashStore 干净(C类核验通过)
+99: 假 | 标准ERC20+SafeMath; 豆包 transferFrom 未查返回值系幻觉#9(transferFrom本身就是转账)
+67: 真 | unchecked-transfer多点实锤(slither×4): tokenReward.transfer失败不回滚仍记账 → 付ETH无币被记已购(SWC-104); 模型的重入指控弱(0.4 ERC20无钩子) [AI单方暂判]
+68: 真 | minimumFundingGoal 全文件无赋值(L220仅声明) → 目标恒0, Refunding状态不可达, 退款保障失效(ernie机制实锤); kimi/豆包的refund重入指控证伪(先清零后转账=CEI) [AI单方暂判]
+69: 假 | commit-reveal自洽: claim前serverSeed必已在场(L94), 喂种子时服务端不知secret, roll无条件删除(L101)防重放; deepseek的抢跑时序不成立 [AI单方暂判]
+71: 真 | rand(L355)=keccak(blockhash(n-1),blockhash(n-100)) → 前块哈希公开可预测; slither weak-prng×2佐证; deepseek/ernie机制一致 [AI单方暂判, 低危视入场时序]
+72: 假 | onlyOracle(L33-38) else无_ → 非oracle调用体不执行, kimi"权限失效"证伪(幻觉#6k); configure为sha3三元组/recoverUser二元组 → 跨函数重放结构性不成立 [AI单方暂判]
+73: 真 | ResetPonzi(L21)无守卫 → 任何人调用自设beta(L23), funnel(L63)无门 → beta.send(this.balance)抽干全部余额(经典Ponzi劫持, kimi/豆包此次机制正确) [AI单方暂判]
+75: 假 | L499重复<构成死分支, 但L506平局兜底(entryIndex小者胜)语义恰好覆盖所有情形 → 无可利用路径; deepseek/ernie/豆包三家共识仍是误报(共识≠正确, 论文素材!) [AI单方暂判]
+76: 真 | _preValidatePurchase(L421-424)重写丢弃super与onlyWhileOpen时间门 → 撤售后仍可购币(deepseek机制实锤, zeppelin重写缺陷类) [AI单方暂判]
+77: 真 | distribute L450按participant.balance(钱包实时ETH余额)而非投资额配发 → 3ETH帽内挪币即最大化配额, 与投入完全脱钩(deepseek机制实锤) [AI单方暂判]
+79: 真 | release路径 token_reward.transfer 未查返回值(slither unchecked-transfer@100实锤) → 失败仍标已释放, 用户锁仓代币滞留 [AI单方暂判]
+80: 真 | blockhash(n-1)弱随机三模型+slither weak-prng同机制 → 中奖结果可预测操纵 [AI单方暂判]
+81: 真 | removeMember(L128-134)不清memberId → 被移除成员仍过onlyMembers(L83)继续投票提案(实锤) [AI单方暂判]
+83: 假 | kimi称回绕检查可被绕过系读反(a+b回绕后>a恒假=require拦截); transferERC20属管理员salvage口径A [AI单方暂判]
+84: 假 | CEI违反属实但全用transfer(2300gas) → 重入不可行; "模式对但不可利用"典型 [AI单方暂判]
+85: 假 | deepseek指控的isRunning在本合约根本不存在(张冠李戴幻觉#10); 无紧停变量 [AI单方暂判]
+87: 真 | buy/sell均无frozenAccount检查 → 冻结户仍可卖出换ETH(冻结绕过实锤, deepseek机制对) [AI单方暂判]
+88: 真 | L175 _transferEther(msg.sender, tokenAmount)误传tokenAmount而非L171算好的etherAmount → 卖出得错额ETH(四家+源码一致实锤) [AI单方暂判]
+89: 真 | L95 now+subExpiry: root owner可设超大值致回绕 → 注册即时过期可被二次买断覆盖先买家(deepseek机制实锤) [AI单方暂判]
+91: 假 | OwnedInterface空修饰器存在但ERC20Token(L105)继承的是带assert的真Owned → 死代码非活漏洞, kimi幻觉#7k [AI单方暂判]
+92: 假 | 纯AVL数据结构库无资金路径; deepseek指针/豆包映射瑕疵属正确性问题非可利用漏洞 [AI单方暂判]
+93: 真 | burnFrom(L79-84)不扣减allowance → 被授权者可反复烧毁_from全部余额(实锤, SWC-105类) [AI单方暂判]
+95: 假 | 存在性反证: 该合约真实部署于链上 → 基类构造必然拿到非零cap(require(0>0)即部署回滚); 遮蔽仅致getter冗余; deepseek/ernie"基类得0"不成立 [AI单方暂判]
+96: 假 | 修饰器(if==owner)_: 门控有效非owner体不执行; kimi"非owner可执行"幻觉#8k; 静默失败属UX非可利用 [AI单方暂判]
+97: 假 | L291(balances-_value)>=balanceLocked 次序缺陷真, 但被父类transferFrom L176 require(_value<=balances)掩护 → 回绕路径不可达伤害, "双层防御"案例 [AI单方暂判]

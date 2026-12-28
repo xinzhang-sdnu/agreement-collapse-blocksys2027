@@ -1,0 +1,31 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/main/solidifi/tod/buggy_10.sol",
+ "ts": "2026-12-13T20:50:56",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "access_control",
+  "lines": [
+   9,
+   11,
+   13,
+   17,
+   19,
+   33,
+   37
+  ],
+  "reason": "任何人只要以公开字符串 'hello' 作为 guess 调用 play_TOD39，就能把自己设为 winner（后续 getReward_TOD39 会把资金转给该地址）；而 claimReward_TOD36 没有调用者校验，只要 claimed_TOD36 为 false，任何人都能调用它。这些后门函数让任意用户都能获得奖励和资金。"
+ },
+ "latency_s": 3.57,
+ "usage": {
+  "in": 1258,
+  "out": 919
+ },
+ "cost_cny": 0.004934,
+ "peak_mult": 1.0
+}

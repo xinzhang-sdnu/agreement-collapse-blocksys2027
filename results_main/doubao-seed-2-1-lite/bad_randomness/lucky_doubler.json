@@ -1,0 +1,29 @@
+{
+ "model_key": "ark/doubao-seed-2-1-lite-260915",
+ "file": "data/main/curated/bad_randomness/lucky_doubler.sol",
+ "ts": "2026-12-12T11:03:11",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "bad randomness",
+  "lines": [
+   127,
+   128,
+   129,
+   130,
+   132
+  ],
+  "reason": "rand函数使用block.number和block.blockhash作为随机数来源，这些值对矿工和验证者可见，可被操纵预测，导致随机数可被破解。"
+ },
+ "latency_s": 2.21,
+ "usage": {
+  "in": 1824,
+  "out": 83
+ },
+ "cost_cny": null,
+ "peak_mult": 1.0
+}

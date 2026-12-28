@@ -1,0 +1,37 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/main/solidifi/unchecked_send/buggy_20.sol",
+ "ts": "2026-12-14T10:28:52",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "unchecked_send",
+  "lines": [
+   32,
+   36,
+   43,
+   55,
+   66,
+   70,
+   84,
+   118,
+   129,
+   153,
+   157,
+   159,
+   162
+  ],
+  "reason": "合约中散布大量 payable public 且无访问控制的 bug_unchk_send 函数，任何人可调用并直接 transfer 1 ether 给自己，从而任意掏空合约余额。"
+ },
+ "latency_s": 9.02,
+ "usage": {
+  "in": 2955,
+  "out": 2787
+ },
+ "cost_cny": 0.028206,
+ "peak_mult": 1.0
+}

@@ -1,0 +1,25 @@
+{
+ "model_key": "moonshot/kimi-k2.6",
+ "file": "data/main/curated/unchecked_low_level_calls/0xbaa3de6504690efb064420d89e871c27065cdd52.sol",
+ "ts": "2026-12-13T15:26:03",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "delegatecall",
+  "lines": [
+   14
+  ],
+  "reason": "Proxy合约中的proxy函数使用call进行外部调用，且VaultProxy继承了Proxy合约，攻击者可通过proxy函数以VaultProxy合约身份调用任意目标合约并转移合约中的ETH，同时存在构造函数名错误（Vault而非VaultProxy）导致任何人可成为Owner的风险"
+ },
+ "latency_s": 2.32,
+ "usage": {
+  "in": 349,
+  "out": 82
+ },
+ "cost_cny": 0.004483,
+ "peak_mult": 1.0
+}

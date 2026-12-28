@@ -1,0 +1,33 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/main/solidifi/reentrancy/buggy_42.sol",
+ "ts": "2026-12-13T20:41:04",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   21,
+   23,
+   143,
+   145,
+   182,
+   186,
+   266,
+   312,
+   328
+  ],
+  "reason": "多处提款函数在扣减/清零余额前使用 call.value 等外部调用，攻击者可在回调中重入反复提取资金。"
+ },
+ "latency_s": 14.23,
+ "usage": {
+  "in": 3129,
+  "out": 4996
+ },
+ "cost_cny": 0.046226,
+ "peak_mult": 1.0
+}

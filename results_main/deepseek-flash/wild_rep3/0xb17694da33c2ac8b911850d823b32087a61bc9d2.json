@@ -1,0 +1,28 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/wild_truth73/0xb17694da33c2ac8b911850d823b32087a61bc9d2.sol",
+ "ts": "2026-12-23T17:34:25",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "integer_overflow",
+  "lines": [
+   85,
+   88,
+   89,
+   90
+  ],
+  "reason": "mintToken 的溢出检查仅覆盖 totalSupply+mintedAmount，而实际铸造量 mintedAmount*multiplier 的乘法以及 totalSupply/balance 的加法均未使用 SafeMath 或做溢出校验，可被整数溢出绕过。"
+ },
+ "latency_s": 105.8,
+ "usage": {
+  "in": 2181,
+  "out": 12982
+ },
+ "cost_cny": 0.108218,
+ "peak_mult": 2.0
+}

@@ -1,0 +1,62 @@
+{
+ "model_key": "moonshot/kimi-k2.6",
+ "file": "data/main/solidifi/unchecked_send/buggy_40.sol",
+ "ts": "2026-12-14T11:35:29",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "access control",
+  "lines": [
+   163,
+   168,
+   173,
+   178,
+   183,
+   188,
+   193,
+   198,
+   203,
+   208,
+   213,
+   218,
+   223,
+   228,
+   233,
+   238,
+   243,
+   248,
+   253,
+   258,
+   263,
+   268,
+   273,
+   278,
+   283,
+   288,
+   293,
+   298,
+   303,
+   308,
+   313,
+   318,
+   323,
+   328,
+   333,
+   338,
+   343,
+   348
+  ],
+  "reason": "合约中大量存在未加访问控制的payable函数（如bug_unchk_send系列），任何人均可直接调用提取合约中的ETH，且函数命名明显是未修复的漏洞标记（unchk），存在严重的任意ETH提取漏洞。"
+ },
+ "latency_s": 6.88,
+ "usage": {
+  "in": 4244,
+  "out": 188
+ },
+ "cost_cny": 0.032662,
+ "peak_mult": 1.0
+}

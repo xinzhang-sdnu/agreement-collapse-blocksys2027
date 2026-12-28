@@ -1,0 +1,27 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/wild_truth73/0x1bcbc935b377432224b9050211edaaf67f184f0d.sol",
+ "ts": "2026-12-23T15:00:16",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   92,
+   93,
+   100
+  ],
+  "reason": "subBuy 在执行 transfer/setSubnodeOwner 等外部调用后才更新 records 状态，违反检查-生效-交互模式，存在重入风险"
+ },
+ "latency_s": 13.74,
+ "usage": {
+  "in": 870,
+  "out": 3825
+ },
+ "cost_cny": 0.03234,
+ "peak_mult": 1.0
+}

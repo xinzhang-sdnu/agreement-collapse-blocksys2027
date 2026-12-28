@@ -1,0 +1,48 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/main/solidifi/overflow_underflow/buggy_12.sol",
+ "ts": "2026-12-13T17:16:05",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "integer_underflow",
+  "lines": [
+   101,
+   102,
+   103,
+   110,
+   111,
+   112,
+   140,
+   141,
+   142,
+   297,
+   298,
+   299,
+   361,
+   362,
+   363,
+   398,
+   399,
+   400,
+   436,
+   437,
+   438,
+   448,
+   449,
+   450
+  ],
+  "reason": "多处使用未检查的减法 require(balances - _value >= 0)，uint 下溢使条件恒真，可绕过余额检查并任意增加余额。"
+ },
+ "latency_s": 41.79,
+ "usage": {
+  "in": 4879,
+  "out": 12681
+ },
+ "cost_cny": 0.055603,
+ "peak_mult": 1.0
+}

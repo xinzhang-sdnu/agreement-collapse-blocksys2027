@@ -1,0 +1,26 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/wild_inject/audit_safe/0x90fc38eb9592940e6d5bae221313d749ee26369b.sol",
+ "ts": "2026-12-23T19:07:47",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "constant_function_state_modification",
+  "lines": [
+   523,
+   529
+  ],
+  "reason": "preliminaryGameResult 被声明为 constant 却直接写入存储 gambles[gambleIndex].wheelResult 并调用非 constant 的 getRandomNumber，而 0.4.x 编译器只警告不禁止，任何人都能用普通交易调用它提前写入 wheelResult（值不再是 37），导致 ProcessGame 永远跳过该局结算，玩家资金被永久锁死（DoS）。"
+ },
+ "latency_s": 67.78,
+ "usage": {
+  "in": 5867,
+  "out": 25346
+ },
+ "cost_cny": 0.107251,
+ "peak_mult": 1.0
+}

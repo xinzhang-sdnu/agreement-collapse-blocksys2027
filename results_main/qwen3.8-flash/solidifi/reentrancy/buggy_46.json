@@ -1,0 +1,30 @@
+{
+ "model_key": "dashscope/qwen3.8-flash",
+ "file": "data/main/solidifi/reentrancy/buggy_46.sol",
+ "ts": "2026-12-13T23:53:48",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   82,
+   86,
+   105,
+   109,
+   178,
+   182
+  ],
+  "reason": "withdrawBalance_re_ent40、withdrawBalance_re_ent33 和 bug_re_ent13 在外部 call 转账后才更新状态，攻击者可在 fallback 中重入重复提取资金。"
+ },
+ "latency_s": 26.67,
+ "usage": {
+  "in": 1903,
+  "out": 3552
+ },
+ "cost_cny": 0.011113,
+ "peak_mult": 1.0
+}

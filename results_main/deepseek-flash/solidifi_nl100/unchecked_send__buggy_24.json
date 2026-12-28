@@ -1,0 +1,56 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/main/solidifi_nl100/unchecked_send__buggy_24.sol",
+ "ts": "2026-12-14T10:05:58",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "access_control",
+  "lines": [
+   134,
+   137,
+   140,
+   143,
+   146,
+   159,
+   166,
+   187,
+   199,
+   205,
+   220,
+   250,
+   284,
+   300,
+   311,
+   322,
+   333,
+   394,
+   417,
+   442,
+   453,
+   464,
+   476,
+   496,
+   503,
+   526,
+   549,
+   572,
+   625,
+   634,
+   673,
+   686
+  ],
+  "reason": "多个公开的 bug_unchk_x() 无访问控制，任意用户可调用将合约中的 1 ether 转给自己，导致资金可被耗尽。"
+ },
+ "latency_s": 33.54,
+ "usage": {
+  "in": 6562,
+  "out": 10885
+ },
+ "cost_cny": 0.100204,
+ "peak_mult": 2.0
+}

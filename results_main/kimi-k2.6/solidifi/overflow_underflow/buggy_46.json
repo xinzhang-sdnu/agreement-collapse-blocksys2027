@@ -1,0 +1,52 @@
+{
+ "model_key": "moonshot/kimi-k2.6",
+ "file": "data/main/solidifi/overflow_underflow/buggy_46.sol",
+ "ts": "2026-12-13T20:40:47",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "integer overflow and underflow",
+  "lines": [
+   23,
+   24,
+   41,
+   42,
+   76,
+   77,
+   94,
+   95,
+   112,
+   113,
+   130,
+   131,
+   148,
+   149,
+   166,
+   167,
+   184,
+   185,
+   202,
+   203,
+   220,
+   221,
+   238,
+   239,
+   256,
+   257,
+   274,
+   275
+  ],
+  "reason": "合约中存在多处整数溢出和下溢漏洞，包括uint8加法溢出、uint8减法下溢以及时间锁加法溢出，这些漏洞可能导致意外行为或资金损失"
+ },
+ "latency_s": 15.24,
+ "usage": {
+  "in": 1557,
+  "out": 145
+ },
+ "cost_cny": 0.014035,
+ "peak_mult": 1.0
+}

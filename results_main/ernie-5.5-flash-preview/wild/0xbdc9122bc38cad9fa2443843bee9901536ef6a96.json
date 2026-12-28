@@ -1,0 +1,23 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/wild_raw/0xbdc9122bc38cad9fa2443843bee9901536ef6a96.sol",
+ "ts": "2026-12-15T12:43:20",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": false,
+  "type": null,
+  "lines": [],
+  "reason": "合约使用SafeMath防止整数溢出，访问控制修饰符正确，外部调用有限且不存在可利用的重入风险。"
+ },
+ "latency_s": 56.52,
+ "usage": {
+  "in": 2241,
+  "out": 13762
+ },
+ "cost_cny": 0.114578,
+ "peak_mult": 1.0
+}

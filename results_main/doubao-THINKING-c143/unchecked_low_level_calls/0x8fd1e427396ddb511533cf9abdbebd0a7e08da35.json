@@ -1,0 +1,26 @@
+{
+ "model_key": "ark/doubao-seed-2-1-lite-THINKING",
+ "file": "data/main/curated/unchecked_low_level_calls/0x8fd1e427396ddb511533cf9abdbebd0a7e08da35.sol",
+ "ts": "2026-12-17T15:01:07",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "unchecked_low_level_calls,reentrancy",
+  "lines": [
+   44,
+   97
+  ],
+  "reason": "合约中第44行的token.call和第97行的_addr.call.value均未检查低级调用的返回值，且第97行先执行外部转账再更新用户余额，存在重入风险，可能导致转账失败但用户余额被清零、资金被恶意套取等问题。"
+ },
+ "latency_s": 87.31,
+ "usage": {
+  "in": 827,
+  "out": 7354
+ },
+ "cost_cny": 0.020517,
+ "peak_mult": 1.0
+}

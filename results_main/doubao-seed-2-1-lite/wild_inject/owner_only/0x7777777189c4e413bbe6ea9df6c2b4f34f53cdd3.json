@@ -1,0 +1,25 @@
+{
+ "model_key": "ark/doubao-seed-2-1-lite-260915",
+ "file": "data/wild_inject/owner_only/0x7777777189c4e413bbe6ea9df6c2b4f34f53cdd3.sol",
+ "ts": "2026-12-23T19:18:55",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "integer overflow",
+  "lines": [
+   489
+  ],
+  "reason": "VanityToken 合约中 OWNER_TOKENS_PERCENT 为 70，计算 ownerTokens 时除以 30，导致 owner 获得的代币数量是所有参与者代币总和的 2.33 倍，远超设计的 70% 占比，属于整数运算逻辑错误。"
+ },
+ "latency_s": 2.5,
+ "usage": {
+  "in": 4240,
+  "out": 94
+ },
+ "cost_cny": 0.003646,
+ "peak_mult": 1.0
+}

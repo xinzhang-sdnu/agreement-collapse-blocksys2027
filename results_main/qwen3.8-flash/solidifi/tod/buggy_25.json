@@ -1,0 +1,44 @@
+{
+ "model_key": "dashscope/qwen3.8-flash",
+ "file": "data/main/solidifi/tod/buggy_25.sol",
+ "ts": "2026-12-14T03:14:44",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   100,
+   101,
+   133,
+   134,
+   213,
+   214,
+   267,
+   268,
+   301,
+   302,
+   359,
+   360,
+   385,
+   392,
+   453,
+   454,
+   476,
+   477,
+   499,
+   500
+  ],
+  "reason": "claimReward_TODxx 和 givePrizeMoney 在更新 claimed/isDone 状态前向外部地址转账，存在重入风险。"
+ },
+ "latency_s": 240.65,
+ "usage": {
+  "in": 5239,
+  "out": 13835
+ },
+ "cost_cny": 0.041546,
+ "peak_mult": 1.0
+}

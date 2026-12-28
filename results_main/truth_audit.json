@@ -1,0 +1,160 @@
+{
+  "kappa": {
+    "B_zone": {
+      "n": 37,
+      "po": 0.946,
+      "kappa": 0.877,
+      "ci95": [
+        0.682,
+        1.0
+      ],
+      "table": {
+        "假-假": 24,
+        "真-真": 11,
+        "真-假": 2
+      }
+    },
+    "all_overlap": {
+      "n": 38,
+      "po": 0.947,
+      "kappa": 0.883,
+      "table": {
+        "假-假": 24,
+        "真-真": 12,
+        "真-假": 2
+      }
+    }
+  },
+  "b_zone": {
+    "n": 38,
+    "positives": 12,
+    "scores": {
+      "DeepSeek-V4.1-Flash-1214": {
+        "n": 38,
+        "tp": 12,
+        "fp": 2,
+        "fn": 0,
+        "tn": 24,
+        "precision": 85.7,
+        "recall": 100.0,
+        "f1": 92.3
+      },
+      "ERNIE-5.5-Flash": {
+        "n": 38,
+        "tp": 10,
+        "fp": 4,
+        "fn": 2,
+        "tn": 22,
+        "precision": 71.4,
+        "recall": 83.3,
+        "f1": 76.9
+      },
+      "Qwen3.8-Flash": {
+        "n": 26,
+        "tp": 9,
+        "fp": 14,
+        "fn": 0,
+        "tn": 3,
+        "precision": 39.1,
+        "recall": 100.0,
+        "f1": 56.2
+      },
+      "Kimi K2.6": {
+        "n": 38,
+        "tp": 12,
+        "fp": 25,
+        "fn": 0,
+        "tn": 1,
+        "precision": 32.4,
+        "recall": 100.0,
+        "f1": 49.0
+      },
+      "Doubao Seed 2.1 Lite": {
+        "n": 38,
+        "tp": 12,
+        "fp": 25,
+        "fn": 0,
+        "tn": 1,
+        "precision": 32.4,
+        "recall": 100.0,
+        "f1": 49.0
+      },
+      "Slither (High/Med)": {
+        "n": 38,
+        "tp": 0,
+        "fp": 15,
+        "fn": 12,
+        "tn": 11,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0
+      }
+    }
+  },
+  "full": {
+    "n": 73,
+    "positives": 32,
+    "scores": {
+      "DeepSeek-V4.1-Flash-1214": {
+        "n": 73,
+        "tp": 32,
+        "fp": 16,
+        "fn": 0,
+        "tn": 25,
+        "precision": 66.7,
+        "recall": 100.0,
+        "f1": 80.0
+      },
+      "ERNIE-5.5-Flash": {
+        "n": 73,
+        "tp": 28,
+        "fp": 13,
+        "fn": 4,
+        "tn": 28,
+        "precision": 68.3,
+        "recall": 87.5,
+        "f1": 76.7
+      },
+      "Qwen3.8-Flash": {
+        "n": 47,
+        "tp": 23,
+        "fp": 20,
+        "fn": 0,
+        "tn": 4,
+        "precision": 53.5,
+        "recall": 100.0,
+        "f1": 69.7
+      },
+      "Kimi K2.6": {
+        "n": 73,
+        "tp": 32,
+        "fp": 39,
+        "fn": 0,
+        "tn": 2,
+        "precision": 45.1,
+        "recall": 100.0,
+        "f1": 62.1
+      },
+      "Doubao Seed 2.1 Lite": {
+        "n": 73,
+        "tp": 31,
+        "fp": 40,
+        "fn": 1,
+        "tn": 1,
+        "precision": 43.7,
+        "recall": 96.9,
+        "f1": 60.2
+      },
+      "Slither (High/Med)": {
+        "n": 73,
+        "tp": 20,
+        "fp": 29,
+        "fn": 12,
+        "tn": 12,
+        "precision": 40.8,
+        "recall": 62.5,
+        "f1": 49.4
+      }
+    }
+  }
+}

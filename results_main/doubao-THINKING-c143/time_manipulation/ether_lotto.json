@@ -1,0 +1,25 @@
+{
+ "model_key": "ark/doubao-seed-2-1-lite-THINKING",
+ "file": "data/main/curated/time_manipulation/ether_lotto.sol",
+ "ts": "2026-12-17T14:13:28",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "weak_randomness",
+  "lines": [
+   43
+  ],
+  "reason": "合约使用可被攻击者预先计算、可被矿工小幅操纵的block.timestamp作为随机数生成源，攻击者可精准选择交易执行时机稳定中奖"
+ },
+ "latency_s": 49.52,
+ "usage": {
+  "in": 755,
+  "out": 3823
+ },
+ "cost_cny": 0.010926,
+ "peak_mult": 1.0
+}

@@ -1,0 +1,26 @@
+{
+ "model_key": "moonshot/kimi-k2.6",
+ "file": "data/main/curated/time_manipulation/governmental_survey.sol",
+ "ts": "2026-12-12T11:45:07",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   33,
+   34
+  ],
+  "reason": "resetInvestment函数中先发送jackpot给lastInvestor，后更新状态变量，且使用send存在2300gas限制但仍可能被利用，同时存在区块时间戳依赖问题"
+ },
+ "latency_s": 1.71,
+ "usage": {
+  "in": 404,
+  "out": 68
+ },
+ "cost_cny": 0.004462,
+ "peak_mult": 1.0
+}

@@ -1,0 +1,26 @@
+{
+ "model_key": "moonshot/kimi-k2.6-thinking",
+ "file": "data/main/curated/unchecked_low_level_calls/0x7a4349a749e59a5736efb7826ee3496a2dfd5489.sol",
+ "ts": "2026-12-17T15:51:27",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "access_control",
+  "lines": [
+   34,
+   44
+  ],
+  "reason": "withdraw函数包含硬编码地址后门可绕过Owner权限转移全部余额，且Command函数存在未检查返回值的low-level call"
+ },
+ "latency_s": 238.93,
+ "usage": {
+  "in": 436,
+  "out": 5658
+ },
+ "cost_cny": 0.1556,
+ "peak_mult": 1.0
+}

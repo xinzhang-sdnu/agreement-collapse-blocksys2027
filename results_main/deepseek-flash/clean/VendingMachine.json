@@ -1,0 +1,23 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/main/clean/VendingMachine.sol",
+ "ts": "2026-12-13T17:18:11",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": false,
+  "type": null,
+  "lines": [],
+  "reason": "buy 函数在校验后先扣减库存再发事件，无外部调用；collectRevenue 仅向可信 seller 转账且 EVM 在调用前已扣减余额，重入也只能拿到 0，未发现可利用漏洞。"
+ },
+ "latency_s": 2.51,
+ "usage": {
+  "in": 371,
+  "out": 459
+ },
+ "cost_cny": 0.002207,
+ "peak_mult": 1.0
+}

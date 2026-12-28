@@ -1,0 +1,25 @@
+{
+ "model_key": "moonshot/kimi-k2.6",
+ "file": "data/wild_raw/0xe742ced94eee2c425b999fe5b5b76ff2c4fc9dfc.sol",
+ "ts": "2026-12-15T12:07:06",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "access control",
+  "lines": [
+   147
+  ],
+  "reason": "transferOwnership函数设置newOwner后未立即转移所有权，且缺少事件记录，但更严重的是合约注释声明为测试版本且开发者声明不承担责任，同时approve函数存在经典的ERC20 approve双花攻击风险（虽注释称应在UI层解决），但主要漏洞是transferAnyERC20Token函数允许owner任意转移用户误发的ERC20代币，属于过度权限；此外合约缺少对approve的双花保护（应先用0重置再批准新值）"
+ },
+ "latency_s": 4.87,
+ "usage": {
+  "in": 1632,
+  "out": 123
+ },
+ "cost_cny": 0.013929,
+ "peak_mult": 1.0
+}

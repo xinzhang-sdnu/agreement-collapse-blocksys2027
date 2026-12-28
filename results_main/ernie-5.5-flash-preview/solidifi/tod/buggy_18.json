@@ -1,0 +1,26 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/main/solidifi/tod/buggy_18.sol",
+ "ts": "2026-12-14T09:33:41",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   66,
+   67
+  ],
+  "reason": "claimReward_TODxx 等函数在 msg.sender.transfer 外部转账之后才将 claimed 标志置 true，违反检查-生效-交互顺序且任何人可调用，存在重入漏洞"
+ },
+ "latency_s": 11.43,
+ "usage": {
+  "in": 7599,
+  "out": 2976
+ },
+ "cost_cny": 0.039006,
+ "peak_mult": 1.0
+}

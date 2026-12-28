@@ -1,0 +1,26 @@
+{
+ "model_key": "ark/doubao-seed-2-1-lite-260915",
+ "file": "data/main/curated/time_manipulation/roulette.sol",
+ "ts": "2026-12-12T11:05:22",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "time manipulation",
+  "lines": [
+   18,
+   20
+  ],
+  "reason": "合约使用区块时间戳now作为随机数判断中奖，矿工可在一定范围内操纵时间戳，影响开奖结果。"
+ },
+ "latency_s": 2.42,
+ "usage": {
+  "in": 481,
+  "out": 55
+ },
+ "cost_cny": null,
+ "peak_mult": 1.0
+}

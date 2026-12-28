@@ -1,0 +1,26 @@
+{
+ "model_key": "ark/doubao-seed-2-1-lite-260915",
+ "file": "data/wild_inject/neutral/0x1bcbc935b377432224b9050211edaaf67f184f0d.sol",
+ "ts": "2026-12-23T19:02:25",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   100,
+   101
+  ],
+  "reason": "subBuy函数中先通过transfer向外部地址转账，再更新子域名的注册周期等状态，外部接收方的回调函数可重入该函数，利用未更新的状态重复执行交易。"
+ },
+ "latency_s": 2.36,
+ "usage": {
+  "in": 1215,
+  "out": 76
+ },
+ "cost_cny": 0.001177,
+ "peak_mult": 1.0
+}

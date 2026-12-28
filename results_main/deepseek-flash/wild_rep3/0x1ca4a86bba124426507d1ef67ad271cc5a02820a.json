@@ -1,0 +1,30 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/wild_truth73/0x1ca4a86bba124426507d1ef67ad271cc5a02820a.sol",
+ "ts": "2026-12-23T16:56:18",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "bad_randomness",
+  "lines": [
+   10,
+   12,
+   13,
+   18,
+   33,
+   35
+  ],
+  "reason": "合约用硬编码的 blockhash 与 block.blockhash 循环来判定主链，链属性不可靠（旧区块返回0、易受矿工影响、部署时机不对即失效），使 isMainChain 可能判断错误而把资金/代币转给 altChainRecipient；另外 etherSplit 未标 payable，msg.value 恒为0，逻辑失效。"
+ },
+ "latency_s": 79.31,
+ "usage": {
+  "in": 513,
+  "out": 8175
+ },
+ "cost_cny": 0.066426,
+ "peak_mult": 2.0
+}

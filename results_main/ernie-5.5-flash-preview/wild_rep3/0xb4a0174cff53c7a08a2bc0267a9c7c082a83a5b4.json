@@ -1,0 +1,23 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/wild_truth73/0xb4a0174cff53c7a08a2bc0267a9c7c082a83a5b4.sol",
+ "ts": "2026-12-23T15:42:40",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": false,
+  "type": null,
+  "lines": [],
+  "reason": "该合约实现了标准 ERC20 接口并使用了 SafeMath，未发现可导致资产损失或权限滥用的漏洞。"
+ },
+ "latency_s": 44.52,
+ "usage": {
+  "in": 1735,
+  "out": 11358
+ },
+ "cost_cny": 0.094334,
+ "peak_mult": 1.0
+}

@@ -1,0 +1,25 @@
+{
+ "model_key": "dashscope/qwen3.8-flash",
+ "file": "data/wild_raw/0x0aab7417de4f1b8255c7bcef24ffe5ad0e0441f9.sol",
+ "ts": "2026-12-15T11:53:07",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "logic_error",
+  "lines": [
+   175
+  ],
+  "reason": "卖出函数 _sell 在转账时误将 tokenAmount 当作 wei 数量发送，而非计算出的 etherAmount，可能导致合约资金被超额转出。"
+ },
+ "latency_s": 115.04,
+ "usage": {
+  "in": 3063,
+  "out": 12790
+ },
+ "cost_cny": 0.036983,
+ "peak_mult": 1.0
+}

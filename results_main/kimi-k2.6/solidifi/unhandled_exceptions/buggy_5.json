@@ -1,0 +1,25 @@
+{
+ "model_key": "moonshot/kimi-k2.6",
+ "file": "data/main/solidifi/unhandled_exceptions/buggy_5.sol",
+ "ts": "2026-12-14T13:29:49",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   264
+  ],
+  "reason": "sell函数在_msg.sender.transfer_之前先执行了_transfer，但_transfer不会触发外部调用；然而更关键的是多处unchecked send调用（如bug_unchk42、sendToWinner_unchk20等）以及sell函数中transfer在状态更新后执行虽符合checks-effects-interactions，但合约中大量存在未检查send返回值和call.value()未检查返回值的函数，且最危险的是sell函数中如果_transfer后调用外部转账，结合TokenERC20的_transfer无重入保护，存在潜在重入风险；同时存在严重的整数溢出漏洞在TokenERC20._transfer的require(balanceOf[_to] + _value > balanceOf[_to])以及TTC._transfer的require(balanceOf[_to] + _value >= balanceOf[_to])，在Solidity 0.5之前版本会溢出。综合最严重的是整数溢出和重入攻击风险。"
+ },
+ "latency_s": 10.36,
+ "usage": {
+  "in": 3515,
+  "out": 212
+ },
+ "cost_cny": 0.028571,
+ "peak_mult": 1.0
+}

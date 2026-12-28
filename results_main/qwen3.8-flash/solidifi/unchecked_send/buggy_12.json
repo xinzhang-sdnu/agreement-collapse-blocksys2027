@@ -1,0 +1,56 @@
+{
+ "model_key": "dashscope/qwen3.8-flash",
+ "file": "data/main/solidifi/unchecked_send/buggy_12.sol",
+ "ts": "2026-12-14T06:45:27",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "unchecked_send",
+  "lines": [
+   98,
+   101,
+   104,
+   107,
+   110,
+   113,
+   115,
+   118,
+   126,
+   132,
+   135,
+   138,
+   140,
+   177,
+   206,
+   212,
+   228,
+   246,
+   250,
+   259,
+   267,
+   274,
+   280,
+   286,
+   293,
+   299,
+   305,
+   310,
+   317,
+   332,
+   338,
+   347
+  ],
+  "reason": "合约中多个公开 payable 函数未检查合约余额或发送条件即向调用者转账 1 ETH，任意调用者可尝试提取 ETH 并导致资金耗尽或交易回滚。"
+ },
+ "latency_s": 226.41,
+ "usage": {
+  "in": 3323,
+  "out": 12243
+ },
+ "cost_cny": 0.035715,
+ "peak_mult": 1.0
+}

@@ -1,0 +1,23 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/wild_truth73/0x1343a86d1837fa3b15d2a3349e48fbcb3d970a88.sol",
+ "ts": "2026-12-23T14:57:50",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": false,
+  "type": null,
+  "lines": [],
+  "reason": "该合约在外部回调前已更新所有权状态（遵循检查-生效-交互），存取款、转移、销毁与属性修改等入口均有 onlyAdmin/actionContracts、isValidToken、canTransfer 及暂停校验，未发现可利用的重入、权限绕过或越界漏洞。"
+ },
+ "latency_s": 68.41,
+ "usage": {
+  "in": 4721,
+  "out": 6645
+ },
+ "cost_cny": 0.062602,
+ "peak_mult": 2.0
+}

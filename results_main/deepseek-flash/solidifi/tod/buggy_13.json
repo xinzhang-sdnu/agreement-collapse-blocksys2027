@@ -1,0 +1,40 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/main/solidifi/tod/buggy_13.sol",
+ "ts": "2026-12-13T20:52:23",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "transaction_order_dependence",
+  "lines": [
+   97,
+   103,
+   111,
+   117,
+   127,
+   133,
+   143,
+   149,
+   159,
+   165,
+   293,
+   299,
+   358,
+   364,
+   422,
+   428
+  ],
+  "reason": "play_TOD/getReward_TOD 的获胜者可被抢跑设置，导致 getReward 中的 ETH 被重定向给攻击者。"
+ },
+ "latency_s": 33.36,
+ "usage": {
+  "in": 3433,
+  "out": 10050
+ },
+ "cost_cny": 0.043633,
+ "peak_mult": 1.0
+}

@@ -1,0 +1,45 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/main/solidifi/unhandled_exceptions/buggy_17.sol",
+ "ts": "2026-12-14T10:57:17",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "unchecked_low_level_call",
+  "lines": [
+   49,
+   58,
+   95,
+   103,
+   108,
+   114,
+   134,
+   139,
+   162,
+   170,
+   200,
+   224,
+   235,
+   245,
+   255,
+   268,
+   291,
+   302,
+   320,
+   352,
+   359
+  ],
+  "reason": "多个公开函数未检查 send/call 的返回值且允许调用任意外部地址，存在 unchecked low-level call 漏洞"
+ },
+ "latency_s": 51.75,
+ "usage": {
+  "in": 2909,
+  "out": 13735
+ },
+ "cost_cny": 0.115698,
+ "peak_mult": 1.0
+}

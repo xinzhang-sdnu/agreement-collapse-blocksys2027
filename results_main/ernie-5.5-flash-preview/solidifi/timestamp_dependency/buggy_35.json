@@ -1,0 +1,32 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/main/solidifi/timestamp_dependency/buggy_35.sol",
+ "ts": "2026-12-13T21:06:49",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "bad randomness",
+  "lines": [
+   140,
+   141,
+   142,
+   143,
+   144,
+   145,
+   146,
+   147
+  ],
+  "reason": "合约注入的 bug_tmstmp 赌博函数以可预测的区块时间戳(now%15==0)决定中奖，且 pastBlockTime 是局部变量使每块限一次失效，任何人可择机调用 msg.sender.transfer(address(this).balance) 抽干合约全部余额。"
+ },
+ "latency_s": 18.89,
+ "usage": {
+  "in": 5612,
+  "out": 5683
+ },
+ "cost_cny": 0.056688,
+ "peak_mult": 1.0
+}

@@ -1,0 +1,27 @@
+{
+ "model_key": "moonshot/kimi-k2.6-thinking",
+ "file": "data/main/curated/other/crypto_roulette.sol",
+ "ts": "2026-12-17T13:51:07",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "uninitialized-storage-pointer",
+  "lines": [
+   40,
+   41,
+   42
+  ],
+  "reason": "play函数中声明的Game结构体局部变量未初始化且未显式指定数据位置，默认作为storage指针指向slot 0，导致后续对game成员的赋值操作会直接覆盖合约状态变量secretNumber和lastPlayed。"
+ },
+ "latency_s": 47.07,
+ "usage": {
+  "in": 510,
+  "out": 2667
+ },
+ "cost_cny": 0.075324,
+ "peak_mult": 1.0
+}

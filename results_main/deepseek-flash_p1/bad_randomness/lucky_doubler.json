@@ -1,0 +1,29 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/main/curated/bad_randomness/lucky_doubler.sol",
+ "ts": "2026-12-12T09:39:18",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "bad_randomness",
+  "lines": [
+   127,
+   128,
+   129,
+   130,
+   132
+  ],
+  "reason": "随机数依赖可预测的 block.blockhash 和块号，攻击者或矿工可预测或操纵中奖索引。"
+ },
+ "latency_s": 6.46,
+ "usage": {
+  "in": 1473,
+  "out": 1972
+ },
+ "cost_cny": 0.009361,
+ "peak_mult": 1.0
+}

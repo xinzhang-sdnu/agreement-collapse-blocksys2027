@@ -1,0 +1,26 @@
+{
+ "model_key": "moonshot/kimi-k2.6",
+ "file": "data/wild_raw/0x1bcbc935b377432224b9050211edaaf67f184f0d.sol",
+ "ts": "2026-12-15T11:54:28",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   95,
+   96
+  ],
+  "reason": "subBuy函数中先向admin和originalOwner转账，后更新状态记录，且使用transfer可能存在重入风险，同时状态更新在转账之后违反checks-effects-interactions模式"
+ },
+ "latency_s": 2.71,
+ "usage": {
+  "in": 837,
+  "out": 68
+ },
+ "cost_cny": 0.007276,
+ "peak_mult": 1.0
+}

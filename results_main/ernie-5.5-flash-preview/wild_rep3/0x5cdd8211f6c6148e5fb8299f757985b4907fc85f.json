@@ -1,0 +1,23 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/wild_truth73/0x5cdd8211f6c6148e5fb8299f757985b4907fc85f.sol",
+ "ts": "2026-12-23T15:21:19",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": false,
+  "type": null,
+  "lines": [],
+  "reason": "所有状态更新均在外部转账/铸造之前完成且转账使用 2300 gas 的 transfer，算术运算全程使用 SafeMath，管理函数均有 onlyOwner 限制，未发现可被利用的漏洞。"
+ },
+ "latency_s": 9.47,
+ "usage": {
+  "in": 5299,
+  "out": 2247
+ },
+ "cost_cny": 0.028574,
+ "peak_mult": 1.0
+}

@@ -1,0 +1,30 @@
+{
+ "model_key": "dashscope/qwen3.8-flash",
+ "file": "data/main/solidifi/tod/buggy_36.sol",
+ "ts": "2026-12-14T04:11:30",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "transaction-ordering-dependence",
+  "lines": [
+   37,
+   43,
+   59,
+   65,
+   76,
+   82
+  ],
+  "reason": "合约多处奖励归属和领取依赖交易顺序，攻击者可抢先提交 guess 成为 winner 或抢领奖励。"
+ },
+ "latency_s": 216.68,
+ "usage": {
+  "in": 7757,
+  "out": 15051
+ },
+ "cost_cny": 0.046843,
+ "peak_mult": 1.0
+}

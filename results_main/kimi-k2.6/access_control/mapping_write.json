@@ -1,0 +1,25 @@
+{
+ "model_key": "moonshot/kimi-k2.6",
+ "file": "data/main/curated/access_control/mapping_write.sol",
+ "ts": "2026-12-12T11:02:14",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "write to arbitrary storage location",
+  "lines": [
+   20
+  ],
+  "reason": "通过设置极大的 key 值使 map.length 增大，由于动态数组的 length 和 slot 计算方式，可以覆盖到任意 storage 位置，包括 owner 变量，从而实现权限控制绕过。"
+ },
+ "latency_s": 109.23,
+ "usage": {
+  "in": 287,
+  "out": 72
+ },
+ "cost_cny": 0.003809,
+ "peak_mult": 1.0
+}

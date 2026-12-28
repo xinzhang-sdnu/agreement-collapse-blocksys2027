@@ -1,0 +1,55 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/main/solidifi/overflow_underflow/buggy_9.sol",
+ "ts": "2026-12-13T17:40:12",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "integer-overflow",
+  "lines": [
+   58,
+   72,
+   88,
+   98,
+   104,
+   116,
+   134,
+   135,
+   136,
+   142,
+   149,
+   156,
+   164,
+   207,
+   208,
+   209,
+   221,
+   234,
+   248,
+   263,
+   264,
+   265,
+   285,
+   286,
+   287,
+   306,
+   324,
+   342,
+   362,
+   380,
+   394
+  ],
+  "reason": "合约多处整数运算未使用 SafeMath，存在溢出/下溢漏洞。"
+ },
+ "latency_s": 25.99,
+ "usage": {
+  "in": 3700,
+  "out": 7841
+ },
+ "cost_cny": 0.070128,
+ "peak_mult": 1.0
+}

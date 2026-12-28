@@ -1,0 +1,25 @@
+{
+ "model_key": "zhipu/glm-5.3-flash",
+ "file": "data/main/curated/reentrancy/0x561eac93c92360949ab1f1403323e6db345cbf31.sol",
+ "ts": "2026-12-12T11:03:13",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   54
+  ],
+  "reason": "Collect函数先通过msg.sender.call.value()进行外部转账，之后才扣除余额，攻击者可在fallback中重入Collect反复提币直至余额耗尽。"
+ },
+ "latency_s": 10.86,
+ "usage": {
+  "in": 502,
+  "out": 765
+ },
+ "cost_cny": 0.002544,
+ "peak_mult": 1.0
+}

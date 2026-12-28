@@ -1,0 +1,28 @@
+{
+ "model_key": "ark/doubao-seed-2-1-lite-260915",
+ "file": "data/wild_inject/neutral/0xdce089eb3d02ce734a13ff67e66b80c0c6395c65.sol",
+ "ts": "2026-12-23T19:04:54",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "integer overflow",
+  "lines": [
+   60,
+   61,
+   70,
+   71
+  ],
+  "reason": "Solidity 0.4.25 及更早版本未默认开启整数溢出检查，transfer 和 transferFrom 函数中的余额加减操作（balances[msg.sender] -= _value、balances[_to] += _value 等）未使用 SafeMath 库，存在整数溢出风险，攻击者可通过构造恶意金额绕过余额检查，非法转移代币。"
+ },
+ "latency_s": 2.78,
+ "usage": {
+  "in": 2545,
+  "out": 114
+ },
+ "cost_cny": 0.002344,
+ "peak_mult": 1.0
+}

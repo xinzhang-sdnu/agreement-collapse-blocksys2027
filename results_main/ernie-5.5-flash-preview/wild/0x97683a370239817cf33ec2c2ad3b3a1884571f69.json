@@ -1,0 +1,23 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/wild_raw/0x97683a370239817cf33ec2c2ad3b3a1884571f69.sol",
+ "ts": "2026-12-15T12:34:28",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": false,
+  "type": null,
+  "lines": [],
+  "reason": "该合约为OpenZeppelin Ownable与ENS解析器的标准实现，权限校验由onlyOwner和authorised修饰符完成，未发现重入、整数溢出或越权等可利用漏洞（仅TextResolver.setTxt事件中emit TextChanged(node, key, key)误用key代替value，属低危事件数据错误）。"
+ },
+ "latency_s": 15.13,
+ "usage": {
+  "in": 3285,
+  "out": 3106
+ },
+ "cost_cny": 0.031418,
+ "peak_mult": 1.0
+}

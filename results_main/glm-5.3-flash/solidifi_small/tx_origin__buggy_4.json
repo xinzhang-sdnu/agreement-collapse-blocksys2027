@@ -1,0 +1,36 @@
+{
+ "model_key": "zhipu/glm-5.3-flash",
+ "file": "data/main/solidifi_small/tx_origin__buggy_4.sol",
+ "ts": "2026-12-14T09:35:59",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "tx-origin",
+  "lines": [
+   29,
+   43,
+   52,
+   58,
+   63,
+   69,
+   78,
+   114,
+   129,
+   157,
+   171,
+   183
+  ],
+  "reason": "合约中多个函数（如 withdrawAll_txorigin26、transferTo_txorigin7、sendto_txorigin33 等）使用 tx.origin 进行身份鉴权（SWC-115），owner 一旦通过钓鱼合约发起交易，攻击者即可伪造 owner 地址校验并转走合约全部资金。"
+ },
+ "latency_s": 53.35,
+ "usage": {
+  "in": 1657,
+  "out": 4347
+ },
+ "cost_cny": 0.013497,
+ "peak_mult": 1.0
+}

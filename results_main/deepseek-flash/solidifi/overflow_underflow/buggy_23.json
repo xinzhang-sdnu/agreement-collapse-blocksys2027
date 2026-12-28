@@ -1,0 +1,39 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/main/solidifi/overflow_underflow/buggy_23.sol",
+ "ts": "2026-12-13T17:20:46",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "integer_underflow",
+  "lines": [
+   135,
+   136,
+   137,
+   196,
+   197,
+   198,
+   250,
+   251,
+   252,
+   329,
+   330,
+   331,
+   351,
+   352,
+   353
+  ],
+  "reason": "多个公开转账函数对无符号余额做减法并仅检查 >=0，下溢后检查恒真，可任意伪造余额；另有 lockTime 溢出和公开提取 ETH 的函数。"
+ },
+ "latency_s": 22.18,
+ "usage": {
+  "in": 4903,
+  "out": 7657
+ },
+ "cost_cny": 0.035531,
+ "peak_mult": 1.0
+}

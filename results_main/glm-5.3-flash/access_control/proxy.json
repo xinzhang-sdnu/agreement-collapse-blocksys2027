@@ -1,0 +1,25 @@
+{
+ "model_key": "zhipu/glm-5.3-flash",
+ "file": "data/main/curated/access_control/proxy.sol",
+ "ts": "2026-12-12T10:49:21",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "unauthorized delegatecall",
+  "lines": [
+   19
+  ],
+  "reason": "forward 函数无权限控制，允许任意调用者对不受信任的地址执行 delegatecall，可导致上下文被劫持。"
+ },
+ "latency_s": 7.51,
+ "usage": {
+  "in": 224,
+  "out": 565
+ },
+ "cost_cny": 0.001761,
+ "peak_mult": 1.0
+}

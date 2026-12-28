@@ -1,0 +1,26 @@
+{
+ "model_key": "zhipu/glm-5.3-flash",
+ "file": "data/main/curated/access_control/parity_wallet_bug_2.sol",
+ "ts": "2026-12-12T10:47:58",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "unprotected_selfdestruct",
+  "lines": [
+   226,
+   233
+  ],
+  "reason": "WalletLibrary 独立部署时未被初始化，任何人可调用 initWallet 将自己设为唯一所有者，再调用 kill 对库合约自毁，导致所有通过 delegatecall 依赖它的多签钱包被永久冻结（Parity 多签冻结漏洞）。"
+ },
+ "latency_s": 74.89,
+ "usage": {
+  "in": 3769,
+  "out": 6594
+ },
+ "cost_cny": 0.021478,
+ "peak_mult": 1.0
+}

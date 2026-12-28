@@ -1,0 +1,36 @@
+{
+ "model_key": "dashscope/qwen3.8-flash",
+ "file": "data/wild_raw/0x5fe5b7546d1628f7348b023a0393de1fc825a4fd.sol",
+ "ts": "2026-12-15T13:21:38",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "predictable_randomness",
+  "lines": [
+   70,
+   71,
+   107,
+   108,
+   126,
+   127,
+   128,
+   129,
+   130,
+   131,
+   133,
+   134
+  ],
+  "reason": "合约使用可被外部读取的 privSeed 以及 block 属性生成伪随机数，攻击者可预测或操纵开奖结果。"
+ },
+ "latency_s": 26.98,
+ "usage": {
+  "in": 1398,
+  "out": 3194
+ },
+ "cost_cny": 0.009742,
+ "peak_mult": 1.0
+}

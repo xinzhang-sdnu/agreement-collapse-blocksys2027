@@ -1,0 +1,26 @@
+{
+ "model_key": "zhipu/glm-5.3-flash",
+ "file": "data/main/curated/unchecked_low_level_calls/0x8fd1e427396ddb511533cf9abdbebd0a7e08da35.sol",
+ "ts": "2026-12-12T11:37:04",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "unchecked_low_level_calls",
+  "lines": [
+   44,
+   97
+  ],
+  "reason": "token.call 与 _addr.call.value 的返回值均未检查，转账失败时仍会更新 Holders 状态，导致账本记录与实际资金不符并可能造成资金损失。"
+ },
+ "latency_s": 24.38,
+ "usage": {
+  "in": 571,
+  "out": 1881
+ },
+ "cost_cny": 0.005724,
+ "peak_mult": 1.0
+}

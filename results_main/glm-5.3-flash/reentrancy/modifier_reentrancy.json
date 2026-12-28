@@ -1,0 +1,26 @@
+{
+ "model_key": "zhipu/glm-5.3-flash",
+ "file": "data/main/curated/reentrancy/modifier_reentrancy.sol",
+ "ts": "2026-12-12T11:06:15",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   15,
+   21
+  ],
+  "reason": "supportsToken 修饰符中存在外部调用 Bank(msg.sender).supportsToken()，恶意合约（如 attack）可在外部调用期间重入 airDrop()，在状态更新前多次通过 hasNoBalance 检查并重复领取空投代币。"
+ },
+ "latency_s": 14.53,
+ "usage": {
+  "in": 443,
+  "out": 1071
+ },
+ "cost_cny": 0.003353,
+ "peak_mult": 1.0
+}

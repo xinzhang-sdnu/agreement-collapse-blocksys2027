@@ -1,0 +1,26 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/wild_truth73/0xbdc9122bc38cad9fa2443843bee9901536ef6a96.sol",
+ "ts": "2026-12-23T15:46:19",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   287,
+   288
+  ],
+  "reason": "withdrawForeignTokens 会对 owner 传入的任意外部合约依次调用 balanceOf 和 transfer，却没有重入保护。恶意合约可借 transfer 回调 getTokens、transferFrom 等函数，在攻击者未预先授权的情况下转走 OKZ 代币，并继续消耗 totalRemaining。"
+ },
+ "latency_s": 65.35,
+ "usage": {
+  "in": 2241,
+  "out": 17187
+ },
+ "cost_cny": 0.141978,
+ "peak_mult": 1.0
+}

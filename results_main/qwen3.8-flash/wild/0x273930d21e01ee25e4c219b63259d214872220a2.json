@@ -1,0 +1,27 @@
+{
+ "model_key": "dashscope/qwen3.8-flash",
+ "file": "data/wild_raw/0x273930d21e01ee25e4c219b63259d214872220a2.sol",
+ "ts": "2026-12-15T12:38:10",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   365,
+   366,
+   368
+  ],
+  "reason": "confirm函数在外部调用发送ETH后才删除交易状态，攻击者可在回调中重复调用confirm导致重入重复转账。"
+ },
+ "latency_s": 232.04,
+ "usage": {
+  "in": 3847,
+  "out": 11279
+ },
+ "cost_cny": 0.033531,
+ "peak_mult": 1.0
+}

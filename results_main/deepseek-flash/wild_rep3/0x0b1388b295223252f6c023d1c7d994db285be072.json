@@ -1,0 +1,23 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/wild_truth73/0x0b1388b295223252f6c023d1c7d994db285be072.sol",
+ "ts": "2026-12-23T15:02:22",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": false,
+  "type": null,
+  "lines": [],
+  "reason": "所有资金转移与状态修改函数均受 onlyOwner 限制，且使用 transfer 而非 call 发送以太币，未发现重入、访问控制缺失或任意调用等可利用漏洞。"
+ },
+ "latency_s": 4.38,
+ "usage": {
+  "in": 937,
+  "out": 342
+ },
+ "cost_cny": 0.00461,
+ "peak_mult": 2.0
+}

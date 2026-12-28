@@ -1,0 +1,21 @@
+{
+ "contract": "0x0aab7417de4f1b8255c7bcef24ffe5ad0e0441f9",
+ "solc": "0.4.24",
+ "state": "ok",
+ "issues": [
+  {
+   "severity": "High",
+   "title": "Integer Arithmetic Bugs",
+   "swc-id": "101",
+   "function": "constructor",
+   "lineno": 58
+  },
+  {
+   "severity": "High",
+   "title": "Integer Arithmetic Bugs",
+   "swc-id": "101",
+   "function": "DaysPast()",
+   "lineno": 236
+  }
+ ]
+}

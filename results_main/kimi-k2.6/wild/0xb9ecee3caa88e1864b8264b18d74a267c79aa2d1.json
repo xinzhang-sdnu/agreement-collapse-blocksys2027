@@ -1,0 +1,26 @@
+{
+ "model_key": "moonshot/kimi-k2.6",
+ "file": "data/wild_raw/0xb9ecee3caa88e1864b8264b18d74a267c79aa2d1.sol",
+ "ts": "2026-12-15T12:04:55",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   144,
+   160
+  ],
+  "reason": "player_collect_winnings函数中使用send发送Ether后再更新already_paid状态，虽然send有gas限制但仍存在重入风险；更严重的是在owner_took_too_long分支中，循环多次调用send且状态更新在发送之后，攻击者可通过重入重复领取奖金。"
+ },
+ "latency_s": 4.09,
+ "usage": {
+  "in": 3221,
+  "out": 90
+ },
+ "cost_cny": 0.023366,
+ "peak_mult": 1.0
+}

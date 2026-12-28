@@ -1,0 +1,28 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/main/solidifi/reentrancy/buggy_19.sol",
+ "ts": "2026-12-14T09:25:12",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   60,
+   62,
+   126,
+   128
+  ],
+  "reason": "多个函数在更新余额状态之前使用call.value外部调用msg.sender，攻击者可通过重入反复提取资金"
+ },
+ "latency_s": 7.09,
+ "usage": {
+  "in": 3779,
+  "out": 2416
+ },
+ "cost_cny": 0.026886,
+ "peak_mult": 1.0
+}

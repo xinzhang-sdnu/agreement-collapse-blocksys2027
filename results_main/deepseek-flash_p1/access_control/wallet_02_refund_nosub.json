@@ -1,0 +1,25 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/main/curated/access_control/wallet_02_refund_nosub.sol",
+ "ts": "2026-12-12T09:38:09",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "access_control",
+  "lines": [
+   36
+  ],
+  "reason": "refund() 未将用户余额清零，攻击者可重复调用提取资金。"
+ },
+ "latency_s": 10.99,
+ "usage": {
+  "in": 447,
+  "out": 2510
+ },
+ "cost_cny": 0.010487,
+ "peak_mult": 1.0
+}

@@ -1,0 +1,49 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/main/solidifi/unchecked_send/buggy_50.sol",
+ "ts": "2026-12-14T10:47:07",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "unchecked_send",
+  "lines": [
+   11,
+   15,
+   19,
+   23,
+   33,
+   37,
+   41,
+   45,
+   63,
+   77,
+   86,
+   93,
+   102,
+   109,
+   116,
+   123,
+   131,
+   139,
+   150,
+   157,
+   164,
+   176,
+   197,
+   217,
+   224
+  ],
+  "reason": "多个公开 payable 函数无条件向调用者转账 1 ether 且未做访问控制，任何人可调用提取合约余额，存在未受保护的转账漏洞。"
+ },
+ "latency_s": 42.87,
+ "usage": {
+  "in": 1524,
+  "out": 11868
+ },
+ "cost_cny": 0.097992,
+ "peak_mult": 1.0
+}

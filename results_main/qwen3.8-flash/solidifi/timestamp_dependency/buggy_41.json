@@ -1,0 +1,39 @@
+{
+ "model_key": "dashscope/qwen3.8-flash",
+ "file": "data/main/solidifi/timestamp_dependency/buggy_41.sol",
+ "ts": "2026-12-14T01:34:34",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "timestamp_dependence",
+  "lines": [
+   34,
+   37,
+   38,
+   39,
+   40,
+   52,
+   55,
+   56,
+   57,
+   58,
+   116,
+   119,
+   120,
+   121,
+   122
+  ],
+  "reason": "bug_tmstmp 系列函数用局部变量和 now 判断“每区块一次”与中奖，逻辑失效且任何人可在 block.timestamp 为15的倍数时转走合约全部余额。"
+ },
+ "latency_s": 64.7,
+ "usage": {
+  "in": 2641,
+  "out": 9780
+ },
+ "cost_cny": 0.028519,
+ "peak_mult": 1.0
+}

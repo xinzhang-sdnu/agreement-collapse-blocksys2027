@@ -1,0 +1,35 @@
+{
+ "contract": "0xe861ad00aed0f04b41c675ec1c1493d2ebcbe776",
+ "solc": "0.4.23",
+ "state": "ok",
+ "issues": [
+  {
+   "severity": "Medium",
+   "title": "Exception State",
+   "swc-id": "110",
+   "function": "niceGuys(uint256)",
+   "lineno": 12
+  },
+  {
+   "severity": "Medium",
+   "title": "Exception State",
+   "swc-id": "110",
+   "function": "persons(uint256)",
+   "lineno": 11
+  },
+  {
+   "severity": "Medium",
+   "title": "Transaction Order Dependence",
+   "swc-id": "114",
+   "function": "funnel()",
+   "lineno": 64
+  },
+  {
+   "severity": "Medium",
+   "title": "Unchecked return value from external call.",
+   "swc-id": "104",
+   "function": "funnel()",
+   "lineno": 64
+  }
+ ]
+}

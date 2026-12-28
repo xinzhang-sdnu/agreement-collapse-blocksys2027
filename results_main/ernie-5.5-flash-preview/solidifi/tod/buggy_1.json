@@ -1,0 +1,42 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/main/solidifi/tod/buggy_1.sol",
+ "ts": "2026-12-14T09:29:51",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   33,
+   52,
+   76,
+   100,
+   123,
+   139,
+   153,
+   175,
+   194,
+   219,
+   238,
+   257,
+   280,
+   305,
+   331,
+   352,
+   372,
+   389
+  ],
+  "reason": "多处 payable 函数在更新状态前向外部地址转账，存在重入风险。"
+ },
+ "latency_s": 54.97,
+ "usage": {
+  "in": 3090,
+  "out": 14954
+ },
+ "cost_cny": 0.125812,
+ "peak_mult": 1.0
+}

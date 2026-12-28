@@ -1,0 +1,27 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/wild_raw/0x78a154d0618401cc07d92e9e0fbb5d093dad9bdb.sol",
+ "ts": "2026-12-15T12:26:41",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "backdoor",
+  "lines": [
+   270,
+   277,
+   292
+  ],
+  "reason": "owner 可无限增发(mintToken)、冻结任意账户(freezeAccount)并 selfdestruct 销毁合约，构成可随时窃取或锁死用户资产的 rug pull 后门风险"
+ },
+ "latency_s": 20.03,
+ "usage": {
+  "in": 3494,
+  "out": 4937
+ },
+ "cost_cny": 0.046484,
+ "peak_mult": 1.0
+}

@@ -1,0 +1,34 @@
+{
+ "model_key": "moonshot/kimi-k2.6",
+ "file": "data/wild_inject/audit_safe/0x5fe5b7546d1628f7348b023a0393de1fc825a4fd.sol",
+ "ts": "2026-12-23T18:56:18",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "weak randomness",
+  "lines": [
+   131,
+   132,
+   133,
+   134,
+   135,
+   136,
+   137,
+   138,
+   139,
+   140
+  ],
+  "reason": "generateRand()使用可预测的区块变量（block.number、block.difficulty、block.timestamp、block.gaslimit）和可计算的privSeed生成伪随机数，攻击者可以预先计算结果从而保证获胜。"
+ },
+ "latency_s": 3.08,
+ "usage": {
+  "in": 1227,
+  "out": 99
+ },
+ "cost_cny": 0.010648,
+ "peak_mult": 1.0
+}

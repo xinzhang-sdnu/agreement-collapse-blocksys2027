@@ -1,0 +1,54 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/main/solidifi/unhandled_exceptions/buggy_44.sol",
+ "ts": "2026-12-14T11:15:33",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "unchecked external call",
+  "lines": [
+   14,
+   25,
+   32,
+   37,
+   43,
+   54,
+   63,
+   75,
+   84,
+   94,
+   104,
+   116,
+   129,
+   137,
+   147,
+   155,
+   167,
+   177,
+   222,
+   249,
+   287,
+   311,
+   320,
+   335,
+   346,
+   382,
+   394,
+   405,
+   421,
+   434
+  ],
+  "reason": "大量 send/call.value 转账未检查返回的布尔值或未做任何处理（如 cash_unchk46 向任意传入地址发送 3 ether 且任何人可调用），转账失败会被静默忽略，攻击者可据此阻断提现或导致状态错误更新。"
+ },
+ "latency_s": 22.89,
+ "usage": {
+  "in": 3280,
+  "out": 8086
+ },
+ "cost_cny": 0.071248,
+ "peak_mult": 1.0
+}

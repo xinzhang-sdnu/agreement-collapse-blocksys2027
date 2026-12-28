@@ -1,0 +1,28 @@
+{
+ "model_key": "moonshot/kimi-k2.6",
+ "file": "data/wild_truth73/0xb4a0174cff53c7a08a2bc0267a9c7c082a83a5b4.sol",
+ "ts": "2026-12-23T14:57:18",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "approve race condition / front-running",
+  "lines": [
+   135,
+   136,
+   137,
+   138
+  ],
+  "reason": "approve函数未先重置为0再设置新值，存在经典的双花攻击风险：用户A授权用户B 100代币后想改为50，若B监听mempool可在A的approve交易前用transferFrom转走100，再执行A的新approve获得额外50代币"
+ },
+ "latency_s": 2.87,
+ "usage": {
+  "in": 1664,
+  "out": 99
+ },
+ "cost_cny": 0.013489,
+ "peak_mult": 1.0
+}

@@ -1,0 +1,25 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/wild_inject/audit_safe/0x0aab7417de4f1b8255c7bcef24ffe5ad0e0441f9.sol",
+ "ts": "2026-12-23T18:55:36",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "logic_error",
+  "lines": [
+   177
+  ],
+  "reason": "在 _sell 中，代码错误地将 tokenAmount 而非 etherAmount 传给 _transferEther(msg.sender, ...)，因此卖家收到的 ether 数量不对，可能因此被严重多付或耗干合约余额。"
+ },
+ "latency_s": 12.82,
+ "usage": {
+  "in": 2785,
+  "out": 4013
+ },
+ "cost_cny": 0.018837,
+ "peak_mult": 1.0
+}

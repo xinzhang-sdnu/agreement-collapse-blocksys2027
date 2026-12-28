@@ -1,0 +1,56 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/main/solidifi/unchecked_send/buggy_34.sol",
+ "ts": "2026-12-14T10:35:33",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "unchecked_send",
+  "lines": [
+   12,
+   19,
+   30,
+   136,
+   141,
+   144,
+   147,
+   151,
+   154,
+   157,
+   176,
+   188,
+   220,
+   230,
+   240,
+   258,
+   272,
+   280,
+   303,
+   314,
+   323,
+   330,
+   345,
+   354,
+   364,
+   378,
+   398,
+   417,
+   438,
+   477,
+   500,
+   513
+  ],
+  "reason": "多个无权限检查的公开 payable 函数允许任意用户调用 msg.sender.transfer(1 ether)，可提取合约 ETH 余额。"
+ },
+ "latency_s": 35.73,
+ "usage": {
+  "in": 4088,
+  "out": 9594
+ },
+ "cost_cny": 0.084928,
+ "peak_mult": 1.0
+}

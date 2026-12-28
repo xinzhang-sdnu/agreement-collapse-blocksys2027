@@ -1,0 +1,25 @@
+{
+ "model_key": "moonshot/kimi-k2.6",
+ "file": "data/main/solidifi/unhandled_exceptions/buggy_22.sol",
+ "ts": "2026-12-14T15:13:14",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   380
+  ],
+  "reason": "executeProposal函数中第380行使用call.value()进行外部调用，且在调用后才将p.executed标记为true，存在重入攻击风险，攻击者可在fallback函数中重复执行提案提取资金。"
+ },
+ "latency_s": 53.32,
+ "usage": {
+  "in": 4398,
+  "out": 72
+ },
+ "cost_cny": 0.030531,
+ "peak_mult": 1.0
+}

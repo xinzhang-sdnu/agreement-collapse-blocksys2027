@@ -1,0 +1,42 @@
+{
+ "model_key": "dashscope/qwen3.8-flash",
+ "file": "data/main/solidifi/timestamp_dependency/buggy_47.sol",
+ "ts": "2026-12-14T01:48:37",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "timestamp_dependence",
+  "lines": [
+   33,
+   35,
+   43,
+   45,
+   63,
+   65,
+   84,
+   86,
+   123,
+   125,
+   188,
+   190,
+   225,
+   227,
+   297,
+   299,
+   321,
+   323
+  ],
+  "reason": "合约多处使用可预测的now/block.timestamp作为条件且防重放变量为局部值，攻击者可等待特定区块调用并转移合约余额。"
+ },
+ "latency_s": 62.79,
+ "usage": {
+  "in": 4314,
+  "out": 8679
+ },
+ "cost_cny": 0.026885,
+ "peak_mult": 1.0
+}

@@ -1,0 +1,25 @@
+{
+ "model_key": "moonshot/kimi-k2.6",
+ "file": "data/wild_truth73/0x19397c7fde68a3b33503d491cac89011a5d9a61f.sol",
+ "ts": "2026-12-23T14:53:07",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   298
+  ],
+  "reason": "executeProposal函数在require(p.recipient.call.value(p.amount)(transactionBytecode))之后才将p.executed设为true，存在重入攻击漏洞，恶意合约可在回调中重复执行提案提取资金。"
+ },
+ "latency_s": 2.44,
+ "usage": {
+  "in": 2307,
+  "out": 69
+ },
+ "cost_cny": 0.016858,
+ "peak_mult": 1.0
+}

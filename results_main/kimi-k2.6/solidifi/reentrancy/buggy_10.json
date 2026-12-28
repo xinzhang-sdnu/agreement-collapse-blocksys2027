@@ -1,0 +1,33 @@
+{
+ "model_key": "moonshot/kimi-k2.6",
+ "file": "data/main/solidifi/reentrancy/buggy_10.sol",
+ "ts": "2026-12-13T20:55:05",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   11,
+   18,
+   26,
+   34,
+   44,
+   59,
+   72,
+   85,
+   96
+  ],
+  "reason": "合约中存在多处重入漏洞，多个函数在更新状态变量之前先进行外部调用（transfer/send/call），攻击者可在fallback函数中递归调用，重复提取资金。"
+ },
+ "latency_s": 3.18,
+ "usage": {
+  "in": 1039,
+  "out": 89
+ },
+ "cost_cny": 0.009156,
+ "peak_mult": 1.0
+}

@@ -1,0 +1,26 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/wild_raw/0xbf35faa9c265baf50c9cff8c389c363b05753275.sol",
+ "ts": "2026-12-15T11:51:31",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   360,
+   362
+  ],
+  "reason": "confirm 中先对外部地址 call 转账、后 delete m_txs，重入时同一 owner 可再次满足 onlymanyowners 并重复执行同一交易。"
+ },
+ "latency_s": 31.65,
+ "usage": {
+  "in": 3601,
+  "out": 9564
+ },
+ "cost_cny": 0.083714,
+ "peak_mult": 2.0
+}

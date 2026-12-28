@@ -1,0 +1,25 @@
+{
+ "model_key": "moonshot/kimi-k2.6",
+ "file": "data/wild_truth73/0xb17694da33c2ac8b911850d823b32087a61bc9d2.sol",
+ "ts": "2026-12-23T14:57:11",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   168
+  ],
+  "reason": "fallback函数中在更新余额和总供应量之前先执行了multiSigWallet.send(msg.value)，虽然send只传递2300gas不足以进行复杂重入，但存在逻辑顺序问题；更严重的是transfer和transferFrom函数在检查条件后未使用SafeMath且在减法前进行加法操作，同时approve函数存在经典的ERC20 race condition（approve/transferFrom攻击向量）。"
+ },
+ "latency_s": 2.8,
+ "usage": {
+  "in": 2057,
+  "out": 107
+ },
+ "cost_cny": 0.016259,
+ "peak_mult": 1.0
+}

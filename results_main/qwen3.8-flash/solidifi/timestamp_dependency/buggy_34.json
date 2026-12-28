@@ -1,0 +1,56 @@
+{
+ "model_key": "dashscope/qwen3.8-flash",
+ "file": "data/main/solidifi/timestamp_dependency/buggy_34.sol",
+ "ts": "2026-12-14T01:24:48",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "timestamp_dependence",
+  "lines": [
+   10,
+   12,
+   14,
+   15,
+   167,
+   169,
+   171,
+   172,
+   276,
+   278,
+   280,
+   281,
+   293,
+   295,
+   297,
+   298,
+   364,
+   366,
+   368,
+   369,
+   432,
+   434,
+   436,
+   437,
+   466,
+   468,
+   470,
+   471,
+   515,
+   517,
+   519,
+   520
+  ],
+  "reason": "多个bug_tmstmp函数用局部变量和now%15判断胜负，时间戳可预测且可被矿工操控，导致任意调用者可转走合约全部余额。"
+ },
+ "latency_s": 69.02,
+ "usage": {
+  "in": 6274,
+  "out": 10213
+ },
+ "cost_cny": 0.032594,
+ "peak_mult": 1.0
+}

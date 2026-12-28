@@ -1,0 +1,54 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/main/solidifi/overflow_underflow/buggy_18.sol",
+ "ts": "2026-12-13T17:18:16",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "integer_underflow",
+  "lines": [
+   70,
+   71,
+   90,
+   91,
+   99,
+   100,
+   122,
+   139,
+   155,
+   184,
+   185,
+   241,
+   242,
+   261,
+   262,
+   291,
+   369,
+   451,
+   461,
+   462,
+   495,
+   496,
+   521,
+   533,
+   561,
+   562,
+   584,
+   585,
+   626,
+   655
+  ],
+  "reason": "多个 transfer_intou/bug_intou 函数在无符号整数减法前使用恒真检查或直接相减，导致下溢，可被任意调用篡改对应余额映射。"
+ },
+ "latency_s": 44.63,
+ "usage": {
+  "in": 6624,
+  "out": 14397
+ },
+ "cost_cny": 0.064212,
+ "peak_mult": 1.0
+}

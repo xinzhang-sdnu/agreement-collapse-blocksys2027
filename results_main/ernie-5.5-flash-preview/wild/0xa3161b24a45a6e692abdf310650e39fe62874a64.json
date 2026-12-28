@@ -1,0 +1,23 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/wild_raw/0xa3161b24a45a6e692abdf310650e39fe62874a64.sol",
+ "ts": "2026-12-15T12:35:36",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": false,
+  "type": null,
+  "lines": [],
+  "reason": "合约使用 SafeMath 进行算术运算，权限与暂停控制完整，未发现可利用漏洞。"
+ },
+ "latency_s": 39.69,
+ "usage": {
+  "in": 2985,
+  "out": 9734
+ },
+ "cost_cny": 0.083842,
+ "peak_mult": 1.0
+}

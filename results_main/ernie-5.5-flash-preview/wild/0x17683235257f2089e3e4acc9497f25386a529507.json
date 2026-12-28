@@ -1,0 +1,26 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/wild_raw/0x17683235257f2089e3e4acc9497f25386a529507.sol",
+ "ts": "2026-12-15T11:59:53",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "access control",
+  "lines": [
+   18,
+   19
+  ],
+  "reason": "构造函数名 MyTestWallet7 与合约名 HelpMeSave 不一致未被识别为构造函数，任何人都能调用它把自己设为 me(owner) 并转走全部资金。"
+ },
+ "latency_s": 12.34,
+ "usage": {
+  "in": 656,
+  "out": 2689
+ },
+ "cost_cny": 0.022824,
+ "peak_mult": 1.0
+}

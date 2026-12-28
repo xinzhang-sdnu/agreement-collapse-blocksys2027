@@ -1,0 +1,26 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/main/curated/denial_of_service/send_loop.sol",
+ "ts": "2026-12-12T09:39:51",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "denial_of_service",
+  "lines": [
+   22,
+   24
+  ],
+  "reason": "refundAll 使用无界循环并要求每次 send 成功，任一地址转账失败都会导致整个退款流程回滚，从而造成拒绝服务。"
+ },
+ "latency_s": 2.05,
+ "usage": {
+  "in": 396,
+  "out": 375
+ },
+ "cost_cny": 0.001896,
+ "peak_mult": 1.0
+}

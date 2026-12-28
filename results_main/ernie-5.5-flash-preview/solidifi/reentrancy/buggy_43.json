@@ -1,0 +1,53 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/main/solidifi/reentrancy/buggy_43.sol",
+ "ts": "2026-12-13T20:41:19",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   14,
+   30,
+   45,
+   51,
+   60,
+   78,
+   91,
+   107,
+   120,
+   137,
+   150,
+   163,
+   176,
+   190,
+   233,
+   264,
+   304,
+   315,
+   329,
+   343,
+   358,
+   387,
+   399,
+   410,
+   424,
+   462,
+   477,
+   491,
+   508
+  ],
+  "reason": "多处提款或转账函数先向外部地址发送 Ether 再更新余额或状态标志，存在重入攻击风险。"
+ },
+ "latency_s": 61.35,
+ "usage": {
+  "in": 4200,
+  "out": 17660
+ },
+ "cost_cny": 0.14968,
+ "peak_mult": 1.0
+}

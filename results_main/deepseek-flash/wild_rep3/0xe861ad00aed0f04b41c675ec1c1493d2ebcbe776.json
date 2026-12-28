@@ -1,0 +1,27 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/wild_truth73/0xe861ad00aed0f04b41c675ec1c1493d2ebcbe776.sol",
+ "ts": "2026-12-23T17:45:56",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "dos",
+  "lines": [
+   56,
+   57,
+   58
+  ],
+  "reason": "while 循环依赖 send 成功减少余额且未检查返回值，一旦接收方拒收或 payoutIdx 超出 persons 长度就会越界抛异常，导致整个回退函数永久失败、资金被锁死。"
+ },
+ "latency_s": 11.69,
+ "usage": {
+  "in": 498,
+  "out": 1467
+ },
+ "cost_cny": 0.012732,
+ "peak_mult": 2.0
+}

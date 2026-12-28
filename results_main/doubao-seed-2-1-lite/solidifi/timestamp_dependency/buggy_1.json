@@ -1,0 +1,33 @@
+{
+ "model_key": "ark/doubao-seed-2-1-lite-260915",
+ "file": "data/main/solidifi/timestamp_dependency/buggy_1.sol",
+ "ts": "2026-12-14T00:46:22",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "bad randomness",
+  "lines": [
+   31,
+   32,
+   33,
+   66,
+   67,
+   68,
+   106,
+   107,
+   108
+  ],
+  "reason": "多个bug函数使用局部变量pastBlockTime记录时间戳，每次调用都会重置，无法实现每块仅一次交易的限制，且基于block.timestamp的取模判断可被矿工操纵，存在随机数可预测的漏洞。"
+ },
+ "latency_s": 123.91,
+ "usage": {
+  "in": 2578,
+  "out": 112
+ },
+ "cost_cny": null,
+ "peak_mult": 1.0
+}

@@ -1,0 +1,25 @@
+{
+ "model_key": "ark/doubao-seed-2-1-lite-260915",
+ "file": "data/main/curated/access_control/incorrect_constructor_name3.sol",
+ "ts": "2026-12-12T11:01:44",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "access control",
+  "lines": [
+   17
+  ],
+  "reason": "合约中定义了与合约名不一致的构造函数，导致owner未被初始化，任意用户可调用该函数成为owner并转移合约资金。"
+ },
+ "latency_s": 2.06,
+ "usage": {
+  "in": 439,
+  "out": 57
+ },
+ "cost_cny": null,
+ "peak_mult": 1.0
+}

@@ -1,0 +1,26 @@
+{
+ "model_key": "zhipu/glm-5.3-flash",
+ "file": "data/main/curated/access_control/FibonacciBalance.sol",
+ "ts": "2026-12-12T10:44:19",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "delegatecall",
+  "lines": [
+   31,
+   38
+  ],
+  "reason": "合约通过 delegatecall 将任意调用数据转发给不受信任的库合约，攻击者可利用 fallback 函数篡改存储（如覆盖 fibonacciLibrary 地址）从而劫持合约并转走资金。"
+ },
+ "latency_s": 14.38,
+ "usage": {
+  "in": 526,
+  "out": 1087
+ },
+ "cost_cny": 0.003464,
+ "peak_mult": 1.0
+}

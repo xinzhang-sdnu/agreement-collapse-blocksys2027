@@ -1,0 +1,30 @@
+{
+ "model_key": "zhipu/glm-5.3-flash",
+ "file": "data/main/curated/arithmetic/overflow_single_tx.sol",
+ "ts": "2026-12-12T10:54:05",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "integer overflow",
+  "lines": [
+   18,
+   24,
+   30,
+   36,
+   42,
+   48
+  ],
+  "reason": "Solidity 0.4.23 无内置溢出检查，加减乘运算在 uint256 上可上溢/下溢，且结果可写入公开状态变量 count。"
+ },
+ "latency_s": 13.78,
+ "usage": {
+  "in": 464,
+  "out": 1059
+ },
+ "cost_cny": 0.003336,
+ "peak_mult": 1.0
+}

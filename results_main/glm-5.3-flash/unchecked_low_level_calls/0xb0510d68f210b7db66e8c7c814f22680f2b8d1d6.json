@@ -1,0 +1,29 @@
+{
+ "model_key": "zhipu/glm-5.3-flash",
+ "file": "data/main/curated/unchecked_low_level_calls/0xb0510d68f210b7db66e8c7c814f22680f2b8d1d6.sol",
+ "ts": "2026-12-12T11:38:38",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "unchecked_low_level_calls",
+  "lines": [
+   69,
+   71,
+   73,
+   75,
+   102
+  ],
+  "reason": "fundPuppets 和 Puppet 的 fallback 中使用 call.value 发送以太坊但未检查返回值，转账失败不会回滚，可能导致资金丢失且 setExtra 可将 extra 指向任意地址造成资金被发送到不可控合约。"
+ },
+ "latency_s": 20.66,
+ "usage": {
+  "in": 1007,
+  "out": 1864
+ },
+ "cost_cny": 0.006025,
+ "peak_mult": 1.0
+}

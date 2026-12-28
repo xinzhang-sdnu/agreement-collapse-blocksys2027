@@ -1,0 +1,23 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/main/clean/Ballot.sol",
+ "ts": "2026-12-13T17:15:15",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": false,
+  "type": null,
+  "lines": [],
+  "reason": "合约逻辑完整且使用了防重入和边界检查，未发现明显漏洞"
+ },
+ "latency_s": 2.33,
+ "usage": {
+  "in": 362,
+  "out": 381
+ },
+ "cost_cny": 0.003772,
+ "peak_mult": 1.0
+}

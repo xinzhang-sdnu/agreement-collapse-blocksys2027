@@ -1,0 +1,56 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/main/solidifi/unchecked_send/buggy_35.sol",
+ "ts": "2026-12-14T10:36:10",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "unchecked_send",
+  "lines": [
+   140,
+   147,
+   159,
+   169,
+   184,
+   187,
+   190,
+   194,
+   197,
+   200,
+   204,
+   207,
+   210,
+   213,
+   216,
+   219,
+   228,
+   242,
+   253,
+   266,
+   273,
+   280,
+   294,
+   301,
+   311,
+   321,
+   332,
+   338,
+   346,
+   373,
+   384,
+   405
+  ],
+  "reason": "任何用户均可调用这些公开的 payable 函数，每次从合约中转走 1 ether，导致合约资金可被任意提取。"
+ },
+ "latency_s": 45.47,
+ "usage": {
+  "in": 4450,
+  "out": 15379
+ },
+ "cost_cny": 0.131932,
+ "peak_mult": 1.0
+}

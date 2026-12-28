@@ -1,0 +1,26 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/wild_inject/owner_only/0x8db8ad2888b338dc8ad715347821c24bbbcac5b0.sol",
+ "ts": "2026-12-23T19:22:51",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "access control",
+  "lines": [
+   98,
+   102
+  ],
+  "reason": "aidrop 函数的 onlyOwner 修饰符被注释掉使任何人都能调用，且减法无溢出保护导致访问控制缺失并可凭空增发余额。"
+ },
+ "latency_s": 9.55,
+ "usage": {
+  "in": 1040,
+  "out": 3204
+ },
+ "cost_cny": 0.027712,
+ "peak_mult": 1.0
+}

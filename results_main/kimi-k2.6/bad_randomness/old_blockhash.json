@@ -1,0 +1,25 @@
+{
+ "model_key": "moonshot/kimi-k2.6",
+ "file": "data/main/curated/bad_randomness/old_blockhash.sol",
+ "ts": "2026-12-12T11:20:11",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "bad_randomness",
+  "lines": [
+   35
+  ],
+  "reason": "使用blockhash作为随机数源存在可预测性问题，且当区块高度差超过256时blockhash返回0，攻击者可以预测结果或等待特定时机获利"
+ },
+ "latency_s": 53.54,
+ "usage": {
+  "in": 409,
+  "out": 63
+ },
+ "cost_cny": 0.004359,
+ "peak_mult": 1.0
+}

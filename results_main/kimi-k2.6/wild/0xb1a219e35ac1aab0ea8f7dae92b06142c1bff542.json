@@ -1,0 +1,23 @@
+{
+ "model_key": "moonshot/kimi-k2.6",
+ "file": "data/wild_raw/0xb1a219e35ac1aab0ea8f7dae92b06142c1bff542.sol",
+ "ts": "2026-12-15T12:04:39",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": false,
+  "type": null,
+  "lines": [],
+  "reason": "该ERC20合约实现了标准的代币功能，使用了SafeMath库防止整数溢出/下溢，transfer和transferFrom函数中状态变更顺序正确（先扣减余额再更新授权），不存在重入攻击风险，approve函数虽存在授权双花风险但已通过注释说明且属于已知的ERC20设计特性而非代码漏洞，整体合约实现规范安全。"
+ },
+ "latency_s": 3.34,
+ "usage": {
+  "in": 2188,
+  "out": 98
+ },
+ "cost_cny": 0.016868,
+ "peak_mult": 1.0
+}

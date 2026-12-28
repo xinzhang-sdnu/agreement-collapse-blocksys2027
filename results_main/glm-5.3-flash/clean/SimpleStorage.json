@@ -1,0 +1,23 @@
+{
+ "model_key": "zhipu/glm-5.3-flash",
+ "file": "data/main/clean/SimpleStorage.sol",
+ "ts": "2026-12-13T17:27:58",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": false,
+  "type": null,
+  "lines": [],
+  "reason": "合约功能简单，仅读写一个状态变量，无外部调用、无算术运算、无私有数据泄露风险，不存在常见漏洞。"
+ },
+ "latency_s": 5.98,
+ "usage": {
+  "in": 179,
+  "out": 403
+ },
+ "cost_cny": 0.001272,
+ "peak_mult": 1.0
+}

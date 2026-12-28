@@ -1,0 +1,25 @@
+{
+ "model_key": "dashscope/qwen3.8-flash",
+ "file": "data/main/curated/arithmetic/integer_overflow_multitx_multifunc_feasible.sol",
+ "ts": "2026-12-12T10:51:35",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "integer_overflow",
+  "lines": [
+   25
+  ],
+  "reason": "count -= input 未使用 SafeMath 或边界检查，当 input 大于 count 时会导致 uint256 下溢。"
+ },
+ "latency_s": 7.77,
+ "usage": {
+  "in": 331,
+  "out": 639
+ },
+ "cost_cny": 0.00199,
+ "peak_mult": 1.0
+}

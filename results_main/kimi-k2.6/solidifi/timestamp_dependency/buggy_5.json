@@ -1,0 +1,25 @@
+{
+ "model_key": "moonshot/kimi-k2.6",
+ "file": "data/main/solidifi/timestamp_dependency/buggy_5.sol",
+ "ts": "2026-12-13T22:15:10",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "integer overflow",
+  "lines": [
+   156
+  ],
+  "reason": "TTC合约的_transfer函数中balanceOf[_to] + _value >= balanceOf[_to]的溢出检查在Solidity 0.5.0之前版本可被绕过，且TokenERC20的同名函数第156行使用require(balanceOf[_to] + _value > balanceOf[_to])也存在同样问题，可能导致整数溢出。"
+ },
+ "latency_s": 3.17,
+ "usage": {
+  "in": 3859,
+  "out": 99
+ },
+ "cost_cny": 0.027756,
+ "peak_mult": 1.0
+}

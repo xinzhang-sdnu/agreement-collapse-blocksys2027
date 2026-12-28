@@ -1,0 +1,23 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/wild_raw/0x805843239516234361992e2c9898df5bae48f43c.sol",
+ "ts": "2026-12-15T12:29:51",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": false,
+  "type": null,
+  "lines": [],
+  "reason": "合约仅执行 1:1 代币兑换，外部调用均有 require 检查，未发现明显漏洞"
+ },
+ "latency_s": 51.99,
+ "usage": {
+  "in": 461,
+  "out": 12594
+ },
+ "cost_cny": 0.101674,
+ "peak_mult": 1.0
+}

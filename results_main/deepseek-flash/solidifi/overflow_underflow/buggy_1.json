@@ -1,0 +1,36 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/main/solidifi/overflow_underflow/buggy_1.sol",
+ "ts": "2026-12-13T17:15:09",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "integer_underflow",
+  "lines": [
+   46,
+   47,
+   48,
+   60,
+   61,
+   62,
+   99,
+   100,
+   101,
+   124,
+   125,
+   126
+  ],
+  "reason": "多个 transfer_intou 函数使用 balances[msg.sender] - _value >= 0 作为检查，uint 下溢可绕过余额限制并非法转账。"
+ },
+ "latency_s": 9.71,
+ "usage": {
+  "in": 2387,
+  "out": 3349
+ },
+ "cost_cny": 0.015783,
+ "peak_mult": 1.0
+}

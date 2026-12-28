@@ -1,0 +1,47 @@
+{
+ "model_key": "ark/doubao-seed-2-1-lite-260915",
+ "file": "data/main/solidifi/overflow_underflow/buggy_26.sol",
+ "ts": "2026-12-14T09:42:28",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "integer overflow",
+  "lines": [
+   17,
+   60,
+   77,
+   94,
+   111,
+   127,
+   130,
+   131,
+   132,
+   150,
+   167,
+   184,
+   201,
+   218,
+   235,
+   252,
+   269,
+   286,
+   303,
+   320,
+   337,
+   354,
+   371
+  ],
+  "reason": "合约中多处未使用SafeMath的uint类型运算存在整数溢出/下溢漏洞，可被攻击者利用篡改锁定期、余额等关键状态。"
+ },
+ "latency_s": 3.19,
+ "usage": {
+  "in": 3382,
+  "out": 165
+ },
+ "cost_cny": null,
+ "peak_mult": 1.0
+}

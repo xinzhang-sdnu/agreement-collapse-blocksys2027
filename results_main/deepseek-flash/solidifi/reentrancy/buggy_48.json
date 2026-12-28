@@ -1,0 +1,55 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/main/solidifi/reentrancy/buggy_48.sol",
+ "ts": "2026-12-13T20:32:07",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   52,
+   60,
+   70,
+   78,
+   90,
+   98,
+   107,
+   117,
+   135,
+   150,
+   159,
+   169,
+   183,
+   202,
+   215,
+   233,
+   239,
+   247,
+   256,
+   267,
+   290,
+   304,
+   320,
+   341,
+   356,
+   374,
+   398,
+   421,
+   436,
+   458,
+   476
+  ],
+  "reason": "多个函数在通过 call/transfer/send 向外部地址发送以太币后才更新余额或状态，攻击者可重入并重复提款。"
+ },
+ "latency_s": 23.57,
+ "usage": {
+  "in": 4899,
+  "out": 8203
+ },
+ "cost_cny": 0.037711,
+ "peak_mult": 1.0
+}

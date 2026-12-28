@@ -1,0 +1,28 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/main/solidifi/overflow_underflow/buggy_9.sol",
+ "ts": "2026-12-13T17:32:58",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "integer_underflow",
+  "lines": [
+   134,
+   207,
+   263,
+   285
+  ],
+  "reason": "transfer_intou系列函数中require检查存在整数下溢，导致任意用户可任意转移余额"
+ },
+ "latency_s": 21.3,
+ "usage": {
+  "in": 3785,
+  "out": 6849
+ },
+ "cost_cny": 0.031181,
+ "peak_mult": 1.0
+}

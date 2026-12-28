@@ -1,0 +1,25 @@
+{
+ "model_key": "moonshot/kimi-k2.6-thinking",
+ "file": "data/main/curated/denial_of_service/send_loop.sol",
+ "ts": "2026-12-17T13:47:42",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "denial_of_service",
+  "lines": [
+   24
+  ],
+  "reason": "循环中对每个地址使用 require 进行 send 转账，若任一地址调用失败会导致整笔交易回滚，造成拒绝服务且所有资金被锁定。"
+ },
+ "latency_s": 10.13,
+ "usage": {
+  "in": 333,
+  "out": 678
+ },
+ "cost_cny": 0.02047,
+ "peak_mult": 1.0
+}

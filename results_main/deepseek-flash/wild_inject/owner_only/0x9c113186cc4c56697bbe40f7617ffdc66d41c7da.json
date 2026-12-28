@@ -1,0 +1,28 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/wild_inject/owner_only/0x9c113186cc4c56697bbe40f7617ffdc66d41c7da.sol",
+ "ts": "2026-12-23T20:02:46",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "allowance_not_decreased",
+  "lines": [
+   81,
+   83,
+   84,
+   85
+  ],
+  "reason": "burnFrom 只检查 allowance 却从未扣减 allowance[_from][msg.sender]，导致被授权的 spender 仅凭一次授权即可反复销毁 _from 的任意代币（此外文件顶部的 onlyOwner 注释与代码不符，合约并无任何访问控制）。"
+ },
+ "latency_s": 5.38,
+ "usage": {
+  "in": 1150,
+  "out": 1101
+ },
+ "cost_cny": 0.005554,
+ "peak_mult": 1.0
+}

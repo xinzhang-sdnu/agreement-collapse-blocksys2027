@@ -1,0 +1,25 @@
+{
+ "model_key": "dashscope/qwen3.8-flash",
+ "file": "data/main/curated/arithmetic/integer_overflow_add.sol",
+ "ts": "2026-12-12T10:50:40",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "integer_overflow",
+  "lines": [
+   17
+  ],
+  "reason": "Solidity 0.4.19 中未检查的加法可能导致 uint 整数溢出。"
+ },
+ "latency_s": 3.72,
+ "usage": {
+  "in": 286,
+  "out": 353
+ },
+ "cost_cny": 0.001182,
+ "peak_mult": 1.0
+}

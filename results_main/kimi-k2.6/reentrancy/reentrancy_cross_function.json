@@ -1,0 +1,25 @@
+{
+ "model_key": "moonshot/kimi-k2.6",
+ "file": "data/main/curated/reentrancy/reentrancy_cross_function.sol",
+ "ts": "2026-12-12T11:41:09",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   24
+  ],
+  "reason": "withdrawBalance函数在使用call发送ETH后才更新用户余额，攻击者可在fallback函数中调用transfer将余额转移给其他地址，绕过余额清零操作，实现跨函数重入攻击。"
+ },
+ "latency_s": 1.88,
+ "usage": {
+  "in": 292,
+  "out": 66
+ },
+ "cost_cny": 0.00368,
+ "peak_mult": 1.0
+}

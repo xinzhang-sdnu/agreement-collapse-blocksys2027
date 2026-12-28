@@ -1,0 +1,70 @@
+{
+ "contract": "0x30cc0e266cf33b8eac6a99cbd98e39b890cfd69b",
+ "solc": "0.4.11",
+ "state": "ok",
+ "issues": [
+  {
+   "severity": "Medium",
+   "title": "Exception State",
+   "swc-id": "110",
+   "function": "constructor",
+   "lineno": 6
+  },
+  {
+   "severity": "Medium",
+   "title": "Exception State",
+   "swc-id": "110",
+   "function": "owner()",
+   "lineno": 4
+  },
+  {
+   "severity": "Medium",
+   "title": "Exception State",
+   "swc-id": "110",
+   "function": "constructor",
+   "lineno": 22
+  },
+  {
+   "severity": "Medium",
+   "title": "Exception State",
+   "swc-id": "110",
+   "function": "fallback",
+   "lineno": 22
+  },
+  {
+   "severity": "Medium",
+   "title": "Exception State",
+   "swc-id": "110",
+   "function": "constructor",
+   "lineno": 95
+  },
+  {
+   "severity": "Medium",
+   "title": "Exception State",
+   "swc-id": "110",
+   "function": "fallback",
+   "lineno": 95
+  },
+  {
+   "severity": "High",
+   "title": "Integer Arithmetic Bugs",
+   "swc-id": "101",
+   "function": "mintToken(address,uint256)",
+   "lineno": 137
+  },
+  {
+   "severity": "High",
+   "title": "Integer Arithmetic Bugs",
+   "swc-id": "101",
+   "function": "mintToken(address,uint256)",
+   "lineno": 138
+  },
+  {
+   "severity": "Medium",
+   "title": "Exception State",
+   "swc-id": "110",
+   "function": "buy()",
+   "lineno": 153
+  }
+ ]
+}

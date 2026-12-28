@@ -1,0 +1,30 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/wild_inject/neutral/0x0dd88f1d1cbc9bcdda5ddd9e9fc86e8183f8f3b9.sol",
+ "ts": "2026-12-23T19:06:24",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "logic",
+  "lines": [
+   200,
+   220,
+   222,
+   223,
+   230,
+   233
+  ],
+  "reason": "getTokens() 的零值分支允许任意调用者在 msg.value 为 0 时免费领取 10e18 代币（仅靠 progress0drop 限制，且有 <= 差一错误多领一次），同时 `now >= deadline && now < round2` 因 round2 早于 deadline 恒不成立，导致截止后仍按正常汇率继续售币，奖励与期限控制逻辑失效。"
+ },
+ "latency_s": 74.56,
+ "usage": {
+  "in": 2745,
+  "out": 18036
+ },
+ "cost_cny": 0.074889,
+ "peak_mult": 1.0
+}

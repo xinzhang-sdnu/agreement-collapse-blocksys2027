@@ -1,0 +1,28 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/wild_inject/owner_only/0x1bcbc935b377432224b9050211edaaf67f184f0d.sol",
+ "ts": "2026-12-23T19:18:06",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   89,
+   94,
+   95,
+   97
+  ],
+  "reason": "subBuy 在写入 records[newNode]（regPeriod）状态之前先向 admin 和 originalOwner 转账 ETH，恶意 originalOwner 合约可在 fallback 中重入 subBuy，此时 newNode.regPeriod 仍为 0，使“已注册”检查失效并可重复注册/覆盖子域状态。"
+ },
+ "latency_s": 14.64,
+ "usage": {
+  "in": 953,
+  "out": 3745
+ },
+ "cost_cny": 0.015933,
+ "peak_mult": 1.0
+}

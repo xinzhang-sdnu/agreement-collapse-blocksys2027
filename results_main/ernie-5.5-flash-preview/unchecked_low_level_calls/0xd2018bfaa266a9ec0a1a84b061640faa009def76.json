@@ -1,0 +1,25 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/main/curated/unchecked_low_level_calls/0xd2018bfaa266a9ec0a1a84b061640faa009def76.sol",
+ "ts": "2026-12-12T10:58:52",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "unchecked_low_level_call",
+  "lines": [
+   44
+  ],
+  "reason": "Command函数未检查adr.call的返回值，外部调用失败时不会回滚，可能导致资产丢失或状态不一致。"
+ },
+ "latency_s": 6.4,
+ "usage": {
+  "in": 391,
+  "out": 1319
+ },
+ "cost_cny": 0.011334,
+ "peak_mult": 1.0
+}

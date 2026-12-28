@@ -1,0 +1,52 @@
+{
+ "model_key": "dashscope/qwen3.8-flash",
+ "file": "data/main/solidifi/tod/buggy_50.sol",
+ "ts": "2026-12-14T05:11:41",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "transaction_order_dependence",
+  "lines": [
+   35,
+   41,
+   50,
+   56,
+   65,
+   71,
+   86,
+   92,
+   101,
+   107,
+   116,
+   122,
+   131,
+   137,
+   160,
+   166,
+   304,
+   310,
+   322,
+   328,
+   415,
+   421,
+   461,
+   467,
+   529,
+   535,
+   547,
+   553
+  ],
+  "reason": "任何人可通过 play_TODxx 抢先设置 winner，并在 getReward_TODxx 转账前改变收款人，存在交易顺序依赖/抢跑漏洞。"
+ },
+ "latency_s": 220.16,
+ "usage": {
+  "in": 4172,
+  "out": 13969
+ },
+ "cost_cny": 0.041054,
+ "peak_mult": 1.0
+}

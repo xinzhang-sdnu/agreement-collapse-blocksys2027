@@ -1,0 +1,26 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/main/curated/unchecked_low_level_calls/0x9d06cbafa865037a01d322d3f4222fa3e04e5488.sol",
+ "ts": "2026-12-12T10:57:59",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "unchecked_low_level_calls",
+  "lines": [
+   54,
+   65
+  ],
+  "reason": "未检查 send 返回值，转账失败也不回滚或提示，可能导致资金未成功发送但函数继续执行。"
+ },
+ "latency_s": 6.89,
+ "usage": {
+  "in": 803,
+  "out": 1465
+ },
+ "cost_cny": 0.013326,
+ "peak_mult": 1.0
+}

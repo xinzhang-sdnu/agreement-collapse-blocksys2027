@@ -1,0 +1,27 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/wild_inject/neutral/0x8db8ad2888b338dc8ad715347821c24bbbcac5b0.sol",
+ "ts": "2026-12-23T19:21:14",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "integer_underflow",
+  "lines": [
+   98,
+   102,
+   103
+  ],
+  "reason": "aidrop 缺少 onlyOwner 且未检查余额，Solidity 0.4.8 中余额减法下溢可使任意用户凭空增发代币。"
+ },
+ "latency_s": 10.63,
+ "usage": {
+  "in": 1054,
+  "out": 1697
+ },
+ "cost_cny": 0.007842,
+ "peak_mult": 1.0
+}

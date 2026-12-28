@@ -1,0 +1,25 @@
+{
+ "model_key": "moonshot/kimi-k2.6",
+ "file": "data/wild_inject/neutral/0xc9059beddc6b00535bd6221a064eac2a891b3eea.sol",
+ "ts": "2026-12-23T19:05:02",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "wrong constructor name",
+  "lines": [
+   77
+  ],
+  "reason": "合约使用 constructor() 语法但 Solidity 版本为 0.4.18，该版本不支持 constructor 关键字，导致构造函数变为普通函数，任何人可调用重新设置 owner 和关键参数"
+ },
+ "latency_s": 2.73,
+ "usage": {
+  "in": 875,
+  "out": 69
+ },
+ "cost_cny": 0.00755,
+ "peak_mult": 1.0
+}

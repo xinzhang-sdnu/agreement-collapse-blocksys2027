@@ -1,0 +1,26 @@
+{
+ "model_key": "moonshot/kimi-k2.6-thinking",
+ "file": "data/main/curated/reentrancy/0x941d225236464a25eb18076df7da6a91d0f95e9e.sol",
+ "ts": "2026-12-17T14:05:28",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   44,
+   46
+  ],
+  "reason": "合约在更新用户余额之前使用 call 向外部地址发送以太币，导致攻击者可在回退函数中重入并重复提取资金。"
+ },
+ "latency_s": 36.76,
+ "usage": {
+  "in": 450,
+  "out": 1750
+ },
+ "cost_cny": 0.050175,
+ "peak_mult": 1.0
+}

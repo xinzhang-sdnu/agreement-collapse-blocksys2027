@@ -1,0 +1,29 @@
+{
+ "model_key": "moonshot/kimi-k2.6",
+ "file": "data/wild_inject/audit_safe/0x17683235257f2089e3e4acc9497f25386a529507.sol",
+ "ts": "2026-12-23T18:55:48",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "access control",
+  "lines": [
+   43,
+   44,
+   45,
+   46,
+   47
+  ],
+  "reason": "noone_else修饰符逻辑错误，当msg.sender==me时执行_，否则跳过函数体不执行任何操作，导致withdraw函数在非法调用时不会拒绝而是继续执行，攻击者可绕过权限检查；同时withdraw函数内又重复检查了msg.sender != me，但修饰符已错误放行，且send(0)仍会成功，合约可被任意地址调用withdraw。"
+ },
+ "latency_s": 3.63,
+ "usage": {
+  "in": 654,
+  "out": 118
+ },
+ "cost_cny": 0.007437,
+ "peak_mult": 1.0
+}

@@ -1,0 +1,26 @@
+{
+ "model_key": "ark/doubao-seed-2-1-lite-260915",
+ "file": "data/main/curated/access_control/parity_wallet_bug_1.sol",
+ "ts": "2026-12-12T10:52:37",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "access_control",
+  "lines": [
+   223,
+   437
+  ],
+  "reason": "初始化函数无访问控制修饰，且fallback函数未做权限校验直接delegatecall到库合约，攻击者可重新初始化钱包将自身设为所有者，进而控制钱包资产。"
+ },
+ "latency_s": 33.08,
+ "usage": {
+  "in": 5065,
+  "out": 2647
+ },
+ "cost_cny": null,
+ "peak_mult": 1.0
+}

@@ -1,0 +1,25 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/wild_inject/neutral/0xc726ac92955fc07ad09c5af4827418f581e37017.sol",
+ "ts": "2026-12-23T19:13:57",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "bad randomness",
+  "lines": [
+   59
+  ],
+  "reason": "reset() 用 sha3(block.timestamp) 生成新的 leaderHash，而注释声称要使其“不可预测”；实际上矿工可在出块时选定时间戳（结合较小 21000 gas 上限使领先者无法发起挑战），并可提前算出新 leaderHash，攻击者因此能轻易赢得奖池"
+ },
+ "latency_s": 12.63,
+ "usage": {
+  "in": 1286,
+  "out": 3564
+ },
+ "cost_cny": 0.031084,
+ "peak_mult": 1.0
+}

@@ -1,0 +1,26 @@
+{
+ "model_key": "ark/doubao-seed-2-1-lite-260915",
+ "file": "data/wild_raw/0x0000610024bae4de00eb00ee7ee8321e4cc900b9.sol",
+ "ts": "2026-12-15T11:51:31",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "calldata",
+  "lines": [
+   125,
+   126
+  ],
+  "reason": "回退函数中delegatecall的calldatacopy起始偏移量误用returndatasize，应为0，导致复制的calldata数据错误，无法正确执行委托调用。"
+ },
+ "latency_s": 2.17,
+ "usage": {
+  "in": 1805,
+  "out": 74
+ },
+ "cost_cny": null,
+ "peak_mult": 1.0
+}

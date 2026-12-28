@@ -1,0 +1,25 @@
+{
+ "model_key": "moonshot/kimi-k2.6",
+ "file": "data/main/curated/front_running/FindThisHash.sol",
+ "ts": "2026-12-12T11:25:06",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "front_running",
+  "lines": [
+   17
+  ],
+  "reason": "该合约存在抢跑攻击漏洞，攻击者可以监听内存池中的 solution 交易，获取明文答案后提高 gas 价格抢先提交交易，从而窃取奖励。"
+ },
+ "latency_s": 1.89,
+ "usage": {
+  "in": 262,
+  "out": 62
+ },
+ "cost_cny": 0.003377,
+ "peak_mult": 1.0
+}

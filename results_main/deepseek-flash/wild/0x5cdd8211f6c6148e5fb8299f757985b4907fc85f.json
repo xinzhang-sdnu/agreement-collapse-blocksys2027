@@ -1,0 +1,23 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/wild_raw/0x5cdd8211f6c6148e5fb8299f757985b4907fc85f.sol",
+ "ts": "2026-12-15T10:32:23",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": false,
+  "type": null,
+  "lines": [],
+  "reason": "合约基于 OpenZeppelin 标准模式，购买前更新状态并用 transfer 转发资金无重入风险，铸币与关键函数均有 onlyOwner/canMint/时间与上限校验，未发现可由外部攻击者利用的漏洞。"
+ },
+ "latency_s": 39.71,
+ "usage": {
+  "in": 5498,
+  "out": 9575
+ },
+ "cost_cny": 0.087596,
+ "peak_mult": 2.0
+}

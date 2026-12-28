@@ -1,0 +1,50 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/main/solidifi/unhandled_exceptions/buggy_22.sol",
+ "ts": "2026-12-14T11:00:38",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "unchecked_external_call",
+  "lines": [
+   11,
+   32,
+   39,
+   48,
+   59,
+   68,
+   76,
+   86,
+   95,
+   105,
+   110,
+   115,
+   193,
+   197,
+   201,
+   206,
+   218,
+   229,
+   247,
+   251,
+   263,
+   267,
+   366,
+   406,
+   470,
+   557
+  ],
+  "reason": "合约中多个公开函数在 send/call 后未检查返回值，存在 unchecked external call 漏洞。"
+ },
+ "latency_s": 78.3,
+ "usage": {
+  "in": 4479,
+  "out": 21423
+ },
+ "cost_cny": 0.180342,
+ "peak_mult": 1.0
+}

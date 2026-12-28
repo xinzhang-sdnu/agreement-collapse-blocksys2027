@@ -1,0 +1,52 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/main/solidifi/reentrancy/buggy_20.sol",
+ "ts": "2026-12-14T09:25:57",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   33,
+   34,
+   36,
+   41,
+   44,
+   48,
+   56,
+   59,
+   61,
+   72,
+   76,
+   80,
+   87,
+   91,
+   109,
+   111,
+   144,
+   148,
+   171,
+   173,
+   187,
+   189,
+   200,
+   203,
+   215,
+   220,
+   226,
+   232
+  ],
+  "reason": "多处提款函数先通过 call/transfer/send 向外部地址转账、之后才把余额清零（违反 checks-effects-interactions），攻击者可在 fallback 中重入重复取走余额，buyTicket 类函数也存在类似的重入/漏洞模式。"
+ },
+ "latency_s": 3.92,
+ "usage": {
+  "in": 4748,
+  "out": 1224
+ },
+ "cost_cny": 0.019288,
+ "peak_mult": 1.0
+}

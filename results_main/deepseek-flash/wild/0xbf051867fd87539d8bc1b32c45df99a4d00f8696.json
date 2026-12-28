@@ -1,0 +1,28 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/wild_raw/0xbf051867fd87539d8bc1b32c45df99a4d00f8696.sol",
+ "ts": "2026-12-15T10:56:05",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "logic_flaw",
+  "lines": [
+   108,
+   111,
+   147,
+   152
+  ],
+  "reason": "紧急停止开关 isRunning 只加在 transfer 上，而未加在 transferFrom（及 approve）上，导致 stopped 期间持有授权的账户仍可通过 transferFrom 转移代币，暂停机制被绕过。"
+ },
+ "latency_s": 62.95,
+ "usage": {
+  "in": 1421,
+  "out": 8715
+ },
+ "cost_cny": 0.072562,
+ "peak_mult": 2.0
+}

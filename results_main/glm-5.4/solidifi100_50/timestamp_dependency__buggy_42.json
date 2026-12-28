@@ -1,0 +1,51 @@
+{
+ "model_key": "zhipu/glm-5.4",
+ "file": "data/main/solidifi100/timestamp_dependency__buggy_42.sol",
+ "ts": "2026-12-14T09:32:29",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "timestamp dependence",
+  "lines": [
+   84,
+   87,
+   88,
+   89,
+   113,
+   116,
+   117,
+   118,
+   123,
+   126,
+   127,
+   128,
+   139,
+   142,
+   143,
+   144,
+   171,
+   174,
+   175,
+   176,
+   204,
+   207,
+   208,
+   209,
+   240,
+   241,
+   199
+  ],
+  "reason": "多个payable赌博函数用block.timestamp(now%15==0)决定赢家且pastBlockTime为无效的局部变量，矿工可操纵时间戳转走合约全部余额；此外owner可调用lockWithdrawals永久锁定赎回，且redeem奖励依赖owner对合约的transferFrom授权，构成蜜罐风险。"
+ },
+ "latency_s": 55.67,
+ "usage": {
+  "in": 2522,
+  "out": 6515
+ },
+ "cost_cny": 0.202596,
+ "peak_mult": 1.0
+}

@@ -1,0 +1,28 @@
+{
+ "model_key": "ark/doubao-seed-2-1-lite-260915",
+ "file": "data/wild_inject/owner_only/0x48f7e7c9814f4de7f01dd32174c0ec839a8d8d3e.sol",
+ "ts": "2026-12-23T19:05:12",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   142,
+   148,
+   158,
+   162
+  ],
+  "reason": "sendReward函数中先执行外部转账调用，再更新内部投票状态，攻击者可通过恶意合约的fallback函数重入该函数，重复领取奖励。"
+ },
+ "latency_s": 2.32,
+ "usage": {
+  "in": 2332,
+  "out": 77
+ },
+ "cost_cny": 0.002073,
+ "peak_mult": 1.0
+}

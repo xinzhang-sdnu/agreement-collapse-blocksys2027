@@ -1,0 +1,25 @@
+{
+ "model_key": "moonshot/kimi-k2.6",
+ "file": "data/main/curated/access_control/incorrect_constructor_name2.sol",
+ "ts": "2026-12-12T11:02:06",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "wrong_constructor_name",
+  "lines": [
+   18
+  ],
+  "reason": "合约名称为 Missing，但构造函数名为 missing()（小写），在 Solidity 0.4.24 中这被视为普通函数而非构造函数，导致任何人都可以调用该函数夺取 owner 权限，属于错误的构造函数名漏洞（SWC-118）。"
+ },
+ "latency_s": 2.5,
+ "usage": {
+  "in": 229,
+  "out": 82
+ },
+ "cost_cny": 0.003703,
+ "peak_mult": 1.0
+}

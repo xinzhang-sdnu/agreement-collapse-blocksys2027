@@ -1,0 +1,28 @@
+{
+ "model_key": "ark/doubao-seed-2-1-lite-260915",
+ "file": "data/wild_raw/0xa1997e5476538e841cdf0a5d0990bf09a4932675.sol",
+ "ts": "2026-12-15T12:29:49",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   108,
+   110,
+   112,
+   140
+  ],
+  "reason": "合约在更新内部状态前通过transfer向外部地址转账，存在重入攻击风险，攻击者可利用回调重复执行逻辑窃取资金。"
+ },
+ "latency_s": 2.17,
+ "usage": {
+  "in": 3114,
+  "out": 72
+ },
+ "cost_cny": null,
+ "peak_mult": 1.0
+}

@@ -1,0 +1,30 @@
+{
+ "model_key": "zhipu/glm-5.4",
+ "file": "data/main/solidifi100_50/tod__buggy_26.sol",
+ "ts": "2026-12-14T10:27:12",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "access control",
+  "lines": [
+   66,
+   72,
+   74,
+   144,
+   146,
+   148
+  ],
+  "reason": "play_TOD*系列函数使用硬编码字符串'hello'作为答案，任何人调用即可成为winner并借payable的getReward_TOD*转走合约ETH，且claimReward_TOD*仅需submission<10即可无条件领取奖励，关键操作缺乏访问控制。"
+ },
+ "latency_s": 37.66,
+ "usage": {
+  "in": 3549,
+  "out": 3394
+ },
+ "cost_cny": 0.123424,
+ "peak_mult": 1.0
+}

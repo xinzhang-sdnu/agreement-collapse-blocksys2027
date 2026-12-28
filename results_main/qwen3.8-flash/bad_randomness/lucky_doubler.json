@@ -1,0 +1,29 @@
+{
+ "model_key": "dashscope/qwen3.8-flash",
+ "file": "data/main/curated/bad_randomness/lucky_doubler.sol",
+ "ts": "2026-12-12T10:53:30",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "bad_randomness",
+  "lines": [
+   127,
+   128,
+   129,
+   130,
+   132
+  ],
+  "reason": "rand 函数使用 block.blockhash(block.number - 1) 等链上可预测且可被矿工影响的数据生成随机数，导致随机选择待支付条目不安全。"
+ },
+ "latency_s": 20.56,
+ "usage": {
+  "in": 1675,
+  "out": 2708
+ },
+ "cost_cny": 0.008652,
+ "peak_mult": 1.0
+}

@@ -1,0 +1,27 @@
+{
+ "model_key": "ark/doubao-seed-2-1-lite-260915",
+ "file": "data/main/curated/unchecked_low_level_calls/0xb620cee6b52f96f3c6b253e6eea556aa2d214a99.sol",
+ "ts": "2026-12-12T11:06:53",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "unchecked low-level call",
+  "lines": [
+   100,
+   106,
+   133
+  ],
+  "reason": "合约中多处使用未检查返回值的低级call调用，无法判断调用是否成功，可能导致资金丢失或逻辑异常。"
+ },
+ "latency_s": 2.03,
+ "usage": {
+  "in": 1260,
+  "out": 66
+ },
+ "cost_cny": null,
+ "peak_mult": 1.0
+}

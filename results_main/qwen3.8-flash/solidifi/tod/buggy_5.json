@@ -1,0 +1,27 @@
+{
+ "model_key": "dashscope/qwen3.8-flash",
+ "file": "data/main/solidifi/tod/buggy_5.sol",
+ "ts": "2026-12-14T05:10:06",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "transaction_ordering_dependence",
+  "lines": [
+   11,
+   13,
+   19
+  ],
+  "reason": "合约通过公开的 play/getReward 函数让最后提交正确 guess 的地址获得奖励，攻击者可抢跑交易改变 winner，存在交易顺序依赖漏洞。"
+ },
+ "latency_s": 94.41,
+ "usage": {
+  "in": 6252,
+  "out": 11280
+ },
+ "cost_cny": 0.035458,
+ "peak_mult": 1.0
+}

@@ -1,0 +1,25 @@
+{
+ "model_key": "zhipu/glm-5.3-flash",
+ "file": "data/main/curated/front_running/FindThisHash.sol",
+ "ts": "2026-12-12T11:00:13",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "front-running",
+  "lines": [
+   17
+  ],
+  "reason": "solve 函数将明文 solution 提交到公开链上，攻击者可在内存池中看到该交易并抢先提交相同答案获取奖励，存在抢跑漏洞"
+ },
+ "latency_s": 7.44,
+ "usage": {
+  "in": 272,
+  "out": 473
+ },
+ "cost_cny": 0.001542,
+ "peak_mult": 1.0
+}

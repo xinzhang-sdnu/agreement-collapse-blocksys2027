@@ -1,0 +1,26 @@
+{
+ "model_key": "zhipu/glm-5.3-flash",
+ "file": "data/main/curated/access_control/rubixi.sol",
+ "ts": "2026-12-12T10:49:30",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "access_control",
+  "lines": [
+   23,
+   24
+  ],
+  "reason": "合约名为 Rubixi 但构造函数命名为 DynamicPyramid，使其成为任何人都能调用的公开函数，攻击者可将自己设为 creator 从而获取收取费用、更改乘数等管理员权限"
+ },
+ "latency_s": 12.46,
+ "usage": {
+  "in": 1401,
+  "out": 842
+ },
+ "cost_cny": 0.003478,
+ "peak_mult": 1.0
+}

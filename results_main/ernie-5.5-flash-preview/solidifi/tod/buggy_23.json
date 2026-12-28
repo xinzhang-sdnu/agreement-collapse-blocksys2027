@@ -1,0 +1,46 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/main/solidifi/tod/buggy_23.sol",
+ "ts": "2026-12-14T09:37:51",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   150,
+   151,
+   236,
+   237,
+   264,
+   265,
+   296,
+   297,
+   328,
+   329,
+   361,
+   362,
+   449,
+   450,
+   481,
+   482,
+   513,
+   514,
+   576,
+   577,
+   678,
+   679
+  ],
+  "reason": "多个 claimReward 函数在更新 claimed 标志前先向外部地址转账，存在重入重复领取风险。"
+ },
+ "latency_s": 67.45,
+ "usage": {
+  "in": 5561,
+  "out": 19072
+ },
+ "cost_cny": 0.163698,
+ "peak_mult": 1.0
+}

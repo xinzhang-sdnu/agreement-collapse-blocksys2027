@@ -1,0 +1,25 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/main/curated/unchecked_low_level_calls/0x958a8f594101d2c0485a52319f29b2647f2ebc06.sol",
+ "ts": "2026-12-12T10:57:54",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "unchecked_low_level_calls",
+  "lines": [
+   55
+  ],
+  "reason": "execute 函数发起的 _dst.call.value(_value)(_data) 未检查返回的 success 值，调用失败时不会回滚，属于未检查的低层调用漏洞。"
+ },
+ "latency_s": 3.4,
+ "usage": {
+  "in": 1092,
+  "out": 966
+ },
+ "cost_cny": 0.009912,
+ "peak_mult": 1.0
+}

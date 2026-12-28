@@ -1,0 +1,25 @@
+{
+ "model_key": "moonshot/kimi-k2.6-thinking",
+ "file": "data/main/curated/unchecked_low_level_calls/0xe09b1ab8111c2729a76f16de96bc86a7af837928.sol",
+ "ts": "2026-12-17T17:09:30",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "unchecked_low_level_calls",
+  "lines": [
+   150
+  ],
+  "reason": "whale.call 的返回值未被检查，若调用失败不会回滚交易，但后续仍会累加 totalAmountToWhale，导致合约记账与实际资金转移不一致。"
+ },
+ "latency_s": 58.98,
+ "usage": {
+  "in": 3019,
+  "out": 2635
+ },
+ "cost_cny": 0.090769,
+ "peak_mult": 1.0
+}

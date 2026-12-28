@@ -1,0 +1,33 @@
+{
+ "model_key": "ark/doubao-seed-2-1-lite-260915",
+ "file": "data/wild_inject/audit_safe/0x9c113186cc4c56697bbe40f7617ffdc66d41c7da.sol",
+ "ts": "2026-12-23T18:58:19",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "integer overflow",
+  "lines": [
+   43,
+   44,
+   70,
+   71,
+   84,
+   92,
+   93,
+   101,
+   102
+  ],
+  "reason": "合约未使用SafeMath库，所有余额增减、totalSupply更新操作均未做溢出防护，攻击者可通过构造恶意交易触发整数溢出，篡改账户余额或代币总供应量。"
+ },
+ "latency_s": 2.29,
+ "usage": {
+  "in": 1367,
+  "out": 99
+ },
+ "cost_cny": 0.001361,
+ "peak_mult": 1.0
+}

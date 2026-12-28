@@ -1,0 +1,25 @@
+{
+ "model_key": "dashscope/qwen3.8-flash",
+ "file": "data/main/curated/reentrancy/etherstore.sol",
+ "ts": "2026-12-12T11:00:34",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   27
+  ],
+  "reason": "在更新余额和提现时间前向 msg.sender 发起外部调用，攻击者可重入 withdrawFunds 绕过限制并重复提取资金。"
+ },
+ "latency_s": 6.73,
+ "usage": {
+  "in": 412,
+  "out": 592
+ },
+ "cost_cny": 0.001928,
+ "peak_mult": 1.0
+}

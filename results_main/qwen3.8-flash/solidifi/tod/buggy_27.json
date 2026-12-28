@@ -1,0 +1,33 @@
+{
+ "model_key": "dashscope/qwen3.8-flash",
+ "file": "data/main/solidifi/tod/buggy_27.sol",
+ "ts": "2026-12-14T03:25:22",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "transaction_ordering_dependence",
+  "lines": [
+   65,
+   69,
+   70,
+   110,
+   114,
+   120,
+   236,
+   240,
+   241
+  ],
+  "reason": "合约中多个 claimReward/play/getReward 函数允许任何人通过抢先交易领取奖励，存在交易顺序依赖漏洞。"
+ },
+ "latency_s": 112.24,
+ "usage": {
+  "in": 7920,
+  "out": 13748
+ },
+ "cost_cny": 0.043456,
+ "peak_mult": 1.0
+}

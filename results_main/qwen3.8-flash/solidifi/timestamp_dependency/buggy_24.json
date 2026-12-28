@@ -1,0 +1,54 @@
+{
+ "model_key": "dashscope/qwen3.8-flash",
+ "file": "data/main/solidifi/timestamp_dependency/buggy_24.sol",
+ "ts": "2026-12-14T00:53:12",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "timestamp_dependence",
+  "lines": [
+   241,
+   246,
+   247,
+   251,
+   256,
+   257,
+   271,
+   276,
+   277,
+   301,
+   306,
+   307,
+   493,
+   498,
+   499,
+   516,
+   521,
+   522,
+   547,
+   552,
+   553,
+   695,
+   700,
+   701,
+   728,
+   733,
+   734,
+   765,
+   770,
+   771
+  ],
+  "reason": "多个公开 payable 函数使用 now/block.timestamp 作为可预测的中奖条件，且 pastBlockTime 仅为局部变量无法限制每块一次，攻击者可等待时间戳满足时调用并转走合约余额。"
+ },
+ "latency_s": 232.04,
+ "usage": {
+  "in": 10641,
+  "out": 15431
+ },
+ "cost_cny": 0.050177,
+ "peak_mult": 1.0
+}

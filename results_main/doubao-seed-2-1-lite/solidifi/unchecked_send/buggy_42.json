@@ -1,0 +1,56 @@
+{
+ "model_key": "ark/doubao-seed-2-1-lite-260915",
+ "file": "data/main/solidifi/unchecked_send/buggy_42.sol",
+ "ts": "2026-12-14T07:02:02",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "unchecked withdrawal",
+  "lines": [
+   14,
+   20,
+   26,
+   34,
+   44,
+   54,
+   64,
+   74,
+   84,
+   94,
+   104,
+   114,
+   124,
+   134,
+   144,
+   154,
+   164,
+   174,
+   184,
+   194,
+   204,
+   214,
+   224,
+   234,
+   244,
+   254,
+   264,
+   274,
+   284,
+   294,
+   304,
+   314
+  ],
+  "reason": "所有bug_unchk_send*函数直接向调用者转账1ether，未检查合约余额是否充足、调用者权限及转账结果，可被任意调用导致合约资金被耗尽"
+ },
+ "latency_s": 2.81,
+ "usage": {
+  "in": 2137,
+  "out": 211
+ },
+ "cost_cny": null,
+ "peak_mult": 1.0
+}

@@ -1,0 +1,25 @@
+{
+ "model_key": "moonshot/kimi-k2.6",
+ "file": "data/wild_truth73/0xb04cfa8a26d602fb50232cee0daf29060264e04b.sol",
+ "ts": "2026-12-23T15:04:23",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "access control",
+  "lines": [
+   289
+  ],
+  "reason": "setUpgradeAgent函数中调用upgradeAgent.originalSupply()时未检查agent是否为合约地址，若agent为EOA会导致调用失败；更严重的是upgrade函数中直接调用upgradeAgent.upgradeFrom()，若agent为恶意合约或地址可控，可能造成资金损失，且setUpgradeAgent中isUpgradeAgent()检查可被绕过"
+ },
+ "latency_s": 2.39,
+ "usage": {
+  "in": 3878,
+  "out": 94
+ },
+ "cost_cny": 0.027745,
+ "peak_mult": 1.0
+}

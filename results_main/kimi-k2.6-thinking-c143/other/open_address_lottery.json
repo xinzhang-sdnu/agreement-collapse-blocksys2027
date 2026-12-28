@@ -1,0 +1,25 @@
+{
+ "model_key": "moonshot/kimi-k2.6-thinking",
+ "file": "data/main/curated/other/open_address_lottery.sol",
+ "ts": "2026-12-17T13:53:42",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "uninitialized storage pointer",
+  "lines": [
+   91
+  ],
+  "reason": "函数内声明的结构体变量未指定数据位置且未初始化，默认作为storage指针指向slot 0，导致赋值操作会覆盖owner、secretSeed、LuckyNumber等关键状态变量。"
+ },
+ "latency_s": 95.86,
+ "usage": {
+  "in": 1049,
+  "out": 5843
+ },
+ "cost_cny": 0.164579,
+ "peak_mult": 1.0
+}

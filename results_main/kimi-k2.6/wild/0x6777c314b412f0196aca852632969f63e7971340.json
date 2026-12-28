@@ -1,0 +1,30 @@
+{
+ "model_key": "moonshot/kimi-k2.6",
+ "file": "data/wild_raw/0x6777c314b412f0196aca852632969f63e7971340.sol",
+ "ts": "2026-12-15T11:59:16",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   386,
+   387,
+   388,
+   389,
+   390,
+   391
+  ],
+  "reason": "__callback函数中先执行sender.send(releasedEther)进行外部调用，之后才删除oraclizeRequests和tasks状态，且未使用checks-effects-interactions模式，存在重入攻击风险；虽然send有2300gas限制，但callback调用也可能导致重入问题。"
+ },
+ "latency_s": 4.7,
+ "usage": {
+  "in": 6180,
+  "out": 100
+ },
+ "cost_cny": 0.04287,
+ "peak_mult": 1.0
+}

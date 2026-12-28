@@ -1,0 +1,32 @@
+{
+ "model_key": "moonshot/kimi-k2.6",
+ "file": "data/main/solidifi/unchecked_send/buggy_39.sol",
+ "ts": "2026-12-14T11:34:46",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "access control",
+  "lines": [
+   8,
+   12,
+   16,
+   20,
+   35,
+   47,
+   59,
+   71
+  ],
+  "reason": "多个函数（bug_unchk_send20/32/4/7/31/14/30/13/23/8/27）均无访问控制修饰符，允许任意调用者通过transfer提取合约中的ETH，造成资金盗窃风险。"
+ },
+ "latency_s": 3.98,
+ "usage": {
+  "in": 676,
+  "out": 100
+ },
+ "cost_cny": 0.007094,
+ "peak_mult": 1.0
+}

@@ -1,0 +1,39 @@
+{
+ "model_key": "ark/doubao-seed-2-1-lite-260915",
+ "file": "data/main/solidifi/reentrancy/buggy_41.sol",
+ "ts": "2026-12-13T23:51:37",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   15,
+   25,
+   36,
+   49,
+   63,
+   76,
+   91,
+   106,
+   142,
+   160,
+   178,
+   194,
+   211,
+   230,
+   249
+  ],
+  "reason": "合约中多个函数在完成外部以太币转账后才更新状态变量，攻击者可通过恶意合约的fallback函数重入这些函数，重复提取以太币或破坏状态逻辑，造成资金损失。"
+ },
+ "latency_s": 3.49,
+ "usage": {
+  "in": 3386,
+  "out": 134
+ },
+ "cost_cny": null,
+ "peak_mult": 1.0
+}

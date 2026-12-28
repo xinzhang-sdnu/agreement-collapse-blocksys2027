@@ -1,0 +1,23 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/wild_truth73/0x2169cce281717d204fa0ecf846a6171e96234d72.sol",
+ "ts": "2026-12-23T17:00:08",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": false,
+  "type": null,
+  "lines": [],
+  "reason": "基于Zeppelin标准ERC20实现，使用SafeMath防止溢出，权限受onlyOwner控制，没有重入、整数溢出或未授权访问等漏洞。"
+ },
+ "latency_s": 2.24,
+ "usage": {
+  "in": 3149,
+  "out": 134
+ },
+ "cost_cny": 0.00737,
+ "peak_mult": 2.0
+}

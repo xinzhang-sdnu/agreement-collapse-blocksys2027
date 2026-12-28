@@ -1,0 +1,26 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/main/curated/denial_of_service/dos_simple.sol",
+ "ts": "2026-12-12T09:39:42",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "denial_of_service",
+  "lines": [
+   17,
+   18
+  ],
+  "reason": "循环固定执行350次数组push，消耗大量gas，可能超过区块gas上限，导致函数无法被成功调用（DoS）。"
+ },
+ "latency_s": 2.87,
+ "usage": {
+  "in": 305,
+  "out": 560
+ },
+ "cost_cny": 0.002545,
+ "peak_mult": 1.0
+}

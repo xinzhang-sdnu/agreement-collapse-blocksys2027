@@ -1,0 +1,25 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/wild_raw/0xca16790e9bb125392960e78befff1d4df4cb5b58.sol",
+ "ts": "2026-12-15T12:55:19",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "bad randomness",
+  "lines": [
+   33
+  ],
+  "reason": "使用 blockhash 作为随机数来源，可被矿工或玩家预测和操纵，导致中奖结果不安全。"
+ },
+ "latency_s": 42.79,
+ "usage": {
+  "in": 504,
+  "out": 9491
+ },
+ "cost_cny": 0.076936,
+ "peak_mult": 1.0
+}

@@ -1,0 +1,26 @@
+{
+ "model_key": "dashscope/qwen3.8-flash",
+ "file": "data/main/curated/access_control/parity_wallet_bug_1.sol",
+ "ts": "2026-12-12T10:46:02",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "access_control",
+  "lines": [
+   223,
+   437
+  ],
+  "reason": "WalletLibrary.initWallet 缺少权限校验且 Wallet fallback 可 delegatecall 任意库函数，攻击者可重置所有权并夺取资金。"
+ },
+ "latency_s": 70.92,
+ "usage": {
+  "in": 4814,
+  "out": 8046
+ },
+ "cost_cny": 0.025575,
+ "peak_mult": 1.0
+}

@@ -1,0 +1,29 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/wild_truth73/0x30cc0e266cf33b8eac6a99cbd98e39b890cfd69b.sol",
+ "ts": "2026-12-23T17:01:46",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "access_control",
+  "lines": [
+   161,
+   162,
+   163,
+   164,
+   165
+  ],
+  "reason": "被冻结账户的转账/授权路径虽被拦截，但 sell() 未检查 frozenAccount，冻结资金仍可通过卖出换成以太币，绕过冻结管控。"
+ },
+ "latency_s": 56.03,
+ "usage": {
+  "in": 1840,
+  "out": 5951
+ },
+ "cost_cny": 0.051288,
+ "peak_mult": 2.0
+}

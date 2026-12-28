@@ -1,0 +1,23 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/wild_truth73/0x0b1388b295223252f6c023d1c7d994db285be072.sol",
+ "ts": "2026-12-23T14:53:01",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": false,
+  "type": null,
+  "lines": [],
+  "reason": "合约所有资产转移函数均受 onlyOwner 修饰，无重入、溢出或权限绕过问题（仅 transferOwnership 中事件参数顺序有小瑕疵，不构成安全漏洞）。"
+ },
+ "latency_s": 4.17,
+ "usage": {
+  "in": 937,
+  "out": 269
+ },
+ "cost_cny": 0.004026,
+ "peak_mult": 2.0
+}

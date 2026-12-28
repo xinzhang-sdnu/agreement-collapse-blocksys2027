@@ -1,0 +1,26 @@
+{
+ "model_key": "ark/doubao-seed-2-1-lite-260915",
+ "file": "data/wild_raw/0x014324b2307b1a578e3d64aa36e6e4b22b118061.sol",
+ "ts": "2026-12-15T11:51:35",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "business logic",
+  "lines": [
+   343,
+   344
+  ],
+  "reason": "payDailyIncomeForInvestor函数中，当times大于ONE_DAY时，直接修改投资时间戳并更新用户lastMaxOut，可被管理员利用篡改用户收益计算的时间基准，导致收益计算错误。"
+ },
+ "latency_s": 2.97,
+ "usage": {
+  "in": 8893,
+  "out": 78
+ },
+ "cost_cny": null,
+ "peak_mult": 1.0
+}

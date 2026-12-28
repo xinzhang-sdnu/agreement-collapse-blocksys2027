@@ -1,0 +1,25 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/wild_raw/0x6a8d7d37870cfc7abf7a316412bab5ed9c3aba34.sol",
+ "ts": "2026-12-15T12:21:48",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "bad randomness",
+  "lines": [
+   353
+  ],
+  "reason": "rand 函数使用 block.blockhash 作为随机源，结果确定且可被攻击者预先计算和操纵，从而作弊赢取奖金"
+ },
+ "latency_s": 26.21,
+ "usage": {
+  "in": 3470,
+  "out": 9477
+ },
+ "cost_cny": 0.082756,
+ "peak_mult": 1.0
+}

@@ -1,0 +1,28 @@
+{
+ "model_key": "dashscope/qwen3.8-flash",
+ "file": "data/wild_inject/neutral/0xc6e9292aca1d29808817f189101d718f965155d7.sol",
+ "ts": "2026-12-23T19:20:09",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "dos",
+  "lines": [
+   82,
+   83,
+   84,
+   85
+  ],
+  "reason": "当代币 transfer 返回 false 时循环索引不递增，导致无限循环和拒绝服务。"
+ },
+ "latency_s": 23.56,
+ "usage": {
+  "in": 741,
+  "out": 2247
+ },
+ "cost_cny": 0.00666,
+ "peak_mult": 1.0
+}

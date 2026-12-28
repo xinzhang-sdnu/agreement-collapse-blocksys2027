@@ -1,0 +1,26 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/main/curated/reentrancy/0x8c7777c45481dba411450c228cb692ac3d550344.sol",
+ "ts": "2026-12-12T10:52:18",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   41,
+   43
+  ],
+  "reason": "CashOut 在第 41 行先用 msg.sender.call 向外转账，之后第 43 行才扣减余额，攻击者可在接收函数中重复调用 CashOut 掏空合约余额。"
+ },
+ "latency_s": 2.08,
+ "usage": {
+  "in": 475,
+  "out": 558
+ },
+ "cost_cny": 0.005414,
+ "peak_mult": 1.0
+}

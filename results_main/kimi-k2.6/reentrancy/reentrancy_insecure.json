@@ -1,0 +1,25 @@
+{
+ "model_key": "moonshot/kimi-k2.6",
+ "file": "data/main/curated/reentrancy/reentrancy_insecure.sol",
+ "ts": "2026-12-12T11:42:07",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   17
+  ],
+  "reason": "合约在更新用户余额前先通过call发送Ether，攻击者可在fallback函数中递归调用withdrawBalance，重复提取资金。"
+ },
+ "latency_s": 2.27,
+ "usage": {
+  "in": 251,
+  "out": 54
+ },
+ "cost_cny": 0.003089,
+ "peak_mult": 1.0
+}

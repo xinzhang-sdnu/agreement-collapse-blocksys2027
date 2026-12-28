@@ -1,0 +1,28 @@
+{
+ "model_key": "ark/doubao-seed-2-1-lite-260915",
+ "file": "data/wild_inject/neutral/0x0dd88f1d1cbc9bcdda5ddd9e9fc86e8183f8f3b9.sol",
+ "ts": "2026-12-23T19:00:19",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "integer overflow",
+  "lines": [
+   104,
+   105,
+   106,
+   107
+  ],
+  "reason": "合约使用的Solidity ^0.4.24版本不支持原生整数溢出检查，round1、round2、deadline三个时间变量在部署时通过now加天数计算，存在整数溢出风险，可被攻击者利用绕过时间限制逻辑。"
+ },
+ "latency_s": 123.06,
+ "usage": {
+  "in": 3240,
+  "out": 96
+ },
+ "cost_cny": 0.002851,
+ "peak_mult": 1.0
+}

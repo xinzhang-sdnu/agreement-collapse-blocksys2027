@@ -1,0 +1,29 @@
+{
+ "model_key": "moonshot/kimi-k2.6",
+ "file": "data/wild_inject/audit_safe/0x1e6b7d459af96e916548d27b0e72ce17ccb7db74.sol",
+ "ts": "2026-12-23T18:55:57",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "access control",
+  "lines": [
+   88,
+   89,
+   90,
+   91,
+   92
+  ],
+  "reason": "modifier notBanned 在条件不满足时（地址被禁止）仅触发 Error 事件但不回滚交易，被禁止的地址仍然可以成功执行 submitBallot 函数并投票，访问控制完全失效。"
+ },
+ "latency_s": 3.37,
+ "usage": {
+  "in": 1516,
+  "out": 83
+ },
+ "cost_cny": 0.012095,
+ "peak_mult": 1.0
+}

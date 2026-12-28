@@ -1,0 +1,28 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/main/solidifi/timestamp_dependency/buggy_20.sol",
+ "ts": "2026-12-13T20:57:00",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "bad randomness",
+  "lines": [
+   91,
+   93,
+   95,
+   96
+  ],
+  "reason": "多处 bug_tmstmp 函数用局部变量 pastBlockTime 记录时间且以 now % 15 == 0 决定赢家，随机性可被预测和操纵，攻击者可在满足条件的区块中赢走全部余额。"
+ },
+ "latency_s": 8.18,
+ "usage": {
+  "in": 3921,
+  "out": 2409
+ },
+ "cost_cny": 0.027114,
+ "peak_mult": 1.0
+}

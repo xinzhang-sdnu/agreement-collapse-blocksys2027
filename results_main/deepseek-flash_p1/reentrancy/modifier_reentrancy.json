@@ -1,0 +1,26 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/main/curated/reentrancy/modifier_reentrancy.sol",
+ "ts": "2026-12-12T09:41:46",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   15,
+   21
+  ],
+  "reason": "supportsToken 修饰器在更新 tokenBalance 前调用 msg.sender 的外部函数，攻击者可重入 airDrop 重复领取空投。"
+ },
+ "latency_s": 3.83,
+ "usage": {
+  "in": 513,
+  "out": 938
+ },
+ "cost_cny": 0.004265,
+ "peak_mult": 1.0
+}

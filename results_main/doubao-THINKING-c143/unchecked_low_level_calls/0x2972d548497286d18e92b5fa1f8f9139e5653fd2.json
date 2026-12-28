@@ -1,0 +1,25 @@
+{
+ "model_key": "ark/doubao-seed-2-1-lite-THINKING",
+ "file": "data/main/curated/unchecked_low_level_calls/0x2972d548497286d18e92b5fa1f8f9139e5653fd2.sol",
+ "ts": "2026-12-17T14:35:48",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "unchecked_low_level_calls",
+  "lines": [
+   14
+  ],
+  "reason": "合约在循环中对caddress发起的低级call调用未校验返回值，无论调用成功与否都会继续执行并最终返回true，可能导致部分转账操作实际失败但合约误报整体执行成功"
+ },
+ "latency_s": 33.32,
+ "usage": {
+  "in": 443,
+  "out": 2174
+ },
+ "cost_cny": 0.006224,
+ "peak_mult": 1.0
+}

@@ -1,0 +1,25 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/main/curated/unchecked_low_level_calls/0x610495793564aed0f9c7fc48dc4c7c9151d34fd6.sol",
+ "ts": "2026-12-12T10:56:26",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "unchecked_ll_calls",
+  "lines": [
+   33
+  ],
+  "reason": "sendMoney 中的低层调用未检查返回值，调用失败时仍会静默继续。"
+ },
+ "latency_s": 2.37,
+ "usage": {
+  "in": 304,
+  "out": 478
+ },
+ "cost_cny": 0.004432,
+ "peak_mult": 1.0
+}

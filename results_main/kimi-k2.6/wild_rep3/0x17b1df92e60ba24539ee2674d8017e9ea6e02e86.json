@@ -1,0 +1,25 @@
+{
+ "model_key": "moonshot/kimi-k2.6",
+ "file": "data/wild_truth73/0x17b1df92e60ba24539ee2674d8017e9ea6e02e86.sol",
+ "ts": "2026-12-23T15:01:23",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "integer overflow",
+  "lines": [
+   196
+  ],
+  "reason": "合约使用 Solidity 0.4.13 版本，该版本没有内置的整数溢出保护，虽然使用了 SafeMath 库，但 INITIAL_SUPPLY 计算中 10**uint256(decimals) 在编译期计算，当 decimals 为 8 时不会溢出，但整体合约基于旧版本编译器且存在已知的 ERC20 approve 竞态条件问题；更严重的是 transferFrom 函数中先加后减的顺序（balances[_to]先add，balances[_from]后sub）如果与无零地址检查的 ERC20 交互可能有问题，但主要漏洞是合约使用的 Solidity 0.4.13 版本存在已知的整数溢出和 underflow 风险，且 INITIAL_SUPPLY 的常量计算 10**uint256(decimals) 中如果 decimals 被恶意修改可能导致溢出，不过最实际的漏洞是缺少对 transfer 返回值的处理以及 ERC20 标准中的 approve 竞态条件。经仔细审查，该合约最明确的漏洞是：在 transferFrom 中先执行 balances[_to] = balances[_to].add(_value) 再执行 balances[_from] = balances[_from].sub(_value)，如果 _from 和 _to 是同一地址，会导致余额错误增加；同时合约使用了过时的 constant 关键字而非 view，且 Solidity 0.4.13 存在已知的安全问题。但最核心的可利用漏洞是 transferFrom 中未检查 _from != _to 导致的同一地址转账时余额计算错误（先加后减使得余额增加）。实际上重新审视：如果 _from == _to，先 add 后 sub，最终 balances[_from] = original + value - value = original，似乎没问题。再仔细检查：approve 函数虽然加了非零检查缓解竞态条件，但仍是可攻击的。最终判定：该合约存在 ERC20 approve 竞态条件（race condition）以及 Solidity 0.4.13 版本相关的整数溢出风险，但最明显的代码级漏洞是 transferFrom 中未遵循 checks-effects-interactions 且版本过旧。经最终确认，该合约存在 approve 相关的 front-running/竞态条件漏洞，以及由于使用旧版本可能存在的整数溢出。但按照严格标准，最准确的漏洞类型是 'integer overflow' 因为 0.4.13 版本无溢出保护，且 SafeMath 仅用于部分操作，constant 计算仍可能溢出。"
+ },
+ "latency_s": 8.79,
+ "usage": {
+  "in": 2345,
+  "out": 525
+ },
+ "cost_cny": 0.029417,
+ "peak_mult": 1.0
+}

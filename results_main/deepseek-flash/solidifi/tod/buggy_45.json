@@ -1,0 +1,36 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/main/solidifi/tod/buggy_45.sol",
+ "ts": "2026-12-13T21:19:44",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   38,
+   71,
+   163,
+   211,
+   351,
+   375,
+   400,
+   424,
+   451,
+   533,
+   558,
+   580
+  ],
+  "reason": "多个 claimReward_TOD* 函数在转账后才将 claimed 置为 true，存在重入风险。"
+ },
+ "latency_s": 46.6,
+ "usage": {
+  "in": 3975,
+  "out": 14180
+ },
+ "cost_cny": 0.060695,
+ "peak_mult": 1.0
+}

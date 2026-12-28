@@ -1,0 +1,25 @@
+{
+ "model_key": "moonshot/kimi-k2.6",
+ "file": "data/main/curated/unchecked_low_level_calls/0x3e013fc32a54c4c5b6991ba539dcd0ec4355c859.sol",
+ "ts": "2026-12-13T15:10:10",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "unchecked_low_level_calls",
+  "lines": [
+   29
+  ],
+  "reason": "Command函数中使用adr.call.value(msg.value)(data)进行底层调用，未检查返回值，且允许任意地址和任意data调用，可能导致调用失败但合约未感知，或Owner权限被滥用执行恶意操作。"
+ },
+ "latency_s": 115.16,
+ "usage": {
+  "in": 270,
+  "out": 74
+ },
+ "cost_cny": 0.003753,
+ "peak_mult": 1.0
+}

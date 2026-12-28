@@ -1,0 +1,25 @@
+{
+ "model_key": "moonshot/kimi-k2.6-thinking",
+ "file": "data/main/curated/unchecked_low_level_calls/0x4a66ad0bca2d700f11e1f2fc2c106f7d3264504c.sol",
+ "ts": "2026-12-17T15:19:29",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "unchecked low level call",
+  "lines": [
+   19
+  ],
+  "reason": "caddress.call 低级调用的返回值未被检查，若目标合约调用失败交易不会回滚，可能导致资金损失或状态不一致。"
+ },
+ "latency_s": 51.23,
+ "usage": {
+  "in": 345,
+  "out": 2158
+ },
+ "cost_cny": 0.060508,
+ "peak_mult": 1.0
+}

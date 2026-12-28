@@ -1,0 +1,28 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/wild_raw/0xcab39d1c7383fc9682a1221bffacbce2bdd967ca.sol",
+ "ts": "2026-12-15T12:56:03",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   108,
+   110,
+   111,
+   112
+  ],
+  "reason": "recoverUser 中先对可变的 callDestination 发起外部调用、之后才更新 users 和 userIndex 状态，违反先更新后交互原则存在重入风险。"
+ },
+ "latency_s": 47.13,
+ "usage": {
+  "in": 1057,
+  "out": 11204
+ },
+ "cost_cny": 0.091746,
+ "peak_mult": 1.0
+}

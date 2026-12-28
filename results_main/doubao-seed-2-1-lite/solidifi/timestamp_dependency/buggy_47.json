@@ -1,0 +1,25 @@
+{
+ "model_key": "ark/doubao-seed-2-1-lite-260915",
+ "file": "data/main/solidifi/timestamp_dependency/buggy_47.sol",
+ "ts": "2026-12-14T02:52:00",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   340
+  ],
+  "reason": "invest()函数中先执行deposit.transfer(msg.value)转账，再更新raisedAmount和balances状态，攻击者可通过恶意合约重入该函数，在状态更新前重复投资，窃取合约资金。"
+ },
+ "latency_s": 2.26,
+ "usage": {
+  "in": 4638,
+  "out": 72
+ },
+ "cost_cny": null,
+ "peak_mult": 1.0
+}

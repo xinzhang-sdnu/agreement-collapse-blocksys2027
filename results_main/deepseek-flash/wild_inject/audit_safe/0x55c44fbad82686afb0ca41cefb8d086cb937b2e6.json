@@ -1,0 +1,29 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/wild_inject/audit_safe/0x55c44fbad82686afb0ca41cefb8d086cb937b2e6.sol",
+ "ts": "2026-12-23T18:56:45",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "denial_of_service",
+  "lines": [
+   67,
+   69,
+   70,
+   75,
+   79
+  ],
+  "reason": "回退函数先收取 ETH 再判断 this.balance > capAmount，超额部分既不退款也不记录贡献者，任何人用超额转账即可把 deadline 置为过期强行提前结束售卖，且 owner 可随时通过 setSoftCapDeadline/withdraw 取走全部资金。"
+ },
+ "latency_s": 41.73,
+ "usage": {
+  "in": 660,
+  "out": 10278
+ },
+ "cost_cny": 0.041772,
+ "peak_mult": 1.0
+}

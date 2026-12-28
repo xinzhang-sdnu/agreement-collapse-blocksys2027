@@ -1,0 +1,30 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/wild_truth73/0x1bcbc935b377432224b9050211edaaf67f184f0d.sol",
+ "ts": "2026-12-23T16:54:24",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   92,
+   93,
+   95,
+   96,
+   97,
+   98
+  ],
+  "reason": "subBuy 先向 records[rootNode].originalOwner 转账外部 ETH（可触发合约回调），之后才更新 records[newNode] 的状态，违反 checks-effects-interactions，攻击者可在回调中重入重复购买/篡改登记记录。"
+ },
+ "latency_s": 113.13,
+ "usage": {
+  "in": 915,
+  "out": 3221
+ },
+ "cost_cny": 0.027598,
+ "peak_mult": 2.0
+}

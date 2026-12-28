@@ -1,0 +1,49 @@
+{
+ "contract": "0xd2d111c0f3cf09777815b71dd3cac9d435bd760c",
+ "solc": "0.4.24",
+ "state": "ok",
+ "issues": [
+  {
+   "severity": "Low",
+   "title": "External Call To User-Supplied Address",
+   "swc-id": "107",
+   "function": "unstakeGET(address)",
+   "lineno": 80
+  },
+  {
+   "severity": "Medium",
+   "title": "State access after external call",
+   "swc-id": "107",
+   "function": "unstakeGET(address)",
+   "lineno": 81
+  },
+  {
+   "severity": "Low",
+   "title": "External Call To User-Supplied Address",
+   "swc-id": "107",
+   "function": "unstakeGET(address)",
+   "lineno": 26
+  },
+  {
+   "severity": "Low",
+   "title": "Multiple Calls in a Single Transaction",
+   "swc-id": "113",
+   "function": "unstakeGET(address)",
+   "lineno": 26
+  },
+  {
+   "severity": "Medium",
+   "title": "State access after external call",
+   "swc-id": "107",
+   "function": "unstakeGET(address)",
+   "lineno": 26
+  },
+  {
+   "severity": "Medium",
+   "title": "Exception State",
+   "swc-id": "110",
+   "function": "unstakeGET(address)",
+   "lineno": 81
+  }
+ ]
+}

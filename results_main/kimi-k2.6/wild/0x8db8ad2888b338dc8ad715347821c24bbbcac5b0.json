@@ -1,0 +1,26 @@
+{
+ "model_key": "moonshot/kimi-k2.6",
+ "file": "data/wild_raw/0x8db8ad2888b338dc8ad715347821c24bbbcac5b0.sol",
+ "ts": "2026-12-15T12:01:48",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "integer underflow",
+  "lines": [
+   102,
+   103
+  ],
+  "reason": "aidrop函数中未检查msg.sender余额是否充足，且未检查_amount>0，当余额不足时会发生整数下溢，导致msg.sender余额异常增大。"
+ },
+ "latency_s": 2.94,
+ "usage": {
+  "in": 950,
+  "out": 66
+ },
+ "cost_cny": 0.007957,
+ "peak_mult": 1.0
+}

@@ -1,0 +1,27 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/wild_inject/owner_only/0x055438c9a40324921b21665ae24f7efad4c56a6e.sol",
+ "ts": "2026-12-23T19:17:39",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "access_control",
+  "lines": [
+   17,
+   18,
+   19
+  ],
+  "reason": "SimpleERC20Token 不是合约名对应的构造函数而是公开函数，任何人可调用并将 totalSupply 赋值给自己，导致未授权初始化/任意获取全部代币。"
+ },
+ "latency_s": 4.51,
+ "usage": {
+  "in": 8222,
+  "out": 992
+ },
+ "cost_cny": 0.01219,
+ "peak_mult": 1.0
+}

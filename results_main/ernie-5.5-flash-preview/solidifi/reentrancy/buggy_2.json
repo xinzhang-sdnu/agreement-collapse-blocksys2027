@@ -1,0 +1,44 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/main/solidifi/reentrancy/buggy_2.sol",
+ "ts": "2026-12-14T09:25:20",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   11,
+   21,
+   28,
+   41,
+   49,
+   59,
+   69,
+   80,
+   88,
+   97,
+   106,
+   136,
+   165,
+   197,
+   212,
+   227,
+   242,
+   254,
+   270,
+   285
+  ],
+  "reason": "多个函数在外部转账后更新余额或标志位，攻击者可重入重复提取资金。"
+ },
+ "latency_s": 35.45,
+ "usage": {
+  "in": 2751,
+  "out": 10186
+ },
+ "cost_cny": 0.08699,
+ "peak_mult": 1.0
+}

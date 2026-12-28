@@ -1,0 +1,45 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/main/solidifi/overflow_underflow/buggy_8.sol",
+ "ts": "2026-12-13T17:32:35",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "integer_underflow",
+  "lines": [
+   80,
+   81,
+   82,
+   89,
+   90,
+   91,
+   122,
+   123,
+   124,
+   199,
+   200,
+   201,
+   259,
+   260,
+   261,
+   384,
+   385,
+   386,
+   402,
+   403,
+   404
+  ],
+  "reason": "多个 transfer_intou 函数用无符号减法做 require 恒真，余额可下溢并被任意增加。"
+ },
+ "latency_s": 22.36,
+ "usage": {
+  "in": 4546,
+  "out": 7124
+ },
+ "cost_cny": 0.033042,
+ "peak_mult": 1.0
+}

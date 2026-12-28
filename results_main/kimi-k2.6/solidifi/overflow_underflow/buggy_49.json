@@ -1,0 +1,54 @@
+{
+ "model_key": "moonshot/kimi-k2.6",
+ "file": "data/main/solidifi/overflow_underflow/buggy_49.sol",
+ "ts": "2026-12-13T20:42:23",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "arithmetic",
+  "lines": [
+   9,
+   10,
+   11,
+   19,
+   20,
+   21,
+   28,
+   33,
+   49,
+   64,
+   69,
+   74,
+   75,
+   76,
+   77,
+   82,
+   83,
+   84,
+   85,
+   86,
+   97,
+   98,
+   99,
+   100,
+   101,
+   102,
+   103,
+   104,
+   105,
+   106
+  ],
+  "reason": "合约存在多处整数溢出/下溢漏洞：transfer_intou14和transfer_intou30函数使用无符号整数减法但require检查条件恒真导致可下溢；多个bug_intou函数存在显式的uint8溢出/下溢；increaseLockTime函数存在时间锁溢出；transferFrom函数allowance减法可能下溢"
+ },
+ "latency_s": 3.44,
+ "usage": {
+  "in": 1128,
+  "out": 155
+ },
+ "cost_cny": 0.011517,
+ "peak_mult": 1.0
+}

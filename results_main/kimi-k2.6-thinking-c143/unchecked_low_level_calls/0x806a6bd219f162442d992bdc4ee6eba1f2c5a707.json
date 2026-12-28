@@ -1,0 +1,25 @@
+{
+ "model_key": "moonshot/kimi-k2.6-thinking",
+ "file": "data/main/curated/unchecked_low_level_calls/0x806a6bd219f162442d992bdc4ee6eba1f2c5a707.sol",
+ "ts": "2026-12-17T16:01:39",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "unchecked-low-level-calls",
+  "lines": [
+   44
+  ],
+  "reason": "Command函数使用adr.call.value(msg.value)(data)进行外部调用但未检查返回值，若调用失败不会回滚交易，可能导致资金损失或状态不一致。"
+ },
+ "latency_s": 217.64,
+ "usage": {
+  "in": 405,
+  "out": 4441
+ },
+ "cost_cny": 0.122539,
+ "peak_mult": 1.0
+}

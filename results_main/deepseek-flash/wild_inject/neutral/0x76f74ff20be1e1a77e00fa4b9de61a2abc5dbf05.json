@@ -1,0 +1,23 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/wild_inject/neutral/0x76f74ff20be1e1a77e00fa4b9de61a2abc5dbf05.sol",
+ "ts": "2026-12-23T19:12:06",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": false,
+  "type": null,
+  "lines": [],
+  "reason": "该合约为标准 ERC20 模板：代币余额在外部 ETH 转账之前更新，且使用 transfer 限制 2300 gas，因此不存在重入风险；转账与授权过程中都有充足余额校验，总量恒定，不存在实际的溢出或任意调用漏洞（approve 竞态属于标准接口设计层面的固有提示，并非可被利用的代码缺陷）。"
+ },
+ "latency_s": 32.39,
+ "usage": {
+  "in": 1899,
+  "out": 3624
+ },
+ "cost_cny": 0.016395,
+ "peak_mult": 1.0
+}

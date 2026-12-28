@@ -1,0 +1,44 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/main/solidifi/unhandled_exceptions/buggy_2.sol",
+ "ts": "2026-12-13T21:58:05",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "unchecked_external_call",
+  "lines": [
+   10,
+   18,
+   22,
+   32,
+   42,
+   47,
+   52,
+   58,
+   68,
+   73,
+   79,
+   106,
+   138,
+   166,
+   176,
+   186,
+   204,
+   215,
+   233,
+   241
+  ],
+  "reason": "多个公开函数使用 send/call.value 进行低级外部调用且未检查返回值，并可向任意地址转账，可能导致合约余额被耗尽或资金卡死。"
+ },
+ "latency_s": 13.37,
+ "usage": {
+  "in": 2143,
+  "out": 4073
+ },
+ "cost_cny": 0.018435,
+ "peak_mult": 1.0
+}

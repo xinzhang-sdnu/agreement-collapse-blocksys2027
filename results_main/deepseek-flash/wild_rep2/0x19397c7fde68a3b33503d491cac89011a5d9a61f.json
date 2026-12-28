@@ -1,0 +1,29 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/wild_truth73/0x19397c7fde68a3b33503d491cac89011a5d9a61f.sol",
+ "ts": "2026-12-23T15:03:03",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "access_control",
+  "lines": [
+   83,
+   128,
+   131,
+   134,
+   135
+  ],
+  "reason": "removeMember 删除成员时只压缩 members 数组而未清零 memberId[targetMember]，被移除成员仍能通过 onlyMembers 检查继续创建提案和投票。"
+ },
+ "latency_s": 15.77,
+ "usage": {
+  "in": 2474,
+  "out": 1900
+ },
+ "cost_cny": 0.020148,
+ "peak_mult": 2.0
+}

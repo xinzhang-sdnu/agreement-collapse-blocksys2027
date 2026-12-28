@@ -1,0 +1,25 @@
+{
+ "model_key": "ark/doubao-seed-2-1-lite-THINKING",
+ "file": "data/main/curated/reentrancy/etherbank.sol",
+ "ts": "2026-12-17T14:08:11",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   21
+  ],
+  "reason": "withdrawBalance函数未遵循检查-生效-交互模式，先向调用者转账后才将用户余额清零，攻击者可通过恶意合约的回调函数重入该函数，在余额未被重置时重复提取资金。"
+ },
+ "latency_s": 11.27,
+ "usage": {
+  "in": 473,
+  "out": 882
+ },
+ "cost_cny": 0.00276,
+ "peak_mult": 1.0
+}

@@ -1,0 +1,23 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/wild_truth73/0xbbdcae2930540b3f0a7710479e02d7daedde2fee.sol",
+ "ts": "2026-12-23T16:15:58",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "access_control",
+  "lines": [],
+  "reason": "setAdv和setHomeAdv函数缺少对coin所有者的检查，允许任意用户修改任意coin的广告数据"
+ },
+ "latency_s": 96.27,
+ "usage": {
+  "in": 5566,
+  "out": 8787
+ },
+ "cost_cny": 0.081428,
+ "peak_mult": 2.0
+}

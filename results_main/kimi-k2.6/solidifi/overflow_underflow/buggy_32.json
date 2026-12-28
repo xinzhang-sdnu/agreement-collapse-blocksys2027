@@ -1,0 +1,29 @@
+{
+ "model_key": "moonshot/kimi-k2.6",
+ "file": "data/main/solidifi/overflow_underflow/buggy_32.sol",
+ "ts": "2026-12-14T00:24:55",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "access control",
+  "lines": [
+   187,
+   188,
+   189,
+   190,
+   191
+  ],
+  "reason": "合约中的多个函数（如 increaseLockTime_intou9、withdraw_intou25 等）存在整数溢出漏洞，且部分函数如 transfer_intou14 使用 require(balances_intou14[msg.sender] - _value >= 0) 进行余额检查，由于 Solidity 0.5.7 中 uint 下溢不会自动回滚，该检查无效；更严重的是，合约中混入了大量看似测试用途但实际可被任何人调用的函数（如 bug_intou4、transfer_intou14 等），这些函数操作独立的映射变量，可能被恶意利用，且 withdraw 函数向调用者转账固定金额 10 wei 存在潜在重入风险，整体合约存在严重的访问控制和整数溢出问题。"
+ },
+ "latency_s": 124.45,
+ "usage": {
+  "in": 2667,
+  "out": 191
+ },
+ "cost_cny": 0.022492,
+ "peak_mult": 1.0
+}

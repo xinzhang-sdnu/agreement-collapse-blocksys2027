@@ -1,0 +1,25 @@
+{
+ "model_key": "moonshot/kimi-k2.6",
+ "file": "data/wild_truth73/0xa1997e5476538e841cdf0a5d0990bf09a4932675.sol",
+ "ts": "2026-12-23T14:56:50",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   125
+  ],
+  "reason": "buy函数中第125行使用transfer向上一任所有者转账前未更新状态，且update函数中第137行向lastplayer转账也存在重入风险，但更关键的是transfer虽然gas有限但仍可能被恶意合约利用，同时buy函数中先转账后更新ctry_[rID_][id].owner存在经典的重入攻击窗口。"
+ },
+ "latency_s": 3.05,
+ "usage": {
+  "in": 2529,
+  "out": 99
+ },
+ "cost_cny": 0.019112,
+ "peak_mult": 1.0
+}

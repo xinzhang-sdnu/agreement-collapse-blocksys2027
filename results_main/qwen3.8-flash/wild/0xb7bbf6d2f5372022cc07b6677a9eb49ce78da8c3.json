@@ -1,0 +1,25 @@
+{
+ "model_key": "dashscope/qwen3.8-flash",
+ "file": "data/wild_raw/0xb7bbf6d2f5372022cc07b6677a9eb49ce78da8c3.sol",
+ "ts": "2026-12-15T14:13:20",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "front_running",
+  "lines": [
+   1
+  ],
+  "reason": "approve函数直接覆盖allowance，存在ERC20授权竞态/前端运行风险。"
+ },
+ "latency_s": 62.39,
+ "usage": {
+  "in": 528,
+  "out": 6341
+ },
+ "cost_cny": 0.017543,
+ "peak_mult": 1.0
+}

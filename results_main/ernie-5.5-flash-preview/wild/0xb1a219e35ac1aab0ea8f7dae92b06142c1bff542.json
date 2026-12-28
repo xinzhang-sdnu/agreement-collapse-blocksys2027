@@ -1,0 +1,23 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/wild_raw/0xb1a219e35ac1aab0ea8f7dae92b06142c1bff542.sol",
+ "ts": "2026-12-15T12:40:28",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": false,
+  "type": null,
+  "lines": [],
+  "reason": "基于OpenZeppelin的标准ERC20实现，全程使用SafeMath且_mint/_burn均为内部函数未对外暴露，无整数溢出、重入或越权铸造等问题"
+ },
+ "latency_s": 4.39,
+ "usage": {
+  "in": 2265,
+  "out": 838
+ },
+ "cost_cny": 0.011234,
+ "peak_mult": 1.0
+}

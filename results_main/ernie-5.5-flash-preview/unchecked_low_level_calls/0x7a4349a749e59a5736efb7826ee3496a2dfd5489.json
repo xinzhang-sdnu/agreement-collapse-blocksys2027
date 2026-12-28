@@ -1,0 +1,25 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/main/curated/unchecked_low_level_calls/0x7a4349a749e59a5736efb7826ee3496a2dfd5489.sol",
+ "ts": "2026-12-12T10:56:56",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "unchecked_low_level_calls",
+  "lines": [
+   44
+  ],
+  "reason": "第44行的低层调用未检查返回值，调用失败可能被忽略。}</ernie:think>{"
+ },
+ "latency_s": 11.51,
+ "usage": {
+  "in": 405,
+  "out": 2899
+ },
+ "cost_cny": 0.024002,
+ "peak_mult": 1.0
+}

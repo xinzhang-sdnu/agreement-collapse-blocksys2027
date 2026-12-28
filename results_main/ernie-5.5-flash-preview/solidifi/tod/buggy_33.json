@@ -1,0 +1,26 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/main/solidifi/tod/buggy_33.sol",
+ "ts": "2026-12-14T09:46:10",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   23,
+   24
+  ],
+  "reason": "多处claimReward_函数先执行msg.sender.transfer转账、之后才设置claimed标志，违反检查-生效-交互原则，存在重入风险"
+ },
+ "latency_s": 19.5,
+ "usage": {
+  "in": 3625,
+  "out": 4803
+ },
+ "cost_cny": 0.045674,
+ "peak_mult": 1.0
+}

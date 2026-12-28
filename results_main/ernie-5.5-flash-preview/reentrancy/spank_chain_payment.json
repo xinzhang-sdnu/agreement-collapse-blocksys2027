@@ -1,0 +1,26 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/main/curated/reentrancy/spank_chain_payment.sol",
+ "ts": "2026-12-12T10:53:38",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   426,
+   430
+  ],
+  "reason": "外部转账发生在删除通道状态之前，且代币回调未受限制，攻击者可重入重复提取资金。"
+ },
+ "latency_s": 15.97,
+ "usage": {
+  "in": 9040,
+  "out": 5628
+ },
+ "cost_cny": 0.063104,
+ "peak_mult": 1.0
+}

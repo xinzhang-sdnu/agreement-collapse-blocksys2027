@@ -1,0 +1,25 @@
+{
+ "model_key": "ark/doubao-seed-2-1-lite-260915",
+ "file": "data/main/curated/reentrancy/reentrancy_cross_function.sol",
+ "ts": "2026-12-12T11:04:56",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   24
+  ],
+  "reason": "withdrawBalance函数先通过call.value向调用者转账，再更新用户余额，攻击者可在转账回调中重复调用withdrawBalance或transfer函数，利用余额未清零的状态重复提取资金。"
+ },
+ "latency_s": 2.07,
+ "usage": {
+  "in": 514,
+  "out": 70
+ },
+ "cost_cny": null,
+ "peak_mult": 1.0
+}

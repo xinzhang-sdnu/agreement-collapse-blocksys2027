@@ -1,0 +1,30 @@
+{
+ "model_key": "moonshot/kimi-k2.6",
+ "file": "data/wild_raw/0x1e6b7d459af96e916548d27b0e72ce17ccb7db74.sol",
+ "ts": "2026-12-15T11:54:38",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "access control",
+  "lines": [
+   85,
+   86,
+   87,
+   88,
+   89,
+   90
+  ],
+  "reason": "notBanned修饰符在地址被禁用时仅触发Error事件而不回滚交易，导致被禁用的地址仍能成功执行投票函数，访问控制失效。"
+ },
+ "latency_s": 3.0,
+ "usage": {
+  "in": 1482,
+  "out": 75
+ },
+ "cost_cny": 0.011658,
+ "peak_mult": 1.0
+}

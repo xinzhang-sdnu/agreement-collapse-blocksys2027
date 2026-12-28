@@ -1,0 +1,25 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/main/curated/unchecked_low_level_calls/0x0cbe050f75bc8f8c2d6c0d249fea125fd6e1acc9.sol",
+ "ts": "2026-12-12T09:42:47",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "unchecked_low_level_call",
+  "lines": [
+   12
+  ],
+  "reason": "低级调用 a.call() 的返回值未检查，可能掩盖调用失败并导致资金或状态异常。"
+ },
+ "latency_s": 1.67,
+ "usage": {
+  "in": 215,
+  "out": 336
+ },
+ "cost_cny": 0.001559,
+ "peak_mult": 1.0
+}

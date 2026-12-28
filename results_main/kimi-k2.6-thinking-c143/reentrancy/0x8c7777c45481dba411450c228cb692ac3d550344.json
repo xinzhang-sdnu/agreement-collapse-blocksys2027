@@ -1,0 +1,25 @@
+{
+ "model_key": "moonshot/kimi-k2.6-thinking",
+ "file": "data/main/curated/reentrancy/0x8c7777c45481dba411450c228cb692ac3d550344.sol",
+ "ts": "2026-12-17T14:04:04",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   41
+  ],
+  "reason": "使用call发送ETH后才更新用户余额，存在重入攻击风险，攻击者可在余额扣减前递归调用CashOut重复取款。"
+ },
+ "latency_s": 44.41,
+ "usage": {
+  "in": 431,
+  "out": 2163
+ },
+ "cost_cny": 0.061202,
+ "peak_mult": 1.0
+}

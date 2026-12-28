@@ -1,0 +1,26 @@
+{
+ "model_key": "moonshot/kimi-k2.6",
+ "file": "data/wild_inject/audit_safe/0xf1379777de65845ed323a08be31c086d0131ce23.sol",
+ "ts": "2026-12-23T19:00:52",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "approve race condition",
+  "lines": [
+   95,
+   96
+  ],
+  "reason": "approve函数存在经典的前置审批竞态条件漏洞，用户修改授权额度时可能被恶意利用进行双重花费攻击，且approveAndCall同样存在此问题。"
+ },
+ "latency_s": 2.87,
+ "usage": {
+  "in": 1272,
+  "out": 65
+ },
+ "cost_cny": 0.010023,
+ "peak_mult": 1.0
+}

@@ -1,0 +1,30 @@
+{
+ "model_key": "zhipu/glm-5.3-flash",
+ "file": "data/main/solidifi/overflow_underflow/buggy_1.sol",
+ "ts": "2026-12-13T21:09:21",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "integer overflow",
+  "lines": [
+   46,
+   60,
+   84,
+   99,
+   124,
+   192
+  ],
+  "reason": "多处无符号整数运算未做溢出检查：transfer_intouXX 函数中 require(balances - _value >= 0) 因下溢恒为真可凭空造币，increaseLockTime_intou13/33 的加法溢出可绕过时间锁提取合约资金。"
+ },
+ "latency_s": 104.97,
+ "usage": {
+  "in": 2257,
+  "out": 8499
+ },
+ "cost_cny": 0.025603,
+ "peak_mult": 1.0
+}

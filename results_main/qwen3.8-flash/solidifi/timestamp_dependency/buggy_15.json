@@ -1,0 +1,48 @@
+{
+ "model_key": "dashscope/qwen3.8-flash",
+ "file": "data/main/solidifi/timestamp_dependency/buggy_15.sol",
+ "ts": "2026-12-14T00:29:02",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "timestamp_dependence",
+  "lines": [
+   30,
+   31,
+   32,
+   33,
+   34,
+   35,
+   36,
+   37,
+   48,
+   49,
+   50,
+   51,
+   52,
+   53,
+   54,
+   55,
+   112,
+   113,
+   114,
+   115,
+   116,
+   117,
+   118,
+   119
+  ],
+  "reason": "bug_tmstmp8/36/40 使用局部变量和可预测的 block.timestamp 判断中奖，导致任意用户在特定区块可提取合约全部 ETH。"
+ },
+ "latency_s": 48.14,
+ "usage": {
+  "in": 2616,
+  "out": 5580
+ },
+ "cost_cny": 0.017159,
+ "peak_mult": 1.0
+}

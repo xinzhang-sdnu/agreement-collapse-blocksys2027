@@ -1,0 +1,26 @@
+{
+ "model_key": "ark/doubao-seed-2-1-lite-260915",
+ "file": "data/wild_raw/0x78a154d0618401cc07d92e9e0fbb5d093dad9bdb.sol",
+ "ts": "2026-12-15T12:24:13",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "unprotected ether withdrawal",
+  "lines": [
+   373,
+   374
+  ],
+  "reason": "合约中的 manualWithdrawEther 函数允许所有者提取合约内的所有以太币，存在未受保护的以太币提取风险。"
+ },
+ "latency_s": 2.21,
+ "usage": {
+  "in": 3967,
+  "out": 63
+ },
+ "cost_cny": null,
+ "peak_mult": 1.0
+}

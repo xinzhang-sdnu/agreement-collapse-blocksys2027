@@ -1,0 +1,11 @@
+{
+ "model_key": "dashscope/qwen3.8-flash",
+ "file": "data/wild_raw/0xfc5ecc864a5f3ebbc0d63f4c4a968cab99a6c580.sol",
+ "ts": "2026-12-15T15:50:13",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "timeout",
+ "error": "APITimeoutError: Request timed out."
+}

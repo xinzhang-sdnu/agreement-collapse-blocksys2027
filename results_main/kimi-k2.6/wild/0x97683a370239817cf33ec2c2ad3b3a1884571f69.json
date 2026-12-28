@@ -1,0 +1,23 @@
+{
+ "model_key": "moonshot/kimi-k2.6",
+ "file": "data/wild_raw/0x97683a370239817cf33ec2c2ad3b3a1884571f69.sol",
+ "ts": "2026-12-15T12:02:48",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": false,
+  "type": null,
+  "lines": [],
+  "reason": "该合约是ENS官方的标准解析器实现，所有状态变更函数均通过authorised修饰符进行权限控制，最终由OwnedResolver.isAuthorised检查调用者是否为owner，不存在重入、访问控制绕过、整数溢出等常见漏洞。"
+ },
+ "latency_s": 3.45,
+ "usage": {
+  "in": 3217,
+  "out": 73
+ },
+ "cost_cny": 0.022881,
+ "peak_mult": 1.0
+}

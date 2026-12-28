@@ -1,0 +1,38 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/main/solidifi/overflow_underflow/buggy_7.sol",
+ "ts": "2026-12-13T17:36:39",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "integer underflow",
+  "lines": [
+   23,
+   24,
+   32,
+   33,
+   92,
+   93,
+   201,
+   202,
+   236,
+   237,
+   314,
+   315,
+   332,
+   333
+  ],
+  "reason": "多个 transfer 函数对无符号余额做减法且 require(... >= 0) 恒真，下溢可凭空增加余额。"
+ },
+ "latency_s": 66.97,
+ "usage": {
+  "in": 3090,
+  "out": 18482
+ },
+ "cost_cny": 0.154036,
+ "peak_mult": 1.0
+}

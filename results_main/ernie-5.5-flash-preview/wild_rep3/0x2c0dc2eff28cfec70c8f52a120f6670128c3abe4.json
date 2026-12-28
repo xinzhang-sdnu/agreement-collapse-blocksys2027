@@ -1,0 +1,25 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/wild_truth73/0x2c0dc2eff28cfec70c8f52a120f6670128c3abe4.sol",
+ "ts": "2026-12-23T16:53:00",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "integer_overflow",
+  "lines": [
+   90
+  ],
+  "reason": "构造函数中 initialSupply * 10 ** uint(decimals) 未做溢出检查，可能导致总供应量错误。"
+ },
+ "latency_s": 58.51,
+ "usage": {
+  "in": 1034,
+  "out": 15162
+ },
+ "cost_cny": 0.123364,
+ "peak_mult": 1.0
+}

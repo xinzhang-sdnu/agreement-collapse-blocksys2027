@@ -1,0 +1,43 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/main/solidifi/overflow_underflow/buggy_29.sol",
+ "ts": "2026-12-13T17:23:25",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "integer_underflow",
+  "lines": [
+   19,
+   27,
+   33,
+   34,
+   35,
+   161,
+   170,
+   171,
+   172,
+   198,
+   199,
+   200,
+   264,
+   269,
+   310,
+   311,
+   312,
+   367,
+   391
+  ],
+  "reason": "多处无符号整数减法未做下溢检查，transfer_intou 系列可绕过余额校验并任意增加余额。"
+ },
+ "latency_s": 33.13,
+ "usage": {
+  "in": 3632,
+  "out": 9893
+ },
+ "cost_cny": 0.043204,
+ "peak_mult": 1.0
+}

@@ -1,0 +1,28 @@
+{
+ "model_key": "ark/doubao-seed-2-1-lite-260915",
+ "file": "data/main/solidifi/timestamp_dependency/buggy_24.sol",
+ "ts": "2026-12-14T01:29:29",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   425,
+   453,
+   480,
+   490
+  ],
+  "reason": "多个带转账的函数未使用检查-交互-影响模式，先执行外部转账再更新状态，存在重入攻击风险。"
+ },
+ "latency_s": 2.88,
+ "usage": {
+  "in": 11195,
+  "out": 71
+ },
+ "cost_cny": null,
+ "peak_mult": 1.0
+}

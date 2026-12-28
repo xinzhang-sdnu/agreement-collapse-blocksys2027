@@ -1,0 +1,28 @@
+{
+ "model_key": "dashscope/qwen3.8-flash",
+ "file": "data/wild_raw/0x7dc69e8d98dd1e2b876cda39e50312dcd47ea7c7.sol",
+ "ts": "2026-12-15T13:49:31",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "race_condition",
+  "lines": [
+   134,
+   159,
+   166,
+   170
+  ],
+  "reason": "approve 虽要求先清零，但 increaseApproval/decreaseApproval 仍允许在未清零情况下修改授权，可被 front-run 导致 ERC20 授权竞态。"
+ },
+ "latency_s": 81.23,
+ "usage": {
+  "in": 2019,
+  "out": 7386
+ },
+ "cost_cny": 0.021557,
+ "peak_mult": 1.0
+}

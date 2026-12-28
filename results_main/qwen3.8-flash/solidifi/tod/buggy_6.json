@@ -1,0 +1,52 @@
+{
+ "model_key": "dashscope/qwen3.8-flash",
+ "file": "data/main/solidifi/tod/buggy_6.sol",
+ "ts": "2026-12-14T05:15:57",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "transaction-ordering-dependence",
+  "lines": [
+   24,
+   25,
+   43,
+   44,
+   62,
+   63,
+   82,
+   83,
+   115,
+   116,
+   175,
+   176,
+   324,
+   325,
+   347,
+   348,
+   372,
+   373,
+   397,
+   398,
+   421,
+   422,
+   542,
+   543,
+   569,
+   570,
+   600,
+   601
+  ],
+  "reason": "claimReward_TOD*函数在转账后才更新claimed状态且缺少领取权限控制，用户可抢跑交易领取奖励，存在交易顺序依赖漏洞。"
+ },
+ "latency_s": 63.76,
+ "usage": {
+  "in": 4723,
+  "out": 10419
+ },
+ "cost_cny": 0.03191,
+ "peak_mult": 1.0
+}

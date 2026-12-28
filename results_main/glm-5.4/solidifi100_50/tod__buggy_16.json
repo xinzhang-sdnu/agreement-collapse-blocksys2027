@@ -1,0 +1,32 @@
+{
+ "model_key": "zhipu/glm-5.4",
+ "file": "data/main/solidifi100/tod__buggy_16.sol",
+ "ts": "2026-12-14T09:40:26",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "transaction order dependence",
+  "lines": [
+   63,
+   65,
+   67,
+   68,
+   91,
+   95,
+   99,
+   101
+  ],
+  "reason": "合约被注入了大量TOD模式函数：claimReward_TOD*中任何人可用任意小于10的submission抢先领取奖励（先到先得，依赖交易排序），play_TOD*/getReward_TOD*中任何人可猜公开的'hello'成为winner从而接收getReward转入的以太币，奖励归属取决于交易打包顺序，存在交易顺序依赖漏洞。"
+ },
+ "latency_s": 76.56,
+ "usage": {
+  "in": 6192,
+  "out": 7201
+ },
+ "cost_cny": 0.251164,
+ "peak_mult": 1.0
+}

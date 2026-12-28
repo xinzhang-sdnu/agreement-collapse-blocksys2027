@@ -1,0 +1,26 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/wild_inject/owner_only/0x055438c9a40324921b21665ae24f7efad4c56a6e.sol",
+ "ts": "2026-12-23T19:20:03",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "access_control",
+  "lines": [
+   17,
+   18
+  ],
+  "reason": "SimpleERC20Token 是公开函数而非构造函数，任何人都能调用并给自身分配 totalSupply，导致任意增发或篡改余额。"
+ },
+ "latency_s": 15.57,
+ "usage": {
+  "in": 7525,
+  "out": 3834
+ },
+ "cost_cny": 0.045722,
+ "peak_mult": 1.0
+}

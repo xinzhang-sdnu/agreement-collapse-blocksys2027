@@ -1,0 +1,34 @@
+{
+ "model_key": "zhipu/glm-5.4",
+ "file": "data/main/solidifi100_50/timestamp_dependency__buggy_27.sol",
+ "ts": "2026-12-14T10:24:46",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "timestamp dependence",
+  "lines": [
+   147,
+   158,
+   178,
+   217,
+   264,
+   278,
+   354,
+   464,
+   490,
+   516
+  ],
+  "reason": "合约中存在多个基于 block.timestamp 的博彩/抽奖函数（bug_tmstmp*、play_tmstmp*），其中 payable 函数的 pastBlockTime 为局部变量形同虚设，矿工可操纵区块时间戳使 now % 15 == 0 成立，从而转走合约全部余额。"
+ },
+ "latency_s": 79.36,
+ "usage": {
+  "in": 5009,
+  "out": 9523
+ },
+ "cost_cny": 0.306716,
+ "peak_mult": 1.0
+}

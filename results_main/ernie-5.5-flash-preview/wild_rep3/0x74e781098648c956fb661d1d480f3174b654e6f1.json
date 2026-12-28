@@ -1,0 +1,28 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/wild_truth73/0x74e781098648c956fb661d1d480f3174b654e6f1.sol",
+ "ts": "2026-12-23T15:25:00",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   778,
+   898,
+   899,
+   800
+  ],
+  "reason": "重写的 buyTokens 去掉了基类的 nonReentrant 守卫，且 _processPurchase 的 else 分支先调用外部 _deliverTokens 转账(898行)再更新 _balances(899行)，违反 Checks-Effects-Interactions 模式，配合 _forwardFunds 的外部转账可导致重入。"
+ },
+ "latency_s": 34.53,
+ "usage": {
+  "in": 6884,
+  "out": 13668
+ },
+ "cost_cny": 0.123112,
+ "peak_mult": 1.0
+}

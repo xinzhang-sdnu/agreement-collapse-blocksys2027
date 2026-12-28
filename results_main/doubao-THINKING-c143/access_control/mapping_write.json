@@ -1,0 +1,25 @@
+{
+ "model_key": "ark/doubao-seed-2-1-lite-THINKING",
+ "file": "data/main/curated/access_control/mapping_write.sol",
+ "ts": "2026-12-17T13:17:37",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "access control",
+  "lines": [
+   20
+  ],
+  "reason": "set函数为公开可调用未做访问控制，攻击者可构造特殊key利用动态数组存储布局覆盖owner变量，进而窃取合约资金"
+ },
+ "latency_s": 191.07,
+ "usage": {
+  "in": 512,
+  "out": 5995
+ },
+ "cost_cny": 0.016596,
+ "peak_mult": 1.0
+}

@@ -1,0 +1,25 @@
+{
+ "model_key": "dashscope/qwen3.8-flash",
+ "file": "data/main/curated/reentrancy/0x4e73b32ed6c35f570686b89848e5f39f20ecc106.sol",
+ "ts": "2026-12-12T10:58:12",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   54
+  ],
+  "reason": "Collect 函数先向 msg.sender 发送 ETH，之后才扣减余额，允许恶意合约重入重复提取资金。"
+ },
+ "latency_s": 8.62,
+ "usage": {
+  "in": 618,
+  "out": 968
+ },
+ "cost_cny": 0.003108,
+ "peak_mult": 1.0
+}

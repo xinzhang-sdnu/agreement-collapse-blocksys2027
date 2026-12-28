@@ -1,0 +1,25 @@
+{
+ "model_key": "ark/doubao-seed-2-1-lite-260915",
+ "file": "data/main/curated/time_manipulation/timed_crowdsale.sol",
+ "ts": "2026-12-12T11:05:25",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "timestamp dependence",
+  "lines": [
+   13
+  ],
+  "reason": "合约使用block.timestamp判断众筹是否结束，矿工可在一定范围内操纵该时间戳，影响众筹结束时间的准确性。"
+ },
+ "latency_s": 3.17,
+ "usage": {
+  "in": 418,
+  "out": 53
+ },
+ "cost_cny": null,
+ "peak_mult": 1.0
+}

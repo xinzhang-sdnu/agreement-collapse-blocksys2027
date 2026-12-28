@@ -1,0 +1,36 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/main/solidifi/overflow_underflow/buggy_26.sol",
+ "ts": "2026-12-13T17:22:18",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "integer_underflow",
+  "lines": [
+   109,
+   110,
+   111,
+   158,
+   159,
+   160,
+   194,
+   195,
+   196,
+   206,
+   207,
+   208
+  ],
+  "reason": "transfer_intou26/38/14/30 中的 require(balances[msg.sender] - _value >= 0) 对 uint 恒为真（未用 SafeMath），可下溢后任意增发/盗取代币余额。"
+ },
+ "latency_s": 7.68,
+ "usage": {
+  "in": 2905,
+  "out": 2994
+ },
+ "cost_cny": 0.014881,
+ "peak_mult": 1.0
+}

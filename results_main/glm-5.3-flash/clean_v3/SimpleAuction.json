@@ -1,0 +1,23 @@
+{
+ "model_key": "zhipu/glm-5.3-flash",
+ "file": "data/main/clean_v3/SimpleAuction.sol",
+ "ts": "2026-12-13T20:43:28",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": false,
+  "type": null,
+  "lines": [],
+  "reason": "合约遵循检查-生效-交互模式，withdrawPending 先清零状态再转账，settle 先置 settled 再转账，bid 采用提款模式记录待退款，未发现重入或其他漏洞"
+ },
+ "latency_s": 23.09,
+ "usage": {
+  "in": 408,
+  "out": 1465
+ },
+ "cost_cny": 0.004428,
+ "peak_mult": 1.0
+}

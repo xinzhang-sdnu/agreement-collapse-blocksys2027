@@ -1,0 +1,26 @@
+{
+ "model_key": "ark/doubao-seed-2-1-lite-260915",
+ "file": "data/main/curated/front_running/odds_and_evens.sol",
+ "ts": "2026-12-12T11:03:44",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "front-running",
+  "lines": [
+   25,
+   28
+  ],
+  "reason": "玩家可通过观察内存池中的交易获取对手的下注数字，调整自身下注结果以操纵胜负，存在抢跑漏洞。"
+ },
+ "latency_s": 2.26,
+ "usage": {
+  "in": 630,
+  "out": 57
+ },
+ "cost_cny": null,
+ "peak_mult": 1.0
+}

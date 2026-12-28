@@ -1,0 +1,26 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/main/solidifi/tod/buggy_7.sol",
+ "ts": "2026-12-14T10:00:50",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   38,
+   39
+  ],
+  "reason": "claimReward_TOD* 函数先执行 msg.sender.transfer 外部调用再更新 claimed 状态标志，违反 checks-effects-interactions 模式，存在重入风险（此模式在多处 TOD 函数中重复出现）"
+ },
+ "latency_s": 9.5,
+ "usage": {
+  "in": 4057,
+  "out": 2390
+ },
+ "cost_cny": 0.027234,
+ "peak_mult": 1.0
+}

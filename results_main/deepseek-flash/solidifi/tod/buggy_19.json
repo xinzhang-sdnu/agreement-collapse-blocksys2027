@@ -1,0 +1,38 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/main/solidifi/tod/buggy_19.sol",
+ "ts": "2026-12-13T20:57:19",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "access_control",
+  "lines": [
+   190,
+   195,
+   212,
+   216,
+   236,
+   238,
+   254,
+   256,
+   272,
+   274,
+   295,
+   297,
+   318,
+   320
+  ],
+  "reason": "多个 onlyOwner 函数可将合约全部余额转给 owner，存在后门/中心化盗币风险。"
+ },
+ "latency_s": 59.49,
+ "usage": {
+  "in": 4593,
+  "out": 17994
+ },
+ "cost_cny": 0.076569,
+ "peak_mult": 1.0
+}

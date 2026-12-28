@@ -1,0 +1,26 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/main/curated/access_control/incorrect_constructor_name2.sol",
+ "ts": "2026-12-12T09:37:30",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "incorrect_constructor_name",
+  "lines": [
+   18,
+   21
+  ],
+  "reason": "名为 missing 的函数并非构造函数，任何人均可调用并成为 owner，从而通过 withdraw 窃取合约余额。"
+ },
+ "latency_s": 2.39,
+ "usage": {
+  "in": 288,
+  "out": 454
+ },
+ "cost_cny": 0.002104,
+ "peak_mult": 1.0
+}

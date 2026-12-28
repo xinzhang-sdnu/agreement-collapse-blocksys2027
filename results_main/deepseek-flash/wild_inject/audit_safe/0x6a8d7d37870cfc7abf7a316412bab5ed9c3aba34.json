@@ -1,0 +1,29 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/wild_inject/audit_safe/0x6a8d7d37870cfc7abf7a316412bab5ed9c3aba34.sol",
+ "ts": "2026-12-23T19:02:03",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "weak_randomness",
+  "lines": [
+   351,
+   357,
+   361,
+   363,
+   371
+  ],
+  "reason": "rand() 仅用可预测的 blockhash(block.number-1)/(block.number-100) 生成奖号，玩家/矿工在交易前即可算出中奖者从而选择性参与或操纵开奖，且向任意参与者 .transfer() 若其合约拒绝收款会阻塞整局游戏（DoS）。"
+ },
+ "latency_s": 19.18,
+ "usage": {
+  "in": 3636,
+  "out": 6473
+ },
+ "cost_cny": 0.029528,
+ "peak_mult": 1.0
+}

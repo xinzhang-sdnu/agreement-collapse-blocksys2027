@@ -1,0 +1,25 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/main/curated/unchecked_low_level_calls/0x806a6bd219f162442d992bdc4ee6eba1f2c5a707.sol",
+ "ts": "2026-12-12T09:44:13",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "unchecked_low_level_call",
+  "lines": [
+   44
+  ],
+  "reason": "低层 call 未检查返回值且可携带任意 data 调用外部地址，存在未检查调用漏洞。"
+ },
+ "latency_s": 6.31,
+ "usage": {
+  "in": 462,
+  "out": 1294
+ },
+ "cost_cny": 0.005638,
+ "peak_mult": 1.0
+}

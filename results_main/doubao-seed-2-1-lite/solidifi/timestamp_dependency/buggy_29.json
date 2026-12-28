@@ -1,0 +1,26 @@
+{
+ "model_key": "ark/doubao-seed-2-1-lite-260915",
+ "file": "data/main/solidifi/timestamp_dependency/buggy_29.sol",
+ "ts": "2026-12-14T01:45:14",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   340,
+   345
+  ],
+  "reason": "buyRaffle函数在循环内先调用listing.seller.transfer(amountToPay)向卖家转账，再执行raffleContract.transferFrom完成代币转移，外部转账可能触发重入攻击，且未先校验用户支付金额是否足够，存在资金损失风险。"
+ },
+ "latency_s": 1.95,
+ "usage": {
+  "in": 4374,
+  "out": 92
+ },
+ "cost_cny": null,
+ "peak_mult": 1.0
+}

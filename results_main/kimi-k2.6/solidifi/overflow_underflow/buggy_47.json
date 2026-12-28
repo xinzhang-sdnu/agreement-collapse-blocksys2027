@@ -1,0 +1,25 @@
+{
+ "model_key": "moonshot/kimi-k2.6",
+ "file": "data/main/solidifi/overflow_underflow/buggy_47.sol",
+ "ts": "2026-12-13T20:41:04",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   362
+  ],
+  "reason": "invest()函数中deposit.transfer(msg.value)在更新状态之前执行，且使用transfer虽然gas有限但仍可能被利用，更严重的是整个合约存在大量可重入的transfer调用模式，同时合约还存在整数溢出（多处unchecked算术运算）、访问控制缺失（burn函数无权限控制）等多种漏洞，但最危险的是invest函数中先转账后更新状态的重入风险以及多处整数溢出漏洞。"
+ },
+ "latency_s": 3.45,
+ "usage": {
+  "in": 4258,
+  "out": 112
+ },
+ "cost_cny": 0.030701,
+ "peak_mult": 1.0
+}

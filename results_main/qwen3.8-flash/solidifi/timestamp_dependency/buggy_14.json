@@ -1,0 +1,54 @@
+{
+ "model_key": "dashscope/qwen3.8-flash",
+ "file": "data/main/solidifi/timestamp_dependency/buggy_14.sol",
+ "ts": "2026-12-14T00:27:23",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "timestamp-dependence",
+  "lines": [
+   73,
+   75,
+   76,
+   77,
+   78,
+   83,
+   85,
+   86,
+   87,
+   88,
+   101,
+   103,
+   104,
+   105,
+   106,
+   133,
+   135,
+   136,
+   137,
+   138,
+   158,
+   160,
+   161,
+   162,
+   163,
+   180,
+   182,
+   183,
+   184,
+   185
+  ],
+  "reason": "多个可支付函数使用 now/block.timestamp 作为中奖条件且 pastBlockTime 为局部变量无法持久化，导致区块时间可被操纵以转移合约 ETH 余额。"
+ },
+ "latency_s": 98.28,
+ "usage": {
+  "in": 3002,
+  "out": 14164
+ },
+ "cost_cny": 0.040644,
+ "peak_mult": 1.0
+}

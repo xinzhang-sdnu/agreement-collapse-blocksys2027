@@ -1,0 +1,32 @@
+{
+ "model_key": "zhipu/glm-5.3-flash",
+ "file": "data/main/solidifi_small/unchecked_send__buggy_10.sol",
+ "ts": "2026-12-14T10:32:55",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "unchecked send",
+  "lines": [
+   9,
+   12,
+   21,
+   24,
+   35,
+   45,
+   52,
+   58
+  ],
+  "reason": "多个 bug_unchk_send 公开函数允许任意调用者无权限地每次提取 1 ether，可被反复调用直至耗尽合约资金。"
+ },
+ "latency_s": 38.25,
+ "usage": {
+  "in": 609,
+  "out": 2211
+ },
+ "cost_cny": 0.006678,
+ "peak_mult": 1.0
+}

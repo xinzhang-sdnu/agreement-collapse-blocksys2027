@@ -1,0 +1,25 @@
+{
+ "model_key": "zhipu/glm-5.3-flash",
+ "file": "data/main/curated/arithmetic/timelock.sol",
+ "ts": "2026-12-12T10:54:20",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "integer_overflow",
+  "lines": [
+   22
+  ],
+  "reason": "increaseLockTime 中 lockTime 加法可发生整数溢出，攻击者可通过溢出将锁定期回绕为过去时间，绕过时间锁提前提取资金。"
+ },
+ "latency_s": 6.58,
+ "usage": {
+  "in": 300,
+  "out": 496
+ },
+ "cost_cny": 0.001629,
+ "peak_mult": 1.0
+}

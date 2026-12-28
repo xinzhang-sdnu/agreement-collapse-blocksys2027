@@ -1,0 +1,23 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/wild_raw/0x2169cce281717d204fa0ecf846a6171e96234d72.sol",
+ "ts": "2026-12-15T10:23:55",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": false,
+  "type": null,
+  "lines": [],
+  "reason": "该合约基于标准OpenZeppelin库实现，使用SafeMath并正确处理余额与授权校验，未见重入、溢出或权限绕过等漏洞。"
+ },
+ "latency_s": 9.67,
+ "usage": {
+  "in": 3149,
+  "out": 1027
+ },
+ "cost_cny": 0.014514,
+ "peak_mult": 2.0
+}

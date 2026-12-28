@@ -1,0 +1,26 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/main/curated/denial_of_service/dos_simple.sol",
+ "ts": "2026-12-12T10:49:47",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "denial_of_service",
+  "lines": [
+   17,
+   18
+  ],
+  "reason": "循环和数组 push 可能消耗大量 gas，导致拒绝服务。"
+ },
+ "latency_s": 3.08,
+ "usage": {
+  "in": 280,
+  "out": 668
+ },
+ "cost_cny": 0.005904,
+ "peak_mult": 1.0
+}

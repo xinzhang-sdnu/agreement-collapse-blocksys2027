@@ -1,0 +1,26 @@
+{
+ "model_key": "moonshot/kimi-k2.6",
+ "file": "data/wild_truth73/0xe861ad00aed0f04b41c675ec1c1493d2ebcbe776.sol",
+ "ts": "2026-12-23T14:59:38",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "access control",
+  "lines": [
+   63,
+   64
+  ],
+  "reason": "funnel函数没有权限控制，任何人都可以调用并将合约余额转给beta地址，导致资金被盗"
+ },
+ "latency_s": 2.13,
+ "usage": {
+  "in": 434,
+  "out": 51
+ },
+ "cost_cny": 0.004198,
+ "peak_mult": 1.0
+}

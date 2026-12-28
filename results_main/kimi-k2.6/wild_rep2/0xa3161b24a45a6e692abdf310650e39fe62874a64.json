@@ -1,0 +1,25 @@
+{
+ "model_key": "moonshot/kimi-k2.6",
+ "file": "data/wild_truth73/0xa3161b24a45a6e692abdf310650e39fe62874a64.sol",
+ "ts": "2026-12-23T14:56:53",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "integer overflow",
+  "lines": [
+   310
+  ],
+  "reason": "decimals为18时，10 ** uint256(decimals)计算在Solidity 0.4.23中不会溢出，但TOTAL_SUPPLY = 2000000000 * TOKEN_UNIT可能溢出，因为2000000000 * 10^18 = 2×10^27 超过了uint256最大值约1.16×10^77不会溢出，实际上不会溢出；但合约存在approve的race condition问题，且transfer/transferFrom未检查返回值，更关键的是此版本Solidity的**操作符在编译期计算，2000000000 * TOKEN_UNIT若TOKEN_UNIT计算正确则不会溢出。重新审视：该合约主要漏洞是缺少approve的零值检查导致双花攻击风险，以及经典的ERC20 approve race condition。但最明显的代码漏洞是：无。再检查：发现合约中所有函数都正确。实际上这是一个标准OpenZeppelin合约，没有明显漏洞。但注意：合约使用^0.4.23，存在delegatecall等版本问题但不适用。最终判断：该合约是标准实现，无明显严重漏洞。"
+ },
+ "latency_s": 4.81,
+ "usage": {
+  "in": 2872,
+  "out": 247
+ },
+ "cost_cny": 0.025337,
+ "peak_mult": 1.0
+}

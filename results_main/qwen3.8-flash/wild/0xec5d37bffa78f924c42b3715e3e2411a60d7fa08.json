@@ -1,0 +1,26 @@
+{
+ "model_key": "dashscope/qwen3.8-flash",
+ "file": "data/wild_raw/0xec5d37bffa78f924c42b3715e3e2411a60d7fa08.sol",
+ "ts": "2026-12-15T15:35:35",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "tx_origin",
+  "lines": [
+   178,
+   219
+  ],
+  "reason": "合约使用 tx.origin 记录发送者并参与生成短链接，攻击者可通过恶意合约调用伪造记录归属，且短链接可预测/易碰撞。"
+ },
+ "latency_s": 104.9,
+ "usage": {
+  "in": 1807,
+  "out": 10734
+ },
+ "cost_cny": 0.030427,
+ "peak_mult": 1.0
+}

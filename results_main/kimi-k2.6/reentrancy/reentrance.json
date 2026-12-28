@@ -1,0 +1,25 @@
+{
+ "model_key": "moonshot/kimi-k2.6",
+ "file": "data/main/curated/reentrancy/reentrance.sol",
+ "ts": "2026-12-12T11:39:12",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   24
+  ],
+  "reason": "withdraw函数在使用call发送ETH后才更新余额状态，攻击者可在fallback函数中递归调用withdraw实现重入攻击"
+ },
+ "latency_s": 112.28,
+ "usage": {
+  "in": 296,
+  "out": 52
+ },
+ "cost_cny": 0.003328,
+ "peak_mult": 1.0
+}

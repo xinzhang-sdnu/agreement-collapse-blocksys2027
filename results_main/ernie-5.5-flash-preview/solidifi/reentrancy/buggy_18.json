@@ -1,0 +1,31 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/main/solidifi/reentrancy/buggy_18.sol",
+ "ts": "2026-12-14T09:25:04",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   75,
+   81,
+   90,
+   101,
+   107,
+   115,
+   125
+  ],
+  "reason": "多处提现/领奖函数先通过 send、call.value 或 transfer 向外部地址转账后才更新余额或标志位，违反检查-生效-交互顺序，攻击者可在回调中重复提款（重入）。"
+ },
+ "latency_s": 6.64,
+ "usage": {
+  "in": 6743,
+  "out": 1930
+ },
+ "cost_cny": 0.028926,
+ "peak_mult": 1.0
+}

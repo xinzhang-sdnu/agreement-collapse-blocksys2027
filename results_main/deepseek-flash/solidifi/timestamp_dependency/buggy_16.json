@@ -1,0 +1,62 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/main/solidifi/timestamp_dependency/buggy_16.sol",
+ "ts": "2026-12-13T20:35:53",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "timestamp_dependency",
+  "lines": [
+   57,
+   58,
+   65,
+   74,
+   100,
+   101,
+   118,
+   153,
+   154,
+   166,
+   174,
+   175,
+   181,
+   191,
+   197,
+   223,
+   232,
+   243,
+   244,
+   267,
+   268,
+   282,
+   293,
+   294,
+   305,
+   324,
+   332,
+   341,
+   355,
+   356,
+   378,
+   389,
+   390,
+   402,
+   414,
+   415,
+   439,
+   450
+  ],
+  "reason": "多处使用 now/block.timestamp 作为中奖条件并可将合约全部余额转给调用者，时间戳可被预测或操纵，且这些函数被最终合约继承，存在资金被盗风险。"
+ },
+ "latency_s": 24.7,
+ "usage": {
+  "in": 4944,
+  "out": 8671
+ },
+ "cost_cny": 0.039628,
+ "peak_mult": 1.0
+}

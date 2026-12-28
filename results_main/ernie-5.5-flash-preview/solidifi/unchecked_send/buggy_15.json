@@ -1,0 +1,58 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/main/solidifi/unchecked_send/buggy_15.sol",
+ "ts": "2026-12-14T10:25:25",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "unchecked_send",
+  "lines": [
+   13,
+   14,
+   16,
+   17,
+   19,
+   20,
+   23,
+   24,
+   28,
+   29,
+   31,
+   32,
+   36,
+   37,
+   41,
+   42,
+   46,
+   47,
+   65,
+   66,
+   88,
+   89,
+   106,
+   107,
+   123,
+   124,
+   137,
+   138,
+   158,
+   159,
+   173,
+   174,
+   193,
+   194
+  ],
+  "reason": "任何人都能调用这些无权限控制的函数，无条件向调用者转出 1 ether，且转账失败也未处理，导致合约余额被任意提取。"
+ },
+ "latency_s": 8.9,
+ "usage": {
+  "in": 1893,
+  "out": 3050
+ },
+ "cost_cny": 0.028186,
+ "peak_mult": 1.0
+}

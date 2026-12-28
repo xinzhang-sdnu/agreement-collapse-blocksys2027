@@ -1,0 +1,26 @@
+{
+ "model_key": "dashscope/qwen3.8-flash",
+ "file": "data/main/curated/denial_of_service/list_dos.sol",
+ "ts": "2026-12-12T10:54:41",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "denial_of_service",
+  "lines": [
+   46,
+   48
+  ],
+  "reason": "第46、48行在系统崩溃时直接重置债权人数组，结合未校验的 send 和空数组访问，可能导致债权人无法获得支付并造成拒绝服务。"
+ },
+ "latency_s": 55.78,
+ "usage": {
+  "in": 1400,
+  "out": 5046
+ },
+ "cost_cny": 0.014744,
+ "peak_mult": 1.0
+}

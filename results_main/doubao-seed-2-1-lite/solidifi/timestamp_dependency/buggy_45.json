@@ -1,0 +1,26 @@
+{
+ "model_key": "ark/doubao-seed-2-1-lite-260915",
+ "file": "data/main/solidifi/timestamp_dependency/buggy_45.sol",
+ "ts": "2026-12-14T02:51:54",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "integer overflow",
+  "lines": [
+   130,
+   152
+  ],
+  "reason": "betUp和betDown函数中，guesses[UP/DOWN].guesses_number++未做溢出检查，uint256类型的guesses_number在自增到最大值后会溢出为0，导致后续奖金计算错误。"
+ },
+ "latency_s": 2.77,
+ "usage": {
+  "in": 3160,
+  "out": 82
+ },
+ "cost_cny": null,
+ "peak_mult": 1.0
+}

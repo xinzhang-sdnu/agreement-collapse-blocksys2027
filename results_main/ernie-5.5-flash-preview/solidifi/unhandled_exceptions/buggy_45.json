@@ -1,0 +1,41 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/main/solidifi/unhandled_exceptions/buggy_45.sol",
+ "ts": "2026-12-14T11:15:56",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "unchecked_low_level_call",
+  "lines": [
+   9,
+   20,
+   26,
+   36,
+   37,
+   41,
+   47,
+   66,
+   74,
+   91,
+   98,
+   107,
+   133,
+   141,
+   156,
+   180,
+   213
+  ],
+  "reason": "大量函数调用 send/call 后未检查返回值，且存在任意地址转账和可被任何人调用提取合约余额的高危逻辑，导致资金丢失风险。"
+ },
+ "latency_s": 3.15,
+ "usage": {
+  "in": 2191,
+  "out": 585
+ },
+ "cost_cny": 0.009062,
+ "peak_mult": 1.0
+}

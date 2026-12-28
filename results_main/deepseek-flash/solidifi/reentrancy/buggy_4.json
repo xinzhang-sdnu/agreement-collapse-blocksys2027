@@ -1,0 +1,60 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/main/solidifi/reentrancy/buggy_4.sol",
+ "ts": "2026-12-13T17:45:17",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   33,
+   37,
+   43,
+   46,
+   54,
+   55,
+   63,
+   64,
+   72,
+   73,
+   79,
+   82,
+   89,
+   91,
+   98,
+   101,
+   108,
+   110,
+   116,
+   118,
+   126,
+   127,
+   132,
+   133,
+   166,
+   169,
+   179,
+   183,
+   193,
+   197,
+   226,
+   229,
+   245,
+   246,
+   259,
+   263
+  ],
+  "reason": "多个函数在向 msg.sender 转账或外部调用后才更新余额或状态标志，存在重入风险。"
+ },
+ "latency_s": 11.77,
+ "usage": {
+  "in": 2671,
+  "out": 4103
+ },
+ "cost_cny": 0.019083,
+ "peak_mult": 1.0
+}

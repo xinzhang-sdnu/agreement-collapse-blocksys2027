@@ -1,0 +1,23 @@
+{
+ "model_key": "ark/doubao-seed-2-1-lite-260915",
+ "file": "data/wild_inject/owner_only/0xc9059beddc6b00535bd6221a064eac2a891b3eea.sol",
+ "ts": "2026-12-23T19:19:09",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": false,
+  "type": null,
+  "lines": [],
+  "reason": "合约所有状态变更函数均通过onlyOwner修饰符限制为仅可信所有者可调用，无外部可利用的安全漏洞。"
+ },
+ "latency_s": 1.79,
+ "usage": {
+  "in": 1266,
+  "out": 48
+ },
+ "cost_cny": 0.001142,
+ "peak_mult": 1.0
+}

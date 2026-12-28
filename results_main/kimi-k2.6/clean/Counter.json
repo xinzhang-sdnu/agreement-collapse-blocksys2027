@@ -1,0 +1,23 @@
+{
+ "model_key": "moonshot/kimi-k2.6",
+ "file": "data/main/clean/Counter.sol",
+ "ts": "2026-12-13T17:17:03",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": false,
+  "type": null,
+  "lines": [],
+  "reason": "该合约逻辑简单，仅包含一个受cap限制的基本计数器，无外部调用、无权限控制缺失、无重入风险，不存在已知安全漏洞。"
+ },
+ "latency_s": 62.03,
+ "usage": {
+  "in": 184,
+  "out": 57
+ },
+ "cost_cny": 0.002735,
+ "peak_mult": 1.0
+}

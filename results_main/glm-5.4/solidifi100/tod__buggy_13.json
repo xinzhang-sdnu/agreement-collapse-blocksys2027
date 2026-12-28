@@ -1,0 +1,58 @@
+{
+ "model_key": "zhipu/glm-5.4",
+ "file": "data/main/solidifi100/tod__buggy_13.sol",
+ "ts": "2026-12-14T09:39:16",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "transaction order dependence",
+  "lines": [
+   28,
+   29,
+   47,
+   48,
+   66,
+   67,
+   86,
+   87,
+   95,
+   103,
+   109,
+   117,
+   125,
+   133,
+   141,
+   149,
+   157,
+   165,
+   199,
+   200,
+   238,
+   239,
+   269,
+   270,
+   291,
+   299,
+   331,
+   332,
+   356,
+   364,
+   396,
+   397,
+   420,
+   428
+  ],
+  "reason": "合约被注入大量TOD漏洞代码：claimReward系列函数在转账后才设置claimed=true且条件(submission<10)可轻易满足，play_TOD系列竞猜密钥硬编码为'hello'，任何人都能抢先调用claimReward/getReward骗取或窃取合约中的以太币。"
+ },
+ "latency_s": 68.86,
+ "usage": {
+  "in": 3223,
+  "out": 7402
+ },
+ "cost_cny": 0.23304,
+ "peak_mult": 1.0
+}

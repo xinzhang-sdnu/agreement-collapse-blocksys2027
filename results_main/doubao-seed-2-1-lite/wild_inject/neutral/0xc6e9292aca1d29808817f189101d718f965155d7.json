@@ -1,0 +1,27 @@
+{
+ "model_key": "ark/doubao-seed-2-1-lite-260915",
+ "file": "data/wild_inject/neutral/0xc6e9292aca1d29808817f189101d718f965155d7.sol",
+ "ts": "2026-12-23T19:04:50",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "dos",
+  "lines": [
+   108,
+   109,
+   110
+  ],
+  "reason": "循环内未校验dests与values数组长度一致，若values长度小于dests长度，会因values[i]越界触发revert，导致整个空投交易失败。"
+ },
+ "latency_s": 2.13,
+ "usage": {
+  "in": 872,
+  "out": 73
+ },
+ "cost_cny": 0.000895,
+ "peak_mult": 1.0
+}

@@ -1,0 +1,36 @@
+{
+ "model_key": "dashscope/qwen3.8-flash",
+ "file": "data/main/curated/bad_randomness/smart_billions.sol",
+ "ts": "2026-12-12T10:54:05",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "bad_randomness",
+  "lines": [
+   523,
+   560,
+   700,
+   702,
+   704,
+   706,
+   708,
+   710,
+   712,
+   714,
+   716,
+   718
+  ],
+  "reason": "合约使用区块哈希和可预测的 msg.sender/block.number 生成彩票随机数，易被矿工或用户预测操控。"
+ },
+ "latency_s": 9.4,
+ "usage": {
+  "in": 7440,
+  "out": 900
+ },
+ "cost_cny": 0.008382,
+ "peak_mult": 1.0
+}

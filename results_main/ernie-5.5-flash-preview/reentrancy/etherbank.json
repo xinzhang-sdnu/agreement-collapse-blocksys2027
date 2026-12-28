@@ -1,0 +1,25 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/main/curated/reentrancy/etherbank.sol",
+ "ts": "2026-12-12T10:53:01",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   21
+  ],
+  "reason": "withdrawBalance 在重置余额前先向 msg.sender 转账，可被重入。"
+ },
+ "latency_s": 1.4,
+ "usage": {
+  "in": 309,
+  "out": 267
+ },
+ "cost_cny": 0.002754,
+ "peak_mult": 1.0
+}

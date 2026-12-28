@@ -1,0 +1,25 @@
+{
+ "model_key": "ark/doubao-seed-2-1-lite-260915",
+ "file": "data/wild_inject/neutral/0x2f284c39b25ced8e910155f1c6e358be9ee970e3.sol",
+ "ts": "2026-12-23T18:59:03",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "unchecked call return value",
+  "lines": [
+   152
+  ],
+  "reason": "approveAndCall函数中对_spender的call返回值未做校验，若调用失败会导致授权状态与预期不一致，存在安全风险。"
+ },
+ "latency_s": 2.4,
+ "usage": {
+  "in": 2162,
+  "out": 61
+ },
+ "cost_cny": 0.001894,
+ "peak_mult": 1.0
+}

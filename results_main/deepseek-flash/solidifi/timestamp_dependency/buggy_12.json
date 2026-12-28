@@ -1,0 +1,40 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/main/solidifi/timestamp_dependency/buggy_12.sol",
+ "ts": "2026-12-13T20:34:48",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "timestamp_dependency",
+  "lines": [
+   202,
+   203,
+   238,
+   239,
+   262,
+   263,
+   278,
+   279,
+   321,
+   322,
+   374,
+   375,
+   397,
+   398,
+   418,
+   419
+  ],
+  "reason": "多个公开函数使用 block.timestamp/now 决定赢家并转账合约余额，矿工可操纵时间戳盗取资金。"
+ },
+ "latency_s": 22.41,
+ "usage": {
+  "in": 4645,
+  "out": 8139
+ },
+ "cost_cny": 0.037201,
+ "peak_mult": 1.0
+}

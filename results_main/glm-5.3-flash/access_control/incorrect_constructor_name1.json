@@ -1,0 +1,25 @@
+{
+ "model_key": "zhipu/glm-5.3-flash",
+ "file": "data/main/curated/access_control/incorrect_constructor_name1.sol",
+ "ts": "2026-12-12T10:45:24",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "wrong_constructor_name",
+  "lines": [
+   20
+  ],
+  "reason": "构造函数被错误命名为 IamMissing 而非合约名 Missing，导致任何人部署后都可调用它将自己设为 owner 并提取全部资金。"
+ },
+ "latency_s": 9.87,
+ "usage": {
+  "in": 266,
+  "out": 666
+ },
+ "cost_cny": 0.002078,
+ "peak_mult": 1.0
+}

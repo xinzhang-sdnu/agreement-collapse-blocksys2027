@@ -1,0 +1,26 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/main/curated/unchecked_low_level_calls/0x39cfd754c85023648bf003bea2dd498c5612abfa.sol",
+ "ts": "2026-12-12T10:55:43",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "unchecked low-level call",
+  "lines": [
+   44,
+   97
+  ],
+  "reason": "对 token.call 和 _addr.call.value 这类低级调用的返回值未进行检查，调用失败也无法感知，可能导致转账失败却继续执行。"
+ },
+ "latency_s": 3.18,
+ "usage": {
+  "in": 600,
+  "out": 985
+ },
+ "cost_cny": 0.00908,
+ "peak_mult": 1.0
+}

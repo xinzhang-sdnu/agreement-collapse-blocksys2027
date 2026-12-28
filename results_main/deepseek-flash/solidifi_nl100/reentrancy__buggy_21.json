@@ -1,0 +1,30 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/main/solidifi_nl100/reentrancy__buggy_21.sol",
+ "ts": "2026-12-14T09:28:40",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   120,
+   122,
+   300,
+   301,
+   308,
+   309
+  ],
+  "reason": "withdraw 与 withdrawFunds_x 等函数在外部转账/调用之后才扣减余额，存在重入风险。"
+ },
+ "latency_s": 35.83,
+ "usage": {
+  "in": 5172,
+  "out": 11033
+ },
+ "cost_cny": 0.098608,
+ "peak_mult": 2.0
+}

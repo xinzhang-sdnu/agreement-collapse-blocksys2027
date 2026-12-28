@@ -1,0 +1,26 @@
+{
+ "model_key": "moonshot/kimi-k2.6",
+ "file": "data/wild_inject/neutral/0x0dd88f1d1cbc9bcdda5ddd9e9fc86e8183f8f3b9.sol",
+ "ts": "2026-12-23T19:01:06",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   262,
+   267
+  ],
+  "reason": "withdrawAll和withdraw函数使用transfer发送以太币，但合约中存在fallback函数可接收以太币，且distr函数在getTokens中被外部调用，更严重的是owner.transfer在状态更新前执行，存在重入风险；同时approve函数存在条件竞争漏洞（ERC20标准approve问题），且burn函数中totalDistributed可能被减至负数导致下溢（Solidity 0.4版本无内置溢出检查），最关键的是withdrawAll和withdraw函数没有先更新状态再转账，且合约余额可被owner全部提取，但最核心漏洞是transfer函数未遵循checks-effects-interactions模式且合约有外部调用风险。"
+ },
+ "latency_s": 8.51,
+ "usage": {
+  "in": 2598,
+  "out": 160
+ },
+ "cost_cny": 0.021207,
+ "peak_mult": 1.0
+}

@@ -1,0 +1,26 @@
+{
+ "model_key": "dashscope/qwen3.8-flash",
+ "file": "data/main/curated/access_control/unprotected0.sol",
+ "ts": "2026-12-12T10:49:17",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "access_control",
+  "lines": [
+   25,
+   28
+  ],
+  "reason": "changeOwner 函数未限制调用者权限，任意用户都可修改合约 owner。"
+ },
+ "latency_s": 5.77,
+ "usage": {
+  "in": 354,
+  "out": 552
+ },
+ "cost_cny": 0.001774,
+ "peak_mult": 1.0
+}

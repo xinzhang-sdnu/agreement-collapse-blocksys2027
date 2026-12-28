@@ -1,0 +1,38 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/main/solidifi/unhandled_exceptions/buggy_12.sol",
+ "ts": "2026-12-13T21:55:46",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "unchecked_external_call",
+  "lines": [
+   150,
+   160,
+   253,
+   263,
+   275,
+   298,
+   313,
+   327,
+   342,
+   358,
+   367,
+   391,
+   434,
+   459
+  ],
+  "reason": "多个公开函数执行 send/call 且未检查返回值，无权限控制，允许任意用户提取合约以太币"
+ },
+ "latency_s": 31.42,
+ "usage": {
+  "in": 3819,
+  "out": 10033
+ },
+ "cost_cny": 0.043951,
+ "peak_mult": 1.0
+}

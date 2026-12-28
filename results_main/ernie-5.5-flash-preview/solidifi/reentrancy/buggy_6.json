@@ -1,0 +1,54 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/main/solidifi/reentrancy/buggy_6.sol",
+ "ts": "2026-12-13T20:46:41",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   13,
+   24,
+   30,
+   38,
+   45,
+   55,
+   66,
+   85,
+   98,
+   112,
+   142,
+   156,
+   168,
+   184,
+   196,
+   210,
+   224,
+   241,
+   255,
+   269,
+   281,
+   293,
+   303,
+   313,
+   320,
+   335,
+   348,
+   365,
+   385,
+   403
+  ],
+  "reason": "多个提款、发奖和转账函数在外部调用后未及时清零或更新状态，攻击者可通过重入重复提取资金。"
+ },
+ "latency_s": 40.09,
+ "usage": {
+  "in": 3303,
+  "out": 12063
+ },
+ "cost_cny": 0.10311,
+ "peak_mult": 1.0
+}

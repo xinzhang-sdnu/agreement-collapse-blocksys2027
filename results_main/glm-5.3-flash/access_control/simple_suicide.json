@@ -1,0 +1,26 @@
+{
+ "model_key": "zhipu/glm-5.3-flash",
+ "file": "data/main/curated/access_control/simple_suicide.sol",
+ "ts": "2026-12-12T10:49:43",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "unprotected_selfdestruct",
+  "lines": [
+   12,
+   13
+  ],
+  "reason": "sudicideAnyone函数缺少访问控制，任何外部用户都可调用selfdestruct销毁合约并将全部余额转给自己"
+ },
+ "latency_s": 7.19,
+ "usage": {
+  "in": 197,
+  "out": 467
+ },
+ "cost_cny": 0.001465,
+ "peak_mult": 1.0
+}

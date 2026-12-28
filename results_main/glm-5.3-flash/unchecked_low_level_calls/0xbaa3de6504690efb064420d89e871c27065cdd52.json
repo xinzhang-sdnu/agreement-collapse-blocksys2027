@@ -1,0 +1,25 @@
+{
+ "model_key": "zhipu/glm-5.3-flash",
+ "file": "data/main/curated/unchecked_low_level_calls/0xbaa3de6504690efb064420d89e871c27065cdd52.sol",
+ "ts": "2026-12-12T11:40:10",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "unchecked_low_level_calls",
+  "lines": [
+   14
+  ],
+  "reason": "proxy 函数允许任何人通过 target.call.value(msg.value)(data) 发起任意低级外部调用且未检查返回值，可造成意外状态或资金风险。"
+ },
+ "latency_s": 62.28,
+ "usage": {
+  "in": 352,
+  "out": 3797
+ },
+ "cost_cny": 0.010913,
+ "peak_mult": 1.0
+}

@@ -1,0 +1,25 @@
+{
+ "model_key": "moonshot/kimi-k2.6",
+ "file": "data/wild_truth73/0xa88146aed78cba4a98eb7f6c25158587a9e49544.sol",
+ "ts": "2026-12-23T15:04:17",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "delegatecall",
+  "lines": [
+   308
+  ],
+  "reason": "safeSend函数使用addr.call.gas(safeGas).value(value)()进行外部调用，虽然这里不是直接的delegatecall漏洞，但更关键的是该合约存在访问控制问题：invest函数没有访问控制且合约有余额，同时safeSend中的call调用可被重入；主要漏洞是call调用未限制gas且可被用于重入攻击，同时destruct函数可被owner调用但更严重的是合约使用了过时的throw语句和 Solidity 0.4.0 版本存在已知安全问题。"
+ },
+ "latency_s": 2.41,
+ "usage": {
+  "in": 3649,
+  "out": 128
+ },
+ "cost_cny": 0.027175,
+ "peak_mult": 1.0
+}

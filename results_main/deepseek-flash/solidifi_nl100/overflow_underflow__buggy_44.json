@@ -1,0 +1,47 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/main/solidifi_nl100/overflow_underflow__buggy_44.sol",
+ "ts": "2026-12-14T09:25:03",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "integer_underflow",
+  "lines": [
+   20,
+   30,
+   31,
+   39,
+   40,
+   84,
+   85,
+   130,
+   168,
+   177,
+   178,
+   190,
+   195,
+   250,
+   251,
+   331,
+   339,
+   348,
+   349,
+   408,
+   409,
+   436,
+   460
+  ],
+  "reason": "Solidity 0.5 未检查算术下溢，余额减法 require 恒为真，攻击者可绕过余额检查并凭空增加余额。"
+ },
+ "latency_s": 22.15,
+ "usage": {
+  "in": 3554,
+  "out": 7847
+ },
+ "cost_cny": 0.069884,
+ "peak_mult": 2.0
+}

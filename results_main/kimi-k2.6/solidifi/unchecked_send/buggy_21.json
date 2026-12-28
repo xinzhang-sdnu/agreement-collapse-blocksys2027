@@ -1,0 +1,27 @@
+{
+ "model_key": "moonshot/kimi-k2.6",
+ "file": "data/main/solidifi/unchecked_send/buggy_21.sol",
+ "ts": "2026-12-14T10:58:11",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "access_control",
+  "lines": [
+   168,
+   169,
+   170
+  ],
+  "reason": "makeOrder函数中require(msg.sender == feeAddress)将关键交易权限限制在feeAddress，但该地址可通过addToken函数条件设置，且整个订单撮合逻辑依赖中心化签名验证，存在单点故障和权限集中风险；更严重的是多个bug_unchk_send函数允许任意调用者直接提取合约ETH余额，完全没有访问控制。"
+ },
+ "latency_s": 52.74,
+ "usage": {
+  "in": 4002,
+  "out": 104
+ },
+ "cost_cny": 0.028821,
+ "peak_mult": 1.0
+}

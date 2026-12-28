@@ -1,0 +1,28 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/main/solidifi/tod/buggy_12.sol",
+ "ts": "2026-12-13T20:51:30",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "access_control",
+  "lines": [
+   109,
+   128,
+   147,
+   194
+  ],
+  "reason": "多个claimReward_TOD函数为public且无权限控制，任何人可调用领取奖励。"
+ },
+ "latency_s": 52.28,
+ "usage": {
+  "in": 6220,
+  "out": 14850
+ },
+ "cost_cny": 0.06562,
+ "peak_mult": 1.0
+}

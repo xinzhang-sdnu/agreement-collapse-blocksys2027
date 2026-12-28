@@ -1,0 +1,31 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/main/solidifi_nl100/tod__buggy_13.sol",
+ "ts": "2026-12-14T09:39:24",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "transaction_ordering_dependence",
+  "lines": [
+   18,
+   19,
+   26,
+   27,
+   93,
+   95,
+   101
+  ],
+  "reason": "play_TOD 使用硬编码可预测的 'hello' 设置 winner，getReward_TOD 向 winner 转账，且 claimReward_TOD 无权限校验，矿工可通过交易排序抢先获利（TOD）。"
+ },
+ "latency_s": 63.97,
+ "usage": {
+  "in": 2767,
+  "out": 18568
+ },
+ "cost_cny": 0.154078,
+ "peak_mult": 2.0
+}

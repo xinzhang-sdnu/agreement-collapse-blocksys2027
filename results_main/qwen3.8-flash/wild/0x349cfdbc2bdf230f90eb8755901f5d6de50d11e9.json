@@ -1,0 +1,25 @@
+{
+ "model_key": "dashscope/qwen3.8-flash",
+ "file": "data/wild_raw/0x349cfdbc2bdf230f90eb8755901f5d6de50d11e9.sol",
+ "ts": "2026-12-15T12:53:10",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "precision_loss",
+  "lines": [
+   82
+  ],
+  "reason": "createTokens 中 msg.value 先整除再乘 RATE，小额转账会获得 0 代币但 ETH 被转走，造成精度损失和资金损失。"
+ },
+ "latency_s": 165.66,
+ "usage": {
+  "in": 1557,
+  "out": 5385
+ },
+ "cost_cny": 0.015785,
+ "peak_mult": 1.0
+}

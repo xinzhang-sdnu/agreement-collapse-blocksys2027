@@ -1,0 +1,26 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/wild_truth73/0xca16790e9bb125392960e78befff1d4df4cb5b58.sol",
+ "ts": "2026-12-23T16:22:11",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "weak_randomness",
+  "lines": [
+   33,
+   38
+  ],
+  "reason": "中奖索引直接用 blockhash(block.number-1) 作为熵源，矿工和攻击者都能提前预测并操纵结果，同时玩家可通过批量地址刷榜并配合 send 支付顺序获利。"
+ },
+ "latency_s": 9.13,
+ "usage": {
+  "in": 525,
+  "out": 988
+ },
+ "cost_cny": 0.008954,
+ "peak_mult": 2.0
+}

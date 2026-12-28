@@ -1,0 +1,52 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/main/solidifi/unhandled_exceptions/buggy_28.sol",
+ "ts": "2026-12-14T11:03:57",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "unchecked_low_level_call",
+  "lines": [
+   56,
+   61,
+   66,
+   80,
+   88,
+   96,
+   105,
+   118,
+   122,
+   133,
+   138,
+   143,
+   152,
+   162,
+   170,
+   177,
+   186,
+   203,
+   224,
+   232,
+   242,
+   271,
+   283,
+   301,
+   310,
+   317,
+   332,
+   341
+  ],
+  "reason": "多处 send/call 的返回值未检查也未处理失败，转账失败不会回滚，可能造成资金丢失"
+ },
+ "latency_s": 12.33,
+ "usage": {
+  "in": 2829,
+  "out": 4576
+ },
+ "cost_cny": 0.042266,
+ "peak_mult": 1.0
+}

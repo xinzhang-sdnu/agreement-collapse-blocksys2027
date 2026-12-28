@@ -1,0 +1,25 @@
+{
+ "model_key": "ark/doubao-seed-2-1-lite-THINKING",
+ "file": "data/main/curated/reentrancy/reentrancy_dao.sol",
+ "ts": "2026-12-17T14:10:29",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   18
+  ],
+  "reason": "withdrawAll函数先向用户发起外部转账调用，之后才将用户的信用额度清零，未遵循检查-生效-交互模式，攻击者可通过fallback回调重入该函数实现重复提款"
+ },
+ "latency_s": 22.85,
+ "usage": {
+  "in": 475,
+  "out": 1805
+ },
+ "cost_cny": 0.005254,
+ "peak_mult": 1.0
+}

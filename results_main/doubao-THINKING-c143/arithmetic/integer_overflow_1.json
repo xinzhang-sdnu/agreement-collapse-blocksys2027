@@ -1,0 +1,25 @@
+{
+ "model_key": "ark/doubao-seed-2-1-lite-THINKING",
+ "file": "data/main/curated/arithmetic/integer_overflow_1.sol",
+ "ts": "2026-12-17T13:31:57",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "integer_overflow",
+  "lines": [
+   14
+  ],
+  "reason": "合约使用的Solidity 0.4.15版本无内置整数溢出检查，add函数直接对sellerBalance执行加法未做溢出校验，传入足够大的value时会发生整数溢出，导致余额计算异常"
+ },
+ "latency_s": 8.54,
+ "usage": {
+  "in": 448,
+  "out": 702
+ },
+ "cost_cny": 0.002254,
+ "peak_mult": 1.0
+}

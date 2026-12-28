@@ -1,0 +1,28 @@
+{
+ "model_key": "dashscope/qwen3.8-flash",
+ "file": "data/wild_raw/0xd79b4c6791784184e2755b2fc1659eaab0f80456.sol",
+ "ts": "2026-12-15T15:08:07",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   97,
+   101,
+   116,
+   117
+  ],
+  "reason": "claim 和 claimTimeout 在删除 rolls 状态前调用 send，存在重入风险。"
+ },
+ "latency_s": 117.43,
+ "usage": {
+  "in": 1540,
+  "out": 11880
+ },
+ "cost_cny": 0.033308,
+ "peak_mult": 1.0
+}

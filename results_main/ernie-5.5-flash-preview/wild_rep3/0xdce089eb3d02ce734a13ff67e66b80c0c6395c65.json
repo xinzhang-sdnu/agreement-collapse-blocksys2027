@@ -1,0 +1,31 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/wild_truth73/0xdce089eb3d02ce734a13ff67e66b80c0c6395c65.sol",
+ "ts": "2026-12-23T15:57:34",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "access control",
+  "lines": [
+   142,
+   143,
+   144,
+   145,
+   146,
+   147,
+   148
+  ],
+  "reason": "setNewBlock 函数没有任何访问控制，任何人都能调用并篡改包括 SecretKey_Pre 在内的敏感元数据"
+ },
+ "latency_s": 11.75,
+ "usage": {
+  "in": 2090,
+  "out": 3827
+ },
+ "cost_cny": 0.034796,
+ "peak_mult": 1.0
+}

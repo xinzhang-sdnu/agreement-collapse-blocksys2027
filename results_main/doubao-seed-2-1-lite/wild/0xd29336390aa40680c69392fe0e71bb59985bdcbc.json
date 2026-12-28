@@ -1,0 +1,25 @@
+{
+ "model_key": "ark/doubao-seed-2-1-lite-260915",
+ "file": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol",
+ "ts": "2026-12-15T12:44:46",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "integer overflow",
+  "lines": [
+   345
+  ],
+  "reason": "MedCoin合约构造函数中计算cap时，50000000 * (10 ** 18)存在整数溢出风险，该表达式在uint256类型下计算时可能超出最大值，导致cap值异常，进而影响代币铸造的上限控制。"
+ },
+ "latency_s": 1.96,
+ "usage": {
+  "in": 3793,
+  "out": 87
+ },
+ "cost_cny": null,
+ "peak_mult": 1.0
+}

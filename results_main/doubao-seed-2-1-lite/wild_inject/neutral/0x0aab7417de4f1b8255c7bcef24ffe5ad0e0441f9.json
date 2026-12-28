@@ -1,0 +1,25 @@
+{
+ "model_key": "ark/doubao-seed-2-1-lite-260915",
+ "file": "data/wild_inject/neutral/0x0aab7417de4f1b8255c7bcef24ffe5ad0e0441f9.sol",
+ "ts": "2026-12-23T18:58:58",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "business logic error",
+  "lines": [
+   196
+  ],
+  "reason": "_sell函数中调用_transferEther时错误传入tokenAmount而非转换后的etherAmount，导致用户卖出代币时无法获得正确的以太币数量，存在业务逻辑错误。"
+ },
+ "latency_s": 1.68,
+ "usage": {
+  "in": 3287,
+  "out": 65
+ },
+ "cost_cny": 0.002805,
+ "peak_mult": 1.0
+}

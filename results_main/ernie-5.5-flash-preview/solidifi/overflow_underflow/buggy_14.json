@@ -1,0 +1,54 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/main/solidifi/overflow_underflow/buggy_14.sol",
+ "ts": "2026-12-13T17:17:54",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "integer overflow/underflow",
+  "lines": [
+   74,
+   80,
+   94,
+   104,
+   114,
+   123,
+   124,
+   125,
+   135,
+   145,
+   154,
+   163,
+   164,
+   165,
+   175,
+   176,
+   177,
+   189,
+   202,
+   214,
+   226,
+   236,
+   237,
+   238,
+   250,
+   262,
+   278,
+   289,
+   296,
+   310
+  ],
+  "reason": "合约在 Solidity 0.5.1 中多处直接进行未检查的加减运算，导致整数下溢/溢出并使余额或锁仓校验失效。"
+ },
+ "latency_s": 22.51,
+ "usage": {
+  "in": 2682,
+  "out": 6816
+ },
+ "cost_cny": 0.059892,
+ "peak_mult": 1.0
+}

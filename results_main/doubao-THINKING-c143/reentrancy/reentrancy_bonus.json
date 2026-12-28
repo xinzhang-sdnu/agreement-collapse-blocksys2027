@@ -1,0 +1,25 @@
+{
+ "model_key": "ark/doubao-seed-2-1-lite-THINKING",
+ "file": "data/main/curated/reentrancy/reentrancy_bonus.sol",
+ "ts": "2026-12-17T14:09:37",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   28
+  ],
+  "reason": "getFirstWithdrawalBonus函数在将claimedBonus标记为true之前就调用了带有外部转账的withdrawReward，攻击者可通过回调重入该函数，重复领取首次提款奖励。"
+ },
+ "latency_s": 29.1,
+ "usage": {
+  "in": 559,
+  "out": 2859
+ },
+ "cost_cny": 0.008167,
+ "peak_mult": 1.0
+}

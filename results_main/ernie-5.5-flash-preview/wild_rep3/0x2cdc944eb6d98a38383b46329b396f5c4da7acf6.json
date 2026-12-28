@@ -1,0 +1,23 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/wild_truth73/0x2cdc944eb6d98a38383b46329b396f5c4da7acf6.sol",
+ "ts": "2026-12-23T15:17:55",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": false,
+  "type": null,
+  "lines": [],
+  "reason": "这是标准ERC20代币实现，transfer/transferFrom遵循先改状态后交互且数值未超出uint256，approveAndCall的外部调用也在更新授权额度之后执行，未发现可利用漏洞。"
+ },
+ "latency_s": 11.32,
+ "usage": {
+  "in": 1239,
+  "out": 1553
+ },
+ "cost_cny": 0.014902,
+ "peak_mult": 1.0
+}

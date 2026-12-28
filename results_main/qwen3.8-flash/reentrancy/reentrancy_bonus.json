@@ -1,0 +1,25 @@
+{
+ "model_key": "dashscope/qwen3.8-flash",
+ "file": "data/main/curated/reentrancy/reentrancy_bonus.sol",
+ "ts": "2026-12-12T11:00:59",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   28
+  ],
+  "reason": "在设置 claimedBonus 前调用外部合约 withdrawReward，导致 recipient 可重入重复领取奖励"
+ },
+ "latency_s": 5.32,
+ "usage": {
+  "in": 425,
+  "out": 565
+ },
+ "cost_cny": 0.001865,
+ "peak_mult": 1.0
+}

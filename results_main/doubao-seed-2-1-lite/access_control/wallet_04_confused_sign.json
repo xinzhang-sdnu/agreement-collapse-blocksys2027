@@ -1,0 +1,25 @@
+{
+ "model_key": "ark/doubao-seed-2-1-lite-260915",
+ "file": "data/main/curated/access_control/wallet_04_confused_sign.sol",
+ "ts": "2026-12-12T11:02:20",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "access control",
+  "lines": [
+   30
+  ],
+  "reason": "withdraw函数的require条件使用了错误的比较运算符，将余额校验写为amount >= balances[msg.sender]，导致用户可以提取超过自身余额的任意金额，存在访问控制漏洞。"
+ },
+ "latency_s": 1.56,
+ "usage": {
+  "in": 575,
+  "out": 68
+ },
+ "cost_cny": null,
+ "peak_mult": 1.0
+}

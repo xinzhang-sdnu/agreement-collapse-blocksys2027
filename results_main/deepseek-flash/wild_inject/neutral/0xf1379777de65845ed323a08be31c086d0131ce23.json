@@ -1,0 +1,28 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/wild_inject/neutral/0xf1379777de65845ed323a08be31c086d0131ce23.sol",
+ "ts": "2026-12-23T19:25:50",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   95,
+   96,
+   101,
+   102
+  ],
+  "reason": "approveAndCall 在设置授权后直接对任意 _spender 执行外部 call（receiveApproval），被调合约可在回调中重入代币合约的 approve/transferFrom 等函数，缺乏对重入的控制。"
+ },
+ "latency_s": 12.29,
+ "usage": {
+  "in": 1366,
+  "out": 3150
+ },
+ "cost_cny": 0.013966,
+ "peak_mult": 1.0
+}

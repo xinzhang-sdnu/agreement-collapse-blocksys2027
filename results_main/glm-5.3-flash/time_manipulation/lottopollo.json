@@ -1,0 +1,26 @@
+{
+ "model_key": "zhipu/glm-5.3-flash",
+ "file": "data/main/curated/time_manipulation/lottopollo.sol",
+ "ts": "2026-12-12T11:10:04",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "timestamp dependency",
+  "lines": [
+   13,
+   27
+  ],
+  "reason": "合约使用block.timestamp作为随机数来源并在payOut中比较now与rand，矿工可操纵区块时间戳影响抽奖结果和资金支付逻辑。"
+ },
+ "latency_s": 10.6,
+ "usage": {
+  "in": 324,
+  "out": 749
+ },
+ "cost_cny": 0.002356,
+ "peak_mult": 1.0
+}

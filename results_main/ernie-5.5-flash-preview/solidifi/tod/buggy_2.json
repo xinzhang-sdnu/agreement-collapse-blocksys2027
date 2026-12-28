@@ -1,0 +1,33 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/main/solidifi/tod/buggy_2.sol",
+ "ts": "2026-12-14T09:35:47",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   19,
+   33,
+   47,
+   62,
+   76,
+   86,
+   87,
+   94,
+   95
+  ],
+  "reason": "getReward/claimReward 等函数在外部 transfer 调用后才更新状态（如 claimed=true、reward=msg.value）且收款地址攻击者可控，违反 checks-effects-interactions 原则可被重入"
+ },
+ "latency_s": 22.3,
+ "usage": {
+  "in": 3197,
+  "out": 6131
+ },
+ "cost_cny": 0.055442,
+ "peak_mult": 1.0
+}

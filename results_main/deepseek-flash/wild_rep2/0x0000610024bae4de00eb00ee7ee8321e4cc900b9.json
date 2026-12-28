@@ -1,0 +1,26 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/wild_truth73/0x0000610024bae4de00eb00ee7ee8321e4cc900b9.sol",
+ "ts": "2026-12-23T14:51:25",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "delegatecall",
+  "lines": [
+   152,
+   153
+  ],
+  "reason": "fallback 中 calldatacopy 用 returndatasize 作为 calldata 偏移（应为 0），且 delegatecall 直接使用未校验（可能为 0）的 implementation 槽位值，属不安全的低级汇编/delegatecall 用法。"
+ },
+ "latency_s": 63.46,
+ "usage": {
+  "in": 1468,
+  "out": 6561
+ },
+ "cost_cny": 0.055424,
+ "peak_mult": 2.0
+}

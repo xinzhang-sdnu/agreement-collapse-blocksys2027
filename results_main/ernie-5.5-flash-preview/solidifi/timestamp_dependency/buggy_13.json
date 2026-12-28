@@ -1,0 +1,39 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/main/solidifi/timestamp_dependency/buggy_13.sol",
+ "ts": "2026-12-13T20:50:48",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "block_timestamp",
+  "lines": [
+   31,
+   33,
+   34,
+   35,
+   36,
+   49,
+   51,
+   52,
+   53,
+   54,
+   113,
+   115,
+   116,
+   117,
+   118
+  ],
+  "reason": "区块时间用于判断中奖且防刷变量为局部变量未持久化，导致可预测并抽取合约余额。"
+ },
+ "latency_s": 30.97,
+ "usage": {
+  "in": 2376,
+  "out": 7630
+ },
+ "cost_cny": 0.065792,
+ "peak_mult": 1.0
+}

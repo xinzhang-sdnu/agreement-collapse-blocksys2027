@@ -1,0 +1,28 @@
+{
+ "model_key": "zhipu/glm-5.3-flash",
+ "file": "data/main/curated/unchecked_low_level_calls/king_of_the_ether_throne.sol",
+ "ts": "2026-12-13T20:48:45",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "unchecked_low_level_calls",
+  "lines": [
+   110,
+   118,
+   132,
+   174
+  ],
+  "reason": "多处 send() 调用未检查返回值，转账失败时退款或补偿会被静默忽略，可能导致用户资金滞留在合约中造成损失。"
+ },
+ "latency_s": 45.19,
+ "usage": {
+  "in": 1743,
+  "out": 4194
+ },
+ "cost_cny": 0.013138,
+ "peak_mult": 1.0
+}

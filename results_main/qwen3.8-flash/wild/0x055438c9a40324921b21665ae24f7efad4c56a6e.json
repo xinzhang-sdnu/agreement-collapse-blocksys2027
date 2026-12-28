@@ -1,0 +1,28 @@
+{
+ "model_key": "dashscope/qwen3.8-flash",
+ "file": "data/wild_raw/0x055438c9a40324921b21665ae24f7efad4c56a6e.sol",
+ "ts": "2026-12-15T11:52:39",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "constructor_mismatch",
+  "lines": [
+   15,
+   16,
+   17,
+   18
+  ],
+  "reason": "合约名为RUSS_PFXXVII_I_883，但SimpleERC20Token不是构造函数，任何人可调用它把全部代币分配给自己。"
+ },
+ "latency_s": 25.8,
+ "usage": {
+  "in": 11898,
+  "out": 2119
+ },
+ "cost_cny": 0.01524,
+ "peak_mult": 1.0
+}

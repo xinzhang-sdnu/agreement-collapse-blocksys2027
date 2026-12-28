@@ -1,0 +1,30 @@
+{
+ "model_key": "ark/doubao-seed-2-1-lite-THINKING",
+ "file": "data/main/curated/arithmetic/overflow_single_tx.sol",
+ "ts": "2026-12-17T13:35:54",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "integer_overflow",
+  "lines": [
+   18,
+   24,
+   30,
+   36,
+   42,
+   48
+  ],
+  "reason": "该合约使用Solidity ^0.4.23版本，未引入SafeMath库，所有uint类型的加减乘运算均无内置溢出/下溢检查，存在整数溢出与下溢漏洞。"
+ },
+ "latency_s": 34.86,
+ "usage": {
+  "in": 690,
+  "out": 3285
+ },
+ "cost_cny": 0.009421,
+ "peak_mult": 1.0
+}

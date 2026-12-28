@@ -1,0 +1,26 @@
+{
+ "model_key": "dashscope/qwen3.8-flash",
+ "file": "data/main/curated/time_manipulation/roulette.sol",
+ "ts": "2026-12-12T11:02:24",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "time_manipulation",
+  "lines": [
+   18,
+   20
+  ],
+  "reason": "合约使用可被矿工操纵的 now 作为随机源和防重复条件，导致结果可预测或被操控。"
+ },
+ "latency_s": 7.3,
+ "usage": {
+  "in": 353,
+  "out": 756
+ },
+ "cost_cny": 0.002324,
+ "peak_mult": 1.0
+}

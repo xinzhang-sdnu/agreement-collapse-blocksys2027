@@ -1,0 +1,26 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/wild_raw/0xcab39d1c7383fc9682a1221bffacbce2bdd967ca.sol",
+ "ts": "2026-12-15T11:54:10",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "signature_replay",
+  "lines": [
+   76,
+   105
+  ],
+  "reason": "签名哈希未区分函数且未包含合约地址，configure与recoverUser哈希结构相同，oracle可将租户对recoverUser的签名重放为configure以篡改tenant/callDestination。"
+ },
+ "latency_s": 36.32,
+ "usage": {
+  "in": 1110,
+  "out": 9292
+ },
+ "cost_cny": 0.076556,
+ "peak_mult": 2.0
+}

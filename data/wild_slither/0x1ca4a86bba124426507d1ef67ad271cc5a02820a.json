@@ -1,0 +1,1175 @@
+{
+  "success": true,
+  "error": null,
+  "results": {
+    "detectors": [
+      {
+        "elements": [
+          {
+            "type": "function",
+            "name": "tokenSplit",
+            "source_mapping": {
+              "start": 986,
+              "length": 490,
+              "filename_relative": "data/wild_raw/0x1ca4a86bba124426507d1ef67ad271cc5a02820a.sol",
+              "filename_absolute": "data/wild_raw/0x1ca4a86bba124426507d1ef67ad271cc5a02820a.sol",
+              "filename_short": "data/wild_raw/0x1ca4a86bba124426507d1ef67ad271cc5a02820a.sol",
+              "is_dependency": false,
+              "lines": [
+                28,
+                29,
+                30,
+                31,
+                32,
+                33,
+                34,
+                35,
+                36,
+                37,
+                38,
+                39
+              ],
+              "starting_column": 5,
+              "ending_column": 6
+            },
+            "type_specific_fields": {
+              "parent": {
+                "type": "contract",
+                "name": "ReplayProtection",
+                "source_mapping": {
+                  "start": 141,
+                  "length": 1382,
+                  "filename_relative": "data/wild_raw/0x1ca4a86bba124426507d1ef67ad271cc5a02820a.sol",
+                  "filename_absolute": "data/wild_raw/0x1ca4a86bba124426507d1ef67ad271cc5a02820a.sol",
+                  "filename_short": "data/wild_raw/0x1ca4a86bba124426507d1ef67ad271cc5a02820a.sol",
+                  "is_dependency": false,
+                  "lines": [
+                    6,
+                    7,
+                    8,
+                    9,
+                    10,
+                    11,
+                    12,
+                    13,
+                    14,
+                    15,
+                    16,
+                    17,
+                    18,
+                    19,
+                    20,
+                    21,
+                    22,
+                    23,
+                    24,
+                    25,
+                    26,
+                    27,
+                    28,
+                    29,
+                    30,
+                    31,
+                    32,
+                    33,
+                    34,
+                    35,
+                    36,
+                    37,
+                    38,
+                    39,
+                    40,
+                    41,
+                    42,
+                    43,
+                    44,
+                    45
+                  ],
+                  "starting_column": 1,
+                  "ending_column": 0
+                }
+              },
+              "signature": "tokenSplit(address,address,address,uint256)"
+            }
+          }
+        ],
+        "description": "ReplayProtection.tokenSplit(address,address,address,uint256) (data/wild_raw/0x1ca4a86bba124426507d1ef67ad271cc5a02820a.sol#28-39) uses msg.value but is not reachable from any payable function\n\tNon-payable entry points that can reach this function:\n",
+        "markdown": "[ReplayProtection.tokenSplit(address,address,address,uint256)](data/wild_raw/0x1ca4a86bba124426507d1ef67ad271cc5a02820a.sol#L28-L39) uses msg.value but is not reachable from any payable function\n\tNon-payable entry points that can reach this function:\n",
+        "first_markdown_element": "data/wild_raw/0x1ca4a86bba124426507d1ef67ad271cc5a02820a.sol#L28-L39",
+        "id": "a3fea01855af75541099707d324bba1c4e617fccf51f88c904dfe5daa8d5623c",
+        "check": "msg-value-in-nonpayable",
+        "impact": "High",
+        "confidence": "High",
+        "reference": "https://github.com/crytic/slither/wiki/Detector-Documentation#msgvalue-in-nonpayable"
+      },
+      {
+        "elements": [
+          {
+            "type": "function",
+            "name": "etherSplit",
+            "source_mapping": {
+              "start": 591,
+              "length": 385,
+              "filename_relative": "data/wild_raw/0x1ca4a86bba124426507d1ef67ad271cc5a02820a.sol",
+              "filename_absolute": "data/wild_raw/0x1ca4a86bba124426507d1ef67ad271cc5a02820a.sol",
+              "filename_short": "data/wild_raw/0x1ca4a86bba124426507d1ef67ad271cc5a02820a.sol",
+              "is_dependency": false,
+              "lines": [
+                18,
+                19,
+                20,
+                21,
+                22,
+                23,
+                24,
+                25
+              ],
+              "starting_column": 5,
+              "ending_column": 6
+            },
+            "type_specific_fields": {
+              "parent": {
+                "type": "contract",
+                "name": "ReplayProtection",
+                "source_mapping": {
+                  "start": 141,
+                  "length": 1382,
+                  "filename_relative": "data/wild_raw/0x1ca4a86bba124426507d1ef67ad271cc5a02820a.sol",
+                  "filename_absolute": "data/wild_raw/0x1ca4a86bba124426507d1ef67ad271cc5a02820a.sol",
+                  "filename_short": "data/wild_raw/0x1ca4a86bba124426507d1ef67ad271cc5a02820a.sol",
+                  "is_dependency": false,
+                  "lines": [
+                    6,
+                    7,
+                    8,
+                    9,
+                    10,
+                    11,
+                    12,
+                    13,
+                    14,
+                    15,
+                    16,
+                    17,
+                    18,
+                    19,
+                    20,
+                    21,
+                    22,
+                    23,
+                    24,
+                    25,
+                    26,
+                    27,
+                    28,
+                    29,
+                    30,
+                    31,
+                    32,
+                    33,
+                    34,
+                    35,
+                    36,
+                    37,
+                    38,
+                    39,
+                    40,
+                    41,
+                    42,
+                    43,
+                    44,
+                    45
+                  ],
+                  "starting_column": 1,
+                  "ending_column": 0
+                }
+              },
+              "signature": "etherSplit(address,address)"
+            }
+          }
+        ],
+        "description": "ReplayProtection.etherSplit(address,address) (data/wild_raw/0x1ca4a86bba124426507d1ef67ad271cc5a02820a.sol#18-25) uses msg.value but is not reachable from any payable function\n\tNon-payable entry points that can reach this function:\n",
+        "markdown": "[ReplayProtection.etherSplit(address,address)](data/wild_raw/0x1ca4a86bba124426507d1ef67ad271cc5a02820a.sol#L18-L25) uses msg.value but is not reachable from any payable function\n\tNon-payable entry points that can reach this function:\n",
+        "first_markdown_element": "data/wild_raw/0x1ca4a86bba124426507d1ef67ad271cc5a02820a.sol#L18-L25",
+        "id": "becab23bc8061c18587c17141429b632c4038087b47250325a65d9c31666db16",
+        "check": "msg-value-in-nonpayable",
+        "impact": "High",
+        "confidence": "High",
+        "reference": "https://github.com/crytic/slither/wiki/Detector-Documentation#msgvalue-in-nonpayable"
+      },
+      {
+        "elements": [
+          {
+            "type": "function",
+            "name": "ReplayProtection",
+            "source_mapping": {
+              "start": 206,
+              "length": 335,
+              "filename_relative": "data/wild_raw/0x1ca4a86bba124426507d1ef67ad271cc5a02820a.sol",
+              "filename_absolute": "data/wild_raw/0x1ca4a86bba124426507d1ef67ad271cc5a02820a.sol",
+              "filename_short": "data/wild_raw/0x1ca4a86bba124426507d1ef67ad271cc5a02820a.sol",
+              "is_dependency": false,
+              "lines": [
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15
+              ],
+              "starting_column": 5,
+              "ending_column": 6
+            },
+            "type_specific_fields": {
+              "parent": {
+                "type": "contract",
+                "name": "ReplayProtection",
+                "source_mapping": {
+                  "start": 141,
+                  "length": 1382,
+                  "filename_relative": "data/wild_raw/0x1ca4a86bba124426507d1ef67ad271cc5a02820a.sol",
+                  "filename_absolute": "data/wild_raw/0x1ca4a86bba124426507d1ef67ad271cc5a02820a.sol",
+                  "filename_short": "data/wild_raw/0x1ca4a86bba124426507d1ef67ad271cc5a02820a.sol",
+                  "is_dependency": false,
+                  "lines": [
+                    6,
+                    7,
+                    8,
+                    9,
+                    10,
+                    11,
+                    12,
+                    13,
+                    14,
+                    15,
+                    16,
+                    17,
+                    18,
+                    19,
+                    20,
+                    21,
+                    22,
+                    23,
+                    24,
+                    25,
+                    26,
+                    27,
+                    28,
+                    29,
+                    30,
+                    31,
+                    32,
+                    33,
+                    34,
+                    35,
+                    36,
+                    37,
+                    38,
+                    39,
+                    40,
+                    41,
+                    42,
+                    43,
+                    44,
+                    45
+                  ],
+                  "starting_column": 1,
+                  "ending_column": 0
+                }
+              },
+              "signature": "ReplayProtection()"
+            }
+          },
+          {
+            "type": "node",
+            "name": "blockHash == block.blockhash(block.number - i)",
+            "source_mapping": {
+              "start": 456,
+              "length": 46,
+              "filename_relative": "data/wild_raw/0x1ca4a86bba124426507d1ef67ad271cc5a02820a.sol",
+              "filename_absolute": "data/wild_raw/0x1ca4a86bba124426507d1ef67ad271cc5a02820a.sol",
+              "filename_short": "data/wild_raw/0x1ca4a86bba124426507d1ef67ad271cc5a02820a.sol",
+              "is_dependency": false,
+              "lines": [
+                13
+              ],
+              "starting_column": 17,
+              "ending_column": 63
+            },
+            "type_specific_fields": {
+              "parent": {
+                "type": "function",
+                "name": "ReplayProtection",
+                "source_mapping": {
+                  "start": 206,
+                  "length": 335,
+                  "filename_relative": "data/wild_raw/0x1ca4a86bba124426507d1ef67ad271cc5a02820a.sol",
+                  "filename_absolute": "data/wild_raw/0x1ca4a86bba124426507d1ef67ad271cc5a02820a.sol",
+                  "filename_short": "data/wild_raw/0x1ca4a86bba124426507d1ef67ad271cc5a02820a.sol",
+                  "is_dependency": false,
+                  "lines": [
+                    9,
+                    10,
+                    11,
+                    12,
+                    13,
+                    14,
+                    15
+                  ],
+                  "starting_column": 5,
+                  "ending_column": 6
+                },
+                "type_specific_fields": {
+                  "parent": {
+                    "type": "contract",
+                    "name": "ReplayProtection",
+                    "source_mapping": {
+                      "start": 141,
+                      "length": 1382,
+                      "filename_relative": "data/wild_raw/0x1ca4a86bba124426507d1ef67ad271cc5a02820a.sol",
+                      "filename_absolute": "data/wild_raw/0x1ca4a86bba124426507d1ef67ad271cc5a02820a.sol",
+                      "filename_short": "data/wild_raw/0x1ca4a86bba124426507d1ef67ad271cc5a02820a.sol",
+                      "is_dependency": false,
+                      "lines": [
+                        6,
+                        7,
+                        8,
+                        9,
+                        10,
+                        11,
+                        12,
+                        13,
+                        14,
+                        15,
+                        16,
+                        17,
+                        18,
+                        19,
+                        20,
+                        21,
+                        22,
+                        23,
+                        24,
+                        25,
+                        26,
+                        27,
+                        28,
+                        29,
+                        30,
+                        31,
+                        32,
+                        33,
+                        34,
+                        35,
+                        36,
+                        37,
+                        38,
+                        39,
+                        40,
+                        41,
+                        42,
+                        43,
+                        44,
+                        45
+                      ],
+                      "starting_column": 1,
+                      "ending_column": 0
+                    }
+                  },
+                  "signature": "ReplayProtection()"
+                }
+              }
+            }
+          }
+        ],
+        "description": "ReplayProtection.ReplayProtection() (data/wild_raw/0x1ca4a86bba124426507d1ef67ad271cc5a02820a.sol#9-15) uses a dangerous strict equality:\n\t- blockHash == block.blockhash(block.number - i) (data/wild_raw/0x1ca4a86bba124426507d1ef67ad271cc5a02820a.sol#13)\n",
+        "markdown": "[ReplayProtection.ReplayProtection()](data/wild_raw/0x1ca4a86bba124426507d1ef67ad271cc5a02820a.sol#L9-L15) uses a dangerous strict equality:\n\t- [blockHash == block.blockhash(block.number - i)](data/wild_raw/0x1ca4a86bba124426507d1ef67ad271cc5a02820a.sol#L13)\n",
+        "first_markdown_element": "data/wild_raw/0x1ca4a86bba124426507d1ef67ad271cc5a02820a.sol#L9-L15",
+        "id": "b6600688669b425f9137d94b4635eea9230941ce00ff90a3ea21d6ca48c9f12b",
+        "check": "incorrect-equality",
+        "impact": "Medium",
+        "confidence": "High",
+        "reference": "https://github.com/crytic/slither/wiki/Detector-Documentation#dangerous-strict-equalities"
+      },
+      {
+        "elements": [
+          {
+            "type": "function",
+            "name": "ReplayProtection",
+            "source_mapping": {
+              "start": 206,
+              "length": 335,
+              "filename_relative": "data/wild_raw/0x1ca4a86bba124426507d1ef67ad271cc5a02820a.sol",
+              "filename_absolute": "data/wild_raw/0x1ca4a86bba124426507d1ef67ad271cc5a02820a.sol",
+              "filename_short": "data/wild_raw/0x1ca4a86bba124426507d1ef67ad271cc5a02820a.sol",
+              "is_dependency": false,
+              "lines": [
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15
+              ],
+              "starting_column": 5,
+              "ending_column": 6
+            },
+            "type_specific_fields": {
+              "parent": {
+                "type": "contract",
+                "name": "ReplayProtection",
+                "source_mapping": {
+                  "start": 141,
+                  "length": 1382,
+                  "filename_relative": "data/wild_raw/0x1ca4a86bba124426507d1ef67ad271cc5a02820a.sol",
+                  "filename_absolute": "data/wild_raw/0x1ca4a86bba124426507d1ef67ad271cc5a02820a.sol",
+                  "filename_short": "data/wild_raw/0x1ca4a86bba124426507d1ef67ad271cc5a02820a.sol",
+                  "is_dependency": false,
+                  "lines": [
+                    6,
+                    7,
+                    8,
+                    9,
+                    10,
+                    11,
+                    12,
+                    13,
+                    14,
+                    15,
+                    16,
+                    17,
+                    18,
+                    19,
+                    20,
+                    21,
+                    22,
+                    23,
+                    24,
+                    25,
+                    26,
+                    27,
+                    28,
+                    29,
+                    30,
+                    31,
+                    32,
+                    33,
+                    34,
+                    35,
+                    36,
+                    37,
+                    38,
+                    39,
+                    40,
+                    41,
+                    42,
+                    43,
+                    44,
+                    45
+                  ],
+                  "starting_column": 1,
+                  "ending_column": 0
+                }
+              },
+              "signature": "ReplayProtection()"
+            }
+          },
+          {
+            "type": "node",
+            "name": "isMainChain = true",
+            "source_mapping": {
+              "start": 504,
+              "length": 18,
+              "filename_relative": "data/wild_raw/0x1ca4a86bba124426507d1ef67ad271cc5a02820a.sol",
+              "filename_absolute": "data/wild_raw/0x1ca4a86bba124426507d1ef67ad271cc5a02820a.sol",
+              "filename_short": "data/wild_raw/0x1ca4a86bba124426507d1ef67ad271cc5a02820a.sol",
+              "is_dependency": false,
+              "lines": [
+                13
+              ],
+              "starting_column": 65,
+              "ending_column": 83
+            },
+            "type_specific_fields": {
+              "parent": {
+                "type": "function",
+                "name": "ReplayProtection",
+                "source_mapping": {
+                  "start": 206,
+                  "length": 335,
+                  "filename_relative": "data/wild_raw/0x1ca4a86bba124426507d1ef67ad271cc5a02820a.sol",
+                  "filename_absolute": "data/wild_raw/0x1ca4a86bba124426507d1ef67ad271cc5a02820a.sol",
+                  "filename_short": "data/wild_raw/0x1ca4a86bba124426507d1ef67ad271cc5a02820a.sol",
+                  "is_dependency": false,
+                  "lines": [
+                    9,
+                    10,
+                    11,
+                    12,
+                    13,
+                    14,
+                    15
+                  ],
+                  "starting_column": 5,
+                  "ending_column": 6
+                },
+                "type_specific_fields": {
+                  "parent": {
+                    "type": "contract",
+                    "name": "ReplayProtection",
+                    "source_mapping": {
+                      "start": 141,
+                      "length": 1382,
+                      "filename_relative": "data/wild_raw/0x1ca4a86bba124426507d1ef67ad271cc5a02820a.sol",
+                      "filename_absolute": "data/wild_raw/0x1ca4a86bba124426507d1ef67ad271cc5a02820a.sol",
+                      "filename_short": "data/wild_raw/0x1ca4a86bba124426507d1ef67ad271cc5a02820a.sol",
+                      "is_dependency": false,
+                      "lines": [
+                        6,
+                        7,
+                        8,
+                        9,
+                        10,
+                        11,
+                        12,
+                        13,
+                        14,
+                        15,
+                        16,
+                        17,
+                        18,
+                        19,
+                        20,
+                        21,
+                        22,
+                        23,
+                        24,
+                        25,
+                        26,
+                        27,
+                        28,
+                        29,
+                        30,
+                        31,
+                        32,
+                        33,
+                        34,
+                        35,
+                        36,
+                        37,
+                        38,
+                        39,
+                        40,
+                        41,
+                        42,
+                        43,
+                        44,
+                        45
+                      ],
+                      "starting_column": 1,
+                      "ending_column": 0
+                    }
+                  },
+                  "signature": "ReplayProtection()"
+                }
+              }
+            }
+          }
+        ],
+        "description": "ReplayProtection.ReplayProtection() (data/wild_raw/0x1ca4a86bba124426507d1ef67ad271cc5a02820a.sol#9-15) has costly operations inside a loop:\n\t- isMainChain = true (data/wild_raw/0x1ca4a86bba124426507d1ef67ad271cc5a02820a.sol#13)\n",
+        "markdown": "[ReplayProtection.ReplayProtection()](data/wild_raw/0x1ca4a86bba124426507d1ef67ad271cc5a02820a.sol#L9-L15) has costly operations inside a loop:\n\t- [isMainChain = true](data/wild_raw/0x1ca4a86bba124426507d1ef67ad271cc5a02820a.sol#L13)\n",
+        "first_markdown_element": "data/wild_raw/0x1ca4a86bba124426507d1ef67ad271cc5a02820a.sol#L9-L15",
+        "id": "d9b57728826d5d392b659e7b07112cd7b062ee5d39cf16acedc60ba7da99562c",
+        "check": "costly-loop",
+        "impact": "Informational",
+        "confidence": "Medium",
+        "reference": "https://github.com/crytic/slither/wiki/Detector-Documentation#costly-operations-inside-a-loop"
+      },
+      {
+        "elements": [
+          {
+            "type": "node",
+            "name": "",
+            "source_mapping": {
+              "start": 1133,
+              "length": 5,
+              "filename_relative": "data/wild_raw/0x1ca4a86bba124426507d1ef67ad271cc5a02820a.sol",
+              "filename_absolute": "data/wild_raw/0x1ca4a86bba124426507d1ef67ad271cc5a02820a.sol",
+              "filename_short": "data/wild_raw/0x1ca4a86bba124426507d1ef67ad271cc5a02820a.sol",
+              "is_dependency": false,
+              "lines": [
+                29
+              ],
+              "starting_column": 29,
+              "ending_column": 34
+            },
+            "type_specific_fields": {
+              "parent": {
+                "type": "function",
+                "name": "tokenSplit",
+                "source_mapping": {
+                  "start": 986,
+                  "length": 490,
+                  "filename_relative": "data/wild_raw/0x1ca4a86bba124426507d1ef67ad271cc5a02820a.sol",
+                  "filename_absolute": "data/wild_raw/0x1ca4a86bba124426507d1ef67ad271cc5a02820a.sol",
+                  "filename_short": "data/wild_raw/0x1ca4a86bba124426507d1ef67ad271cc5a02820a.sol",
+                  "is_dependency": false,
+                  "lines": [
+                    28,
+                    29,
+                    30,
+                    31,
+                    32,
+                    33,
+                    34,
+                    35,
+                    36,
+                    37,
+                    38,
+                    39
+                  ],
+                  "starting_column": 5,
+                  "ending_column": 6
+                },
+                "type_specific_fields": {
+                  "parent": {
+                    "type": "contract",
+                    "name": "ReplayProtection",
+                    "source_mapping": {
+                      "start": 141,
+                      "length": 1382,
+                      "filename_relative": "data/wild_raw/0x1ca4a86bba124426507d1ef67ad271cc5a02820a.sol",
+                      "filename_absolute": "data/wild_raw/0x1ca4a86bba124426507d1ef67ad271cc5a02820a.sol",
+                      "filename_short": "data/wild_raw/0x1ca4a86bba124426507d1ef67ad271cc5a02820a.sol",
+                      "is_dependency": false,
+                      "lines": [
+                        6,
+                        7,
+                        8,
+                        9,
+                        10,
+                        11,
+                        12,
+                        13,
+                        14,
+                        15,
+                        16,
+                        17,
+                        18,
+                        19,
+                        20,
+                        21,
+                        22,
+                        23,
+                        24,
+                        25,
+                        26,
+                        27,
+                        28,
+                        29,
+                        30,
+                        31,
+                        32,
+                        33,
+                        34,
+                        35,
+                        36,
+                        37,
+                        38,
+                        39,
+                        40,
+                        41,
+                        42,
+                        43,
+                        44,
+                        45
+                      ],
+                      "starting_column": 1,
+                      "ending_column": 0
+                    }
+                  },
+                  "signature": "tokenSplit(address,address,address,uint256)"
+                }
+              }
+            }
+          }
+        ],
+        "description": "Deprecated standard detected THROW (data/wild_raw/0x1ca4a86bba124426507d1ef67ad271cc5a02820a.sol#29):\n\t- Usage of \"throw\" should be replaced with \"revert()\"\n",
+        "markdown": "Deprecated standard detected [THROW](data/wild_raw/0x1ca4a86bba124426507d1ef67ad271cc5a02820a.sol#L29):\n\t- Usage of \"throw\" should be replaced with \"revert()\"\n",
+        "first_markdown_element": "data/wild_raw/0x1ca4a86bba124426507d1ef67ad271cc5a02820a.sol#L29",
+        "id": "3af085ee24a02ef10792676d429ad3dddfe543a1e197a15e7507f23e6587c824",
+        "check": "deprecated-standards",
+        "impact": "Informational",
+        "confidence": "High",
+        "reference": "https://github.com/crytic/slither/wiki/Detector-Documentation#deprecated-standards"
+      },
+      {
+        "elements": [
+          {
+            "type": "node",
+            "name": "blockHash == block.blockhash(block.number - i)",
+            "source_mapping": {
+              "start": 456,
+              "length": 46,
+              "filename_relative": "data/wild_raw/0x1ca4a86bba124426507d1ef67ad271cc5a02820a.sol",
+              "filename_absolute": "data/wild_raw/0x1ca4a86bba124426507d1ef67ad271cc5a02820a.sol",
+              "filename_short": "data/wild_raw/0x1ca4a86bba124426507d1ef67ad271cc5a02820a.sol",
+              "is_dependency": false,
+              "lines": [
+                13
+              ],
+              "starting_column": 17,
+              "ending_column": 63
+            },
+            "type_specific_fields": {
+              "parent": {
+                "type": "function",
+                "name": "ReplayProtection",
+                "source_mapping": {
+                  "start": 206,
+                  "length": 335,
+                  "filename_relative": "data/wild_raw/0x1ca4a86bba124426507d1ef67ad271cc5a02820a.sol",
+                  "filename_absolute": "data/wild_raw/0x1ca4a86bba124426507d1ef67ad271cc5a02820a.sol",
+                  "filename_short": "data/wild_raw/0x1ca4a86bba124426507d1ef67ad271cc5a02820a.sol",
+                  "is_dependency": false,
+                  "lines": [
+                    9,
+                    10,
+                    11,
+                    12,
+                    13,
+                    14,
+                    15
+                  ],
+                  "starting_column": 5,
+                  "ending_column": 6
+                },
+                "type_specific_fields": {
+                  "parent": {
+                    "type": "contract",
+                    "name": "ReplayProtection",
+                    "source_mapping": {
+                      "start": 141,
+                      "length": 1382,
+                      "filename_relative": "data/wild_raw/0x1ca4a86bba124426507d1ef67ad271cc5a02820a.sol",
+                      "filename_absolute": "data/wild_raw/0x1ca4a86bba124426507d1ef67ad271cc5a02820a.sol",
+                      "filename_short": "data/wild_raw/0x1ca4a86bba124426507d1ef67ad271cc5a02820a.sol",
+                      "is_dependency": false,
+                      "lines": [
+                        6,
+                        7,
+                        8,
+                        9,
+                        10,
+                        11,
+                        12,
+                        13,
+                        14,
+                        15,
+                        16,
+                        17,
+                        18,
+                        19,
+                        20,
+                        21,
+                        22,
+                        23,
+                        24,
+                        25,
+                        26,
+                        27,
+                        28,
+                        29,
+                        30,
+                        31,
+                        32,
+                        33,
+                        34,
+                        35,
+                        36,
+                        37,
+                        38,
+                        39,
+                        40,
+                        41,
+                        42,
+                        43,
+                        44,
+                        45
+                      ],
+                      "starting_column": 1,
+                      "ending_column": 0
+                    }
+                  },
+                  "signature": "ReplayProtection()"
+                }
+              }
+            }
+          }
+        ],
+        "description": "Deprecated standard detected blockHash == block.blockhash(block.number - i) (data/wild_raw/0x1ca4a86bba124426507d1ef67ad271cc5a02820a.sol#13):\n\t- Usage of \"block.blockhash()\" should be replaced with \"blockhash()\"\n",
+        "markdown": "Deprecated standard detected [blockHash == block.blockhash(block.number - i)](data/wild_raw/0x1ca4a86bba124426507d1ef67ad271cc5a02820a.sol#L13):\n\t- Usage of \"block.blockhash()\" should be replaced with \"blockhash()\"\n",
+        "first_markdown_element": "data/wild_raw/0x1ca4a86bba124426507d1ef67ad271cc5a02820a.sol#L13",
+        "id": "9fa20732dbcc940e615653c1ff3715774dfb092eecf3cd376c39d5e136344f7c",
+        "check": "deprecated-standards",
+        "impact": "Informational",
+        "confidence": "High",
+        "reference": "https://github.com/crytic/slither/wiki/Detector-Documentation#deprecated-standards"
+      },
+      {
+        "elements": [
+          {
+            "type": "node",
+            "name": "",
+            "source_mapping": {
+              "start": 1507,
+              "length": 5,
+              "filename_relative": "data/wild_raw/0x1ca4a86bba124426507d1ef67ad271cc5a02820a.sol",
+              "filename_absolute": "data/wild_raw/0x1ca4a86bba124426507d1ef67ad271cc5a02820a.sol",
+              "filename_short": "data/wild_raw/0x1ca4a86bba124426507d1ef67ad271cc5a02820a.sol",
+              "is_dependency": false,
+              "lines": [
+                42
+              ],
+              "starting_column": 9,
+              "ending_column": 14
+            },
+            "type_specific_fields": {
+              "parent": {
+                "type": "function",
+                "name": "fallback",
+                "source_mapping": {
+                  "start": 1484,
+                  "length": 36,
+                  "filename_relative": "data/wild_raw/0x1ca4a86bba124426507d1ef67ad271cc5a02820a.sol",
+                  "filename_absolute": "data/wild_raw/0x1ca4a86bba124426507d1ef67ad271cc5a02820a.sol",
+                  "filename_short": "data/wild_raw/0x1ca4a86bba124426507d1ef67ad271cc5a02820a.sol",
+                  "is_dependency": false,
+                  "lines": [
+                    41,
+                    42,
+                    43
+                  ],
+                  "starting_column": 5,
+                  "ending_column": 6
+                },
+                "type_specific_fields": {
+                  "parent": {
+                    "type": "contract",
+                    "name": "ReplayProtection",
+                    "source_mapping": {
+                      "start": 141,
+                      "length": 1382,
+                      "filename_relative": "data/wild_raw/0x1ca4a86bba124426507d1ef67ad271cc5a02820a.sol",
+                      "filename_absolute": "data/wild_raw/0x1ca4a86bba124426507d1ef67ad271cc5a02820a.sol",
+                      "filename_short": "data/wild_raw/0x1ca4a86bba124426507d1ef67ad271cc5a02820a.sol",
+                      "is_dependency": false,
+                      "lines": [
+                        6,
+                        7,
+                        8,
+                        9,
+                        10,
+                        11,
+                        12,
+                        13,
+                        14,
+                        15,
+                        16,
+                        17,
+                        18,
+                        19,
+                        20,
+                        21,
+                        22,
+                        23,
+                        24,
+                        25,
+                        26,
+                        27,
+                        28,
+                        29,
+                        30,
+                        31,
+                        32,
+                        33,
+                        34,
+                        35,
+                        36,
+                        37,
+                        38,
+                        39,
+                        40,
+                        41,
+                        42,
+                        43,
+                        44,
+                        45
+                      ],
+                      "starting_column": 1,
+                      "ending_column": 0
+                    }
+                  },
+                  "signature": "fallback()"
+                }
+              }
+            }
+          }
+        ],
+        "description": "Deprecated standard detected THROW (data/wild_raw/0x1ca4a86bba124426507d1ef67ad271cc5a02820a.sol#42):\n\t- Usage of \"throw\" should be replaced with \"revert()\"\n",
+        "markdown": "Deprecated standard detected [THROW](data/wild_raw/0x1ca4a86bba124426507d1ef67ad271cc5a02820a.sol#L42):\n\t- Usage of \"throw\" should be replaced with \"revert()\"\n",
+        "first_markdown_element": "data/wild_raw/0x1ca4a86bba124426507d1ef67ad271cc5a02820a.sol#L42",
+        "id": "bfef7683c1d2b82d2052ff9cfc38d11ba008deff71b6c95011d8ebeb7ea26e27",
+        "check": "deprecated-standards",
+        "impact": "Informational",
+        "confidence": "High",
+        "reference": "https://github.com/crytic/slither/wiki/Detector-Documentation#deprecated-standards"
+      },
+      {
+        "elements": [
+          {
+            "type": "node",
+            "name": "",
+            "source_mapping": {
+              "start": 1463,
+              "length": 5,
+              "filename_relative": "data/wild_raw/0x1ca4a86bba124426507d1ef67ad271cc5a02820a.sol",
+              "filename_absolute": "data/wild_raw/0x1ca4a86bba124426507d1ef67ad271cc5a02820a.sol",
+              "filename_short": "data/wild_raw/0x1ca4a86bba124426507d1ef67ad271cc5a02820a.sol",
+              "is_dependency": false,
+              "lines": [
+                38
+              ],
+              "starting_column": 9,
+              "ending_column": 14
+            },
+            "type_specific_fields": {
+              "parent": {
+                "type": "function",
+                "name": "tokenSplit",
+                "source_mapping": {
+                  "start": 986,
+                  "length": 490,
+                  "filename_relative": "data/wild_raw/0x1ca4a86bba124426507d1ef67ad271cc5a02820a.sol",
+                  "filename_absolute": "data/wild_raw/0x1ca4a86bba124426507d1ef67ad271cc5a02820a.sol",
+                  "filename_short": "data/wild_raw/0x1ca4a86bba124426507d1ef67ad271cc5a02820a.sol",
+                  "is_dependency": false,
+                  "lines": [
+                    28,
+                    29,
+                    30,
+                    31,
+                    32,
+                    33,
+                    34,
+                    35,
+                    36,
+                    37,
+                    38,
+                    39
+                  ],
+                  "starting_column": 5,
+                  "ending_column": 6
+                },
+                "type_specific_fields": {
+                  "parent": {
+                    "type": "contract",
+                    "name": "ReplayProtection",
+                    "source_mapping": {
+                      "start": 141,
+                      "length": 1382,
+                      "filename_relative": "data/wild_raw/0x1ca4a86bba124426507d1ef67ad271cc5a02820a.sol",
+                      "filename_absolute": "data/wild_raw/0x1ca4a86bba124426507d1ef67ad271cc5a02820a.sol",
+                      "filename_short": "data/wild_raw/0x1ca4a86bba124426507d1ef67ad271cc5a02820a.sol",
+                      "is_dependency": false,
+                      "lines": [
+                        6,
+                        7,
+                        8,
+                        9,
+                        10,
+                        11,
+                        12,
+                        13,
+                        14,
+                        15,
+                        16,
+                        17,
+                        18,
+                        19,
+                        20,
+                        21,
+                        22,
+                        23,
+                        24,
+                        25,
+                        26,
+                        27,
+                        28,
+                        29,
+                        30,
+                        31,
+                        32,
+                        33,
+                        34,
+                        35,
+                        36,
+                        37,
+                        38,
+                        39,
+                        40,
+                        41,
+                        42,
+                        43,
+                        44,
+                        45
+                      ],
+                      "starting_column": 1,
+                      "ending_column": 0
+                    }
+                  },
+                  "signature": "tokenSplit(address,address,address,uint256)"
+                }
+              }
+            }
+          }
+        ],
+        "description": "Deprecated standard detected THROW (data/wild_raw/0x1ca4a86bba124426507d1ef67ad271cc5a02820a.sol#38):\n\t- Usage of \"throw\" should be replaced with \"revert()\"\n",
+        "markdown": "Deprecated standard detected [THROW](data/wild_raw/0x1ca4a86bba124426507d1ef67ad271cc5a02820a.sol#L38):\n\t- Usage of \"throw\" should be replaced with \"revert()\"\n",
+        "first_markdown_element": "data/wild_raw/0x1ca4a86bba124426507d1ef67ad271cc5a02820a.sol#L38",
+        "id": "c1cdde09196ee529d526d98652d744404d343fc6cc6ad06d364c835cdd8e52d3",
+        "check": "deprecated-standards",
+        "impact": "Informational",
+        "confidence": "High",
+        "reference": "https://github.com/crytic/slither/wiki/Detector-Documentation#deprecated-standards"
+      },
+      {
+        "elements": [
+          {
+            "type": "node",
+            "name": "",
+            "source_mapping": {
+              "start": 900,
+              "length": 5,
+              "filename_relative": "data/wild_raw/0x1ca4a86bba124426507d1ef67ad271cc5a02820a.sol",
+              "filename_absolute": "data/wild_raw/0x1ca4a86bba124426507d1ef67ad271cc5a02820a.sol",
+              "filename_short": "data/wild_raw/0x1ca4a86bba124426507d1ef67ad271cc5a02820a.sol",
+              "is_dependency": false,
+              "lines": [
+                24
+              ],
+              "starting_column": 9,
+              "ending_column": 14
+            },
+            "type_specific_fields": {
+              "parent": {
+                "type": "function",
+                "name": "etherSplit",
+                "source_mapping": {
+                  "start": 591,
+                  "length": 385,
+                  "filename_relative": "data/wild_raw/0x1ca4a86bba124426507d1ef67ad271cc5a02820a.sol",
+                  "filename_absolute": "data/wild_raw/0x1ca4a86bba124426507d1ef67ad271cc5a02820a.sol",
+                  "filename_short": "data/wild_raw/0x1ca4a86bba124426507d1ef67ad271cc5a02820a.sol",
+                  "is_dependency": false,
+                  "lines": [
+                    18,
+                    19,
+                    20,
+                    21,
+                    22,
+                    23,
+                    24,
+                    25
+                  ],
+                  "starting_column": 5,
+                  "ending_column": 6
+                },
+                "type_specific_fields": {
+                  "parent": {
+                    "type": "contract",
+                    "name": "ReplayProtection",
+                    "source_mapping": {
+                      "start": 141,
+                      "length": 1382,
+                      "filename_relative": "data/wild_raw/0x1ca4a86bba124426507d1ef67ad271cc5a02820a.sol",
+                      "filename_absolute": "data/wild_raw/0x1ca4a86bba124426507d1ef67ad271cc5a02820a.sol",
+                      "filename_short": "data/wild_raw/0x1ca4a86bba124426507d1ef67ad271cc5a02820a.sol",
+                      "is_dependency": false,
+                      "lines": [
+                        6,
+                        7,
+                        8,
+                        9,
+                        10,
+                        11,
+                        12,
+                        13,
+                        14,
+                        15,
+                        16,
+                        17,
+                        18,
+                        19,
+                        20,
+                        21,
+                        22,
+                        23,
+                        24,
+                        25,
+                        26,
+                        27,
+                        28,
+                        29,
+                        30,
+                        31,
+                        32,
+                        33,
+                        34,
+                        35,
+                        36,
+                        37,
+                        38,
+                        39,
+                        40,
+                        41,
+                        42,
+                        43,
+                        44,
+                        45
+                      ],
+                      "starting_column": 1,
+                      "ending_column": 0
+                    }
+                  },
+                  "signature": "etherSplit(address,address)"
+                }
+              }
+            }
+          }
+        ],
+        "description": "Deprecated standard detected THROW (data/wild_raw/0x1ca4a86bba124426507d1ef67ad271cc5a02820a.sol#24):\n\t- Usage of \"throw\" should be replaced with \"revert()\"\n",
+        "markdown": "Deprecated standard detected [THROW](data/wild_raw/0x1ca4a86bba124426507d1ef67ad271cc5a02820a.sol#L24):\n\t- Usage of \"throw\" should be replaced with \"revert()\"\n",
+        "first_markdown_element": "data/wild_raw/0x1ca4a86bba124426507d1ef67ad271cc5a02820a.sol#L24",
+        "id": "f16ff37ba68edbf4f44cec7a55b9d60c0a90532fa37d0de3a7e84fd39b92ecff",
+        "check": "deprecated-standards",
+        "impact": "Informational",
+        "confidence": "High",
+        "reference": "https://github.com/crytic/slither/wiki/Detector-Documentation#deprecated-standards"
+      },
+      {
+        "elements": [],
+        "description": "solc-0.4.26 is an outdated solc version. Use a more recent version (at least 0.8.0), if possible.\n",
+        "markdown": "solc-0.4.26 is an outdated solc version. Use a more recent version (at least 0.8.0), if possible.\n",
+        "first_markdown_element": "",
+        "id": "c7d638b1e771d6abd47c965e1dc1d602dca6481f45f5718f0f579b9cf306ec28",
+        "check": "solc-version",
+        "impact": "Informational",
+        "confidence": "High",
+        "reference": "https://github.com/crytic/slither/wiki/Detector-Documentation#incorrect-versions-of-solidity"
+      }
+    ]
+  }
+}

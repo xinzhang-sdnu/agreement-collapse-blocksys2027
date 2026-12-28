@@ -1,0 +1,30 @@
+{
+ "model_key": "zhipu/glm-5.4",
+ "file": "data/main/solidifi100_50/timestamp_dependency__buggy_10.sol",
+ "ts": "2026-12-14T11:03:40",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "timestamp dependence",
+  "lines": [
+   14,
+   15,
+   16,
+   39,
+   40,
+   41
+  ],
+  "reason": "play_tmstmp27和play_tmstmp31使用block.timestamp判断获胜条件（startTime + 5 days == _vtime），矿工可操纵区块时间戳使其满足条件从而成为winner，存在时间戳依赖漏洞。"
+ },
+ "latency_s": 23.29,
+ "usage": {
+  "in": 683,
+  "out": 2134
+ },
+ "cost_cny": 0.065216,
+ "peak_mult": 1.0
+}

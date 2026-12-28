@@ -1,0 +1,45 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/main/solidifi/reentrancy/buggy_32.sol",
+ "ts": "2026-12-13T20:35:56",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   54,
+   61,
+   70,
+   79,
+   88,
+   105,
+   117,
+   125,
+   141,
+   162,
+   181,
+   198,
+   216,
+   230,
+   237,
+   255,
+   265,
+   276,
+   284,
+   299,
+   315
+  ],
+  "reason": "多处外部转账或调用发生在更新余额/状态之前，可被重入利用。"
+ },
+ "latency_s": 38.66,
+ "usage": {
+  "in": 3131,
+  "out": 10760
+ },
+ "cost_cny": 0.092342,
+ "peak_mult": 1.0
+}

@@ -1,0 +1,28 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/main/solidifi_nl100/timestamp_dependency__buggy_46.sol",
+ "ts": "2026-12-14T09:37:44",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "timestamp_dependency",
+  "lines": [
+   17,
+   18,
+   19,
+   20
+  ],
+  "reason": "play_tmstmp31 使用 block.timestamp 的精确条件决定 winner，矿工可操纵时间戳触发。"
+ },
+ "latency_s": 14.48,
+ "usage": {
+  "in": 1289,
+  "out": 3992
+ },
+ "cost_cny": 0.034514,
+ "peak_mult": 2.0
+}

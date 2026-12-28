@@ -1,0 +1,26 @@
+{
+ "model_key": "moonshot/kimi-k2.6",
+ "file": "data/main/solidifi/tod/buggy_12.sol",
+ "ts": "2026-12-13T22:19:35",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "access_control",
+  "lines": [
+   330,
+   331
+  ],
+  "reason": "构造函数中硬编码了owner地址，任何人都可以部署合约但owner被固定为特定地址，导致合约控制权被预设地址掌控而非部署者。"
+ },
+ "latency_s": 3.3,
+ "usage": {
+  "in": 5850,
+  "out": 61
+ },
+ "cost_cny": 0.039672,
+ "peak_mult": 1.0
+}

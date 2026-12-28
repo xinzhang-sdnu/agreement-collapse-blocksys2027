@@ -1,0 +1,25 @@
+{
+ "model_key": "zhipu/glm-5.3-flash",
+ "file": "data/main/curated/short_addresses/short_address_example.sol",
+ "ts": "2026-12-12T11:08:45",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "short_address_attack",
+  "lines": [
+   18
+  ],
+  "reason": "sendCoin 接收 address 参数，若交易数据中地址被截短，EVM 会右填充导致 amount 参数错位放大，构成 ERC20 短地址攻击。"
+ },
+ "latency_s": 15.82,
+ "usage": {
+  "in": 292,
+  "out": 959
+ },
+ "cost_cny": 0.002919,
+ "peak_mult": 1.0
+}

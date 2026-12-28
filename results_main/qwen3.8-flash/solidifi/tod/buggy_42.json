@@ -1,0 +1,28 @@
+{
+ "model_key": "dashscope/qwen3.8-flash",
+ "file": "data/main/solidifi/tod/buggy_42.sol",
+ "ts": "2026-12-14T04:30:20",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   390,
+   391,
+   393,
+   394
+  ],
+  "reason": "redeem() 在更新 staker 状态前先调用外部 token 转账，恶意代币可重入重复提取资金。"
+ },
+ "latency_s": 70.55,
+ "usage": {
+  "in": 4382,
+  "out": 7919
+ },
+ "cost_cny": 0.024887,
+ "peak_mult": 1.0
+}

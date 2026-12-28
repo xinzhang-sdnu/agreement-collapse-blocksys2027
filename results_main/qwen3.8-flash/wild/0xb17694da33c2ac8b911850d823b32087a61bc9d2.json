@@ -1,0 +1,25 @@
+{
+ "model_key": "dashscope/qwen3.8-flash",
+ "file": "data/wild_raw/0xb17694da33c2ac8b911850d823b32087a61bc9d2.sol",
+ "ts": "2026-12-15T14:11:26",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   196
+  ],
+  "reason": "ICO回退函数在更新amountRaised、totalSupply和balance后才向multiSigWallet发送ETH，存在先改状态后外部调用的重入风险。"
+ },
+ "latency_s": 112.01,
+ "usage": {
+  "in": 2365,
+  "out": 12732
+ },
+ "cost_cny": 0.036268,
+ "peak_mult": 1.0
+}

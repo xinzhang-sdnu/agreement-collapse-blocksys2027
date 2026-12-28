@@ -1,0 +1,30 @@
+{
+ "model_key": "dashscope/qwen3.8-flash",
+ "file": "data/main/curated/bad_randomness/etheraffle.sol",
+ "ts": "2026-12-12T10:52:56",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "bad_randomness",
+  "lines": [
+   49,
+   99,
+   101,
+   103,
+   114,
+   158
+  ],
+  "reason": "合约使用 block.coinbase、msg.sender、block.difficulty 等链上可预测或可操纵的变量生成抽奖随机数，导致中奖结果可被预测或操控。"
+ },
+ "latency_s": 20.8,
+ "usage": {
+  "in": 1525,
+  "out": 2404
+ },
+ "cost_cny": 0.007711,
+ "peak_mult": 1.0
+}

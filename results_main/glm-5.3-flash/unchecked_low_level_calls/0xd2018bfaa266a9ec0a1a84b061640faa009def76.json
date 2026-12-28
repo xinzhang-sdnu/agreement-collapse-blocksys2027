@@ -1,0 +1,25 @@
+{
+ "model_key": "zhipu/glm-5.3-flash",
+ "file": "data/main/curated/unchecked_low_level_calls/0xd2018bfaa266a9ec0a1a84b061640faa009def76.sol",
+ "ts": "2026-12-12T11:41:46",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "unchecked_low_level_call",
+  "lines": [
+   44
+  ],
+  "reason": "Command函数中adr.call.value(msg.value)(data)未检查低级调用返回值，失败不会回滚；且withdraw函数中存在隐藏地址篡改Owner的后门。"
+ },
+ "latency_s": 31.86,
+ "usage": {
+  "in": 377,
+  "out": 2027
+ },
+ "cost_cny": 0.005977,
+ "peak_mult": 1.0
+}

@@ -1,0 +1,28 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/main/solidifi/overflow_underflow/buggy_18.sol",
+ "ts": "2026-12-13T17:19:29",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "integer overflow",
+  "lines": [
+   64,
+   70,
+   71,
+   72
+  ],
+  "reason": "pragma >=0.5.9 无内建溢出保护且多处未使用 SafeMath，存在整数溢出/下溢漏洞，如 bug_intou28 的 uint8 加法溢出和 transfer_intou34 中无符号数减法下溢（require 恒真）"
+ },
+ "latency_s": 7.69,
+ "usage": {
+  "in": 6312,
+  "out": 2150
+ },
+ "cost_cny": 0.029824,
+ "peak_mult": 1.0
+}

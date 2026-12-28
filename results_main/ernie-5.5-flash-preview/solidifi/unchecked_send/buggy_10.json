@@ -1,0 +1,32 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/main/solidifi/unchecked_send/buggy_10.sol",
+ "ts": "2026-12-14T10:23:28",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "unchecked send",
+  "lines": [
+   9,
+   12,
+   21,
+   24,
+   35,
+   45,
+   52,
+   58
+  ],
+  "reason": "多个公开 payable 函数可任意调用并发送 1 ether 给调用者，未受访问控制，导致合约余额可被提取。"
+ },
+ "latency_s": 25.4,
+ "usage": {
+  "in": 640,
+  "out": 6765
+ },
+ "cost_cny": 0.0554,
+ "peak_mult": 1.0
+}

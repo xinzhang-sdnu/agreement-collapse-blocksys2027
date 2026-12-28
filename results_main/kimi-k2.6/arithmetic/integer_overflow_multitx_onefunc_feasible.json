@@ -1,0 +1,25 @@
+{
+ "model_key": "moonshot/kimi-k2.6",
+ "file": "data/main/curated/arithmetic/integer_overflow_multitx_onefunc_feasible.sol",
+ "ts": "2026-12-12T11:16:04",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "integer underflow",
+  "lines": [
+   22
+  ],
+  "reason": "第22行 count -= input 未使用SafeMath，当input大于count时会导致整数下溢，由于uint256无符号特性，结果会变成一个极大的数值。"
+ },
+ "latency_s": 2.12,
+ "usage": {
+  "in": 239,
+  "out": 63
+ },
+ "cost_cny": 0.003255,
+ "peak_mult": 1.0
+}

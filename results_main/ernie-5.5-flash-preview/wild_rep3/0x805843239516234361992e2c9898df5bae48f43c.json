@@ -1,0 +1,23 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/wild_truth73/0x805843239516234361992e2c9898df5bae48f43c.sol",
+ "ts": "2026-12-23T15:30:08",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": false,
+  "type": null,
+  "lines": [],
+  "reason": "transmute 仅做 1:1 兑换且已用 require 校验两次转账返回值，无内部状态可被破坏、无算术运算与访问控制缺陷，不存在可利用漏洞。"
+ },
+ "latency_s": 3.91,
+ "usage": {
+  "in": 461,
+  "out": 765
+ },
+ "cost_cny": 0.007042,
+ "peak_mult": 1.0
+}

@@ -1,0 +1,48 @@
+{
+ "model_key": "zhipu/glm-5.4",
+ "file": "data/main/solidifi100/timestamp_dependency__buggy_7.sol",
+ "ts": "2026-12-14T09:33:26",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "timestamp dependence",
+  "lines": [
+   99,
+   102,
+   104,
+   105,
+   113,
+   116,
+   118,
+   119,
+   136,
+   139,
+   141,
+   142,
+   193,
+   196,
+   198,
+   199,
+   239,
+   242,
+   244,
+   245,
+   268,
+   271,
+   273,
+   274
+  ],
+  "reason": "合约中注入了基于 now % 15 == 0 判定获胜并转走合约全部余额的博彩函数，胜负完全取决于可被矿工操纵的区块时间戳，属于典型的时间戳依赖（坏随机数）漏洞，矿工可操纵时间戳赢走全部资金。"
+ },
+ "latency_s": 82.55,
+ "usage": {
+  "in": 2543,
+  "out": 5596
+ },
+ "cost_cny": 0.177032,
+ "peak_mult": 1.0
+}

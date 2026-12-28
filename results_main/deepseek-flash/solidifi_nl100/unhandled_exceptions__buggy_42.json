@@ -1,0 +1,28 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/main/solidifi_nl100/unhandled_exceptions__buggy_42.sol",
+ "ts": "2026-12-14T10:17:38",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   197,
+   198,
+   200,
+   201
+  ],
+  "reason": "redeem() 在外部代币调用完成后才更新 redeem/tokens 状态，恶意代币可重入并重复领取。"
+ },
+ "latency_s": 36.82,
+ "usage": {
+  "in": 2222,
+  "out": 8688
+ },
+ "cost_cny": 0.073948,
+ "peak_mult": 2.0
+}

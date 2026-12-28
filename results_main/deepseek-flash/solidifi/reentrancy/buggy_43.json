@@ -1,0 +1,42 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/main/solidifi/reentrancy/buggy_43.sol",
+ "ts": "2026-12-14T09:18:13",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   14,
+   46,
+   52,
+   79,
+   108,
+   121,
+   138,
+   151,
+   164,
+   191,
+   235,
+   266,
+   318,
+   413,
+   430,
+   468,
+   483,
+   514
+  ],
+  "reason": "多个函数（如 claimReward、withdrawFunds、withdrawBalance、bug_*）在向 msg.sender 外部调用转账（call/transfer/send）之后才把余额清零，攻击者可通过 fallback 重入反复提款。"
+ },
+ "latency_s": 14.44,
+ "usage": {
+  "in": 4553,
+  "out": 6133
+ },
+ "cost_cny": 0.05817,
+ "peak_mult": 2.0
+}

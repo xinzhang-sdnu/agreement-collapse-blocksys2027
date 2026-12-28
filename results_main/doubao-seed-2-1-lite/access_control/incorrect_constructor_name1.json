@@ -1,0 +1,25 @@
+{
+ "model_key": "ark/doubao-seed-2-1-lite-260915",
+ "file": "data/main/curated/access_control/incorrect_constructor_name1.sol",
+ "ts": "2026-12-12T11:01:39",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "access control",
+  "lines": [
+   20
+  ],
+  "reason": "构造函数名称与合约名不匹配，导致owner未被正确初始化，任何人可调用IamMissing函数成为owner并提走合约余额"
+ },
+ "latency_s": 2.16,
+ "usage": {
+  "in": 468,
+  "out": 56
+ },
+ "cost_cny": null,
+ "peak_mult": 1.0
+}

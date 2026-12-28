@@ -1,0 +1,26 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/main/clean/SimpleAuction.sol",
+ "ts": "2026-12-13T17:18:25",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "access-control",
+  "lines": [
+   29,
+   31
+  ],
+  "reason": "end 函数未限制调用者，任何人都可以提前结束拍卖。"
+ },
+ "latency_s": 7.43,
+ "usage": {
+  "in": 352,
+  "out": 1904
+ },
+ "cost_cny": 0.015936,
+ "peak_mult": 1.0
+}

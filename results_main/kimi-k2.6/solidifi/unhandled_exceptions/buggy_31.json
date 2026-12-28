@@ -1,0 +1,25 @@
+{
+ "model_key": "moonshot/kimi-k2.6",
+ "file": "data/main/solidifi/unhandled_exceptions/buggy_31.sol",
+ "ts": "2026-12-14T15:14:24",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "access_control",
+  "lines": [
+   233
+  ],
+  "reason": "execute函数使用tx.origin进行权限检查而非msg.sender，攻击者可通过钓鱼合约诱导relayer调用，从而绕过权限验证；同时签名哈希未包含链ID、合约地址等参数，存在签名重放风险。"
+ },
+ "latency_s": 3.2,
+ "usage": {
+  "in": 2540,
+  "out": 73
+ },
+ "cost_cny": 0.018481,
+ "peak_mult": 1.0
+}

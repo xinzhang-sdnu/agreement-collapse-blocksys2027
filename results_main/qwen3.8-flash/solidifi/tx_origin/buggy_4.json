@@ -1,0 +1,60 @@
+{
+ "model_key": "dashscope/qwen3.8-flash",
+ "file": "data/main/solidifi/tx_origin/buggy_4.sol",
+ "ts": "2026-12-14T06:20:36",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "access_control",
+  "lines": [
+   29,
+   30,
+   31,
+   43,
+   44,
+   45,
+   52,
+   53,
+   54,
+   58,
+   59,
+   60,
+   63,
+   64,
+   65,
+   69,
+   70,
+   71,
+   78,
+   79,
+   80,
+   114,
+   115,
+   116,
+   129,
+   130,
+   131,
+   157,
+   158,
+   159,
+   171,
+   172,
+   173,
+   183,
+   184,
+   185
+  ],
+  "reason": "多个公开函数仅依赖 tx.origin 与任意传入地址校验，导致任何人可调用并转出合约 ETH。"
+ },
+ "latency_s": 85.77,
+ "usage": {
+  "in": 2063,
+  "out": 11745
+ },
+ "cost_cny": 0.033362,
+ "peak_mult": 1.0
+}

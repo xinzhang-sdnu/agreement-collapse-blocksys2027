@@ -1,0 +1,46 @@
+{
+ "model_key": "ark/doubao-seed-2-1-lite-260915",
+ "file": "data/main/solidifi/reentrancy/buggy_29.sol",
+ "ts": "2026-12-14T09:59:56",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   22,
+   39,
+   165,
+   183,
+   194,
+   206,
+   218,
+   245,
+   257,
+   269,
+   281,
+   303,
+   315,
+   327,
+   339,
+   351,
+   363,
+   375,
+   387,
+   399,
+   411,
+   423
+  ],
+  "reason": "合约中多处函数在更新用户余额、计数器等状态变量前，先通过send、transfer、call等方式向外部地址转账，攻击者可通过恶意合约的fallback函数重入这些函数，重复提取资金或绕过状态限制。"
+ },
+ "latency_s": 245.78,
+ "usage": {
+  "in": 4718,
+  "out": 182
+ },
+ "cost_cny": null,
+ "peak_mult": 1.0
+}

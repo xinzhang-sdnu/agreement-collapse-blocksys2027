@@ -1,0 +1,25 @@
+{
+ "model_key": "zhipu/glm-5.3-flash",
+ "file": "data/main/curated/access_control/unprotected0.sol",
+ "ts": "2026-12-12T10:49:51",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "access_control",
+  "lines": [
+   25
+  ],
+  "reason": "changeOwner函数为public且未使用onlyowner修饰符，任意调用者均可将合约owner改为任意地址，导致所有权被劫持。"
+ },
+ "latency_s": 11.53,
+ "usage": {
+  "in": 274,
+  "out": 892
+ },
+ "cost_cny": 0.002717,
+ "peak_mult": 1.0
+}

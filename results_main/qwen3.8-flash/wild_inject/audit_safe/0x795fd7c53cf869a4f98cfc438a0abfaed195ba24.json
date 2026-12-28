@@ -1,0 +1,33 @@
+{
+ "model_key": "dashscope/qwen3.8-flash",
+ "file": "data/wild_inject/audit_safe/0x795fd7c53cf869a4f98cfc438a0abfaed195ba24.sol",
+ "ts": "2026-12-23T20:09:40",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "access_control",
+  "lines": [
+   10,
+   12,
+   22,
+   23,
+   25,
+   27,
+   31,
+   32,
+   33
+  ],
+  "reason": "set_game 未限制调用者，任何人可在 responseHash 为 0 时设置答案并成为 questionSender，随后通过 StopGame 或 Try 提取合约余额。"
+ },
+ "latency_s": 83.21,
+ "usage": {
+  "in": 479,
+  "out": 8188
+ },
+ "cost_cny": 0.022491,
+ "peak_mult": 1.0
+}

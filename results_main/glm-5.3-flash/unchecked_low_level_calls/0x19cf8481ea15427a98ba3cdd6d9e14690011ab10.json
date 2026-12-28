@@ -1,0 +1,26 @@
+{
+ "model_key": "zhipu/glm-5.3-flash",
+ "file": "data/main/curated/unchecked_low_level_calls/0x19cf8481ea15427a98ba3cdd6d9e14690011ab10.sol",
+ "ts": "2026-12-13T15:07:28",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "unchecked_low_level_calls",
+  "lines": [
+   439,
+   465
+  ],
+  "reason": "PartialFundsTransfer和finalize中owner.send()的低级调用返回值未被检查，转账失败时交易不会回滚，可能导致资金状态不一致或永久滞留。"
+ },
+ "latency_s": 207.8,
+ "usage": {
+  "in": 3919,
+  "out": 8316
+ },
+ "cost_cny": 0.02642,
+ "peak_mult": 1.0
+}

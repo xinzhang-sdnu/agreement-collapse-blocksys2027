@@ -1,0 +1,54 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/main/solidifi/unhandled_exceptions/buggy_37.sol",
+ "ts": "2026-12-14T11:11:02",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "unchecked_low_level_call",
+  "lines": [
+   32,
+   38,
+   45,
+   76,
+   85,
+   95,
+   100,
+   113,
+   128,
+   139,
+   143,
+   148,
+   157,
+   175,
+   185,
+   196,
+   201,
+   206,
+   213,
+   224,
+   241,
+   254,
+   273,
+   290,
+   307,
+   328,
+   345,
+   363,
+   382,
+   393
+  ],
+  "reason": "大量函数调用send/call转账或调用外部合约，但都没有检查返回值和success，转账失败仍继续执行且状态被错误更新，任意用户还可通过指定callee/dst把合约余额转走"
+ },
+ "latency_s": 17.03,
+ "usage": {
+  "in": 3130,
+  "out": 5274
+ },
+ "cost_cny": 0.048452,
+ "peak_mult": 1.0
+}

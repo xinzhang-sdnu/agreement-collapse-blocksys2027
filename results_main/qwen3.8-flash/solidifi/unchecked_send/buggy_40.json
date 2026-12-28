@@ -1,0 +1,48 @@
+{
+ "model_key": "dashscope/qwen3.8-flash",
+ "file": "data/main/solidifi/unchecked_send/buggy_40.sol",
+ "ts": "2026-12-14T08:24:26",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "access_control",
+  "lines": [
+   217,
+   221,
+   225,
+   235,
+   244,
+   259,
+   268,
+   282,
+   302,
+   321,
+   342,
+   367,
+   386,
+   407,
+   430,
+   443,
+   451,
+   454,
+   457,
+   471,
+   480,
+   490,
+   508,
+   516
+  ],
+  "reason": "多个公开 payable 函数无权限限制直接向 msg.sender 发送 1 ether，可被任意调用者耗尽合约 ETH 余额。"
+ },
+ "latency_s": 77.26,
+ "usage": {
+  "in": 4901,
+  "out": 10803
+ },
+ "cost_cny": 0.033089,
+ "peak_mult": 1.0
+}

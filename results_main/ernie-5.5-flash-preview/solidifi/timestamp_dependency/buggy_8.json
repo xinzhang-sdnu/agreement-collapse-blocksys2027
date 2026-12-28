@@ -1,0 +1,28 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/main/solidifi/timestamp_dependency/buggy_8.sol",
+ "ts": "2026-12-14T09:29:06",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "timestamp dependence",
+  "lines": [
+   25,
+   27,
+   28,
+   29
+  ],
+  "reason": "使用区块时间戳 now 判断中奖，且 pastBlockTime 为局部变量未持久化，时间限制无效，存在时间戳依赖漏洞。"
+ },
+ "latency_s": 32.7,
+ "usage": {
+  "in": 3890,
+  "out": 9155
+ },
+ "cost_cny": 0.08102,
+ "peak_mult": 1.0
+}

@@ -1,0 +1,25 @@
+{
+ "model_key": "ark/doubao-seed-2-1-lite-THINKING",
+ "file": "data/main/curated/arithmetic/overflow_simple_add.sol",
+ "ts": "2026-12-17T13:35:40",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "integer_overflow",
+  "lines": [
+   14
+  ],
+  "reason": "该合约使用的Solidity 0.4.25版本无内置算术溢出检查，第14行的balance += deposit运算未做溢出校验，当传入的deposit值足够大时会发生整数溢出，导致balance数值异常"
+ },
+ "latency_s": 13.12,
+ "usage": {
+  "in": 388,
+  "out": 1137
+ },
+ "cost_cny": 0.00338,
+ "peak_mult": 1.0
+}

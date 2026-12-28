@@ -1,0 +1,25 @@
+{
+ "model_key": "ark/doubao-seed-2-1-lite-260915",
+ "file": "data/wild_inject/audit_safe/0x349cfdbc2bdf230f90eb8755901f5d6de50d11e9.sol",
+ "ts": "2026-12-23T18:57:50",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "unchecked-call",
+  "lines": [
+   108
+  ],
+  "reason": "createTokens函数中owner.transfer(msg.value)未检查转账返回值，若owner为合约地址且拒绝接收ETH，会导致用户支付ETH却无法获得代币，造成资金损失。"
+ },
+ "latency_s": 2.17,
+ "usage": {
+  "in": 1743,
+  "out": 67
+ },
+ "cost_cny": 0.001575,
+ "peak_mult": 1.0
+}

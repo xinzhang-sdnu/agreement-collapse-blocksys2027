@@ -1,0 +1,39 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/main/solidifi/timestamp_dependency/buggy_20.sol",
+ "ts": "2026-12-13T20:37:40",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "timestamp_dependence",
+  "lines": [
+   90,
+   95,
+   96,
+   224,
+   229,
+   230,
+   277,
+   282,
+   283,
+   324,
+   329,
+   330,
+   397,
+   402,
+   403
+  ],
+  "reason": "多个公开的 bug_tmstmp 函数依赖 block.timestamp/now 的取模结果并向 msg.sender 转出合约全部余额，攻击者可选择区块时间调用以窃取资金。"
+ },
+ "latency_s": 18.46,
+ "usage": {
+  "in": 4234,
+  "out": 6618
+ },
+ "cost_cny": 0.030706,
+ "peak_mult": 1.0
+}

@@ -1,0 +1,26 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/wild_inject/owner_only/0xc726ac92955fc07ad09c5af4827418f581e37017.sol",
+ "ts": "2026-12-23T19:23:39",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   72,
+   77
+  ],
+  "reason": "checkDate 在 reset() 更新状态前就用 leader.send(this.balance) 向外部地址转账，若 leader 为恶意合约可重入 overthrow 提前抢到领先地位或干扰结算（此外无 send 返回值检查且文档声称的 onlyOwner 并不成立）。"
+ },
+ "latency_s": 7.91,
+ "usage": {
+  "in": 1304,
+  "out": 1878
+ },
+ "cost_cny": 0.017632,
+ "peak_mult": 1.0
+}

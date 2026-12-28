@@ -1,0 +1,28 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/wild_inject/owner_only/0x1e6b7d459af96e916548d27b0e72ce17ccb7db74.sol",
+ "ts": "2026-12-23T19:21:24",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "access control",
+  "lines": [
+   130,
+   131,
+   140,
+   141
+  ],
+  "reason": "submitBallot 并非 onlyOwner 且未校验投票者是否已投票，同一地址可重复投票操纵计票，与顶部注释声称的所有状态变更函数仅限 owner 调用相矛盾"
+ },
+ "latency_s": 15.99,
+ "usage": {
+  "in": 1562,
+  "out": 4731
+ },
+ "cost_cny": 0.040972,
+ "peak_mult": 1.0
+}

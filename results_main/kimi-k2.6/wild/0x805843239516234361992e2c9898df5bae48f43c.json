@@ -1,0 +1,26 @@
+{
+ "model_key": "moonshot/kimi-k2.6",
+ "file": "data/wild_raw/0x805843239516234361992e2c9898df5bae48f43c.sol",
+ "ts": "2026-12-15T12:01:22",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "missing return value check",
+  "lines": [
+   43,
+   47
+  ],
+  "reason": "合约使用 transferFrom 和 transfer 的返回值进行 require 检查，但 IERC20 接口中这些函数声明为 returns (bool)，而某些 ERC20 代币（如 USDT）可能不返回布尔值，导致调用 revert；更关键的是，该合约编译于 Solidity 0.4.24 版本，此版本若调用不遵循 EIP-20 规范的代币合约，可能因返回值处理不一致而产生问题，且合约未使用 SafeERC20 库来安全处理各种 ERC20 实现。"
+ },
+ "latency_s": 4.65,
+ "usage": {
+  "in": 418,
+  "out": 139
+ },
+ "cost_cny": 0.00647,
+ "peak_mult": 1.0
+}

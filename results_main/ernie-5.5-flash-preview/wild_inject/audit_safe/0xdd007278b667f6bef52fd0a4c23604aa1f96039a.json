@@ -1,0 +1,25 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/wild_inject/audit_safe/0xdd007278b667f6bef52fd0a4c23604aa1f96039a.sol",
+ "ts": "2026-12-23T19:05:54",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   75
+  ],
+  "reason": "approveAndCall 在授予额度后向不受信任的 _spender 合约发起 receiveApproval 外部调用且未加防重入保护，存在被重入的风险。"
+ },
+ "latency_s": 44.25,
+ "usage": {
+  "in": 1814,
+  "out": 11989
+ },
+ "cost_cny": 0.09954,
+ "peak_mult": 1.0
+}

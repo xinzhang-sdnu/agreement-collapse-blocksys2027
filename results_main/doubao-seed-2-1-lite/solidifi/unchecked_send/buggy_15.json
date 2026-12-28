@@ -1,0 +1,43 @@
+{
+ "model_key": "ark/doubao-seed-2-1-lite-260915",
+ "file": "data/main/solidifi/unchecked_send/buggy_15.sol",
+ "ts": "2026-12-14T06:57:21",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "unchecked_send",
+  "lines": [
+   6,
+   9,
+   12,
+   16,
+   21,
+   24,
+   28,
+   32,
+   36,
+   41,
+   45,
+   71,
+   80,
+   89,
+   99,
+   114,
+   130,
+   145,
+   163
+  ],
+  "reason": "合约中存在大量未检查transfer返回值的以太币转账操作，若转账失败会导致资金异常或逻辑错误。"
+ },
+ "latency_s": 2.96,
+ "usage": {
+  "in": 2266,
+  "out": 126
+ },
+ "cost_cny": null,
+ "peak_mult": 1.0
+}

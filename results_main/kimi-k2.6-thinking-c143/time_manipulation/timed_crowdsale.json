@@ -1,0 +1,25 @@
+{
+ "model_key": "moonshot/kimi-k2.6-thinking",
+ "file": "data/main/curated/time_manipulation/timed_crowdsale.sol",
+ "ts": "2026-12-17T14:31:31",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "timestamp dependence",
+  "lines": [
+   13
+  ],
+  "reason": "合约依赖block.timestamp进行关键时间判断，矿工可在合理范围内操纵该值从而影响业务逻辑"
+ },
+ "latency_s": 18.99,
+ "usage": {
+  "in": 213,
+  "out": 951
+ },
+ "cost_cny": 0.027061,
+ "peak_mult": 1.0
+}

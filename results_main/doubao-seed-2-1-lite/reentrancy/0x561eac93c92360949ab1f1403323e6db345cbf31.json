@@ -1,0 +1,25 @@
+{
+ "model_key": "ark/doubao-seed-2-1-lite-260915",
+ "file": "data/main/curated/reentrancy/0x561eac93c92360949ab1f1403323e6db345cbf31.sol",
+ "ts": "2026-12-12T11:04:04",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   54
+  ],
+  "reason": "Collect函数先通过call发送以太币再更新用户余额，攻击者可利用回调重入该函数，在余额扣减前多次提款，导致合约资金被超额提取。"
+ },
+ "latency_s": 1.7,
+ "usage": {
+  "in": 742,
+  "out": 64
+ },
+ "cost_cny": null,
+ "peak_mult": 1.0
+}

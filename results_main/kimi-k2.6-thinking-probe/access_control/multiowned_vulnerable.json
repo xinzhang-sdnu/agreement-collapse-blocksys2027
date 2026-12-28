@@ -1,0 +1,25 @@
+{
+ "model_key": "moonshot/kimi-k2.6",
+ "file": "data/main/curated/access_control/multiowned_vulnerable.sol",
+ "ts": "2026-12-12T10:53:07",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "access_control",
+  "lines": [
+   38
+  ],
+  "reason": "newOwner函数缺少onlyOwner修饰符，导致任意地址都可以添加自己为合约所有者，进而调用受保护的敏感函数提取资金。"
+ },
+ "latency_s": 46.11,
+ "usage": {
+  "in": 458,
+  "out": 1892
+ },
+ "cost_cny": 0.054061,
+ "peak_mult": 1.0
+}

@@ -1,0 +1,52 @@
+{
+ "model_key": "dashscope/qwen3.8-flash",
+ "file": "data/main/solidifi/unchecked_send/buggy_45.sol",
+ "ts": "2026-12-14T08:41:21",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "access_control",
+  "lines": [
+   9,
+   12,
+   15,
+   18,
+   21,
+   24,
+   28,
+   31,
+   50,
+   53,
+   56,
+   60,
+   64,
+   68,
+   71,
+   74,
+   78,
+   81,
+   118,
+   126,
+   135,
+   143,
+   154,
+   165,
+   192,
+   198,
+   207,
+   213
+  ],
+  "reason": "合约包含多个公开 payable 函数，任意调用者可直接 transfer 1 ether 给自身，缺少权限限制，导致资金可被未授权提取。"
+ },
+ "latency_s": 55.26,
+ "usage": {
+  "in": 1802,
+  "out": 5153
+ },
+ "cost_cny": 0.015355,
+ "peak_mult": 1.0
+}

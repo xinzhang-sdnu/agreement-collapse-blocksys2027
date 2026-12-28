@@ -1,0 +1,25 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/wild_raw/0xb7bbf6d2f5372022cc07b6677a9eb49ce78da8c3.sol",
+ "ts": "2026-12-15T12:40:41",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "integer_overflow",
+  "lines": [
+   1
+  ],
+  "reason": "构造函数中 totalSupply = initialSupply * 10 ** uint256(decimals) 未做溢出检查，存在整数溢出风险。"
+ },
+ "latency_s": 92.85,
+ "usage": {
+  "in": 494,
+  "out": 21965
+ },
+ "cost_cny": 0.176708,
+ "peak_mult": 1.0
+}

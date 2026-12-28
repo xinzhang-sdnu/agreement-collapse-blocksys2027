@@ -1,0 +1,25 @@
+{
+ "model_key": "ark/doubao-seed-2-1-lite-THINKING",
+ "file": "data/main/curated/reentrancy/reentrancy_simple.sol",
+ "ts": "2026-12-17T14:11:10",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   24
+  ],
+  "reason": "withdrawBalance函数先通过call向用户转账，之后才将用户余额清零，攻击者可在fallback函数中重入该函数重复提款"
+ },
+ "latency_s": 45.69,
+ "usage": {
+  "in": 496,
+  "out": 4194
+ },
+ "cost_cny": 0.011721,
+ "peak_mult": 1.0
+}

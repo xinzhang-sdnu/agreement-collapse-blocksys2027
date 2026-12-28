@@ -1,0 +1,25 @@
+{
+ "model_key": "dashscope/qwen3.8-flash",
+ "file": "data/wild_raw/0x795fd7c53cf869a4f98cfc438a0abfaed195ba24.sol",
+ "ts": "2026-12-15T13:47:41",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "tx_origin",
+  "lines": [
+   6
+  ],
+  "reason": "Try 函数使用 tx.origin 进行调用者验证，属于不安全的身份验证模式，可能被恶意合约利用。"
+ },
+ "latency_s": 107.55,
+ "usage": {
+  "in": 440,
+  "out": 8725
+ },
+ "cost_cny": 0.02391,
+ "peak_mult": 1.0
+}

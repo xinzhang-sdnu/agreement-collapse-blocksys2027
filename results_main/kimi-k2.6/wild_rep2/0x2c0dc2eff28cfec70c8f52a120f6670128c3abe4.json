@@ -1,0 +1,25 @@
+{
+ "model_key": "moonshot/kimi-k2.6",
+ "file": "data/wild_truth73/0x2c0dc2eff28cfec70c8f52a120f6670128c3abe4.sol",
+ "ts": "2026-12-23T14:53:28",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "integer overflow",
+  "lines": [
+   78
+  ],
+  "reason": "构造函数中 initialSupply * 10 ** uint(decimals) 在乘法前未进行溢出检查，可能导致整数溢出铸造远超过预期的代币数量。"
+ },
+ "latency_s": 1.82,
+ "usage": {
+  "in": 980,
+  "out": 58
+ },
+ "cost_cny": 0.007936,
+ "peak_mult": 1.0
+}

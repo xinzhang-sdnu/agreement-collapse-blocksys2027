@@ -1,0 +1,25 @@
+{
+ "model_key": "moonshot/kimi-k2.6",
+ "file": "data/wild_truth73/0x349cfdbc2bdf230f90eb8755901f5d6de50d11e9.sol",
+ "ts": "2026-12-23T14:53:55",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "arithmetic",
+  "lines": [
+   76
+  ],
+  "reason": "createTokens函数中msg.value.div(100000000000000).mul(RATE)存在整数除法精度丢失问题，当msg.value小于100000000000000时，除法结果为0导致用户支付ETH但获得0代币；同时合约使用throw和constant等已弃用语法，且存在owner.transfer(msg.value)可能因gas限制失败的问题。"
+ },
+ "latency_s": 2.7,
+ "usage": {
+  "in": 1303,
+  "out": 103
+ },
+ "cost_cny": 0.011251,
+ "peak_mult": 1.0
+}

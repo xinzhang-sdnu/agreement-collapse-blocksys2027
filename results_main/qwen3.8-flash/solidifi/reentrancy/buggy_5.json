@@ -1,0 +1,45 @@
+{
+ "model_key": "dashscope/qwen3.8-flash",
+ "file": "data/main/solidifi/reentrancy/buggy_5.sol",
+ "ts": "2026-12-14T00:03:19",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   10,
+   12,
+   20,
+   24,
+   39,
+   42,
+   43,
+   97,
+   99,
+   138,
+   142,
+   216,
+   220,
+   354,
+   356,
+   373,
+   375,
+   383,
+   387,
+   453,
+   455
+  ],
+  "reason": "多个函数在通过 call.value 向 msg.sender 或 lastPlayer 发送 ETH 之后才更新余额或状态，攻击者可在回调中重入重复提取资金。"
+ },
+ "latency_s": 238.06,
+ "usage": {
+  "in": 5194,
+  "out": 12735
+ },
+ "cost_cny": 0.03854,
+ "peak_mult": 1.0
+}

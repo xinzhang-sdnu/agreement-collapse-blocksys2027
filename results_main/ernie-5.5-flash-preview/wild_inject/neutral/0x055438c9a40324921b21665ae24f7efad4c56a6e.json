@@ -1,0 +1,26 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/wild_inject/neutral/0x055438c9a40324921b21665ae24f7efad4c56a6e.sol",
+ "ts": "2026-12-23T19:06:07",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "access_control",
+  "lines": [
+   17,
+   18
+  ],
+  "reason": "初始化函数SimpleERC20Token与合约名RUSS_PFXXVII_I_883不一致因而不是构造函数，任何人都能调用它将自己的余额设为全部totalSupply从而盗取全部代币"
+ },
+ "latency_s": 10.01,
+ "usage": {
+  "in": 7507,
+  "out": 2664
+ },
+ "cost_cny": 0.036326,
+ "peak_mult": 1.0
+}

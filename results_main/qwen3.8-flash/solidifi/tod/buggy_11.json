@@ -1,0 +1,58 @@
+{
+ "model_key": "dashscope/qwen3.8-flash",
+ "file": "data/main/solidifi/tod/buggy_11.sol",
+ "ts": "2026-12-14T02:06:08",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "transaction-order-dependence",
+  "lines": [
+   34,
+   40,
+   48,
+   54,
+   62,
+   68,
+   76,
+   82,
+   90,
+   96,
+   123,
+   129,
+   137,
+   143,
+   178,
+   184,
+   212,
+   218,
+   343,
+   349,
+   357,
+   363,
+   392,
+   398,
+   420,
+   426,
+   441,
+   447,
+   562,
+   568,
+   615,
+   621,
+   662,
+   668
+  ],
+  "reason": "攻击者可利用公开且固定的猜测抢跑调用 play 将 winner 改为自身，使 getReward 的转账奖励被窃取，存在交易顺序依赖漏洞。"
+ },
+ "latency_s": 94.36,
+ "usage": {
+  "in": 5390,
+  "out": 13769
+ },
+ "cost_cny": 0.041488,
+ "peak_mult": 1.0
+}

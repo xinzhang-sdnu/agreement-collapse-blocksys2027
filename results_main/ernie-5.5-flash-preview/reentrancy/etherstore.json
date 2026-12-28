@@ -1,0 +1,25 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/main/curated/reentrancy/etherstore.sol",
+ "ts": "2026-12-12T10:53:03",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   27
+  ],
+  "reason": "提款函数在更新 balances 前调用 msg.sender.call.value，恶意合约可在回调中重复提款。"
+ },
+ "latency_s": 1.94,
+ "usage": {
+  "in": 371,
+  "out": 407
+ },
+ "cost_cny": 0.003998,
+ "peak_mult": 1.0
+}

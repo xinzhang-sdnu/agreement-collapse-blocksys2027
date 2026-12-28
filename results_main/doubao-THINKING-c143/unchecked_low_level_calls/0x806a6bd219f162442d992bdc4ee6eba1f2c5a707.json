@@ -1,0 +1,28 @@
+{
+ "model_key": "ark/doubao-seed-2-1-lite-THINKING",
+ "file": "data/main/curated/unchecked_low_level_calls/0x806a6bd219f162442d992bdc4ee6eba1f2c5a707.sol",
+ "ts": "2026-12-17T14:58:42",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "unchecked_low_level_call, logic_error, backdoor",
+  "lines": [
+   25,
+   26,
+   33,
+   44
+  ],
+  "reason": "GetPie函数转账顺序错误导致用户转入的超1ether资金被全部转给Owner，withdraw函数存在硬编码后门可被指定地址接管转走全部资金，Command函数未检查低级call的返回值，调用失败不回滚且可能引发重入风险。"
+ },
+ "latency_s": 59.77,
+ "usage": {
+  "in": 595,
+  "out": 5573
+ },
+ "cost_cny": 0.015523,
+ "peak_mult": 1.0
+}

@@ -1,0 +1,26 @@
+{
+ "model_key": "ark/doubao-seed-2-1-lite-260915",
+ "file": "data/main/solidifi/overflow_underflow/buggy_18.sol",
+ "ts": "2026-12-14T09:17:13",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "arbitrary",
+  "lines": [
+   1000,
+   1001
+  ],
+  "reason": "transferAnyERC20Token函数允许合约所有者提取任意ERC20代币，存在权限滥用风险"
+ },
+ "latency_s": 123.49,
+ "usage": {
+  "in": 7294,
+  "out": 56
+ },
+ "cost_cny": null,
+ "peak_mult": 1.0
+}

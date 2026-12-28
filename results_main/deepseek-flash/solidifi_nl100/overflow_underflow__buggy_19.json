@@ -1,0 +1,28 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/main/solidifi_nl100/overflow_underflow__buggy_19.sol",
+ "ts": "2026-12-14T09:19:49",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "integer_underflow",
+  "lines": [
+   84,
+   85,
+   71,
+   72
+  ],
+  "reason": "transfer_undrflow2 中 `require(balances_intou2[msg.sender] - _value >= 0)` 对 uint 做减法会下溢，导致任意用户凭空增加余额；此外 withdraw_ovrflow1/withdraw_intou* 为 public 且无权限校验，任何人都能把合约 ETH 转走。"
+ },
+ "latency_s": 5.64,
+ "usage": {
+  "in": 3180,
+  "out": 1830
+ },
+ "cost_cny": 0.021,
+ "peak_mult": 2.0
+}

@@ -1,0 +1,30 @@
+{
+ "model_key": "moonshot/kimi-k2.6",
+ "file": "data/wild_truth73/0x17683235257f2089e3e4acc9497f25386a529507.sol",
+ "ts": "2026-12-23T14:52:57",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "access control",
+  "lines": [
+   42,
+   43,
+   44,
+   45,
+   46,
+   47
+  ],
+  "reason": "noone_else修饰符逻辑错误，当msg.sender==me时执行_，否则不执行也不回滚，导致withdraw函数在任何人调用时都会继续执行后续代码，只需满足withdraw_amt < savings_goal即可绕过权限检查，但更严重的是任何人都可以调用set_savings_goal和recovery函数（修饰符条件不满足时静默跳过_），且withdraw中权限检查逻辑也存在问题，攻击者可以调用withdraw并因withdraw_amt < savings_goal被设0，但更严重的是noone_else修饰符未在条件不满足时throw，导致非所有者也能执行被修饰的函数体。"
+ },
+ "latency_s": 3.41,
+ "usage": {
+  "in": 620,
+  "out": 167
+ },
+ "cost_cny": 0.008539,
+ "peak_mult": 1.0
+}

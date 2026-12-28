@@ -1,0 +1,26 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/wild_raw/0x533ef0984b2faa227acc620c67cce12aa39cd8cd.sol",
+ "ts": "2026-12-15T10:31:29",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   150,
+   151
+  ],
+  "reason": "approveAndCall 在调用外部用户可控合约的 receiveApproval 前仅设置了授权，外部回调过程中可重入代币合约的 transferFrom/approve 等方法，导致状态不一致的风险。"
+ },
+ "latency_s": 18.67,
+ "usage": {
+  "in": 1807,
+  "out": 4822
+ },
+ "cost_cny": 0.04219,
+ "peak_mult": 2.0
+}

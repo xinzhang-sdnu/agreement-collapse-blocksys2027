@@ -1,0 +1,30 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/main/solidifi/tx_origin/buggy_21.sol",
+ "ts": "2026-12-14T10:09:25",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "tx.origin",
+  "lines": [
+   13,
+   14,
+   15,
+   75,
+   76,
+   77
+  ],
+  "reason": "多处函数使用 tx.origin 进行身份鉴权，攻击者可诱骗合约所有者调用恶意合约，在其调用栈内以所有者身份调用 withdrawAll/transferTo 等函数，将合约全部余额转给攻击者。"
+ },
+ "latency_s": 6.79,
+ "usage": {
+  "in": 4522,
+  "out": 2201
+ },
+ "cost_cny": 0.026652,
+ "peak_mult": 1.0
+}

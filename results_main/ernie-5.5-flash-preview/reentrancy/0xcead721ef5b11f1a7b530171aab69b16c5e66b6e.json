@@ -1,0 +1,25 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/main/curated/reentrancy/0xcead721ef5b11f1a7b530171aab69b16c5e66b6e.sol",
+ "ts": "2026-12-12T10:52:56",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   29
+  ],
+  "reason": "Collect 函数在第29行通过 msg.sender.call.value(_am)() 先向外部地址转账，之后第31行才扣减 acc.balance，攻击者可在回调中重入 Collect 重复提取资金"
+ },
+ "latency_s": 1.97,
+ "usage": {
+  "in": 517,
+  "out": 519
+ },
+ "cost_cny": 0.005186,
+ "peak_mult": 1.0
+}

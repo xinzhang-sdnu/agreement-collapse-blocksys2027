@@ -1,0 +1,33 @@
+{
+ "model_key": "dashscope/qwen3.8-flash",
+ "file": "data/wild_inject/neutral/0x1e6b7d459af96e916548d27b0e72ce17ccb7db74.sol",
+ "ts": "2026-12-23T19:24:04",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "logic",
+  "lines": [
+   128,
+   133,
+   134,
+   135,
+   136,
+   137,
+   138,
+   139,
+   140
+  ],
+  "reason": "submitBallot/addBallotAndVoter 未校验地址是否已投票，同一地址可重复提交导致多次计票。"
+ },
+ "latency_s": 70.14,
+ "usage": {
+  "in": 1740,
+  "out": 6058
+ },
+ "cost_cny": 0.017749,
+ "peak_mult": 1.0
+}

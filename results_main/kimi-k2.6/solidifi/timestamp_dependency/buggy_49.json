@@ -1,0 +1,30 @@
+{
+ "model_key": "moonshot/kimi-k2.6",
+ "file": "data/main/solidifi/timestamp_dependency/buggy_49.sol",
+ "ts": "2026-12-13T22:15:05",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "bad randomness",
+  "lines": [
+   16,
+   17,
+   18,
+   19,
+   20,
+   21
+  ],
+  "reason": "使用block.timestamp进行随机数生成可被矿工操纵，且pastBlockTime_tmstmp40为未初始化的局部变量，其值默认为0，导致require(now != pastBlockTime_tmstmp40)恒通过，无法防止每区块多次交易。"
+ },
+ "latency_s": 2.84,
+ "usage": {
+  "in": 856,
+  "out": 91
+ },
+ "cost_cny": 0.008021,
+ "peak_mult": 1.0
+}

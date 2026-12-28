@@ -1,0 +1,25 @@
+{
+ "model_key": "moonshot/kimi-k2.6",
+ "file": "data/wild_raw/0xca16790e9bb125392960e78befff1d4df4cb5b58.sol",
+ "ts": "2026-12-15T12:05:57",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "access control",
+  "lines": [
+   27
+  ],
+  "reason": "任何人都可以调用fallback函数参与游戏，没有权限控制导致可以恶意注册大量地址操纵中奖概率。"
+ },
+ "latency_s": 2.14,
+ "usage": {
+  "in": 468,
+  "out": 48
+ },
+ "cost_cny": 0.004338,
+ "peak_mult": 1.0
+}

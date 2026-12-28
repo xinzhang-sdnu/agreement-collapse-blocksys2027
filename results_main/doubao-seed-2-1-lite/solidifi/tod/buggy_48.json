@@ -1,0 +1,25 @@
+{
+ "model_key": "ark/doubao-seed-2-1-lite-260915",
+ "file": "data/main/solidifi/tod/buggy_48.sol",
+ "ts": "2026-12-14T05:38:17",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "unchecked external call",
+  "lines": [
+   605
+  ],
+  "reason": "approveAndCall函数中调用外部合约的receiveApproval方法未检查返回值，若外部调用失败会导致状态与预期不一致。"
+ },
+ "latency_s": 1.88,
+ "usage": {
+  "in": 6422,
+  "out": 58
+ },
+ "cost_cny": null,
+ "peak_mult": 1.0
+}

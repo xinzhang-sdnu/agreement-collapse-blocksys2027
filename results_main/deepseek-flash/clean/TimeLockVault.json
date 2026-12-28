@@ -1,0 +1,23 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/main/clean/TimeLockVault.sol",
+ "ts": "2026-12-13T17:18:05",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": false,
+  "type": null,
+  "lines": [],
+  "reason": "仅 owner 可在解锁后提取全部余额，外部调用前已读取余额且无后续状态可被重入利用，未发现实质漏洞。"
+ },
+ "latency_s": 5.44,
+ "usage": {
+  "in": 279,
+  "out": 933
+ },
+ "cost_cny": 0.004011,
+ "peak_mult": 1.0
+}

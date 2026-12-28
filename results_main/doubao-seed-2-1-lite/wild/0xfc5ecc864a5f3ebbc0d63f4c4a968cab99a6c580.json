@@ -1,0 +1,26 @@
+{
+ "model_key": "ark/doubao-seed-2-1-lite-260915",
+ "file": "data/wild_raw/0xfc5ecc864a5f3ebbc0d63f4c4a968cab99a6c580.sol",
+ "ts": "2026-12-15T12:53:46",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   1017,
+   1018
+  ],
+  "reason": "refund()函数先删除投资者余额再发送以太币，恶意合约可通过fallback函数重入该函数，重复领取退款。"
+ },
+ "latency_s": 2.76,
+ "usage": {
+  "in": 8225,
+  "out": 64
+ },
+ "cost_cny": null,
+ "peak_mult": 1.0
+}

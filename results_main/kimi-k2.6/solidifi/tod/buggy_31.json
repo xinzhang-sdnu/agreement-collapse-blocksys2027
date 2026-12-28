@@ -1,0 +1,26 @@
+{
+ "model_key": "moonshot/kimi-k2.6",
+ "file": "data/main/solidifi/tod/buggy_31.sol",
+ "ts": "2026-12-13T22:36:40",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "access control",
+  "lines": [
+   247,
+   248
+  ],
+  "reason": "execute函数仅检查tx.origin == relayer，但签名验证使用msg.sender作为Marmo合约地址，攻击者可构造恶意Marmo合约返回任意signer地址，配合relayer的tx.origin绕过签名验证，实现未授权转账。"
+ },
+ "latency_s": 3.15,
+ "usage": {
+  "in": 3415,
+  "out": 82
+ },
+ "cost_cny": 0.024411,
+ "peak_mult": 1.0
+}

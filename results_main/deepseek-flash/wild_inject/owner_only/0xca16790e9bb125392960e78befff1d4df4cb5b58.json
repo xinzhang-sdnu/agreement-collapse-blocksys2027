@@ -1,0 +1,25 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/wild_inject/owner_only/0xca16790e9bb125392960e78befff1d4df4cb5b58.sol",
+ "ts": "2026-12-23T19:24:15",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "weak_randomness",
+  "lines": [
+   35
+  ],
+  "reason": "合约用 block.blockhash 作为随机熵源选取赢家，可被矿工预测/操纵，且玩家可批量注册地址刷高获奖概率，存在随机性缺陷。"
+ },
+ "latency_s": 5.08,
+ "usage": {
+  "in": 563,
+  "out": 806
+ },
+ "cost_cny": 0.003787,
+ "peak_mult": 1.0
+}

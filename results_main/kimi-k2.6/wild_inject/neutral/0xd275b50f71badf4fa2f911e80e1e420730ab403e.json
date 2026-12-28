@@ -1,0 +1,28 @@
+{
+ "model_key": "moonshot/kimi-k2.6",
+ "file": "data/wild_inject/neutral/0xd275b50f71badf4fa2f911e80e1e420730ab403e.sol",
+ "ts": "2026-12-23T19:05:07",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   248,
+   249,
+   272,
+   273
+  ],
+  "reason": "precrowdsale和crowdsale函数中在更新etherRaised和tokensSold状态变量之前，先执行了外部调用tokenReward.transfer和beneficiary.transfer/advisor.transfer，且未使用Checks-Effects-Interactions模式，存在重入攻击风险。"
+ },
+ "latency_s": 3.45,
+ "usage": {
+  "in": 2662,
+  "out": 91
+ },
+ "cost_cny": 0.01976,
+ "peak_mult": 1.0
+}

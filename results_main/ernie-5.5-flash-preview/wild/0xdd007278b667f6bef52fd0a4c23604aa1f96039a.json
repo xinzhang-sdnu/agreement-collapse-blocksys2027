@@ -1,0 +1,25 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/wild_raw/0xdd007278b667f6bef52fd0a4c23604aa1f96039a.sol",
+ "ts": "2026-12-15T13:01:42",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   164
+  ],
+  "reason": "sell 函数在第164行通过 msg.sender.send 向外部地址转账，恶意合约可在其 fallback 中重入调用 sell 引发递归/重入攻击"
+ },
+ "latency_s": 22.7,
+ "usage": {
+  "in": 1780,
+  "out": 6138
+ },
+ "cost_cny": 0.052664,
+ "peak_mult": 1.0
+}

@@ -1,0 +1,32 @@
+{
+ "model_key": "moonshot/kimi-k2.6",
+ "file": "data/main/solidifi/unchecked_send/buggy_10.sol",
+ "ts": "2026-12-14T10:38:05",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "access control",
+  "lines": [
+   19,
+   23,
+   27,
+   31,
+   35,
+   39,
+   43,
+   47
+  ],
+  "reason": "多个 bug_unchk_send 函数允许任意调用者直接提取合约中的以太币，没有访问控制限制，导致合约资金可被任何人盗走。"
+ },
+ "latency_s": 3.16,
+ "usage": {
+  "in": 602,
+  "out": 80
+ },
+ "cost_cny": 0.006073,
+ "peak_mult": 1.0
+}

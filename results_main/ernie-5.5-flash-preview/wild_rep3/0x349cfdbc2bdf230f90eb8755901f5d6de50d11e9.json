@@ -1,0 +1,27 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/wild_truth73/0x349cfdbc2bdf230f90eb8755901f5d6de50d11e9.sol",
+ "ts": "2026-12-23T15:20:16",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   57,
+   58,
+   84
+  ],
+  "reason": "createTokens 通过 owner.transfer(msg.value) 向外部地址 owner 转账，攻击者可借回退函数重入 createTokens/fallback 造成重入攻击（外部调用未遵循先更新状态再转账的安全模式）。"
+ },
+ "latency_s": 5.54,
+ "usage": {
+  "in": 1363,
+  "out": 1568
+ },
+ "cost_cny": 0.01527,
+ "peak_mult": 1.0
+}

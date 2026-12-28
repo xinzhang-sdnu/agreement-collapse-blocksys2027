@@ -1,0 +1,26 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/wild_raw/0xd79b4c6791784184e2755b2fc1659eaab0f80456.sol",
+ "ts": "2026-12-15T12:59:19",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   97,
+   101
+  ],
+  "reason": "claim 在删除投注记录前通过 send 向外部地址转账，存在重入风险。"
+ },
+ "latency_s": 82.2,
+ "usage": {
+  "in": 1358,
+  "out": 20526
+ },
+ "cost_cny": 0.166924,
+ "peak_mult": 1.0
+}

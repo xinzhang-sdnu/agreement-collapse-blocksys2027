@@ -1,0 +1,25 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/main/curated/short_addresses/short_address_example.sol",
+ "ts": "2026-12-12T10:53:55",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "short_address_attack",
+  "lines": [
+   18
+  ],
+  "reason": "sendCoin 函数存在短地址攻击风险，可能导致转账金额被错误解析并篡改。"
+ },
+ "latency_s": 2.67,
+ "usage": {
+  "in": 325,
+  "out": 510
+ },
+ "cost_cny": 0.00473,
+ "peak_mult": 1.0
+}

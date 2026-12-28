@@ -1,0 +1,45 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/main/solidifi/unhandled_exceptions/buggy_25.sol",
+ "ts": "2026-12-14T11:02:00",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "unchecked_low_level_call",
+  "lines": [
+   14,
+   42,
+   61,
+   73,
+   79,
+   91,
+   95,
+   99,
+   107,
+   111,
+   120,
+   129,
+   147,
+   172,
+   216,
+   253,
+   269,
+   285,
+   294,
+   301,
+   311
+  ],
+  "reason": "合约中多处使用 send/call.value 转账却完全不检查返回值（且收款地址多为未初始化的零地址），转账失败会被静默忽略而导致资金丢失。"
+ },
+ "latency_s": 13.09,
+ "usage": {
+  "in": 3409,
+  "out": 4459
+ },
+ "cost_cny": 0.04249,
+ "peak_mult": 1.0
+}

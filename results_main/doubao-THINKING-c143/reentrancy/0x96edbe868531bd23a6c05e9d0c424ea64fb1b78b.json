@@ -1,0 +1,26 @@
+{
+ "model_key": "ark/doubao-seed-2-1-lite-THINKING",
+ "file": "data/main/curated/reentrancy/0x96edbe868531bd23a6c05e9d0c424ea64fb1b78b.sol",
+ "ts": "2026-12-17T14:02:54",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   63,
+   65
+  ],
+  "reason": "Collect函数中先通过call向用户转账，之后才扣减用户的账户余额，攻击者可在转账回调中重入该函数，重复提取资金"
+ },
+ "latency_s": 45.42,
+ "usage": {
+  "in": 813,
+  "out": 4458
+ },
+ "cost_cny": 0.012687,
+ "peak_mult": 1.0
+}

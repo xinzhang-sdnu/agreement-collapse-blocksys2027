@@ -1,0 +1,60 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/main/solidifi/timestamp_dependency/buggy_26.sol",
+ "ts": "2026-12-13T20:59:57",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "backdoor",
+  "lines": [
+   68,
+   69,
+   71,
+   72,
+   73,
+   74,
+   78,
+   79,
+   81,
+   82,
+   83,
+   84,
+   93,
+   94,
+   96,
+   97,
+   98,
+   99,
+   145,
+   146,
+   148,
+   149,
+   150,
+   151,
+   167,
+   168,
+   170,
+   171,
+   172,
+   173,
+   190,
+   191,
+   193,
+   194,
+   195,
+   196
+  ],
+  "reason": "多个 payable 后门函数将时间限制存入局部变量导致限制失效，可在特定时间将合约全部余额转给调用者。"
+ },
+ "latency_s": 18.96,
+ "usage": {
+  "in": 2667,
+  "out": 5343
+ },
+ "cost_cny": 0.048078,
+ "peak_mult": 1.0
+}

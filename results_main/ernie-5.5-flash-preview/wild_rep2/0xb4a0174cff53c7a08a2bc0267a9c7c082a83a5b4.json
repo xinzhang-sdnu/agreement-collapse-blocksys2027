@@ -1,0 +1,25 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/wild_truth73/0xb4a0174cff53c7a08a2bc0267a9c7c082a83a5b4.sol",
+ "ts": "2026-12-23T16:29:52",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   202
+  ],
+  "reason": "approveAndCall 向外部 spender 的 receiveApproval 发起调用，恶意 spender 可在其中重入 approveAndCall 重置自身 allowance 并反复 transferFrom，从而耗尽授权方余额"
+ },
+ "latency_s": 6.48,
+ "usage": {
+  "in": 1735,
+  "out": 2098
+ },
+ "cost_cny": 0.020254,
+ "peak_mult": 1.0
+}

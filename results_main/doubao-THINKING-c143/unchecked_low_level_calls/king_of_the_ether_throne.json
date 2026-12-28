@@ -1,0 +1,28 @@
+{
+ "model_key": "ark/doubao-seed-2-1-lite-THINKING",
+ "file": "data/main/curated/unchecked_low_level_calls/king_of_the_ether_throne.sol",
+ "ts": "2026-12-17T15:38:24",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "unchecked_low_level_call",
+  "lines": [
+   110,
+   118,
+   132,
+   174
+  ],
+  "reason": "合约中所有通过send进行ETH转账的低级别调用均未校验返回值，若转账失败（如接收方为无fallback函数的合约、gas不足），交易不会回滚，将导致资金被锁定或用户资金损失。"
+ },
+ "latency_s": 25.04,
+ "usage": {
+  "in": 2141,
+  "out": 1865
+ },
+ "cost_cny": 0.006748,
+ "peak_mult": 1.0
+}

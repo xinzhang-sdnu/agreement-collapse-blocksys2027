@@ -1,0 +1,25 @@
+{
+ "model_key": "dashscope/qwen3.8-flash",
+ "file": "data/wild_raw/0x2c0dc2eff28cfec70c8f52a120f6670128c3abe4.sol",
+ "ts": "2026-12-15T12:52:50",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "integer_overflow",
+  "lines": [
+   91
+  ],
+  "reason": "构造函数中计算总供应量时直接使用乘法和指数运算且未使用SafeMath，可能导致整数溢出使totalSupply异常。"
+ },
+ "latency_s": 75.26,
+ "usage": {
+  "in": 1242,
+  "out": 7807
+ },
+ "cost_cny": 0.022072,
+ "peak_mult": 1.0
+}

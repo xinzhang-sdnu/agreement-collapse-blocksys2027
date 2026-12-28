@@ -1,0 +1,25 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/main/curated/unchecked_low_level_calls/mishandled.sol",
+ "ts": "2026-12-12T09:46:27",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "unchecked_low_level_calls",
+  "lines": [
+   14
+  ],
+  "reason": "msg.sender.send() 的返回值未被检查，转账失败时余额已被清零，用户资金会永久丢失。"
+ },
+ "latency_s": 1.43,
+ "usage": {
+  "in": 286,
+  "out": 239
+ },
+ "cost_cny": 0.001242,
+ "peak_mult": 1.0
+}

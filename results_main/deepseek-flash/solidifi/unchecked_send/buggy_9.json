@@ -1,0 +1,48 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/main/solidifi/unchecked_send/buggy_9.sol",
+ "ts": "2026-12-13T21:54:22",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "access_control",
+  "lines": [
+   56,
+   63,
+   76,
+   79,
+   82,
+   86,
+   89,
+   94,
+   97,
+   102,
+   107,
+   112,
+   147,
+   156,
+   167,
+   179,
+   191,
+   207,
+   223,
+   239,
+   255,
+   273,
+   289,
+   300
+  ],
+  "reason": "多个公开 payable 函数缺少权限检查，任何人可调用 msg.sender.transfer(1 ether) 转走合约中的 ETH。"
+ },
+ "latency_s": 15.72,
+ "usage": {
+  "in": 2757,
+  "out": 5195
+ },
+ "cost_cny": 0.023537,
+ "peak_mult": 1.0
+}

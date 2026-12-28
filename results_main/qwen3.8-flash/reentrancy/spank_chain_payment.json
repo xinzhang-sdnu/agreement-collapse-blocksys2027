@@ -1,0 +1,26 @@
+{
+ "model_key": "dashscope/qwen3.8-flash",
+ "file": "data/main/curated/reentrancy/spank_chain_payment.sol",
+ "ts": "2026-12-12T11:01:36",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   426,
+   430
+  ],
+  "reason": "LCOpenTimeout 在外部转账后才删除通道状态，攻击者可利用回退函数重入重复提取资金。"
+ },
+ "latency_s": 8.68,
+ "usage": {
+  "in": 10058,
+  "out": 642
+ },
+ "cost_cny": 0.00978,
+ "peak_mult": 1.0
+}

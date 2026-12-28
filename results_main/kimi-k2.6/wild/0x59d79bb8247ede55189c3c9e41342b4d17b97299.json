@@ -1,0 +1,28 @@
+{
+ "model_key": "moonshot/kimi-k2.6",
+ "file": "data/wild_raw/0x59d79bb8247ede55189c3c9e41342b4d17b97299.sol",
+ "ts": "2026-12-15T11:57:58",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "integer overflow",
+  "lines": [
+   134,
+   135,
+   137,
+   138
+  ],
+  "reason": "TokenERC20的_transfer函数使用require(balanceOf[_to] + _value > balanceOf[_to])检查溢出，但在Solidity 0.4.22-0.5.0中整数溢出会静默回绕，该检查在溢出时可能失效；Litecoindiamond的_transfer虽改为>=但同样存在风险，且mintToken函数直接相加无溢出检查可导致任意增发"
+ },
+ "latency_s": 4.49,
+ "usage": {
+  "in": 2286,
+  "out": 118
+ },
+ "cost_cny": 0.018045,
+ "peak_mult": 1.0
+}

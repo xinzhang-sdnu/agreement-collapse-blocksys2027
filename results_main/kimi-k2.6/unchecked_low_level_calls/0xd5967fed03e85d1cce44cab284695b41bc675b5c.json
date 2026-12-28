@@ -1,0 +1,25 @@
+{
+ "model_key": "moonshot/kimi-k2.6",
+ "file": "data/main/curated/unchecked_low_level_calls/0xd5967fed03e85d1cce44cab284695b41bc675b5c.sol",
+ "ts": "2026-12-13T15:27:05",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "unchecked call return value",
+  "lines": [
+   16
+  ],
+  "reason": "call调用未检查返回值，且使用call进行ERC20转账存在多种风险：1) 对不存在合约的call会返回true；2) 未验证id是否正确编码；3) 未检查transferFrom返回值，可能导致转账失败但函数仍返回true的假成功情况。"
+ },
+ "latency_s": 2.89,
+ "usage": {
+  "in": 233,
+  "out": 88
+ },
+ "cost_cny": 0.00389,
+ "peak_mult": 1.0
+}

@@ -1,0 +1,36 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/main/solidifi/timestamp_dependency/buggy_6.sol",
+ "ts": "2026-12-13T20:48:20",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "timestamp_dependence",
+  "lines": [
+   104,
+   105,
+   118,
+   119,
+   141,
+   142,
+   198,
+   199,
+   240,
+   241,
+   268,
+   269
+  ],
+  "reason": "公开可调用的 bug_tmstmp* 与 play_tmstmp* 函数用可被矿工操纵且可预测的 block.timestamp/now（如 now % 15 == 0、startTime + 5 days == block.timestamp）判定赢家并转出合约全部余额，存在时间戳依赖/弱随机数漏洞；且 pastBlockTime 为局部变量恒为 0，限制条件形同虚设，任何人都可轻易满足条件取走资金。"
+ },
+ "latency_s": 9.2,
+ "usage": {
+  "in": 2729,
+  "out": 3630
+ },
+ "cost_cny": 0.017249,
+ "peak_mult": 1.0
+}

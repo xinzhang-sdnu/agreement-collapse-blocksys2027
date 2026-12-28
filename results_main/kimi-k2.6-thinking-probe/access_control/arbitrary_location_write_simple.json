@@ -1,0 +1,26 @@
+{
+ "model_key": "moonshot/kimi-k2.6",
+ "file": "data/main/curated/access_control/arbitrary_location_write_simple.sol",
+ "ts": "2026-12-12T10:45:08",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "arbitrary-location-write",
+  "lines": [
+   27,
+   28
+  ],
+  "reason": "require条件对无符号整数永远成立，未能阻止数组长度为0时的长度自减下溢，使数组长度异常膨胀后可向任意存储位置写入"
+ },
+ "latency_s": 42.93,
+ "usage": {
+  "in": 337,
+  "out": 3322
+ },
+ "cost_cny": 0.091884,
+ "peak_mult": 1.0
+}

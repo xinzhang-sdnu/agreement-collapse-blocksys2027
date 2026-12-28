@@ -1,0 +1,25 @@
+{
+ "model_key": "moonshot/kimi-k2.6",
+ "file": "data/main/solidifi/tod/buggy_25.sol",
+ "ts": "2026-12-13T22:32:33",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   264
+  ],
+  "reason": "givePrizeMoney函数中使用transfer发送奖金，但合约中嵌入了多个可重入的外部调用模式（TOD系列函数），且存在未初始化的owner变量被任意调用者利用来转移资金的风险"
+ },
+ "latency_s": 3.37,
+ "usage": {
+  "in": 4459,
+  "out": 72
+ },
+ "cost_cny": 0.030928,
+ "peak_mult": 1.0
+}

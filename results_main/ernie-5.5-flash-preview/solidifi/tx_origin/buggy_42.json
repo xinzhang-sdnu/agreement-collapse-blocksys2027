@@ -1,0 +1,49 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/main/solidifi/tx_origin/buggy_42.sol",
+ "ts": "2026-12-14T10:17:13",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "tx_origin",
+  "lines": [
+   9,
+   14,
+   19,
+   28,
+   40,
+   81,
+   85,
+   90,
+   97,
+   102,
+   107,
+   112,
+   118,
+   123,
+   128,
+   133,
+   144,
+   155,
+   167,
+   182,
+   189,
+   197,
+   205,
+   213,
+   222
+  ],
+  "reason": "使用 tx.origin 与调用者可控参数比较进行授权，攻击者可传入自身地址绕过校验并转走合约 ETH。"
+ },
+ "latency_s": 27.43,
+ "usage": {
+  "in": 2032,
+  "out": 8428
+ },
+ "cost_cny": 0.071488,
+ "peak_mult": 1.0
+}

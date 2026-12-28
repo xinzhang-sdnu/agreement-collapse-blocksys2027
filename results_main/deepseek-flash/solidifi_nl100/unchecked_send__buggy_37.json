@@ -1,0 +1,56 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/main/solidifi_nl100/unchecked_send__buggy_37.sol",
+ "ts": "2026-12-14T10:08:04",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "access_control",
+  "lines": [
+   26,
+   32,
+   38,
+   44,
+   54,
+   57,
+   60,
+   63,
+   66,
+   69,
+   72,
+   75,
+   87,
+   99,
+   106,
+   117,
+   125,
+   135,
+   138,
+   141,
+   145,
+   148,
+   164,
+   174,
+   184,
+   199,
+   214,
+   232,
+   242,
+   257,
+   267,
+   277
+  ],
+  "reason": "多个公开的 bug_unchk_x 函数无权限控制，任何人可调用将合约中的 1 ether 转给 msg.sender，且同名函数重复定义还会导致编译异常。"
+ },
+ "latency_s": 28.98,
+ "usage": {
+  "in": 1930,
+  "out": 7827
+ },
+ "cost_cny": 0.066476,
+ "peak_mult": 2.0
+}

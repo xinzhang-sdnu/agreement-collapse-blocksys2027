@@ -1,0 +1,26 @@
+{
+ "model_key": "moonshot/kimi-k2.6",
+ "file": "data/main/curated/unchecked_low_level_calls/0x9d06cbafa865037a01d322d3f4222fa3e04e5488.sol",
+ "ts": "2026-12-13T15:20:09",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "unchecked-low-level-calls",
+  "lines": [
+   54,
+   65
+  ],
+  "reason": "第54行owner2.send(sum2)和第65行owner.send(balance)的低级调用返回值未被检查，若转账失败不会回滚交易，可能导致资金记录与实际到账不一致；同时第54行在token转账之后执行，存在重入风险但非主要问题。"
+ },
+ "latency_s": 3.06,
+ "usage": {
+  "in": 760,
+  "out": 90
+ },
+ "cost_cny": 0.00737,
+ "peak_mult": 1.0
+}

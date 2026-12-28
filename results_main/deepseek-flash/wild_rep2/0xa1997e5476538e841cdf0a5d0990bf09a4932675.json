@@ -1,0 +1,23 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/wild_truth73/0xa1997e5476538e841cdf0a5d0990bf09a4932675.sol",
+ "ts": "2026-12-23T16:01:11",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": false,
+  "type": null,
+  "lines": [],
+  "reason": "合约使用 isHuman（tx.origin 与 extcodesize 校验）阻止合约调用，且所有 ETH 转出均用 transfer（2300 gas 上限），同时 lastplayer/previous owner 只能是 EOA，故不存在重入或外部调用攻击面；命名过滤库未被实际调用。"
+ },
+ "latency_s": 76.77,
+ "usage": {
+  "in": 2600,
+  "out": 7439
+ },
+ "cost_cny": 0.064712,
+ "peak_mult": 2.0
+}

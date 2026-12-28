@@ -1,0 +1,23 @@
+{
+ "model_key": "dashscope/qwen3.8-flash",
+ "file": "data/wild_raw/0xb1a219e35ac1aab0ea8f7dae92b06142c1bff542.sol",
+ "ts": "2026-12-15T14:04:47",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": false,
+  "type": null,
+  "lines": [],
+  "reason": "合约使用 SafeMath 并仅进行内部状态变更，无外部调用、权限缺失或可被利用的转账逻辑漏洞。"
+ },
+ "latency_s": 39.61,
+ "usage": {
+  "in": 2550,
+  "out": 5084
+ },
+ "cost_cny": 0.015767,
+ "peak_mult": 1.0
+}

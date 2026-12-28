@@ -1,0 +1,25 @@
+{
+ "model_key": "zhipu/glm-5.3-flash",
+ "file": "data/main/curated/reentrancy/0x7a8721a9d64c74da899424c1b52acbf58ddc9782.sol",
+ "ts": "2026-12-12T11:03:48",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   52
+  ],
+  "reason": "CashOut函数在更新余额之前通过msg.sender.call.value(_am)()进行外部调用，攻击者可在fallback中重入提现函数，在余额扣减前反复提取资金。"
+ },
+ "latency_s": 10.25,
+ "usage": {
+  "in": 476,
+  "out": 749
+ },
+ "cost_cny": 0.002478,
+ "peak_mult": 1.0
+}

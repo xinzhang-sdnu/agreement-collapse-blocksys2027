@@ -1,0 +1,28 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/main/solidifi/reentrancy/buggy_13.sol",
+ "ts": "2026-12-13T17:42:12",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   95,
+   170,
+   264,
+   292
+  ],
+  "reason": "多处函数先向 msg.sender 发起外部调用（尤其是使用 call.value 转发全部 gas 的 bug_re_ent13、withdraw_balances_re_ent8、withdrawBalance_re_ent40/33）后才更新余额或标志位，攻击者可通过重入重复取款。"
+ },
+ "latency_s": 14.85,
+ "usage": {
+  "in": 2840,
+  "out": 5185
+ },
+ "cost_cny": 0.04716,
+ "peak_mult": 1.0
+}

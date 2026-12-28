@@ -1,0 +1,25 @@
+{
+ "model_key": "dashscope/qwen3.8-flash",
+ "file": "data/wild_raw/0x1389d3485a6d440f23855e538e3656230cf25d0f.sol",
+ "ts": "2026-12-15T12:20:43",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "unchecked_transfer",
+  "lines": [
+   446
+  ],
+  "reason": "forwardFunds 使用 wallet.transfer 但未检查返回值，若转账失败仍会 mint 并更新状态，导致用户获得代币而 ETH 未转走。"
+ },
+ "latency_s": 178.13,
+ "usage": {
+  "in": 3862,
+  "out": 7882
+ },
+ "cost_cny": 0.024371,
+ "peak_mult": 1.0
+}

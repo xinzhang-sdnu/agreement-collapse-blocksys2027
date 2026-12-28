@@ -1,0 +1,36 @@
+{
+ "model_key": "zhipu/glm-5.4",
+ "file": "data/main/solidifi100_50/timestamp_dependency__buggy_14.sol",
+ "ts": "2026-12-14T11:04:04",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "timestamp dependence",
+  "lines": [
+   75,
+   77,
+   85,
+   87,
+   103,
+   105,
+   135,
+   137,
+   160,
+   162,
+   182,
+   184
+  ],
+  "reason": "多个bug_tmstmp彩票函数使用可被矿工操纵的区块时间戳(now % 15 == 0)决定中奖者并转出合约全部余额，且pastBlockTime为局部变量导致防重放检查形同虚设，存在时间戳依赖漏洞。"
+ },
+ "latency_s": 76.2,
+ "usage": {
+  "in": 2544,
+  "out": 7755
+ },
+ "cost_cny": 0.237492,
+ "peak_mult": 1.0
+}

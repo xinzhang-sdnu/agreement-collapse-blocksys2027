@@ -1,0 +1,37 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/main/solidifi/reentrancy/buggy_1.sol",
+ "ts": "2026-12-13T17:33:20",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   80,
+   90,
+   97,
+   112,
+   139,
+   147,
+   156,
+   173,
+   186,
+   204,
+   217,
+   233,
+   246
+  ],
+  "reason": "多个提款/奖励函数在更新余额前执行外部调用或转账，可被重入攻击。"
+ },
+ "latency_s": 9.28,
+ "usage": {
+  "in": 2833,
+  "out": 3398
+ },
+ "cost_cny": 0.016425,
+ "peak_mult": 1.0
+}

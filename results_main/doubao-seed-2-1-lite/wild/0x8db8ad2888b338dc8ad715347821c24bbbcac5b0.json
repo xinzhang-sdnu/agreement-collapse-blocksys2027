@@ -1,0 +1,32 @@
+{
+ "model_key": "ark/doubao-seed-2-1-lite-260915",
+ "file": "data/wild_raw/0x8db8ad2888b338dc8ad715347821c24bbbcac5b0.sol",
+ "ts": "2026-12-15T12:29:34",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "missing access control",
+  "lines": [
+   102,
+   103,
+   104,
+   105,
+   106,
+   107,
+   108,
+   109
+  ],
+  "reason": "aidrop函数注释了onlyOwner权限修饰符，任何地址都可调用该函数，从自身余额向多个地址转账，存在被滥用的风险"
+ },
+ "latency_s": 2.25,
+ "usage": {
+  "in": 1249,
+  "out": 95
+ },
+ "cost_cny": null,
+ "peak_mult": 1.0
+}

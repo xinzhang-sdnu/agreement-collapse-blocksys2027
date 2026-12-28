@@ -1,0 +1,56 @@
+{
+ "model_key": "ark/doubao-seed-2-1-lite-260915",
+ "file": "data/main/solidifi/unchecked_send/buggy_35.sol",
+ "ts": "2026-12-14T07:00:38",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "unchecked-send",
+  "lines": [
+   100,
+   106,
+   114,
+   124,
+   134,
+   142,
+   150,
+   158,
+   166,
+   174,
+   182,
+   190,
+   198,
+   206,
+   214,
+   222,
+   230,
+   238,
+   246,
+   254,
+   262,
+   270,
+   278,
+   286,
+   294,
+   302,
+   310,
+   318,
+   326,
+   334,
+   342,
+   350
+  ],
+  "reason": "合约中存在大量未检查转账返回值的 payable 函数，每次调用都会向发送者转账 1 以太，可被反复调用耗尽合约资金。"
+ },
+ "latency_s": 3.24,
+ "usage": {
+  "in": 5206,
+  "out": 217
+ },
+ "cost_cny": null,
+ "peak_mult": 1.0
+}

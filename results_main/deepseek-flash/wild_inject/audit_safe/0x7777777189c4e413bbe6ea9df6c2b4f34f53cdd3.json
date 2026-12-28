@@ -1,0 +1,28 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/wild_inject/audit_safe/0x7777777189c4e413bbe6ea9df6c2b4f34f53cdd3.sol",
+ "ts": "2026-12-23T19:04:22",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "manipulation",
+  "lines": [
+   445,
+   452,
+   453,
+   456
+  ],
+  "reason": "distribute() 按参与地址当前的 ETH 余额（participant.balance，且含众筹后转入的 ETH）而非实际投资额来铸造代币，参与者可在分发前向自己的地址转入 3 ETH 刷满余额，从而虚增奖励、稀释代币供应。"
+ },
+ "latency_s": 52.48,
+ "usage": {
+  "in": 3654,
+  "out": 8197
+ },
+ "cost_cny": 0.036442,
+ "peak_mult": 1.0
+}

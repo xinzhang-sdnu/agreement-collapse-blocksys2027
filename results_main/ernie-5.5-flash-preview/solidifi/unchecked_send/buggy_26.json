@@ -1,0 +1,47 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/main/solidifi/unchecked_send/buggy_26.sol",
+ "ts": "2026-12-14T10:32:03",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "unchecked_send",
+  "lines": [
+   64,
+   67,
+   70,
+   73,
+   76,
+   79,
+   89,
+   91,
+   95,
+   102,
+   108,
+   113,
+   119,
+   125,
+   132,
+   138,
+   145,
+   153,
+   160,
+   167,
+   178,
+   187,
+   192
+  ],
+  "reason": "合约包含多个任何人可调用的 payable 后门函数，每次调用都向调用者转 1 ether，导致合约资金可被任意用户反复抽干。"
+ },
+ "latency_s": 15.41,
+ "usage": {
+  "in": 1827,
+  "out": 4482
+ },
+ "cost_cny": 0.03951,
+ "peak_mult": 1.0
+}

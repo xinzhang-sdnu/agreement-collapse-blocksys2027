@@ -1,0 +1,23 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/wild_truth73/0x30cc0e266cf33b8eac6a99cbd98e39b890cfd69b.sol",
+ "ts": "2026-12-23T15:19:12",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": false,
+  "type": null,
+  "lines": [],
+  "reason": "sell 函数遵循先更新余额后执行 send 的顺序（检查-生效-交互模式），重入攻击已被规避，转账函数也有溢出与冻结检查，属于安全的规范写法"
+ },
+ "latency_s": 7.34,
+ "usage": {
+  "in": 1773,
+  "out": 1827
+ },
+ "cost_cny": 0.018162,
+ "peak_mult": 1.0
+}

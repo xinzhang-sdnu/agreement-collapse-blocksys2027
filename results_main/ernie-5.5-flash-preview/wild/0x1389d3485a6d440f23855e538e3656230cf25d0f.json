@@ -1,0 +1,23 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/wild_raw/0x1389d3485a6d440f23855e538e3656230cf25d0f.sol",
+ "ts": "2026-12-15T11:59:21",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": false,
+  "type": null,
+  "lines": [],
+  "reason": "合约使用SafeMath防止溢出、遵循检查-生效-交互模式（forwardFunds外部转账置于weiRaised和余额更新之后）且钱包地址固定不可控，并具备onlyOwner/whenNotPaused等完善权限控制与approve竞态缓解，未发现可利用漏洞。"
+ },
+ "latency_s": 31.23,
+ "usage": {
+  "in": 3408,
+  "out": 6845
+ },
+ "cost_cny": 0.061576,
+ "peak_mult": 1.0
+}

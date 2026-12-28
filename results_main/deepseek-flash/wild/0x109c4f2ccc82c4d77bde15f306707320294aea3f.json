@@ -1,0 +1,27 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/wild_raw/0x109c4f2ccc82c4d77bde15f306707320294aea3f.sol",
+ "ts": "2026-12-15T10:16:07",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "unchecked_send",
+  "lines": [
+   27,
+   33,
+   39
+  ],
+  "reason": "多处 send 返回值未检查，转账失败仍继续扣减 treeBalance，会导致账目与资金不一致并可能使资金永久锁定。"
+ },
+ "latency_s": 74.34,
+ "usage": {
+  "in": 560,
+  "out": 9563
+ },
+ "cost_cny": 0.077624,
+ "peak_mult": 2.0
+}

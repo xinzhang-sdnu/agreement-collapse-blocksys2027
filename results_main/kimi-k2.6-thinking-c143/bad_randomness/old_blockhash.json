@@ -1,0 +1,25 @@
+{
+ "model_key": "moonshot/kimi-k2.6-thinking",
+ "file": "data/main/curated/bad_randomness/old_blockhash.sol",
+ "ts": "2026-12-17T13:39:32",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "weak_randomness",
+  "lines": [
+   35
+  ],
+  "reason": "blockhash只能获取最近256个区块的哈希，超过后返回0，攻击者可预测结果并 guess 为0，等待256个区块后调用settle获利。"
+ },
+ "latency_s": 18.5,
+ "usage": {
+  "in": 409,
+  "out": 1336
+ },
+ "cost_cny": 0.038731,
+ "peak_mult": 1.0
+}

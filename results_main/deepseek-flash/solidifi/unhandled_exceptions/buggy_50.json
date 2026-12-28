@@ -1,0 +1,58 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/main/solidifi/unhandled_exceptions/buggy_50.sol",
+ "ts": "2026-12-13T22:13:11",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "access_control",
+  "lines": [
+   10,
+   11,
+   22,
+   23,
+   40,
+   41,
+   64,
+   65,
+   104,
+   105,
+   114,
+   116,
+   124,
+   126,
+   140,
+   142,
+   150,
+   151,
+   158,
+   159,
+   166,
+   169,
+   195,
+   196,
+   206,
+   207,
+   214,
+   215,
+   241,
+   243,
+   293,
+   294,
+   300,
+   302
+  ],
+  "reason": "多个 public 函数未做权限控制即可向任意地址发送合约 Ether，任意用户可耗尽合约余额。"
+ },
+ "latency_s": 18.09,
+ "usage": {
+  "in": 2154,
+  "out": 5390
+ },
+ "cost_cny": 0.023714,
+ "peak_mult": 1.0
+}

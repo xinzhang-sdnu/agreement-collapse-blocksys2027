@@ -1,0 +1,26 @@
+{
+ "model_key": "ark/doubao-seed-2-1-lite-260915",
+ "file": "data/main/curated/access_control/simple_suicide.sol",
+ "ts": "2026-12-12T10:57:08",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "access_control",
+  "lines": [
+   12,
+   13
+  ],
+  "reason": "合约中执行selfdestruct的销毁函数未设置任何访问控制校验，任意地址均可调用该函数直接销毁合约"
+ },
+ "latency_s": 10.36,
+ "usage": {
+  "in": 391,
+  "out": 754
+ },
+ "cost_cny": null,
+ "peak_mult": 1.0
+}

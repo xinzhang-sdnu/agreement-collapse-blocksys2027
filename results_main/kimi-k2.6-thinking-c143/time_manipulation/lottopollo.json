@@ -1,0 +1,26 @@
+{
+ "model_key": "moonshot/kimi-k2.6-thinking",
+ "file": "data/main/curated/time_manipulation/lottopollo.sol",
+ "ts": "2026-12-17T14:29:57",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "time manipulation",
+  "lines": [
+   13,
+   27
+  ],
+  "reason": "合约依赖block.timestamp和now进行随机数生成与时间条件判断，矿工可操纵区块时间戳影响合约执行结果。"
+ },
+ "latency_s": 37.4,
+ "usage": {
+  "in": 319,
+  "out": 1736
+ },
+ "cost_cny": 0.048946,
+ "peak_mult": 1.0
+}

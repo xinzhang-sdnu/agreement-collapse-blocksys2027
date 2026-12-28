@@ -1,0 +1,26 @@
+{
+ "model_key": "ark/doubao-seed-2-1-lite-260915",
+ "file": "data/main/solidifi/tod/buggy_47.sol",
+ "ts": "2026-12-14T05:38:14",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   661,
+   662
+  ],
+  "reason": "invest函数中先更新用户余额、募资额等状态，再调用deposit.transfer(msg.value)向外部地址转账，外部合约可在转账回调中重复调用invest，造成重入攻击。"
+ },
+ "latency_s": 2.93,
+ "usage": {
+  "in": 6978,
+  "out": 76
+ },
+ "cost_cny": null,
+ "peak_mult": 1.0
+}

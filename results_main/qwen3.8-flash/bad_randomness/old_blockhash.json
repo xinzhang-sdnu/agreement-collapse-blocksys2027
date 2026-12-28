@@ -1,0 +1,25 @@
+{
+ "model_key": "dashscope/qwen3.8-flash",
+ "file": "data/main/curated/bad_randomness/old_blockhash.sol",
+ "ts": "2026-12-12T10:53:51",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "weak_randomness",
+  "lines": [
+   35
+  ],
+  "reason": "使用 blockhash 作为随机源，其结果可被预测且超过256个区块会返回0，攻击者可猜0并等待结算获胜。"
+ },
+ "latency_s": 7.61,
+ "usage": {
+  "in": 508,
+  "out": 811
+ },
+ "cost_cny": 0.002596,
+ "peak_mult": 1.0
+}

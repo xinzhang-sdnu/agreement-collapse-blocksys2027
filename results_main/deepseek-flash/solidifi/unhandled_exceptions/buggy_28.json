@@ -1,0 +1,53 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/main/solidifi/unhandled_exceptions/buggy_28.sol",
+ "ts": "2026-12-13T22:02:47",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "unchecked_low_level_calls",
+  "lines": [
+   56,
+   61,
+   66,
+   80,
+   88,
+   96,
+   105,
+   118,
+   122,
+   129,
+   133,
+   138,
+   143,
+   152,
+   162,
+   170,
+   177,
+   186,
+   203,
+   224,
+   232,
+   242,
+   271,
+   283,
+   301,
+   310,
+   317,
+   332,
+   341
+  ],
+  "reason": "多个公开函数无权限控制地通过 send/call.value 向任意地址转账且不检查返回值，可被任意人调用盗取合约以太币。"
+ },
+ "latency_s": 19.14,
+ "usage": {
+  "in": 2911,
+  "out": 5984
+ },
+ "cost_cny": 0.026847,
+ "peak_mult": 1.0
+}

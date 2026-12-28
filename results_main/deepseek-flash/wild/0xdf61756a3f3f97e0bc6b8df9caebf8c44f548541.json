@@ -1,0 +1,27 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/wild_raw/0xdf61756a3f3f97e0bc6b8df9caebf8c44f548541.sol",
+ "ts": "2026-12-15T11:57:31",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "denial of service",
+  "lines": [
+   235,
+   239,
+   241
+  ],
+  "reason": "settleBets 在循环中向多个玩家地址执行 transfer，若任一接收方为拒绝接收 ETH 的合约，整笔结算交易会 revert，攻击者可用此类合约下注从而永久阻塞所有投注的结算。"
+ },
+ "latency_s": 80.52,
+ "usage": {
+  "in": 6481,
+  "out": 22276
+ },
+ "cost_cny": 0.19117,
+ "peak_mult": 2.0
+}

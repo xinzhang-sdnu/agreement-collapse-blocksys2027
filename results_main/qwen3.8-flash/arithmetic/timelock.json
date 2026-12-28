@@ -1,0 +1,25 @@
+{
+ "model_key": "dashscope/qwen3.8-flash",
+ "file": "data/main/curated/arithmetic/timelock.sol",
+ "ts": "2026-12-12T10:52:05",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "integer_overflow",
+  "lines": [
+   22
+  ],
+  "reason": "increaseLockTime 使用未保护的 uint 加法，可触发整数溢出使 lockTime 回绕到小值，从而绕过锁定提前取款。"
+ },
+ "latency_s": 8.77,
+ "usage": {
+  "in": 377,
+  "out": 883
+ },
+ "cost_cny": 0.002686,
+ "peak_mult": 1.0
+}

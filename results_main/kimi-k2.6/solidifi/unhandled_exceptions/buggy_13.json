@@ -1,0 +1,45 @@
+{
+ "model_key": "moonshot/kimi-k2.6",
+ "file": "data/main/solidifi/unhandled_exceptions/buggy_13.sol",
+ "ts": "2026-12-14T15:06:58",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "unchecked_send",
+  "lines": [
+   12,
+   21,
+   30,
+   36,
+   43,
+   53,
+   62,
+   68,
+   117,
+   123,
+   130,
+   140,
+   146,
+   157,
+   167,
+   175,
+   181,
+   191,
+   198,
+   205,
+   212
+  ],
+  "reason": "合约中存在大量未检查返回值的send调用，包括winner_unchk46.send、addr_unchk4.send、dst.send、callee.send、addr_unchk31.send、msg.sender.send等，这些调用失败时不会回滚交易，可能导致资金损失或状态不一致；同时存在未检查返回值的call调用（callee.call.value和dst.call.value），以及approveAndCall中的外部调用可能被用于重入攻击，且多个函数存在明显的命名模式（如bug_unchk、unchecked等）表明是已知漏洞示例代码。"
+ },
+ "latency_s": 127.74,
+ "usage": {
+  "in": 2223,
+  "out": 201
+ },
+ "cost_cny": 0.019876,
+ "peak_mult": 1.0
+}

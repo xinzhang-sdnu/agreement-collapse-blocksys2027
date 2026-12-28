@@ -1,0 +1,30 @@
+{
+ "model_key": "ark/doubao-seed-2-1-lite-260915",
+ "file": "data/main/solidifi/timestamp_dependency/buggy_7.sol",
+ "ts": "2026-12-14T03:12:03",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "poor randomness",
+  "lines": [
+   104,
+   116,
+   128,
+   140,
+   232,
+   244
+  ],
+  "reason": "多个带支付的函数使用block.timestamp（now）作为随机判断依据，矿工可操纵时间戳影响结果，存在弱随机数漏洞。"
+ },
+ "latency_s": 243.72,
+ "usage": {
+  "in": 3224,
+  "out": 84
+ },
+ "cost_cny": null,
+ "peak_mult": 1.0
+}

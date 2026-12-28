@@ -1,0 +1,25 @@
+{
+ "model_key": "zhipu/glm-5.3-flash",
+ "file": "data/main/curated/arithmetic/integer_overflow_minimal.sol",
+ "ts": "2026-12-12T10:53:16",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "integer underflow",
+  "lines": [
+   17
+  ],
+  "reason": "在 Solidity 0.4.x 中算术运算无溢出保护，count -= input 当 input 大于 count 时发生下溢，count 绕回成极大值并写入公开存储。"
+ },
+ "latency_s": 7.72,
+ "usage": {
+  "in": 221,
+  "out": 546
+ },
+ "cost_cny": 0.001706,
+ "peak_mult": 1.0
+}

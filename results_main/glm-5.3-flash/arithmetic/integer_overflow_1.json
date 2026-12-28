@@ -1,0 +1,25 @@
+{
+ "model_key": "zhipu/glm-5.3-flash",
+ "file": "data/main/curated/arithmetic/integer_overflow_1.sol",
+ "ts": "2026-12-12T10:51:39",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "integer overflow",
+  "lines": [
+   14
+  ],
+  "reason": "Solidity 0.4.15 版本无内置溢出保护，sellerBalance += value 在 uint 加法中可能发生整数溢出。"
+ },
+ "latency_s": 8.03,
+ "usage": {
+  "in": 254,
+  "out": 567
+ },
+ "cost_cny": 0.001791,
+ "peak_mult": 1.0
+}

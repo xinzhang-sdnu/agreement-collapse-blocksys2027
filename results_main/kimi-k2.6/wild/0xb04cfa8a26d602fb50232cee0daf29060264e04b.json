@@ -1,0 +1,25 @@
+{
+ "model_key": "moonshot/kimi-k2.6",
+ "file": "data/wild_raw/0xb04cfa8a26d602fb50232cee0daf29060264e04b.sol",
+ "ts": "2026-12-15T12:04:24",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "access control",
+  "lines": [
+   298
+  ],
+  "reason": "setUpgradeAgent函数中调用upgradeAgent.originalSupply()时未处理外部调用可能失败的情况，且originalSupply()被标记为view但实际在接口中未标记，可能导致与恶意合约交互；更严重的是UpgradeableToken构造函数未检查_upgradeMaster是否为0x0，且setUpgradeMaster函数虽然检查了master != 0x0但缺少事件记录，最关键的是整个合约使用了已废弃的throw语句而非require/revert，且存在整数溢出风险（虽然使用了SafeMath但safeMul等函数返回类型为uint而未指定uint256，在旧版本Solidity中可能有问题）。最主要漏洞：approve函数中的条件判断逻辑可能导致某些合法操作被阻止，且合约未使用最新安全检查机制。"
+ },
+ "latency_s": 6.67,
+ "usage": {
+  "in": 3878,
+  "out": 172
+ },
+ "cost_cny": 0.029851,
+ "peak_mult": 1.0
+}

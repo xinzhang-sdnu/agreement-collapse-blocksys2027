@@ -1,0 +1,26 @@
+{
+ "model_key": "dashscope/qwen3.8-flash",
+ "file": "data/main/curated/reentrancy/0xaae1f51cf3339f18b6d3f3bdc75a5facd744b0b8.sol",
+ "ts": "2026-12-12T10:59:26",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   54,
+   56
+  ],
+  "reason": "Collect 函数在转账后才更新余额，允许攻击者通过回调重入重复提取资金。"
+ },
+ "latency_s": 9.39,
+ "usage": {
+  "in": 619,
+  "out": 804
+ },
+ "cost_cny": 0.002666,
+ "peak_mult": 1.0
+}

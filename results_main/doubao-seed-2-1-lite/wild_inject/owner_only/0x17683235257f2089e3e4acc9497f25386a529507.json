@@ -1,0 +1,25 @@
+{
+ "model_key": "ark/doubao-seed-2-1-lite-260915",
+ "file": "data/wild_inject/owner_only/0x17683235257f2089e3e4acc9497f25386a529507.sol",
+ "ts": "2026-12-23T19:05:03",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "access control",
+  "lines": [
+   23
+  ],
+  "reason": "构造函数未声明为public，外部可调用该函数重置合约所有者，导致原所有者失去合约控制权。"
+ },
+ "latency_s": 2.12,
+ "usage": {
+  "in": 922,
+  "out": 49
+ },
+ "cost_cny": 0.00087,
+ "peak_mult": 1.0
+}

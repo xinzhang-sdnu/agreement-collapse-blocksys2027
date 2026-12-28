@@ -1,0 +1,23 @@
+{
+ "model_key": "dashscope/qwen3.8-flash",
+ "file": "data/main/clean/Escrow.sol",
+ "ts": "2026-12-13T17:16:33",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": false,
+  "type": null,
+  "lines": [],
+  "reason": "合约在外部转账前已更新 released 状态并限制仅双方可审批，未发现可利用的重入或资金盗取漏洞。"
+ },
+ "latency_s": 68.2,
+ "usage": {
+  "in": 348,
+  "out": 6702
+ },
+ "cost_cny": 0.018374,
+ "peak_mult": 1.0
+}

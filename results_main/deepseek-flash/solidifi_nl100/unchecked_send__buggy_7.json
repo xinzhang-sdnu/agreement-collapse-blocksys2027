@@ -1,0 +1,30 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/main/solidifi_nl100/unchecked_send__buggy_7.sol",
+ "ts": "2026-12-14T10:11:26",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "access_control",
+  "lines": [
+   5,
+   6,
+   8,
+   9,
+   11,
+   12
+  ],
+  "reason": "合约中多处公开的 bug_unchk_x 函数未做权限检查就向 msg.sender 转账 1 ETH，任何人可调用盗取合约资金。"
+ },
+ "latency_s": 37.68,
+ "usage": {
+  "in": 1672,
+  "out": 10285
+ },
+ "cost_cny": 0.085624,
+ "peak_mult": 2.0
+}

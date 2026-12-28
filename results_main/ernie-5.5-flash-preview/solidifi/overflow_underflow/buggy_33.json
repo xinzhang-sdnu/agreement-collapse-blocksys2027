@@ -1,0 +1,53 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/main/solidifi/overflow_underflow/buggy_33.sol",
+ "ts": "2026-12-13T17:25:39",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "integer_overflow",
+  "lines": [
+   11,
+   12,
+   31,
+   40,
+   54,
+   55,
+   98,
+   103,
+   108,
+   116,
+   126,
+   132,
+   143,
+   154,
+   160,
+   161,
+   168,
+   174,
+   190,
+   203,
+   204,
+   220,
+   221,
+   238,
+   246,
+   254,
+   263,
+   271,
+   282
+  ],
+  "reason": "合约存在整数上溢/下溢，导致余额校验失效和数值错误。"
+ },
+ "latency_s": 34.59,
+ "usage": {
+  "in": 2800,
+  "out": 9880
+ },
+ "cost_cny": 0.08464,
+ "peak_mult": 1.0
+}

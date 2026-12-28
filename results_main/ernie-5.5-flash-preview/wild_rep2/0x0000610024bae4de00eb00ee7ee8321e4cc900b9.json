@@ -1,0 +1,23 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/wild_truth73/0x0000610024bae4de00eb00ee7ee8321e4cc900b9.sol",
+ "ts": "2026-12-23T14:51:25",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": false,
+  "type": null,
+  "lines": [],
+  "reason": "该合约是标准的两步转移所有权（transfer/claim）的可升级代理，所有状态变更函数均有 onlyProxyOwner/onlyPendingProxyOwner 权限保护，回退函数使用固定哈希存储槽且 delegatecall 模式与官方参考实现一致，未发现可被利用的漏洞。"
+ },
+ "latency_s": 12.33,
+ "usage": {
+  "in": 1418,
+  "out": 3500
+ },
+ "cost_cny": 0.030836,
+ "peak_mult": 1.0
+}

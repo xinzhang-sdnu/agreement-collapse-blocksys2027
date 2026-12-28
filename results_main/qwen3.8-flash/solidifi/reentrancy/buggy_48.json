@@ -1,0 +1,55 @@
+{
+ "model_key": "dashscope/qwen3.8-flash",
+ "file": "data/main/solidifi/reentrancy/buggy_48.sol",
+ "ts": "2026-12-13T23:58:32",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   52,
+   60,
+   70,
+   78,
+   90,
+   98,
+   107,
+   117,
+   135,
+   150,
+   159,
+   169,
+   183,
+   202,
+   215,
+   233,
+   239,
+   247,
+   256,
+   267,
+   291,
+   305,
+   321,
+   342,
+   357,
+   375,
+   399,
+   422,
+   437,
+   459,
+   477
+  ],
+  "reason": "合约多处先通过 call/send/transfer 向外部地址发送 ETH 再更新余额或状态，存在重入提取资金漏洞。"
+ },
+ "latency_s": 63.93,
+ "usage": {
+  "in": 4883,
+  "out": 9701
+ },
+ "cost_cny": 0.030099,
+ "peak_mult": 1.0
+}

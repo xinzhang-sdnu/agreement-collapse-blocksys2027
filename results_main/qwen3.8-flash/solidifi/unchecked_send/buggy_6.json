@@ -1,0 +1,54 @@
+{
+ "model_key": "dashscope/qwen3.8-flash",
+ "file": "data/main/solidifi/unchecked_send/buggy_6.sol",
+ "ts": "2026-12-14T08:53:10",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "unchecked_send",
+  "lines": [
+   10,
+   13,
+   16,
+   20,
+   23,
+   26,
+   29,
+   41,
+   48,
+   55,
+   80,
+   87,
+   94,
+   101,
+   108,
+   115,
+   122,
+   131,
+   140,
+   148,
+   156,
+   162,
+   166,
+   169,
+   172,
+   180,
+   187,
+   198,
+   213,
+   224
+  ],
+  "reason": "合约中存在多个公共 payable 函数未限制调用者便向 msg.sender 转账 1 ether，可被任意用户提取合约 ETH。"
+ },
+ "latency_s": 80.7,
+ "usage": {
+  "in": 1743,
+  "out": 8389
+ },
+ "cost_cny": 0.024045,
+ "peak_mult": 1.0
+}

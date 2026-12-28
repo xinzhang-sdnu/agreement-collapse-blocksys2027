@@ -1,0 +1,26 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/wild_truth73/0xfc5ecc864a5f3ebbc0d63f4c4a968cab99a6c580.sol",
+ "ts": "2026-12-23T17:49:55",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   427,
+   431
+  ],
+  "reason": "finalize() 在调用外部 finalizeAgent.finalizeCrowdsale() 之后才将 finalized 设为 true，违反检查-生效-交互顺序，恶意 finalizeAgent 可重入重复执行收尾逻辑。"
+ },
+ "latency_s": 83.78,
+ "usage": {
+  "in": 7341,
+  "out": 11080
+ },
+ "cost_cny": 0.103322,
+ "peak_mult": 2.0
+}

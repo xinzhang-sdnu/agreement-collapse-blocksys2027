@@ -1,0 +1,25 @@
+{
+ "model_key": "zhipu/glm-5.3-flash",
+ "file": "data/main/curated/reentrancy/reentrancy_insecure.sol",
+ "ts": "2026-12-12T11:07:06",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   17
+  ],
+  "reason": "合约在将用户余额清零之前通过 call 向外部地址发送以太币，攻击者可在回退函数中重入 withdrawBalance 反复提取资金。"
+ },
+ "latency_s": 5.26,
+ "usage": {
+  "in": 264,
+  "out": 348
+ },
+ "cost_cny": 0.001186,
+ "peak_mult": 1.0
+}

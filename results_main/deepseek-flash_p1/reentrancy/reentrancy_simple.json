@@ -1,0 +1,26 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/main/curated/reentrancy/reentrancy_simple.sol",
+ "ts": "2026-12-12T09:42:06",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   24,
+   27
+  ],
+  "reason": "withdrawBalance 在清零余额前通过 call 向 msg.sender 发送以太币，可被合约回退函数重入并重复取款。"
+ },
+ "latency_s": 1.54,
+ "usage": {
+  "in": 356,
+  "out": 370
+ },
+ "cost_cny": 0.001836,
+ "peak_mult": 1.0
+}

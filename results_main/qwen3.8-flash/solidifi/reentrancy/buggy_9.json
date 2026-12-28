@@ -1,0 +1,48 @@
+{
+ "model_key": "dashscope/qwen3.8-flash",
+ "file": "data/main/solidifi/reentrancy/buggy_9.sol",
+ "ts": "2026-12-14T00:20:41",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   59,
+   73,
+   90,
+   100,
+   108,
+   121,
+   129,
+   141,
+   151,
+   162,
+   174,
+   183,
+   226,
+   241,
+   256,
+   274,
+   292,
+   314,
+   335,
+   358,
+   377,
+   399,
+   422,
+   441
+  ],
+  "reason": "多个函数在更新余额或状态前通过 call/transfer/send 向外部地址转账，可能被恶意合约回调重入。"
+ },
+ "latency_s": 64.38,
+ "usage": {
+  "in": 4580,
+  "out": 8681
+ },
+ "cost_cny": 0.027103,
+ "peak_mult": 1.0
+}

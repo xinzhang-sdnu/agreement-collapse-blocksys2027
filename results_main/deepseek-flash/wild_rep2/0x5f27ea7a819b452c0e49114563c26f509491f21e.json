@@ -1,0 +1,29 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/wild_truth73/0x5f27ea7a819b452c0e49114563c26f509491f21e.sol",
+ "ts": "2026-12-23T15:36:47",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "logic_error",
+  "lines": [
+   289,
+   296,
+   298,
+   299,
+   300
+  ],
+  "reason": "confirmBurnLimitsChange 在 delete 掉 pendingBurnLimitsMap[_lockId] 之后才从 storage 指针读取 min/max，读到的是被清零值，导致 burnMin/burnMax 被设为 0（燃烧上下限限制失效）且确认事件参数错误。"
+ },
+ "latency_s": 102.52,
+ "usage": {
+  "in": 4808,
+  "out": 10299
+ },
+ "cost_cny": 0.092008,
+ "peak_mult": 2.0
+}

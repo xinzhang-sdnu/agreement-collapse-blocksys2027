@@ -1,0 +1,28 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/main/solidifi/timestamp_dependency/buggy_24.sol",
+ "ts": "2026-12-13T20:58:52",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "unprotected ether withdrawal",
+  "lines": [
+   241,
+   243,
+   245,
+   246
+  ],
+  "reason": "bug_tmstmp 系列 payable 函数中的 pastBlockTime 是局部变量导致每区块限次判断失效，赢家仅由 now%15 决定，任何人都能在相应区块调用 msg.sender.transfer(address(this).balance) 提走合约全部余额。"
+ },
+ "latency_s": 17.53,
+ "usage": {
+  "in": 9296,
+  "out": 5003
+ },
+ "cost_cny": 0.058616,
+ "peak_mult": 1.0
+}

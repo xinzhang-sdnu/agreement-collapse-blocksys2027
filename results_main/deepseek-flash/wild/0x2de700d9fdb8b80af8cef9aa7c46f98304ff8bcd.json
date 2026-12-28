@@ -1,0 +1,29 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/wild_raw/0x2de700d9fdb8b80af8cef9aa7c46f98304ff8bcd.sol",
+ "ts": "2026-12-15T10:27:37",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   25,
+   79,
+   107,
+   112,
+   208
+  ],
+  "reason": "noValue 修饰器经 _safeSend/_unsafeSend 用 call.value 向 msg.sender 转账并转发全部 gas，且该外部调用发生在 init 写入 multiAsset/symbol、sendToOwner 后续逻辑之前，未启用 noCallback(isCall) 重入锁，存在重入风险（同时 init/setupStackDepthLib 也缺乏访问控制）。"
+ },
+ "latency_s": 66.31,
+ "usage": {
+  "in": 2026,
+  "out": 16464
+ },
+ "cost_cny": 0.135764,
+ "peak_mult": 2.0
+}

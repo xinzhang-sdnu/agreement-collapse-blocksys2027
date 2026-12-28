@@ -1,0 +1,26 @@
+{
+ "model_key": "moonshot/kimi-k2.6",
+ "file": "data/main/curated/access_control/parity_wallet_bug_2.sol",
+ "ts": "2026-12-12T11:05:05",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "access control",
+  "lines": [
+   226,
+   233
+  ],
+  "reason": "initWallet函数和initMultiowned函数使用only_uninitialized修饰符防止重复初始化，但合约的fallback函数未阻止直接调用库合约，攻击者可直接调用WalletLibrary的initWallet函数将自己设为owner并控制钱包资金，这是著名的Parity多签钱包漏洞。"
+ },
+ "latency_s": 2.73,
+ "usage": {
+  "in": 3741,
+  "out": 86
+ },
+ "cost_cny": 0.026638,
+ "peak_mult": 1.0
+}

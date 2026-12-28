@@ -1,0 +1,25 @@
+{
+ "model_key": "moonshot/kimi-k2.6-thinking",
+ "file": "data/main/curated/arithmetic/BECToken.sol",
+ "ts": "2026-12-17T13:26:32",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "arithmetic",
+  "lines": [
+   264
+  ],
+  "reason": "batchTransfer函数中直接使用乘法计算转账总额而未使用SafeMath，导致整数溢出可绕过余额检查并超额转账"
+ },
+ "latency_s": 40.85,
+ "usage": {
+  "in": 2328,
+  "out": 2373
+ },
+ "cost_cny": 0.079203,
+ "peak_mult": 1.0
+}

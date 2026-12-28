@@ -1,0 +1,36 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/wild_raw/0x5fe5b7546d1628f7348b023a0393de1fc825a4fd.sol",
+ "ts": "2026-12-15T10:33:48",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "weak_randomness",
+  "lines": [
+   70,
+   71,
+   107,
+   108,
+   126,
+   127,
+   128,
+   129,
+   130,
+   131,
+   133,
+   134
+  ],
+  "reason": "随机数完全由可预测的区块变量(block.number/difficulty/timestamp/gaslimit)加上可从链上历史推算的确定性私有种子 privSeed 计算得出，攻击者可预先算出 rand 并只在必胜时下注，或由矿工操纵区块变量，从而掏空赌场资金。"
+ },
+ "latency_s": 5.58,
+ "usage": {
+  "in": 1280,
+  "out": 1911
+ },
+ "cost_cny": 0.017848,
+ "peak_mult": 2.0
+}

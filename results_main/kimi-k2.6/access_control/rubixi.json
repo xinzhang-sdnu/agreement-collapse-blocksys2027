@@ -1,0 +1,26 @@
+{
+ "model_key": "moonshot/kimi-k2.6",
+ "file": "data/main/curated/access_control/rubixi.sol",
+ "ts": "2026-12-12T11:06:04",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "wrong_constructor_name",
+  "lines": [
+   23,
+   24
+  ],
+  "reason": "合约使用函数名 DynamicPyramid() 作为构造函数，但合约名为 Rubixi，导致该函数变为普通函数可被任何人调用，造成访问控制漏洞使任意用户可重置 creator 身份。"
+ },
+ "latency_s": 2.93,
+ "usage": {
+  "in": 1373,
+  "out": 71
+ },
+ "cost_cny": 0.010842,
+ "peak_mult": 1.0
+}

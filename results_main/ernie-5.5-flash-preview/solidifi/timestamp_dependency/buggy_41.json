@@ -1,0 +1,28 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/main/solidifi/timestamp_dependency/buggy_41.sol",
+ "ts": "2026-12-13T21:12:37",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "bad randomness",
+  "lines": [
+   35,
+   37,
+   39,
+   40
+  ],
+  "reason": "中奖结果依赖 block.timestamp 且 pastBlockTime 是函数内局部变量每次调用归零导致'每区块一次'限制失效，随机数可被预测和操纵"
+ },
+ "latency_s": 7.54,
+ "usage": {
+  "in": 2388,
+  "out": 1966
+ },
+ "cost_cny": 0.020504,
+ "peak_mult": 1.0
+}

@@ -1,0 +1,36 @@
+{
+ "model_key": "moonshot/kimi-k2.6",
+ "file": "data/main/solidifi/unhandled_exceptions/buggy_26.sol",
+ "ts": "2026-12-14T12:53:16",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   97,
+   105,
+   123,
+   141,
+   159,
+   177,
+   195,
+   213,
+   231,
+   249,
+   267,
+   285
+  ],
+  "reason": "合约中存在多处未检查外部调用返回值且使用send/transfer/call直接发送以太币的函数，同时多个函数存在重入风险，特别是callnotchecked_unchk25、sendToWinner_unchk20、sendToWinner_unchk32等函数在修改状态变量之前进行外部调用，可能导致重入攻击。"
+ },
+ "latency_s": 124.96,
+ "usage": {
+  "in": 2310,
+  "out": 131
+ },
+ "cost_cny": 0.018552,
+ "peak_mult": 1.0
+}

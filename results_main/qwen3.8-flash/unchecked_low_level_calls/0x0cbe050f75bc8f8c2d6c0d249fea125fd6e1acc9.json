@@ -1,0 +1,25 @@
+{
+ "model_key": "dashscope/qwen3.8-flash",
+ "file": "data/main/curated/unchecked_low_level_calls/0x0cbe050f75bc8f8c2d6c0d249fea125fd6e1acc9.sol",
+ "ts": "2026-12-12T11:03:53",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "unchecked_low_level_calls",
+  "lines": [
+   12
+  ],
+  "reason": "合约使用低层 call 调用外部地址但未检查返回值，可能静默失败并导致调用逻辑错误。"
+ },
+ "latency_s": 4.15,
+ "usage": {
+  "in": 232,
+  "out": 376
+ },
+ "cost_cny": 0.001201,
+ "peak_mult": 1.0
+}

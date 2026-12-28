@@ -1,0 +1,26 @@
+{
+ "model_key": "zhipu/glm-5.3-flash",
+ "file": "data/main/curated/unchecked_low_level_calls/lotto.sol",
+ "ts": "2026-12-13T20:49:31",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "unchecked_low_level_calls",
+  "lines": [
+   20,
+   27
+  ],
+  "reason": "winner.send 和 msg.sender.send 的返回值未检查，转账失败时状态仍被标记为已支付，攻击者可在 sendToWinner 失败后通过 withdrawLeftOver 提走全部余额。"
+ },
+ "latency_s": 9.73,
+ "usage": {
+  "in": 267,
+  "out": 661
+ },
+ "cost_cny": 0.002064,
+ "peak_mult": 1.0
+}

@@ -1,0 +1,28 @@
+{
+ "model_key": "ark/doubao-seed-2-1-lite-260915",
+ "file": "data/wild_raw/0x611ce695290729805e138c9c14dbddf132e76de3.sol",
+ "ts": "2026-12-15T12:21:44",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "unchecked array length",
+  "lines": [
+   30,
+   31,
+   32,
+   33
+  ],
+  "reason": "setTokenExchangeRatio函数未校验_tokenNum、_tokenDenom、_num、_denom四个数组的长度是否一致，若长度不匹配会导致数组越界访问，引发异常或数据错乱。"
+ },
+ "latency_s": 1.86,
+ "usage": {
+  "in": 707,
+  "out": 84
+ },
+ "cost_cny": null,
+ "peak_mult": 1.0
+}

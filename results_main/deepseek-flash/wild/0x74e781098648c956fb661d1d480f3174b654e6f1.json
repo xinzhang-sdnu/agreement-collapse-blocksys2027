@@ -1,0 +1,40 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/wild_raw/0x74e781098648c956fb661d1d480f3174b654e6f1.sol",
+ "ts": "2026-12-15T10:37:43",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "time_window_bypass",
+  "lines": [
+   777,
+   779,
+   803,
+   805,
+   860,
+   861,
+   862,
+   863,
+   864,
+   865,
+   866,
+   867,
+   868,
+   869,
+   870,
+   871
+  ],
+  "reason": "MocoCrowdsale 重写的三参 _preValidatePurchase 未调用 super 且不含 onlyWhileOpen，被 buyTokens/buyTokensAsset 直接调用，从而绕过了 TimedCrowdsale 的开/收盘时间校验，允许在众筹时间窗口之外购买代币。"
+ },
+ "latency_s": 62.75,
+ "usage": {
+  "in": 7171,
+  "out": 21546
+ },
+ "cost_cny": 0.18671,
+ "peak_mult": 2.0
+}

@@ -1,0 +1,26 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/wild_truth73/0xd79b4c6791784184e2755b2fc1659eaab0f80456.sol",
+ "ts": "2026-12-23T16:32:33",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "state_variable_shadowing",
+  "lines": [
+   139,
+   144
+  ],
+  "reason": "lockBetsForWithdraw/unlockBets 中声明了同名局部变量 betsLocked，遮蔽状态变量，导致下注锁状态永远无法更新，withdraw 等逻辑失效。"
+ },
+ "latency_s": 52.83,
+ "usage": {
+  "in": 1427,
+  "out": 6150
+ },
+ "cost_cny": 0.052054,
+ "peak_mult": 2.0
+}

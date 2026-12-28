@@ -1,0 +1,23 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/wild_raw/0x2c0dc2eff28cfec70c8f52a120f6670128c3abe4.sol",
+ "ts": "2026-12-15T10:26:57",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": false,
+  "type": null,
+  "lines": [],
+  "reason": "该合约是标准 ERC20 实现，使用 SafeMath 防止溢出，transfer/transferFrom/burn 均正确校验余额、allowance 和零地址，未发现重入、溢出或权限控制类漏洞。"
+ },
+ "latency_s": 2.83,
+ "usage": {
+  "in": 1065,
+  "out": 449
+ },
+ "cost_cny": 0.005722,
+ "peak_mult": 2.0
+}

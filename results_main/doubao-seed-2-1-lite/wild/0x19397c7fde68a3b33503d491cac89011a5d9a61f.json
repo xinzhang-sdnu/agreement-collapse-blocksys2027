@@ -1,0 +1,25 @@
+{
+ "model_key": "ark/doubao-seed-2-1-lite-260915",
+ "file": "data/wild_raw/0x19397c7fde68a3b33503d491cac89011a5d9a61f.sol",
+ "ts": "2026-12-15T12:05:37",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   300
+  ],
+  "reason": "executeProposal函数中使用call.value向外部地址转账时未先更新合约状态，外部恶意合约可通过回调重入该函数，重复执行转账逻辑，造成资金损失。"
+ },
+ "latency_s": 3.19,
+ "usage": {
+  "in": 2791,
+  "out": 66
+ },
+ "cost_cny": null,
+ "peak_mult": 1.0
+}

@@ -1,0 +1,25 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/wild_truth73/0x2f284c39b25ced8e910155f1c6e358be9ee970e3.sol",
+ "ts": "2026-12-23T15:18:54",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   156
+  ],
+  "reason": "approveAndCall 使用低层 .call() 调用攻击者可控的任意地址且未限制 gas，可被重入合约。"
+ },
+ "latency_s": 17.72,
+ "usage": {
+  "in": 1766,
+  "out": 6186
+ },
+ "cost_cny": 0.05302,
+ "peak_mult": 1.0
+}

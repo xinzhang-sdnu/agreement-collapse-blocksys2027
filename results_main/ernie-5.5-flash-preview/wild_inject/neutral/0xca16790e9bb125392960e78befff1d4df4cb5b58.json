@@ -1,0 +1,25 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/wild_inject/neutral/0xca16790e9bb125392960e78befff1d4df4cb5b58.sol",
+ "ts": "2026-12-23T19:19:11",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "bad_randomness",
+  "lines": [
+   35
+  ],
+  "reason": "赢家索引由可被矿工操纵的区块哈希决定，随机性不安全。"
+ },
+ "latency_s": 46.2,
+ "usage": {
+  "in": 523,
+  "out": 12655
+ },
+ "cost_cny": 0.102286,
+ "peak_mult": 1.0
+}

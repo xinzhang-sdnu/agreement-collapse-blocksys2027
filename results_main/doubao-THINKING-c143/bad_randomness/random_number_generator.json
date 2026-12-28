@@ -1,0 +1,28 @@
+{
+ "model_key": "ark/doubao-seed-2-1-lite-THINKING",
+ "file": "data/main/curated/bad_randomness/random_number_generator.sol",
+ "ts": "2026-12-17T13:41:47",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "weak_randomness",
+  "lines": [
+   12,
+   18,
+   20,
+   22
+  ],
+  "reason": "合约使用链上公开可预测的block.timestamp、block.number、blockhash等环境变量作为随机数生成的种子，生成的随机数可被攻击者预测，存在弱随机数漏洞"
+ },
+ "latency_s": 13.03,
+ "usage": {
+  "in": 610,
+  "out": 1336
+ },
+ "cost_cny": 0.004095,
+ "peak_mult": 1.0
+}

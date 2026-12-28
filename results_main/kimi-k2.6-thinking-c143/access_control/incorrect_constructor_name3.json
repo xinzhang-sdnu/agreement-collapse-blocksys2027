@@ -1,0 +1,25 @@
+{
+ "model_key": "moonshot/kimi-k2.6-thinking",
+ "file": "data/main/curated/access_control/incorrect_constructor_name3.sol",
+ "ts": "2026-12-17T13:16:05",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "access_control",
+  "lines": [
+   17
+  ],
+  "reason": "函数名Constructor与合约名Missing不一致，导致该函数成为普通函数而非构造函数，任何人都能调用此函数设置owner并窃取合约资金"
+ },
+ "latency_s": 19.15,
+ "usage": {
+  "in": 229,
+  "out": 1142
+ },
+ "cost_cny": 0.032322,
+ "peak_mult": 1.0
+}

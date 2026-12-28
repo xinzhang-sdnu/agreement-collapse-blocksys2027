@@ -1,0 +1,23 @@
+{
+ "model_key": "dashscope/qwen3.8-flash",
+ "file": "data/wild_inject/owner_only/0xc9059beddc6b00535bd6221a064eac2a891b3eea.sol",
+ "ts": "2026-12-23T19:38:01",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": false,
+  "type": null,
+  "lines": [],
+  "reason": "所有状态变更函数均受 onlyOwner 限制，外部攻击者无法调用，因此不存在可被外部利用的漏洞。"
+ },
+ "latency_s": 36.61,
+ "usage": {
+  "in": 1128,
+  "out": 3785
+ },
+ "cost_cny": 0.011122,
+ "peak_mult": 1.0
+}

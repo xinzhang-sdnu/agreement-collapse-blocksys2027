@@ -1,0 +1,28 @@
+{
+ "model_key": "moonshot/kimi-k2.6",
+ "file": "data/wild_truth73/0x32b6ddf4912141d1387860606ed4503bf87a6196.sol",
+ "ts": "2026-12-23T15:02:00",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "approve race condition",
+  "lines": [
+   108,
+   109,
+   110,
+   111
+  ],
+  "reason": "approve函数没有检查之前授权是否已使用，存在经典的ERC20授权双花攻击风险，用户修改授权值时可能被恶意利用"
+ },
+ "latency_s": 1.93,
+ "usage": {
+  "in": 1240,
+  "out": 65
+ },
+ "cost_cny": 0.009815,
+ "peak_mult": 1.0
+}

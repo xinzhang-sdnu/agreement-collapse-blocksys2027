@@ -1,0 +1,23 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/wild_raw/0xc8fe4a2d14cb9027ef955d15e8bf811a6db0bf74.sol",
+ "ts": "2026-12-15T11:52:27",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": false,
+  "type": null,
+  "lines": [],
+  "reason": "该合约使用 SafeMath 并遵循先更新状态再通过 transfer 转发资金的顺序，购买逻辑受白名单、时间与上限校验保护，claimTokens 和 initialize 均受 onlyOwner 限制，空函数 Presale() 也不构成可利用漏洞，因此未发现实质漏洞。"
+ },
+ "latency_s": 4.78,
+ "usage": {
+  "in": 1664,
+  "out": 922
+ },
+ "cost_cny": 0.010704,
+ "peak_mult": 2.0
+}

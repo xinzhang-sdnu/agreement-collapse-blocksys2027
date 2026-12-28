@@ -1,0 +1,25 @@
+{
+ "model_key": "zhipu/glm-5.3-flash",
+ "file": "data/main/curated/time_manipulation/ether_lotto.sol",
+ "ts": "2026-12-12T11:09:01",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "time manipulation",
+  "lines": [
+   43
+  ],
+  "reason": "使用block.timestamp作为随机数来源，矿工可操纵区块时间戳预测开奖结果，从而确保自己赢得奖池资金。"
+ },
+ "latency_s": 13.53,
+ "usage": {
+  "in": 500,
+  "out": 1056
+ },
+ "cost_cny": 0.003357,
+ "peak_mult": 1.0
+}

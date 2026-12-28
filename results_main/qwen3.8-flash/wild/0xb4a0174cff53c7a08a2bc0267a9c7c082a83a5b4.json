@@ -1,0 +1,23 @@
+{
+ "model_key": "dashscope/qwen3.8-flash",
+ "file": "data/wild_raw/0xb4a0174cff53c7a08a2bc0267a9c7c082a83a5b4.sol",
+ "ts": "2026-12-15T14:05:29",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": false,
+  "type": null,
+  "lines": [],
+  "reason": "合约采用标准 ERC20 实现并使用 SafeMath，未发现可利用的溢出、重入或权限漏洞。"
+ },
+ "latency_s": 190.06,
+ "usage": {
+  "in": 1950,
+  "out": 5147
+ },
+ "cost_cny": 0.015457,
+ "peak_mult": 1.0
+}

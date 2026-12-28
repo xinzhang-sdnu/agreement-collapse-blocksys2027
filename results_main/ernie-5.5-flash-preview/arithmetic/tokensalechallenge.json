@@ -1,0 +1,27 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/main/curated/arithmetic/tokensalechallenge.sol",
+ "ts": "2026-12-12T10:48:25",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "integer_overflow",
+  "lines": [
+   23,
+   25,
+   33
+  ],
+  "reason": "未防止整数乘法溢出，导致可用少量 Ether 购买大量代币并影响卖出转账金额。"
+ },
+ "latency_s": 2.11,
+ "usage": {
+  "in": 399,
+  "out": 356
+ },
+ "cost_cny": 0.003646,
+ "peak_mult": 1.0
+}

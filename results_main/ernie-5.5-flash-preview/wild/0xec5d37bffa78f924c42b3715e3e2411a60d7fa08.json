@@ -1,0 +1,26 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/wild_raw/0xec5d37bffa78f924c42b3715e3e2411a60d7fa08.sol",
+ "ts": "2026-12-15T13:07:51",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "tx.origin",
+  "lines": [
+   178,
+   218
+  ],
+  "reason": "使用 tx.origin 作为记录发送者身份并参与生成短链，可被钓鱼合约利用且无法作为可信身份来源。"
+ },
+ "latency_s": 9.48,
+ "usage": {
+  "in": 1601,
+  "out": 2949
+ },
+ "cost_cny": 0.026794,
+ "peak_mult": 1.0
+}

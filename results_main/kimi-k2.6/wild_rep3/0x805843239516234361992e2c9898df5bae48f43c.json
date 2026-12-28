@@ -1,0 +1,26 @@
+{
+ "model_key": "moonshot/kimi-k2.6",
+ "file": "data/wild_truth73/0x805843239516234361992e2c9898df5bae48f43c.sol",
+ "ts": "2026-12-23T15:03:16",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   42,
+   45
+  ],
+  "reason": "transmute函数先执行LEAD的transferFrom，再执行GOLD的transfer，但GOLD的transfer调用外部合约且未遵循checks-effects-interactions模式，若GOLD为恶意合约可重入；更严重的是该函数无防重入保护且无返回值检查（Solidity 0.4.24中transfer返回值被require包裹但外部调用顺序存在风险），同时该合约未实现任何重入锁保护。"
+ },
+ "latency_s": 2.81,
+ "usage": {
+  "in": 418,
+  "out": 120
+ },
+ "cost_cny": 0.005957,
+ "peak_mult": 1.0
+}

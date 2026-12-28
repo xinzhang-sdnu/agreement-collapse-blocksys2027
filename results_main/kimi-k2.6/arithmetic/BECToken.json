@@ -1,0 +1,25 @@
+{
+ "model_key": "moonshot/kimi-k2.6",
+ "file": "data/main/curated/arithmetic/BECToken.sol",
+ "ts": "2026-12-12T11:10:07",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "integer_overflow",
+  "lines": [
+   264
+  ],
+  "reason": "batchTransfer函数中uint256 amount = uint256(cnt) * _value使用普通乘法而非SafeMath.mul，当_value极大时可导致整数溢出使amount变小，绕过balances[msg.sender] >= amount检查，从而实现无限增发代币的攻击。"
+ },
+ "latency_s": 2.95,
+ "usage": {
+  "in": 2328,
+  "out": 76
+ },
+ "cost_cny": 0.017184,
+ "peak_mult": 1.0
+}

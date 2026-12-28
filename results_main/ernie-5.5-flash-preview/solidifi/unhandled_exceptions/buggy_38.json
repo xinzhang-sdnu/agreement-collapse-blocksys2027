@@ -1,0 +1,44 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/main/solidifi/unhandled_exceptions/buggy_38.sol",
+ "ts": "2026-12-14T11:11:20",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "unchecked_lowlevel_call",
+  "lines": [
+   61,
+   66,
+   80,
+   88,
+   96,
+   118,
+   122,
+   129,
+   133,
+   143,
+   152,
+   170,
+   177,
+   203,
+   224,
+   232,
+   242,
+   271,
+   302,
+   311
+  ],
+  "reason": "多处 send 和 call 调用的返回值未检查且转账失败不回滚，攻击者可发送不存在的地址使转账静默失败，同时余额仍被扣除。"
+ },
+ "latency_s": 20.0,
+ "usage": {
+  "in": 2834,
+  "out": 5762
+ },
+ "cost_cny": 0.051764,
+ "peak_mult": 1.0
+}

@@ -1,0 +1,25 @@
+{
+ "model_key": "zhipu/glm-5.3-flash",
+ "file": "data/main/curated/reentrancy/reentrancy_dao.sol",
+ "ts": "2026-12-12T11:06:57",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   18
+  ],
+  "reason": "第18行外部调用发送以太坊后才在第20行将 credit 清零，攻击者可在回调中重入 withdrawAll 反复提取资金。"
+ },
+ "latency_s": 8.35,
+ "usage": {
+  "in": 275,
+  "out": 597
+ },
+ "cost_cny": 0.001892,
+ "peak_mult": 1.0
+}

@@ -1,0 +1,40 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/main/solidifi_nl100/overflow_underflow__buggy_12.sol",
+ "ts": "2026-12-14T09:18:07",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "integer_underflow",
+  "lines": [
+   77,
+   78,
+   86,
+   87,
+   116,
+   117,
+   273,
+   274,
+   336,
+   337,
+   373,
+   374,
+   411,
+   412,
+   423,
+   424
+  ],
+  "reason": "多个公开 transfer_intouXX 函数用无符号 balances - _value >= 0 作为检查且未使用 SafeMath，Solidity 0.4 下溢后检查恒真，可任意增加余额。"
+ },
+ "latency_s": 56.42,
+ "usage": {
+  "in": 4123,
+  "out": 20496
+ },
+ "cost_cny": 0.172214,
+ "peak_mult": 2.0
+}

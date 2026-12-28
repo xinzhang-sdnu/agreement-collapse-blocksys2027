@@ -1,0 +1,36 @@
+{
+ "model_key": "dashscope/qwen3.8-flash",
+ "file": "data/main/solidifi/unhandled_exceptions/buggy_41.sol",
+ "ts": "2026-12-14T11:06:22",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "unchecked_low_level_calls",
+  "lines": [
+   19,
+   41,
+   47,
+   73,
+   79,
+   104,
+   129,
+   144,
+   163,
+   186,
+   236,
+   257
+  ],
+  "reason": "合约多处使用 send/call 发送 ETH 但未检查返回值或处理失败，可能导致转账失败被静默忽略并造成资金滞留或状态不一致。"
+ },
+ "latency_s": 186.07,
+ "usage": {
+  "in": 2552,
+  "out": 6388
+ },
+ "cost_cny": 0.019289,
+ "peak_mult": 1.0
+}

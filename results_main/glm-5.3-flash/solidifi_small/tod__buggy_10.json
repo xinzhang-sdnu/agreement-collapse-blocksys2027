@@ -1,0 +1,40 @@
+{
+ "model_key": "zhipu/glm-5.3-flash",
+ "file": "data/main/solidifi_small/tod__buggy_10.sol",
+ "ts": "2026-12-14T09:31:48",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "race condition",
+  "lines": [
+   9,
+   17,
+   25,
+   33,
+   48,
+   56,
+   62,
+   70,
+   84,
+   92,
+   107,
+   115,
+   128,
+   136,
+   145,
+   153
+  ],
+  "reason": "合约中注入的play/getReward与setReward/claimReward系列函数存在交易顺序依赖与竞态漏洞：任何人可用公开常量'hello'抢先成为winner接收转账，奖励也可被任意地址无权限抢先领取。"
+ },
+ "latency_s": 89.54,
+ "usage": {
+  "in": 1157,
+  "out": 6587
+ },
+ "cost_cny": 0.019369,
+ "peak_mult": 1.0
+}

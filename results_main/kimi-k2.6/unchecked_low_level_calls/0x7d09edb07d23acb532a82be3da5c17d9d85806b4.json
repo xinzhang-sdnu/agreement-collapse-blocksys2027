@@ -1,0 +1,25 @@
+{
+ "model_key": "moonshot/kimi-k2.6",
+ "file": "data/main/curated/unchecked_low_level_calls/0x7d09edb07d23acb532a82be3da5c17d9d85806b4.sol",
+ "ts": "2026-12-13T15:17:10",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "bad_randomness",
+  "lines": [
+   198
+  ],
+  "reason": "使用blockhash和msg.sender作为随机数种子可被矿工操控或预测，且blockhash对超过256个区块前的查询会返回0，导致随机数可预测。"
+ },
+ "latency_s": 2.32,
+ "usage": {
+  "in": 1468,
+  "out": 64
+ },
+ "cost_cny": 0.01127,
+ "peak_mult": 1.0
+}

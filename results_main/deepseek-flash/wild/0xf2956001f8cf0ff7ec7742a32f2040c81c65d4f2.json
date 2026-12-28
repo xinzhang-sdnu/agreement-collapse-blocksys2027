@@ -1,0 +1,26 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/wild_raw/0xf2956001f8cf0ff7ec7742a32f2040c81c65d4f2.sol",
+ "ts": "2026-12-15T12:08:30",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "integer_underflow",
+  "lines": [
+   290,
+   297
+  ],
+  "reason": "Solidity 0.4.24 的算术没有检查，因此 transfer/transferFrom 中 `balances - _value` 会先下溢回绕，再参与比较；结果锁仓校验逻辑不可靠，并且 mint/lockEx 的乘法也缺少溢出防护。"
+ },
+ "latency_s": 26.62,
+ "usage": {
+  "in": 3176,
+  "out": 7941
+ },
+ "cost_cny": 0.03494,
+ "peak_mult": 1.0
+}

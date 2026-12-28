@@ -1,0 +1,32 @@
+{
+ "model_key": "moonshot/kimi-k2.6",
+ "file": "data/main/curated/reentrancy/0x561eac93c92360949ab1f1403323e6db345cbf31.sol",
+ "ts": "2026-12-12T11:30:09",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   54,
+   55,
+   56,
+   57,
+   58,
+   59,
+   60,
+   61
+  ],
+  "reason": "Collect函数在减少余额之前先使用call.value()向msg.sender发送以太币，且未使用任何重入锁保护，攻击者可通过fallback函数递归调用Collect实现重入攻击。"
+ },
+ "latency_s": 2.25,
+ "usage": {
+  "in": 499,
+  "out": 82
+ },
+ "cost_cny": 0.005457,
+ "peak_mult": 1.0
+}

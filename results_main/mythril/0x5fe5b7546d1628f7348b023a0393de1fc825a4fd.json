@@ -1,0 +1,21 @@
+{
+ "contract": "0x5fe5b7546d1628f7348b023a0393de1fc825a4fd",
+ "solc": "0.4.23",
+ "state": "ok",
+ "issues": [
+  {
+   "severity": "Medium",
+   "title": "Unchecked return value from external call.",
+   "swc-id": "104",
+   "function": "casinoWithdraw(uint256)",
+   "lineno": 44
+  },
+  {
+   "severity": "Medium",
+   "title": "Unchecked return value from external call.",
+   "swc-id": "104",
+   "function": "casinoDeposit()",
+   "lineno": 39
+  }
+ ]
+}

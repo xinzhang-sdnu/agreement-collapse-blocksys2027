@@ -1,0 +1,31 @@
+{
+ "model_key": "dashscope/qwen3.8-flash",
+ "file": "data/main/solidifi/overflow_underflow/buggy_46.sol",
+ "ts": "2026-12-13T21:11:36",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "integer_overflow_underflow",
+  "lines": [
+   21,
+   49,
+   75,
+   93,
+   112,
+   136,
+   160
+  ],
+  "reason": "合约多处 uint8/uint 算术运算未检查边界，存在整数溢出或下溢，可能导致锁定期绕过和状态错误。"
+ },
+ "latency_s": 83.77,
+ "usage": {
+  "in": 1780,
+  "out": 10867
+ },
+ "cost_cny": 0.030765,
+ "peak_mult": 1.0
+}

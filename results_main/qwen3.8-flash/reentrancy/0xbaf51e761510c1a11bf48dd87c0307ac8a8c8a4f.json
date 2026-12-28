@@ -1,0 +1,25 @@
+{
+ "model_key": "dashscope/qwen3.8-flash",
+ "file": "data/main/curated/reentrancy/0xbaf51e761510c1a11bf48dd87c0307ac8a8c8a4f.sol",
+ "ts": "2026-12-12T10:59:52",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   41
+  ],
+  "reason": "CashOut 先通过外部调用转账 ETH，之后才更新用户余额，攻击者可利用回退函数重入多次提取资金。"
+ },
+ "latency_s": 7.77,
+ "usage": {
+  "in": 543,
+  "out": 785
+ },
+ "cost_cny": 0.002554,
+ "peak_mult": 1.0
+}

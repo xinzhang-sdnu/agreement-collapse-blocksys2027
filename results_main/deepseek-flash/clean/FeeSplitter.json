@@ -1,0 +1,23 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/main/clean/FeeSplitter.sol",
+ "ts": "2026-12-13T17:15:36",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": false,
+  "type": null,
+  "lines": [],
+  "reason": "withdraw 先清零 credited 再外部转账，符合检查-生效-交互模式；accrue 仅按余额差额分配，未发现可利用的重入或资金盗取漏洞。"
+ },
+ "latency_s": 47.95,
+ "usage": {
+  "in": 399,
+  "out": 6244
+ },
+ "cost_cny": 0.025375,
+ "peak_mult": 1.0
+}

@@ -1,0 +1,26 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/wild_raw/0xbf35faa9c265baf50c9cff8c389c363b05753275.sol",
+ "ts": "2026-12-15T12:46:51",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   342,
+   359
+  ],
+  "reason": "execute/confirm 在状态删除(m_txs、m_pending)之前先用低层 call 调用外部地址，恶意合约可重入重复执行转账，m_required=1 时可无限循环掏空钱包"
+ },
+ "latency_s": 23.29,
+ "usage": {
+  "in": 3499,
+  "out": 7233
+ },
+ "cost_cny": 0.064862,
+ "peak_mult": 1.0
+}

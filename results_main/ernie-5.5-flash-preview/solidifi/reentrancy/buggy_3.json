@@ -1,0 +1,32 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/main/solidifi/reentrancy/buggy_3.sol",
+ "ts": "2026-12-13T20:34:40",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   18,
+   21,
+   22,
+   96,
+   99,
+   100,
+   59,
+   62
+  ],
+  "reason": "withdrawFunds_re_ent31/re_ent38 及 withdrawBalance_re_ent19 等函数先向 msg.sender 转账再扣减余额，外部合约可在回调中重复提款造成余额被掏空（重入漏洞）"
+ },
+ "latency_s": 5.06,
+ "usage": {
+  "in": 2856,
+  "out": 1466
+ },
+ "cost_cny": 0.01744,
+ "peak_mult": 1.0
+}

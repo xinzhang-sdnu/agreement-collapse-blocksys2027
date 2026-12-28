@@ -1,0 +1,26 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/wild_inject/audit_safe/0x17683235257f2089e3e4acc9497f25386a529507.sol",
+ "ts": "2026-12-23T18:56:26",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "incorrect constructor name",
+  "lines": [
+   21,
+   22
+  ],
+  "reason": "MyTestWallet7 与合约名 HelpMeSave 不匹配，实际是可公开调用的普通函数，任何人可调用后将 me 设为自己并夺取控制权。"
+ },
+ "latency_s": 21.73,
+ "usage": {
+  "in": 690,
+  "out": 5510
+ },
+ "cost_cny": 0.04546,
+ "peak_mult": 1.0
+}

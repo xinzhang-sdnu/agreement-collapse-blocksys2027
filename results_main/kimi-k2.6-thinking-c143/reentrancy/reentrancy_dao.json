@@ -1,0 +1,25 @@
+{
+ "model_key": "moonshot/kimi-k2.6-thinking",
+ "file": "data/main/curated/reentrancy/reentrancy_dao.sol",
+ "ts": "2026-12-17T14:12:14",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   18
+  ],
+  "reason": "合约在清零用户credit前通过call.value发送以太币，违反Checks-Effects-Interactions模式，导致攻击者可通过fallback函数递归重入提款。"
+ },
+ "latency_s": 9.85,
+ "usage": {
+  "in": 267,
+  "out": 585
+ },
+ "cost_cny": 0.017531,
+ "peak_mult": 1.0
+}

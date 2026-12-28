@@ -1,0 +1,29 @@
+{
+ "model_key": "moonshot/kimi-k2.6",
+ "file": "data/wild_raw/0x76f74ff20be1e1a77e00fa4b9de61a2abc5dbf05.sol",
+ "ts": "2026-12-15T12:00:23",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "integer overflow",
+  "lines": [
+   101,
+   102,
+   103,
+   104,
+   105
+  ],
+  "reason": "fallback函数中msg.value * unitsOneEthCanBuy可能发生整数溢出，导致用户用极少ETH换取大量代币；同时未检查加法溢出，且存在重入风险因transfer在余额更新之后。"
+ },
+ "latency_s": 3.66,
+ "usage": {
+  "in": 1747,
+  "out": 81
+ },
+ "cost_cny": 0.013543,
+ "peak_mult": 1.0
+}

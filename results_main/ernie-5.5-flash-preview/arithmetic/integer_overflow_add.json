@@ -1,0 +1,25 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/main/curated/arithmetic/integer_overflow_add.sol",
+ "ts": "2026-12-12T10:47:43",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "integer_overflow",
+  "lines": [
+   17
+  ],
+  "reason": "run 函数中 count += input 未做溢出检查，攻击者可传入足够大的 input 使 count 溢出并被外部读取。"
+ },
+ "latency_s": 1.88,
+ "usage": {
+  "in": 249,
+  "out": 305
+ },
+ "cost_cny": 0.002938,
+ "peak_mult": 1.0
+}

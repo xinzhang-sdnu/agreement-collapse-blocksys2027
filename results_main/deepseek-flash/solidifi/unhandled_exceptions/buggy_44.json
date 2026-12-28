@@ -1,0 +1,54 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/main/solidifi/unhandled_exceptions/buggy_44.sol",
+ "ts": "2026-12-13T22:10:29",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "unchecked_external_call",
+  "lines": [
+   14,
+   25,
+   33,
+   38,
+   44,
+   55,
+   64,
+   76,
+   85,
+   95,
+   105,
+   117,
+   130,
+   138,
+   149,
+   157,
+   169,
+   179,
+   225,
+   252,
+   290,
+   314,
+   323,
+   338,
+   353,
+   389,
+   401,
+   412,
+   428,
+   441
+  ],
+  "reason": "多个 public 函数可被任意调用并发送合约 ETH，且 send/call 返回值未检查，存在资金被转走或调用失败被忽略的风险。"
+ },
+ "latency_s": 20.35,
+ "usage": {
+  "in": 3372,
+  "out": 6411
+ },
+ "cost_cny": 0.029016,
+ "peak_mult": 1.0
+}

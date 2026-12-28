@@ -1,0 +1,23 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/wild_truth73/0x6ff323e36bfdb20502b23780695f4e77e36cde95.sol",
+ "ts": "2026-12-23T16:12:10",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": false,
+  "type": null,
+  "lines": [],
+  "reason": "未发现明显漏洞，合约的访问控制和重放保护设计合理。"
+ },
+ "latency_s": 83.32,
+ "usage": {
+  "in": 1013,
+  "out": 22538
+ },
+ "cost_cny": 0.18233,
+ "peak_mult": 1.0
+}

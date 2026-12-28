@@ -1,0 +1,25 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/main/curated/unchecked_low_level_calls/0x3f2ef511aa6e75231e4deafc7a3d2ecab3741de2.sol",
+ "ts": "2026-12-12T09:43:12",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "unchecked_low_level_call",
+  "lines": [
+   45
+  ],
+  "reason": "Command 函数中 adr.call 的返回值未检查，调用失败会被静默忽略，可能导致资金或状态异常。"
+ },
+ "latency_s": 3.61,
+ "usage": {
+  "in": 506,
+  "out": 825
+ },
+ "cost_cny": 0.003806,
+ "peak_mult": 1.0
+}

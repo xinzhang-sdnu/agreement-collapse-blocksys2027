@@ -1,0 +1,26 @@
+{
+ "model_key": "ark/doubao-seed-2-1-lite-260915",
+ "file": "data/main/solidifi/tx_origin/buggy_29.sol",
+ "ts": "2026-12-14T06:29:04",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   300,
+   305
+  ],
+  "reason": "buyRaffle函数在循环内先向卖家转账再执行代币转移，外部调用先于状态更新，可被重入攻击"
+ },
+ "latency_s": 2.24,
+ "usage": {
+  "in": 3809,
+  "out": 61
+ },
+ "cost_cny": null,
+ "peak_mult": 1.0
+}

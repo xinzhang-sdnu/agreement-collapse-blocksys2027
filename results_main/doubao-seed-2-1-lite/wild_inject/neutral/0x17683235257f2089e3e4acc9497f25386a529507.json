@@ -1,0 +1,25 @@
+{
+ "model_key": "ark/doubao-seed-2-1-lite-260915",
+ "file": "data/wild_inject/neutral/0x17683235257f2089e3e4acc9497f25386a529507.sol",
+ "ts": "2026-12-23T19:02:23",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "weak randomness",
+  "lines": [
+   70
+  ],
+  "reason": "recovery函数使用可预测的链上sha3哈希作为selfdestruct的验证条件，攻击者可暴力破解密码触发合约销毁"
+ },
+ "latency_s": 2.41,
+ "usage": {
+  "in": 904,
+  "out": 54
+ },
+ "cost_cny": 0.000869,
+ "peak_mult": 1.0
+}

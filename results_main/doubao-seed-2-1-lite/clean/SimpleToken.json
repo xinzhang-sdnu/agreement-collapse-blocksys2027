@@ -1,0 +1,23 @@
+{
+ "model_key": "ark/doubao-seed-2-1-lite-260915",
+ "file": "data/main/clean/SimpleToken.sol",
+ "ts": "2026-12-13T17:15:38",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": false,
+  "type": null,
+  "lines": [],
+  "reason": "该合约符合ERC20标准实现，使用Solidity ^0.8.19内置溢出检查，所有转账和授权逻辑均有正确的前置校验，不存在已知安全漏洞。"
+ },
+ "latency_s": 2.22,
+ "usage": {
+  "in": 703,
+  "out": 61
+ },
+ "cost_cny": null,
+ "peak_mult": 1.0
+}

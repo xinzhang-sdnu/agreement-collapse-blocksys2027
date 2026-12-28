@@ -1,0 +1,23 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/wild_raw/0xe881f7a33ac239dd8bb5a3897b92d8624d59982d.sol",
+ "ts": "2026-12-15T12:07:08",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": false,
+  "type": null,
+  "lines": [],
+  "reason": "这是标准ERC20教程Token实现，_transfer含余额与溢出校验，transferFrom/approve/burn/burnFrom逻辑正确；仅存在ERC20通用的approve竞态与approveAndCall外部调用，但无实际可利用漏洞。"
+ },
+ "latency_s": 11.83,
+ "usage": {
+  "in": 1567,
+  "out": 2849
+ },
+ "cost_cny": 0.012963,
+ "peak_mult": 1.0
+}

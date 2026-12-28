@@ -1,0 +1,27 @@
+{
+ "model_key": "ark/doubao-seed-2-1-lite-260915",
+ "file": "data/wild_inject/owner_only/0xd275b50f71badf4fa2f911e80e1e420730ab403e.sol",
+ "ts": "2026-12-23T19:19:11",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "integer overflow",
+  "lines": [
+   100,
+   101,
+   102
+  ],
+  "reason": "Solidity 0.4.18 中 uint 类型未做溢出检查，firstroundprice、secondroundprice、thirdroundprice 赋值为极小的 ether 数值，可能存在整数溢出风险。"
+ },
+ "latency_s": 2.57,
+ "usage": {
+  "in": 3296,
+  "out": 82
+ },
+ "cost_cny": 0.002858,
+ "peak_mult": 1.0
+}

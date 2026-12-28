@@ -1,0 +1,48 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/main/solidifi/tx_origin/buggy_4.sol",
+ "ts": "2026-12-13T21:37:57",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "tx_origin",
+  "lines": [
+   30,
+   31,
+   44,
+   45,
+   53,
+   54,
+   59,
+   60,
+   64,
+   65,
+   70,
+   71,
+   79,
+   80,
+   115,
+   116,
+   130,
+   131,
+   158,
+   159,
+   172,
+   173,
+   184,
+   185
+  ],
+  "reason": "多个公开函数用调用者可传入的 owner_txorigin 与 tx.origin 比较作为鉴权，攻击者可传自己的地址绕过并转走合约余额。"
+ },
+ "latency_s": 10.14,
+ "usage": {
+  "in": 1852,
+  "out": 3308
+ },
+ "cost_cny": 0.015084,
+ "peak_mult": 1.0
+}

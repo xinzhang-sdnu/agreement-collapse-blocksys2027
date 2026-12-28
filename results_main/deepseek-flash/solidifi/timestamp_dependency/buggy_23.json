@@ -1,0 +1,54 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/main/solidifi/timestamp_dependency/buggy_23.sol",
+ "ts": "2026-12-13T20:38:58",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "timestamp_dependence",
+  "lines": [
+   159,
+   161,
+   162,
+   163,
+   164,
+   253,
+   255,
+   256,
+   257,
+   258,
+   297,
+   299,
+   300,
+   301,
+   302,
+   341,
+   343,
+   344,
+   345,
+   346,
+   443,
+   445,
+   446,
+   447,
+   448,
+   453,
+   455,
+   456,
+   457,
+   458
+  ],
+  "reason": "多个 payable 函数用 now % 15 判断赢家并转走合约余额，且 pastBlockTime 是局部变量导致每区块限制失效，存在时间依赖/弱随机可被操纵。"
+ },
+ "latency_s": 19.4,
+ "usage": {
+  "in": 4676,
+  "out": 7339
+ },
+ "cost_cny": 0.034032,
+ "peak_mult": 1.0
+}

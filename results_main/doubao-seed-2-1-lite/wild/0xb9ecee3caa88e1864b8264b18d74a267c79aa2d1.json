@@ -1,0 +1,27 @@
+{
+ "model_key": "ark/doubao-seed-2-1-lite-260915",
+ "file": "data/wild_raw/0xb9ecee3caa88e1864b8264b18d74a267c79aa2d1.sol",
+ "ts": "2026-12-15T12:30:18",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "integer_overflow",
+  "lines": [
+   104,
+   105,
+   106
+  ],
+  "reason": "player_make_bet函数中对Spin结构体的映射字段赋值时，因Solidity 0.4.13版本中结构体值类型拷贝的特性，修改的是临时副本而非链上存储的实际值，导致玩家投注金额、总投注额、总赔付额均未正确更新，造成合约状态不一致。"
+ },
+ "latency_s": 2.7,
+ "usage": {
+  "in": 3833,
+  "out": 108
+ },
+ "cost_cny": null,
+ "peak_mult": 1.0
+}

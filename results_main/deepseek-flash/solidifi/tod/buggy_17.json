@@ -1,0 +1,38 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/main/solidifi/tod/buggy_17.sol",
+ "ts": "2026-12-13T20:55:21",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   64,
+   87,
+   114,
+   141,
+   160,
+   208,
+   293,
+   318,
+   381,
+   408,
+   515,
+   553,
+   602,
+   649
+  ],
+  "reason": "多个 claimReward_TOD 函数在更新 claimed 状态前先向 msg.sender 转账，存在重入漏洞。"
+ },
+ "latency_s": 53.99,
+ "usage": {
+  "in": 4883,
+  "out": 15667
+ },
+ "cost_cny": 0.067551,
+ "peak_mult": 1.0
+}

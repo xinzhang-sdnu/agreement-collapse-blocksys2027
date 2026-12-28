@@ -1,0 +1,25 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/wild_raw/0xf2956001f8cf0ff7ec7742a32f2040c81c65d4f2.sol",
+ "ts": "2026-12-15T13:09:55",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "access control",
+  "lines": [
+   18
+  ],
+  "reason": "Ownable 构造函数将 owner 硬编码为固定地址(0x3df7...bf44)而非 msg.sender，且合约未提供 transferOwnership，导致该地址永久独占 mint/burn/lock 等权限，可任意增发、销毁任意账户代币并冻结余额，存在严重中心化后门风险。"
+ },
+ "latency_s": 37.01,
+ "usage": {
+  "in": 3072,
+  "out": 8437
+ },
+ "cost_cny": 0.07364,
+ "peak_mult": 1.0
+}

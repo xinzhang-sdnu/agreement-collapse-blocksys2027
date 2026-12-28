@@ -1,0 +1,25 @@
+{
+ "model_key": "moonshot/kimi-k2.6-thinking",
+ "file": "data/main/curated/reentrancy/reentrancy_insecure.sol",
+ "ts": "2026-12-17T14:12:26",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   17
+  ],
+  "reason": "合约在将用户余额清零前使用call发送以太币，攻击者可在接收转账时通过fallback函数重复调用withdrawBalance，造成重入攻击重复提取资金。"
+ },
+ "latency_s": 10.05,
+ "usage": {
+  "in": 251,
+  "out": 748
+ },
+ "cost_cny": 0.021827,
+ "peak_mult": 1.0
+}

@@ -1,0 +1,26 @@
+{
+ "model_key": "ark/doubao-seed-2-1-lite-260915",
+ "file": "data/main/curated/access_control/FibonacciBalance.sol",
+ "ts": "2026-12-12T11:01:32",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "access control",
+  "lines": [
+   31,
+   38
+  ],
+  "reason": "合约的 withdraw 函数和 fallback 函数未对调用者权限进行校验，任意用户都可通过 delegatecall 调用 FibonacciLib 库的 setStart 等敏感函数，篡改 start 状态变量，进而操纵 calculatedFibNumber 的计算结果，恶意用户可借此超额提取合约中的以太币，造成合约资金损失。"
+ },
+ "latency_s": 2.95,
+ "usage": {
+  "in": 768,
+  "out": 101
+ },
+ "cost_cny": null,
+ "peak_mult": 1.0
+}

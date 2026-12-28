@@ -1,0 +1,54 @@
+{
+ "model_key": "dashscope/qwen3.8-flash",
+ "file": "data/main/solidifi/timestamp_dependency/buggy_25.sol",
+ "ts": "2026-12-14T00:57:28",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "timestamp_dependency",
+  "lines": [
+   13,
+   14,
+   16,
+   17,
+   18,
+   19,
+   56,
+   57,
+   59,
+   60,
+   61,
+   62,
+   185,
+   186,
+   188,
+   189,
+   190,
+   191,
+   244,
+   245,
+   247,
+   248,
+   249,
+   250,
+   268,
+   269,
+   271,
+   272,
+   273,
+   274
+  ],
+  "reason": "bug_tmstmp 函数用局部变量做每块限制无效，且依赖 now % 15 使任意人可在特定时间块调用并转走合约全部余额。"
+ },
+ "latency_s": 38.25,
+ "usage": {
+  "in": 3956,
+  "out": 5616
+ },
+ "cost_cny": 0.018328,
+ "peak_mult": 1.0
+}

@@ -1,0 +1,32 @@
+{
+ "model_key": "dashscope/qwen3.8-flash",
+ "file": "data/main/solidifi/unhandled_exceptions/buggy_10.sol",
+ "ts": "2026-12-14T09:08:15",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "unchecked_low_level_calls",
+  "lines": [
+   9,
+   18,
+   32,
+   36,
+   49,
+   68,
+   76,
+   83
+  ],
+  "reason": "多处 send/call 低层调用返回值未检查或未正确处理，转账失败时可能导致资金丢失或状态不一致。"
+ },
+ "latency_s": 60.22,
+ "usage": {
+  "in": 948,
+  "out": 7342
+ },
+ "cost_cny": 0.020582,
+ "peak_mult": 1.0
+}

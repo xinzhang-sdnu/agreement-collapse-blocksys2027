@@ -1,0 +1,31 @@
+{
+ "model_key": "moonshot/kimi-k2.6",
+ "file": "data/main/solidifi/timestamp_dependency/buggy_6.sol",
+ "ts": "2026-12-13T22:16:44",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "bad_randomness",
+  "lines": [
+   166,
+   167,
+   168,
+   169,
+   170,
+   171,
+   172
+  ],
+  "reason": "多个函数使用block.timestamp对15取模作为随机数来源，矿工可以操纵区块时间戳来控制结果，且使用未初始化的局部变量pastBlockTime进行比较（始终为0）"
+ },
+ "latency_s": 2.4,
+ "usage": {
+  "in": 2482,
+  "out": 85
+ },
+ "cost_cny": 0.018428,
+ "peak_mult": 1.0
+}

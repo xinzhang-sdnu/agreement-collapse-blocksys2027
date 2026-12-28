@@ -1,0 +1,25 @@
+{
+ "model_key": "ark/doubao-seed-2-1-lite-260915",
+ "file": "data/wild_raw/0x2cdc944eb6d98a38383b46329b396f5c4da7acf6.sol",
+ "ts": "2026-12-15T12:07:05",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "unchecked_call_return",
+  "lines": [
+   123
+  ],
+  "reason": "approveAndCall函数中_spender.call的返回值未做有效校验，若调用失败会抛出异常但无法明确区分是目标合约不存在还是执行逻辑出错，存在调用结果不可控的风险。"
+ },
+ "latency_s": 2.69,
+ "usage": {
+  "in": 1543,
+  "out": 72
+ },
+ "cost_cny": null,
+ "peak_mult": 1.0
+}

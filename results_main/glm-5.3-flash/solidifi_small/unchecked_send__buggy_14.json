@@ -1,0 +1,46 @@
+{
+ "model_key": "zhipu/glm-5.3-flash",
+ "file": "data/main/solidifi_small/unchecked_send__buggy_14.sol",
+ "ts": "2026-12-14T10:37:28",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "unchecked send",
+  "lines": [
+   72,
+   75,
+   81,
+   84,
+   92,
+   98,
+   105,
+   113,
+   120,
+   126,
+   132,
+   141,
+   152,
+   162,
+   172,
+   179,
+   188,
+   197,
+   206,
+   215,
+   220,
+   231
+  ],
+  "reason": "合约中存在大量无权限控制的 bug_unchk_send 函数，任何人调用即可每次转走 1 ETH，可任意提取合约以太坊余额。"
+ },
+ "latency_s": 173.68,
+ "usage": {
+  "in": 1719,
+  "out": 4263
+ },
+ "cost_cny": 0.013312,
+ "peak_mult": 1.0
+}

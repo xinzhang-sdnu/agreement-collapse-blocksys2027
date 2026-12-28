@@ -1,0 +1,25 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/wild_truth73/0x2cdc944eb6d98a38383b46329b396f5c4da7acf6.sol",
+ "ts": "2026-12-23T17:00:17",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   117
+  ],
+  "reason": "approveAndCall 在写入 allowed 后通过 _spender.call 调用任意外部合约，_spender 可在回调中重入代币合约执行 transferFrom 等操作，形成外部调用重入风险。"
+ },
+ "latency_s": 22.33,
+ "usage": {
+  "in": 1279,
+  "out": 2889
+ },
+ "cost_cny": 0.02567,
+ "peak_mult": 2.0
+}

@@ -1,0 +1,25 @@
+{
+ "model_key": "dashscope/qwen3.8-flash",
+ "file": "data/wild_raw/0x2cdc944eb6d98a38383b46329b396f5c4da7acf6.sol",
+ "ts": "2026-12-15T12:49:29",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   117
+  ],
+  "reason": "approveAndCall在更新授权状态后对任意外部地址发起调用，恶意合约可重入调用transferFrom转移代币。"
+ },
+ "latency_s": 106.91,
+ "usage": {
+  "in": 1384,
+  "out": 9041
+ },
+ "cost_cny": 0.025518,
+ "peak_mult": 1.0
+}

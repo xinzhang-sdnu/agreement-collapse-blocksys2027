@@ -1,0 +1,38 @@
+{
+ "model_key": "dashscope/qwen3.8-flash",
+ "file": "data/main/solidifi/tod/buggy_40.sol",
+ "ts": "2026-12-14T04:26:50",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "transaction_order_dependence",
+  "lines": [
+   227,
+   242,
+   257,
+   425,
+   455,
+   600,
+   663,
+   682,
+   696,
+   710,
+   760,
+   781,
+   810,
+   829
+  ],
+  "reason": "合约多处 getReward_TODxx 将 msg.value 直接转给可被 play_TODxx 抢先覆盖的 winner，存在交易顺序依赖漏洞。"
+ },
+ "latency_s": 101.44,
+ "usage": {
+  "in": 7219,
+  "out": 12806
+ },
+ "cost_cny": 0.040351,
+ "peak_mult": 1.0
+}

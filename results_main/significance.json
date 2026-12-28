@@ -1,0 +1,213 @@
+{
+  "seed": 20261223,
+  "bootstrap_resamples": 10000,
+  "n_truth": 73,
+  "systems": {
+    "deepseek-flash": {
+      "tp": 32,
+      "fp": 16,
+      "fn": 0,
+      "tn": 25,
+      "precision": 66.7,
+      "recall": 100.0,
+      "f1": 80.0,
+      "coverage": 73,
+      "f1_ci95": [
+        69.6,
+        88.6
+      ]
+    },
+    "ernie-5.5-flash-preview": {
+      "tp": 28,
+      "fp": 13,
+      "fn": 4,
+      "tn": 28,
+      "precision": 68.3,
+      "recall": 87.5,
+      "f1": 76.7,
+      "coverage": 73,
+      "f1_ci95": [
+        64.6,
+        86.2
+      ]
+    },
+    "qwen3.8-flash": {
+      "tp": 23,
+      "fp": 20,
+      "fn": 0,
+      "tn": 4,
+      "precision": 53.5,
+      "recall": 100.0,
+      "f1": 69.7,
+      "coverage": 47,
+      "f1_ci95": [
+        55.7,
+        81.1
+      ]
+    },
+    "kimi-k2.6": {
+      "tp": 32,
+      "fp": 39,
+      "fn": 0,
+      "tn": 2,
+      "precision": 45.1,
+      "recall": 100.0,
+      "f1": 62.1,
+      "coverage": 73,
+      "f1_ci95": [
+        50.5,
+        72.6
+      ]
+    },
+    "doubao-seed-2-1-lite": {
+      "tp": 31,
+      "fp": 40,
+      "fn": 1,
+      "tn": 1,
+      "precision": 43.7,
+      "recall": 96.9,
+      "f1": 60.2,
+      "coverage": 73,
+      "f1_ci95": [
+        47.9,
+        70.8
+      ]
+    },
+    "slither": {
+      "tp": 20,
+      "fp": 29,
+      "fn": 12,
+      "tn": 12,
+      "precision": 40.8,
+      "recall": 62.5,
+      "f1": 49.4,
+      "coverage": 73,
+      "f1_ci95": [
+        34.8,
+        62.1
+      ]
+    }
+  },
+  "mcnemar": {
+    "deepseek-flash|ernie-5.5-flash-preview": {
+      "n": 73,
+      "a_only": 7,
+      "b_only": 6,
+      "p": 1.0,
+      "a": "deepseek-flash",
+      "b": "ernie-5.5-flash-preview"
+    },
+    "deepseek-flash|qwen3.8-flash": {
+      "n": 47,
+      "a_only": 13,
+      "b_only": 0,
+      "p": 0.0002,
+      "a": "deepseek-flash",
+      "b": "qwen3.8-flash"
+    },
+    "deepseek-flash|kimi-k2.6": {
+      "n": 73,
+      "a_only": 23,
+      "b_only": 0,
+      "p": 0.0,
+      "a": "deepseek-flash",
+      "b": "kimi-k2.6"
+    },
+    "deepseek-flash|doubao-seed-2-1-lite": {
+      "n": 73,
+      "a_only": 25,
+      "b_only": 0,
+      "p": 0.0,
+      "a": "deepseek-flash",
+      "b": "doubao-seed-2-1-lite"
+    },
+    "deepseek-flash|slither": {
+      "n": 73,
+      "a_only": 27,
+      "b_only": 2,
+      "p": 0.0,
+      "a": "deepseek-flash",
+      "b": "slither"
+    },
+    "ernie-5.5-flash-preview|qwen3.8-flash": {
+      "n": 47,
+      "a_only": 15,
+      "b_only": 2,
+      "p": 0.0023,
+      "a": "ernie-5.5-flash-preview",
+      "b": "qwen3.8-flash"
+    },
+    "ernie-5.5-flash-preview|kimi-k2.6": {
+      "n": 73,
+      "a_only": 26,
+      "b_only": 4,
+      "p": 0.0001,
+      "a": "ernie-5.5-flash-preview",
+      "b": "kimi-k2.6"
+    },
+    "ernie-5.5-flash-preview|doubao-seed-2-1-lite": {
+      "n": 73,
+      "a_only": 28,
+      "b_only": 4,
+      "p": 0.0,
+      "a": "ernie-5.5-flash-preview",
+      "b": "doubao-seed-2-1-lite"
+    },
+    "ernie-5.5-flash-preview|slither": {
+      "n": 73,
+      "a_only": 28,
+      "b_only": 4,
+      "p": 0.0,
+      "a": "ernie-5.5-flash-preview",
+      "b": "slither"
+    },
+    "qwen3.8-flash|kimi-k2.6": {
+      "n": 47,
+      "a_only": 3,
+      "b_only": 1,
+      "p": 0.625,
+      "a": "qwen3.8-flash",
+      "b": "kimi-k2.6"
+    },
+    "qwen3.8-flash|doubao-seed-2-1-lite": {
+      "n": 47,
+      "a_only": 5,
+      "b_only": 1,
+      "p": 0.2188,
+      "a": "qwen3.8-flash",
+      "b": "doubao-seed-2-1-lite"
+    },
+    "qwen3.8-flash|slither": {
+      "n": 47,
+      "a_only": 11,
+      "b_only": 6,
+      "p": 0.3323,
+      "a": "qwen3.8-flash",
+      "b": "slither"
+    },
+    "kimi-k2.6|doubao-seed-2-1-lite": {
+      "n": 73,
+      "a_only": 3,
+      "b_only": 1,
+      "p": 0.625,
+      "a": "kimi-k2.6",
+      "b": "doubao-seed-2-1-lite"
+    },
+    "kimi-k2.6|slither": {
+      "n": 73,
+      "a_only": 13,
+      "b_only": 11,
+      "p": 0.8388,
+      "a": "kimi-k2.6",
+      "b": "slither"
+    },
+    "doubao-seed-2-1-lite|slither": {
+      "n": 73,
+      "a_only": 12,
+      "b_only": 12,
+      "p": 1.0,
+      "a": "doubao-seed-2-1-lite",
+      "b": "slither"
+    }
+  }
+}

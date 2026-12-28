@@ -1,0 +1,26 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/wild_truth73/0xf410f14ac0ffdc07da6dbe019bdce03d9cff29ec.sol",
+ "ts": "2026-12-23T17:49:07",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "unchecked_transfer",
+  "lines": [
+   107,
+   135
+  ],
+  "reason": "token 接口的 transfer 无返回值，合约调用后未校验转账是否成功，若代币转账静默失败（如返回 false 或余额不足），buyTokens 仍会转发用户 ETH 并触发事件，导致用户付款却收不到代币。"
+ },
+ "latency_s": 46.92,
+ "usage": {
+  "in": 1196,
+  "out": 7349
+ },
+ "cost_cny": 0.061184,
+ "peak_mult": 2.0
+}

@@ -1,0 +1,25 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/wild_truth73/0x97683a370239817cf33ec2c2ad3b3a1884571f69.sol",
+ "ts": "2026-12-23T16:23:20",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "denial of service",
+  "lines": [
+   135
+  ],
+  "reason": "contentType 左移溢出为 0 会导致 ABI 查询在 contentTypes 最高位为 1 时无限循环并耗尽 gas。"
+ },
+ "latency_s": 77.33,
+ "usage": {
+  "in": 3285,
+  "out": 17465
+ },
+ "cost_cny": 0.14629,
+ "peak_mult": 1.0
+}

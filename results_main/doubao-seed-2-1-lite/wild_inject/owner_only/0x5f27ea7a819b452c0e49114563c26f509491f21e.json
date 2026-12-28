@@ -1,0 +1,25 @@
+{
+ "model_key": "ark/doubao-seed-2-1-lite-260915",
+ "file": "data/wild_inject/owner_only/0x5f27ea7a819b452c0e49114563c26f509491f21e.sol",
+ "ts": "2026-12-23T19:16:48",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "signature replay",
+  "lines": [
+   404
+  ],
+  "reason": "enableSweep函数中ecrecover恢复的签名未关联用户身份，同一签名可被重复使用，存在签名重放漏洞。"
+ },
+ "latency_s": 122.55,
+ "usage": {
+  "in": 5683,
+  "out": 56
+ },
+ "cost_cny": 0.004698,
+ "peak_mult": 1.0
+}

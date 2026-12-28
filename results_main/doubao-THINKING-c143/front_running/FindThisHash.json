@@ -1,0 +1,26 @@
+{
+ "model_key": "ark/doubao-seed-2-1-lite-THINKING",
+ "file": "data/main/curated/front_running/FindThisHash.sol",
+ "ts": "2026-12-17T13:48:37",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "front-running",
+  "lines": [
+   17,
+   18
+  ],
+  "reason": "合约未采用commit-reveal机制，直接公开提交明文解决方案，交易在内存池公开可见，攻击者可观测到有效解决方案后通过提高gas费抢跑打包相同交易，窃取本应属于原提交者的奖励"
+ },
+ "latency_s": 23.68,
+ "usage": {
+  "in": 486,
+  "out": 1983
+ },
+ "cost_cny": 0.005743,
+ "peak_mult": 1.0
+}

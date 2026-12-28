@@ -1,0 +1,33 @@
+{
+ "model_key": "moonshot/kimi-k2.6",
+ "file": "data/main/solidifi/timestamp_dependency/buggy_9.sol",
+ "ts": "2026-12-13T22:17:08",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "bad_randomness",
+  "lines": [
+   69,
+   83,
+   97,
+   111,
+   224,
+   236,
+   248,
+   260,
+   272
+  ],
+  "reason": "合约中存在多个基于block.timestamp和now的伪随机数生成漏洞，攻击者可以预测并操纵时间条件来赢得游戏或提取资金，包括多个play_tmstmp函数和多个bug_tmstmp函数中的时间依赖赌博逻辑。"
+ },
+ "latency_s": 3.88,
+ "usage": {
+  "in": 3523,
+  "out": 102
+ },
+ "cost_cny": 0.025653,
+ "peak_mult": 1.0
+}

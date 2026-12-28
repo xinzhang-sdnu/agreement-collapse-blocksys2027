@@ -1,0 +1,23 @@
+{
+ "model_key": "ark/doubao-seed-2-1-lite-260915",
+ "file": "data/wild_raw/0x7dc69e8d98dd1e2b876cda39e50312dcd47ea7c7.sol",
+ "ts": "2026-12-15T12:24:46",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": false,
+  "type": null,
+  "lines": [],
+  "reason": "合约使用SafeMath处理所有算术运算，转账、授权逻辑符合ERC20标准，无已知安全漏洞。"
+ },
+ "latency_s": 1.67,
+ "usage": {
+  "in": 2232,
+  "out": 45
+ },
+ "cost_cny": null,
+ "peak_mult": 1.0
+}

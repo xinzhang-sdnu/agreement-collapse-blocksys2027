@@ -1,0 +1,21 @@
+{
+ "contract": "0xae506bb28ed79b29c6968ab527d1efdc5f399331",
+ "solc": "0.4.23",
+ "state": "ok",
+ "issues": [
+  {
+   "severity": "Medium",
+   "title": "Exception State",
+   "swc-id": "110",
+   "function": "sales(bytes16,uint256)",
+   "lineno": 10
+  },
+  {
+   "severity": "Medium",
+   "title": "Exception State",
+   "swc-id": "110",
+   "function": "getSaleDate(bytes16,uint256)",
+   "lineno": 40
+  }
+ ]
+}

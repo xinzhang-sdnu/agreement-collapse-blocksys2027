@@ -1,0 +1,25 @@
+{
+ "model_key": "moonshot/kimi-k2.6",
+ "file": "data/wild_raw/0x5cdd8211f6c6148e5fb8299f757985b4907fc85f.sol",
+ "ts": "2026-12-15T11:58:05",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "integer overflow",
+  "lines": [
+   449
+  ],
+  "reason": "PreSaleExtended.setExtendedTokenCap中extendedTokenCap初始值为0，第一次调用时require(_extendedTokenCap > extendedTokenCap)可通过，但后续调用检查仅确保大于当前值而非大于tokensSold，且tokensRemaining()使用extendedTokenCap.sub(tokensSold)可能导致下溢，更关键的是extendedTokenCap未设置上限约束与tokensSold的关系，可能导致超卖后sub下溢返回极大值。"
+ },
+ "latency_s": 5.03,
+ "usage": {
+  "in": 5180,
+  "out": 112
+ },
+ "cost_cny": 0.036694,
+ "peak_mult": 1.0
+}

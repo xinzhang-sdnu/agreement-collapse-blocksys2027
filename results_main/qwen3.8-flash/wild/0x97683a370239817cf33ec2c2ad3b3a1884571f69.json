@@ -1,0 +1,25 @@
+{
+ "model_key": "dashscope/qwen3.8-flash",
+ "file": "data/wild_raw/0x97683a370239817cf33ec2c2ad3b3a1884571f69.sol",
+ "ts": "2026-12-15T13:53:03",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "dos",
+  "lines": [
+   135
+  ],
+  "reason": "ABIResolver.ABI 中 contentType 左移未限制 contentTypes 上限，可能溢出为 0 导致无限循环并造成拒绝服务。"
+ },
+ "latency_s": 76.31,
+ "usage": {
+  "in": 3675,
+  "out": 9412
+ },
+ "cost_cny": 0.028352,
+ "peak_mult": 1.0
+}

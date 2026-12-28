@@ -1,0 +1,26 @@
+{
+ "model_key": "ark/doubao-seed-2-1-lite-260915",
+ "file": "data/main/solidifi/tod/buggy_17.sol",
+ "ts": "2026-12-14T03:35:29",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "integer overflow",
+  "lines": [
+   505,
+   506
+  ],
+  "reason": "burnFrom函数未使用SafeMath库的sub方法处理余额和授权额度的减法运算，存在整数下溢漏洞，攻击者可通过该漏洞超额销毁代币。"
+ },
+ "latency_s": 2.2,
+ "usage": {
+  "in": 5865,
+  "out": 67
+ },
+ "cost_cny": null,
+ "peak_mult": 1.0
+}

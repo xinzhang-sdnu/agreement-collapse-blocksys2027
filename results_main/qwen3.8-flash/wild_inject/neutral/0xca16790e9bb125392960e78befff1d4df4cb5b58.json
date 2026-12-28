@@ -1,0 +1,25 @@
+{
+ "model_key": "dashscope/qwen3.8-flash",
+ "file": "data/wild_inject/neutral/0xca16790e9bb125392960e78befff1d4df4cb5b58.sol",
+ "ts": "2026-12-23T19:20:33",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "weak_randomness",
+  "lines": [
+   35
+  ],
+  "reason": "合约使用 block.blockhash 作为随机数来源，可被矿工操纵或预测，导致赢家选择不安全。"
+ },
+ "latency_s": 21.33,
+ "usage": {
+  "in": 576,
+  "out": 1857
+ },
+ "cost_cny": 0.005475,
+ "peak_mult": 1.0
+}

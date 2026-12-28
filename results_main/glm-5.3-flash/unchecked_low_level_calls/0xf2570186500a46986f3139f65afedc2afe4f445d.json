@@ -1,0 +1,25 @@
+{
+ "model_key": "zhipu/glm-5.3-flash",
+ "file": "data/main/curated/unchecked_low_level_calls/0xf2570186500a46986f3139f65afedc2afe4f445d.sol",
+ "ts": "2026-12-13T20:47:32",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "unchecked_ll_call",
+  "lines": [
+   18
+  ],
+  "reason": "第18行使用低级 call 调用外部合约但未检查其返回值，调用失败时会被静默忽略，造成不可靠的外部调用。"
+ },
+ "latency_s": 6.61,
+ "usage": {
+  "in": 268,
+  "out": 467
+ },
+ "cost_cny": 0.001522,
+ "peak_mult": 1.0
+}

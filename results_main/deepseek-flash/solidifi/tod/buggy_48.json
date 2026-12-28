@@ -1,0 +1,38 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/main/solidifi/tod/buggy_48.sol",
+ "ts": "2026-12-13T21:22:41",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "backdoor",
+  "lines": [
+   48,
+   49,
+   51,
+   53,
+   57,
+   59,
+   170,
+   173,
+   176,
+   177,
+   178,
+   181,
+   185,
+   186
+  ],
+  "reason": "合约中注入了可疑的 play_TOD/getReward_TOD 和 setReward_TOD/claimReward_TOD 后门函数，存在任意用户设置 winner 并提取资金的风险。"
+ },
+ "latency_s": 65.3,
+ "usage": {
+  "in": 5519,
+  "out": 21099
+ },
+ "cost_cny": 0.089915,
+ "peak_mult": 1.0
+}

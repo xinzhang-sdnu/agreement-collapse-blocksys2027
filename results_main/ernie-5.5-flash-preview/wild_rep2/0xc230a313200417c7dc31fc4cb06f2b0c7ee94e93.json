@@ -1,0 +1,25 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/wild_truth73/0xc230a313200417c7dc31fc4cb06f2b0c7ee94e93.sol",
+ "ts": "2026-12-23T16:32:49",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "race_condition",
+  "lines": [
+   176
+  ],
+  "reason": "approve 直接覆盖旧授权额度，存在授权竞争导致双重花费的风险"
+ },
+ "latency_s": 43.67,
+ "usage": {
+  "in": 2082,
+  "out": 11522
+ },
+ "cost_cny": 0.09634,
+ "peak_mult": 1.0
+}

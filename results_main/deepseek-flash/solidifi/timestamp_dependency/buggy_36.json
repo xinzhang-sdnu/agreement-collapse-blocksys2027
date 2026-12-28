@@ -1,0 +1,38 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/main/solidifi/timestamp_dependency/buggy_36.sol",
+ "ts": "2026-12-13T20:43:39",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "timestamp_dependence",
+  "lines": [
+   83,
+   84,
+   93,
+   94,
+   108,
+   109,
+   213,
+   214,
+   351,
+   352,
+   424,
+   425,
+   491,
+   492
+  ],
+  "reason": "多个公开函数以 block.timestamp/now 取模作为条件并转账合约全部余额，攻击者可择机触发耗尽资金。"
+ },
+ "latency_s": 27.63,
+ "usage": {
+  "in": 5223,
+  "out": 9462
+ },
+ "cost_cny": 0.043071,
+ "peak_mult": 1.0
+}

@@ -1,0 +1,25 @@
+{
+ "model_key": "dashscope/qwen3.8-flash",
+ "file": "data/main/curated/short_addresses/short_address_example.sol",
+ "ts": "2026-12-12T11:01:46",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "short_address",
+  "lines": [
+   18
+  ],
+  "reason": "sendCoin 未校验 to 地址长度，可能遭受 ERC20 短地址攻击导致转账金额被篡改。"
+ },
+ "latency_s": 6.72,
+ "usage": {
+  "in": 375,
+  "out": 681
+ },
+ "cost_cny": 0.002139,
+ "peak_mult": 1.0
+}

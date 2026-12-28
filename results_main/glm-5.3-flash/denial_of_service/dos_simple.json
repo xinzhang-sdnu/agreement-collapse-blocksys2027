@@ -1,0 +1,26 @@
+{
+ "model_key": "zhipu/glm-5.3-flash",
+ "file": "data/main/curated/denial_of_service/dos_simple.sol",
+ "ts": "2026-12-12T10:59:09",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "denial_of_service",
+  "lines": [
+   17,
+   18
+  ],
+  "reason": "每次调用循环向数组追加350个元素且数组持续增长至1500，最终 Gas 消耗超过区块上限导致交易失败造成拒绝服务"
+ },
+ "latency_s": 6.64,
+ "usage": {
+  "in": 250,
+  "out": 472
+ },
+ "cost_cny": 0.001522,
+ "peak_mult": 1.0
+}

@@ -1,0 +1,56 @@
+{
+ "contract": "0xecd570bbf74761b960fa04cc10fe2c4e86ffda36",
+ "solc": "0.4.18",
+ "state": "ok",
+ "issues": [
+  {
+   "severity": "Medium",
+   "title": "Exception State",
+   "swc-id": "110",
+   "function": "transferOwnership(address)",
+   "lineno": 65
+  },
+  {
+   "severity": "Medium",
+   "title": "Exception State",
+   "swc-id": "110",
+   "function": "transferOwnership(address)",
+   "lineno": 65
+  },
+  {
+   "severity": "Low",
+   "title": "Dependence on predictable environment variable",
+   "swc-id": "116",
+   "function": "stop()",
+   "lineno": 214
+  },
+  {
+   "severity": "Medium",
+   "title": "Exception State",
+   "swc-id": "110",
+   "function": "stop()",
+   "lineno": 211
+  },
+  {
+   "severity": "Medium",
+   "title": "Exception State",
+   "swc-id": "110",
+   "function": "transferFrom(address,address,uint256)",
+   "lineno": 84
+  },
+  {
+   "severity": "Medium",
+   "title": "Exception State",
+   "swc-id": "110",
+   "function": "burn(uint256,string)",
+   "lineno": 195
+  },
+  {
+   "severity": "Medium",
+   "title": "Exception State",
+   "swc-id": "110",
+   "function": "transferOwnership(address)",
+   "lineno": 65
+  }
+ ]
+}

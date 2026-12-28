@@ -1,0 +1,48 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/main/solidifi_nl100/tx_origin__buggy_8.sol",
+ "ts": "2026-12-14T10:02:29",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "tx_origin_authentication",
+  "lines": [
+   5,
+   6,
+   47,
+   48,
+   62,
+   63,
+   69,
+   70,
+   74,
+   75,
+   81,
+   82,
+   88,
+   89,
+   95,
+   96,
+   112,
+   113,
+   135,
+   136,
+   167,
+   168,
+   194,
+   195
+  ],
+  "reason": "多处使用 tx.origin 与调用者可控参数比较来做权限校验，攻击者可传入自身地址通过校验并调用 withdrawAll/sendto/transferTo 等函数转走合约余额。"
+ },
+ "latency_s": 50.24,
+ "usage": {
+  "in": 2687,
+  "out": 13081
+ },
+ "cost_cny": 0.110022,
+ "peak_mult": 2.0
+}

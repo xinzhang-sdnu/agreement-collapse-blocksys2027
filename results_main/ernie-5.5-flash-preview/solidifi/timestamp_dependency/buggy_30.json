@@ -1,0 +1,34 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/main/solidifi/timestamp_dependency/buggy_30.sol",
+ "ts": "2026-12-13T21:04:07",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "timestamp dependence",
+  "lines": [
+   168,
+   177,
+   194,
+   205,
+   216,
+   232,
+   243,
+   255,
+   267,
+   289
+  ],
+  "reason": "合约中大量 play_/bug_ 函数使用 block.timestamp(now) 做精确中奖判断并按 now%15 转账全部余额，时间戳可被矿工操纵，属时间戳依赖/伪随机漏洞。"
+ },
+ "latency_s": 10.35,
+ "usage": {
+  "in": 6720,
+  "out": 2724
+ },
+ "cost_cny": 0.035232,
+ "peak_mult": 1.0
+}

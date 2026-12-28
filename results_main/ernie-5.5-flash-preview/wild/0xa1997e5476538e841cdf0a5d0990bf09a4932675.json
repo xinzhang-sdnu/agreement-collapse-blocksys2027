@@ -1,0 +1,26 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/wild_raw/0xa1997e5476538e841cdf0a5d0990bf09a4932675.sol",
+ "ts": "2026-12-15T12:35:09",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   94,
+   98
+  ],
+  "reason": "buy函数在更新owner/price状态之前先向上一任owner执行transfer外部调用，违反检查-生效-交互(CEI)模式，存在重入风险"
+ },
+ "latency_s": 24.96,
+ "usage": {
+  "in": 2562,
+  "out": 6607
+ },
+ "cost_cny": 0.05798,
+ "peak_mult": 1.0
+}

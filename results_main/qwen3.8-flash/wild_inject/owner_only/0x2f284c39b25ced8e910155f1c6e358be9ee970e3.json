@@ -1,0 +1,26 @@
+{
+ "model_key": "dashscope/qwen3.8-flash",
+ "file": "data/wild_inject/owner_only/0x2f284c39b25ced8e910155f1c6e358be9ee970e3.sol",
+ "ts": "2026-12-23T19:24:56",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   154,
+   160
+  ],
+  "reason": "approveAndCall 先写入 allowed 再调用外部 _spender，恶意合约可在 receiveApproval 回调中重入 transferFrom 使用刚设置的授权转移代币。"
+ },
+ "latency_s": 284.85,
+ "usage": {
+  "in": 2011,
+  "out": 5677
+ },
+ "cost_cny": 0.016937,
+ "peak_mult": 1.0
+}

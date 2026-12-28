@@ -1,0 +1,63 @@
+{
+ "contract": "0x7dc69e8d98dd1e2b876cda39e50312dcd47ea7c7",
+ "solc": "0.4.11",
+ "state": "ok",
+ "issues": [
+  {
+   "severity": "Medium",
+   "title": "Exception State",
+   "swc-id": "110",
+   "function": "fallback",
+   "lineno": 7
+  },
+  {
+   "severity": "Medium",
+   "title": "Exception State",
+   "swc-id": "110",
+   "function": "constructor",
+   "lineno": 7
+  },
+  {
+   "severity": "Medium",
+   "title": "Exception State",
+   "swc-id": "110",
+   "function": "constructor",
+   "lineno": 61
+  },
+  {
+   "severity": "Medium",
+   "title": "Exception State",
+   "swc-id": "110",
+   "function": "constructor",
+   "lineno": 195
+  },
+  {
+   "severity": "Medium",
+   "title": "Exception State",
+   "swc-id": "110",
+   "function": "constructor",
+   "lineno": 100
+  },
+  {
+   "severity": "Medium",
+   "title": "Exception State",
+   "swc-id": "110",
+   "function": "totalSupply()",
+   "lineno": 39
+  },
+  {
+   "severity": "Medium",
+   "title": "Exception State",
+   "swc-id": "110",
+   "function": "fallback",
+   "lineno": 100
+  },
+  {
+   "severity": "Medium",
+   "title": "Exception State",
+   "swc-id": "110",
+   "function": "fallback",
+   "lineno": 184
+  }
+ ]
+}

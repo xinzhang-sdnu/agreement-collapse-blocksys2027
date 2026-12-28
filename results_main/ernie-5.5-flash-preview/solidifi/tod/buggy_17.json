@@ -1,0 +1,28 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/main/solidifi/tod/buggy_17.sol",
+ "ts": "2026-12-14T09:33:24",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   55,
+   63,
+   86,
+   174
+  ],
+  "reason": "setReward_TODxx、claimReward_TODxx 与 getReward_TODxx 在更新 reward/claimed/winner 状态变量之前就直接向外部地址转账，攻击者合约可在回调中重入，重复领取奖励并掏空合约余额。"
+ },
+ "latency_s": 16.11,
+ "usage": {
+  "in": 4671,
+  "out": 6067
+ },
+ "cost_cny": 0.057878,
+ "peak_mult": 1.0
+}

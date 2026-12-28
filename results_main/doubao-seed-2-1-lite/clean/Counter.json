@@ -1,0 +1,23 @@
+{
+ "model_key": "ark/doubao-seed-2-1-lite-260915",
+ "file": "data/main/clean/Counter.sol",
+ "ts": "2026-12-13T17:15:17",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": false,
+  "type": null,
+  "lines": [],
+  "reason": "合约逻辑简单清晰，无外部调用、无权限控制问题、无整数溢出风险，不存在安全漏洞。"
+ },
+ "latency_s": 1.58,
+ "usage": {
+  "in": 389,
+  "out": 44
+ },
+ "cost_cny": null,
+ "peak_mult": 1.0
+}

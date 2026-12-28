@@ -1,0 +1,40 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/main/solidifi/overflow_underflow/buggy_25.sol",
+ "ts": "2026-12-13T17:21:54",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "integer_overflow",
+  "lines": [
+   16,
+   46,
+   88,
+   109,
+   125,
+   126,
+   127,
+   175,
+   176,
+   177,
+   277,
+   278,
+   279,
+   290,
+   291,
+   292
+  ],
+  "reason": "多个函数未使用 SafeMath，lockTime 加法与 balances 减法存在溢出/下溢，可绕过检查并非法转移或提取资金。"
+ },
+ "latency_s": 23.02,
+ "usage": {
+  "in": 3941,
+  "out": 5982
+ },
+ "cost_cny": 0.027869,
+ "peak_mult": 1.0
+}

@@ -1,0 +1,29 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/main/solidifi/overflow_underflow/buggy_27.sol",
+ "ts": "2026-12-13T17:23:38",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "integer_overflow",
+  "lines": [
+   56,
+   67,
+   88,
+   136,
+   144
+  ],
+  "reason": "合约大量 uint8 运算与 uint 锁仓时间累加未做溢出检查（如 bug_intou40 的 uint8 相加、transfer_intou34 的无符号减法、increaseLockTime_intou21 的 +=），可造成整数溢出/下溢。}</ernie:think>{"
+ },
+ "latency_s": 5.31,
+ "usage": {
+  "in": 5358,
+  "out": 1536
+ },
+ "cost_cny": 0.023004,
+ "peak_mult": 1.0
+}

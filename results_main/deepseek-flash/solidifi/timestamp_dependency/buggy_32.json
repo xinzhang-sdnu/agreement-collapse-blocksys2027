@@ -1,0 +1,33 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/main/solidifi/timestamp_dependency/buggy_32.sol",
+ "ts": "2026-12-13T20:42:21",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "timestamp_dependence",
+  "lines": [
+   52,
+   54,
+   55,
+   62,
+   104,
+   105,
+   111,
+   119,
+   120
+  ],
+  "reason": "合约中大量注入的 bug_tmstmp*/play_tmstmp* 函数依赖 block.timestamp/now（如 now % 15 == 0 或 startTime + 5 days == block.timestamp）进行逻辑判断和转账，可被矿工/攻击者操纵时间戳来触发并转走合约余额（后门）。"
+ },
+ "latency_s": 5.65,
+ "usage": {
+  "in": 2806,
+  "out": 1926
+ },
+ "cost_cny": 0.01051,
+ "peak_mult": 1.0
+}

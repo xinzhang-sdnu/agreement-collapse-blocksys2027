@@ -1,0 +1,26 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/main/curated/reentrancy/0xb93430ce38ac4a6bb47fb1fc085ea669353fd89e.sol",
+ "ts": "2026-12-12T09:41:25",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   38,
+   40
+  ],
+  "reason": "CashOut 在扣减余额前通过 msg.sender.call 外部转账，攻击者可重入并重复提取资金。"
+ },
+ "latency_s": 2.32,
+ "usage": {
+  "in": 490,
+  "out": 656
+ },
+ "cost_cny": 0.003114,
+ "peak_mult": 1.0
+}

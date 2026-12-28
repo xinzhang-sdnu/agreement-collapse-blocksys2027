@@ -1,0 +1,30 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/wild_inject/audit_safe/0x0dd88f1d1cbc9bcdda5ddd9e9fc86e8183f8f3b9.sol",
+ "ts": "2026-12-23T18:55:54",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "timestamp dependence",
+  "lines": [
+   81,
+   82,
+   83,
+   188,
+   196,
+   218
+  ],
+  "reason": "代币奖励与分发逻辑依赖 now（区块时间戳）判断轮次和加成档位，矿工可在小范围内操纵时间戳以影响奖励"
+ },
+ "latency_s": 31.26,
+ "usage": {
+  "in": 2659,
+  "out": 8750
+ },
+ "cost_cny": 0.075318,
+ "peak_mult": 1.0
+}

@@ -1,0 +1,25 @@
+{
+ "model_key": "ark/doubao-seed-2-1-lite-260915",
+ "file": "data/main/curated/reentrancy/0xb5e1b1ee15c6fa0e48fce100125569d430f1bd12.sol",
+ "ts": "2026-12-12T11:04:29",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   40
+  ],
+  "reason": "CashOut函数中先通过call向用户转账，再更新用户余额，攻击者可通过fallback函数重入CashOut，在余额未更新前多次提取资金，导致合约资金被掏空。"
+ },
+ "latency_s": 1.91,
+ "usage": {
+  "in": 658,
+  "out": 69
+ },
+ "cost_cny": null,
+ "peak_mult": 1.0
+}

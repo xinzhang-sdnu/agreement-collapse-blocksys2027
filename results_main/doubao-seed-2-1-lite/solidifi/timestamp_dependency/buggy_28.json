@@ -1,0 +1,30 @@
+{
+ "model_key": "ark/doubao-seed-2-1-lite-260915",
+ "file": "data/main/solidifi/timestamp_dependency/buggy_28.sol",
+ "ts": "2026-12-14T01:37:55",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "business logic",
+  "lines": [
+   100,
+   120,
+   150,
+   170,
+   190,
+   210
+  ],
+  "reason": "合约中存在多个带硬编码中奖逻辑的付费函数，用户支付10以太参与时，若区块时间戳满足特定条件即可转走合约全部余额，属于恶意业务逻辑漏洞。"
+ },
+ "latency_s": 122.55,
+ "usage": {
+  "in": 3948,
+  "out": 93
+ },
+ "cost_cny": null,
+ "peak_mult": 1.0
+}

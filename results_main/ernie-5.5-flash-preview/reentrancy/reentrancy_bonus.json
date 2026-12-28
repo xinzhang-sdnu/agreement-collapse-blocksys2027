@@ -1,0 +1,25 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/main/curated/reentrancy/reentrancy_bonus.sol",
+ "ts": "2026-12-12T10:53:21",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   28
+  ],
+  "reason": "getFirstWithdrawalBonus 在设置 claimedBonus 之前调用 withdrawReward 发起外部调用，攻击者可重入重复领取奖励。"
+ },
+ "latency_s": 2.94,
+ "usage": {
+  "in": 380,
+  "out": 689
+ },
+ "cost_cny": 0.006272,
+ "peak_mult": 1.0
+}

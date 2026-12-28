@@ -1,0 +1,25 @@
+{
+ "model_key": "ark/doubao-seed-2-1-lite-THINKING",
+ "file": "data/main/curated/access_control/wallet_04_confused_sign.sol",
+ "ts": "2026-12-17T13:29:19",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "unprotected_ether_withdrawal",
+  "lines": [
+   30
+  ],
+  "reason": "withdraw函数中错误使用>=作为require的比较条件，本应校验提款金额不超过用户自身余额，反而允许提款金额大于等于余额即可通过，导致任何人可提取远超自身余额的以太，耗尽合约资金。"
+ },
+ "latency_s": 100.63,
+ "usage": {
+  "in": 576,
+  "out": 9223
+ },
+ "cost_cny": 0.025363,
+ "peak_mult": 1.0
+}

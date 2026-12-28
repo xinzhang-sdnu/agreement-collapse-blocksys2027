@@ -1,0 +1,29 @@
+{
+ "model_key": "zhipu/glm-5.3-flash",
+ "file": "data/main/solidifi_small/timestamp_dependency__buggy_49.sol",
+ "ts": "2026-12-14T10:15:44",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "timestamp dependence",
+  "lines": [
+   11,
+   20,
+   21,
+   32,
+   63
+  ],
+  "reason": "合约以可被矿工操纵的 block.timestamp 决定中奖（如 now % 15 == 0 及精确时间相等判断），中奖者可转走合约全部余额，属于典型的时间戳依赖漏洞"
+ },
+ "latency_s": 30.01,
+ "usage": {
+  "in": 860,
+  "out": 2203
+ },
+ "cost_cny": 0.006856,
+ "peak_mult": 1.0
+}

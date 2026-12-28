@@ -1,0 +1,23 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/wild_raw/0x32b6ddf4912141d1387860606ed4503bf87a6196.sol",
+ "ts": "2026-12-15T10:29:45",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": false,
+  "type": null,
+  "lines": [],
+  "reason": "标准ERC20模板实现，使用SafeMath处理加减乘除，构造函数与合约同名正确初始化并仅执行一次，转账/授权均先校验余额与额度，无重入、整数溢出或权限绕过漏洞。"
+ },
+ "latency_s": 3.93,
+ "usage": {
+  "in": 1375,
+  "out": 411
+ },
+ "cost_cny": 0.006038,
+ "peak_mult": 2.0
+}

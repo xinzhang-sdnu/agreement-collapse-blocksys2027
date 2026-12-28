@@ -1,0 +1,47 @@
+{
+ "model_key": "dashscope/qwen3.8-flash",
+ "file": "data/main/solidifi/reentrancy/buggy_49.sol",
+ "ts": "2026-12-13T23:59:36",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   11,
+   14,
+   21,
+   23,
+   24,
+   29,
+   31,
+   39,
+   40,
+   49,
+   50,
+   61,
+   64,
+   78,
+   82,
+   88,
+   92,
+   98,
+   99,
+   115,
+   119,
+   138,
+   141
+  ],
+  "reason": "多个提款/转账函数在通过 send、transfer 或 call.value 向外部地址转账后才更新余额或状态，攻击合约可在 fallback 中重入重复提取资金。"
+ },
+ "latency_s": 86.91,
+ "usage": {
+  "in": 1502,
+  "out": 9287
+ },
+ "cost_cny": 0.026277,
+ "peak_mult": 1.0
+}

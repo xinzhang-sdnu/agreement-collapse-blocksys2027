@@ -1,0 +1,23 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/main/clean/Counter.sol",
+ "ts": "2026-12-13T17:15:21",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": false,
+  "type": null,
+  "lines": [],
+  "reason": "计数受 immutable cap 限制且函数无外部调用，未发现可触发漏洞。"
+ },
+ "latency_s": 1.66,
+ "usage": {
+  "in": 221,
+  "out": 195
+ },
+ "cost_cny": 0.002002,
+ "peak_mult": 1.0
+}

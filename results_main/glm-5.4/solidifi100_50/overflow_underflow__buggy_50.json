@@ -1,0 +1,33 @@
+{
+ "model_key": "zhipu/glm-5.4",
+ "file": "data/main/solidifi100_50/overflow_underflow__buggy_50.sol",
+ "ts": "2026-12-14T10:13:27",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "integer underflow",
+  "lines": [
+   13,
+   14,
+   15,
+   23,
+   26,
+   28,
+   35,
+   38,
+   40
+  ],
+  "reason": "transfer_undrflow2等函数中uint减法下溢使require(balances-_value>=0)恒为真，可凭空获得巨额余额；同时withdraw_intou系列在lockTime默认为0时任何人都能反复调用提取10wei耗尽合约资金，increaseLockTime还存在整数溢出。"
+ },
+ "latency_s": 41.02,
+ "usage": {
+  "in": 2606,
+  "out": 4095
+ },
+ "cost_cny": 0.135508,
+ "peak_mult": 1.0
+}

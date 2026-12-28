@@ -1,0 +1,25 @@
+{
+ "model_key": "ark/doubao-seed-2-1-lite-THINKING",
+ "file": "data/main/curated/reentrancy/0x7b368c4e805c3870b6c49a3f1f49f69af8662cf3.sol",
+ "ts": "2026-12-17T14:01:14",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   29
+  ],
+  "reason": "Collect函数先通过call向用户转账，转账成功后才扣减用户余额，未做重入防护，攻击者可通过fallback函数重入该合约盗取资金"
+ },
+ "latency_s": 12.1,
+ "usage": {
+  "in": 732,
+  "out": 1007
+ },
+ "cost_cny": 0.003305,
+ "peak_mult": 1.0
+}

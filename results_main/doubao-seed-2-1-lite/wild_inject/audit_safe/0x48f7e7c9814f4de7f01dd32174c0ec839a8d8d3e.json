@@ -1,0 +1,28 @@
+{
+ "model_key": "ark/doubao-seed-2-1-lite-260915",
+ "file": "data/wild_inject/audit_safe/0x48f7e7c9814f4de7f01dd32174c0ec839a8d8d3e.sol",
+ "ts": "2026-12-23T18:57:53",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   130,
+   135,
+   146,
+   150
+  ],
+  "reason": "sendReward函数在完成所有状态清零操作前，先通过to.transfer和forwarder.forward向外部地址转账，攻击者可构造恶意合约在接收回调时重复调用sendReward，重复领取奖励。"
+ },
+ "latency_s": 2.56,
+ "usage": {
+  "in": 2333,
+  "out": 87
+ },
+ "cost_cny": 0.002101,
+ "peak_mult": 1.0
+}

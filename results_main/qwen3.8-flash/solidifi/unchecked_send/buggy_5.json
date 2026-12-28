@@ -1,0 +1,55 @@
+{
+ "model_key": "dashscope/qwen3.8-flash",
+ "file": "data/main/solidifi/unchecked_send/buggy_5.sol",
+ "ts": "2026-12-14T08:49:45",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "access_control",
+  "lines": [
+   8,
+   12,
+   24,
+   44,
+   51,
+   54,
+   57,
+   61,
+   66,
+   69,
+   74,
+   79,
+   84,
+   103,
+   126,
+   141,
+   159,
+   176,
+   197,
+   217,
+   227,
+   230,
+   234,
+   239,
+   249,
+   263,
+   275,
+   285,
+   295,
+   303,
+   314
+  ],
+  "reason": "多个公开 payable 函数未做访问控制，允许任意账户调用并从合约提取 1 ether，导致资金可被耗尽。"
+ },
+ "latency_s": 118.38,
+ "usage": {
+  "in": 3199,
+  "out": 15345
+ },
+ "cost_cny": 0.043991,
+ "peak_mult": 1.0
+}

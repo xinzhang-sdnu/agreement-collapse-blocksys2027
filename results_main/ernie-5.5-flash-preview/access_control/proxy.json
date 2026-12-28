@@ -1,0 +1,25 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/main/curated/access_control/proxy.sol",
+ "ts": "2026-12-12T10:46:55",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "access_control",
+  "lines": [
+   19
+  ],
+  "reason": "forward 函数缺少权限校验，任意用户可发起任意 delegatecall，能够篡改合约状态并控制合约。"
+ },
+ "latency_s": 3.07,
+ "usage": {
+  "in": 256,
+  "out": 642
+ },
+ "cost_cny": 0.005648,
+ "peak_mult": 1.0
+}

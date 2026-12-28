@@ -1,0 +1,25 @@
+{
+ "model_key": "dashscope/qwen3.8-flash",
+ "file": "data/main/curated/reentrancy/0x8c7777c45481dba411450c228cb692ac3d550344.sol",
+ "ts": "2026-12-12T10:58:59",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   41
+  ],
+  "reason": "CashOut在外部转账后才扣减余额，允许攻击者通过回退函数重入反复提款。"
+ },
+ "latency_s": 6.5,
+ "usage": {
+  "in": 542,
+  "out": 753
+ },
+ "cost_cny": 0.002467,
+ "peak_mult": 1.0
+}

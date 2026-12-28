@@ -1,0 +1,25 @@
+{
+ "model_key": "dashscope/qwen3.8-flash",
+ "file": "data/main/curated/arithmetic/BECToken.sol",
+ "ts": "2026-12-12T10:49:52",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "integer_overflow",
+  "lines": [
+   264
+  ],
+  "reason": "batchTransfer中uint256(cnt) * _value未做溢出检查，可能整数溢出导致amount小于实际转账总额并绕过余额校验。"
+ },
+ "latency_s": 33.9,
+ "usage": {
+  "in": 2745,
+  "out": 4846
+ },
+ "cost_cny": 0.01528,
+ "peak_mult": 1.0
+}

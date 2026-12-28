@@ -1,0 +1,54 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/main/solidifi/tx_origin/buggy_50.sol",
+ "ts": "2026-12-14T10:21:42",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "tx.origin",
+  "lines": [
+   11,
+   12,
+   17,
+   23,
+   29,
+   30,
+   41,
+   47,
+   53,
+   54,
+   59,
+   79,
+   80,
+   95,
+   96,
+   124,
+   125,
+   141,
+   142,
+   150,
+   151,
+   160,
+   161,
+   170,
+   171,
+   191,
+   192,
+   214,
+   257,
+   267
+  ],
+  "reason": "大量资金转移函数使用 tx.origin 作为授权校验，攻击者可通过钓鱼合约在受害者交易时以其身份掏空合约余额。"
+ },
+ "latency_s": 8.0,
+ "usage": {
+  "in": 1921,
+  "out": 2865
+ },
+ "cost_cny": 0.026762,
+ "peak_mult": 1.0
+}

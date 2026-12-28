@@ -1,0 +1,28 @@
+{
+ "model_key": "zhipu/glm-5.3-flash",
+ "file": "data/main/curated/unchecked_low_level_calls/0x89c1b3807d4c67df034fffb62f3509561218d30b.sol",
+ "ts": "2026-12-13T16:13:52",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "unchecked_low_level_calls",
+  "lines": [
+   162,
+   175,
+   180,
+   192
+  ],
+  "reason": "deliver 函数中 SGX_ADDRESS.send 与 requester/callbackAddr 的低级 call 返回值均未检查，转账失败时费用被永久冻结且状态已提前修改，不会回滚。"
+ },
+ "latency_s": 78.94,
+ "usage": {
+  "in": 2145,
+  "out": 6500
+ },
+ "cost_cny": 0.019916,
+ "peak_mult": 1.0
+}

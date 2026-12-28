@@ -1,0 +1,40 @@
+{
+ "model_key": "ark/doubao-seed-2-1-lite-260915",
+ "file": "data/main/solidifi/reentrancy/buggy_1.sol",
+ "ts": "2026-12-13T21:14:25",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   19,
+   33,
+   50,
+   64,
+   82,
+   90,
+   99,
+   113,
+   126,
+   139,
+   152,
+   166,
+   181,
+   196,
+   210,
+   224
+  ],
+  "reason": "合约中多个函数存在先向用户地址转账、后更新状态变量的逻辑缺陷，攻击者可通过恶意合约的fallback函数重入这些函数，重复提取资金或绕过限制。"
+ },
+ "latency_s": 3.69,
+ "usage": {
+  "in": 3129,
+  "out": 136
+ },
+ "cost_cny": null,
+ "peak_mult": 1.0
+}

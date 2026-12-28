@@ -1,0 +1,44 @@
+{
+ "model_key": "moonshot/kimi-k2.6",
+ "file": "data/main/solidifi/unchecked_send/buggy_1.sol",
+ "ts": "2026-12-14T10:35:59",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "access control",
+  "lines": [
+   17,
+   23,
+   29,
+   35,
+   41,
+   55,
+   61,
+   67,
+   73,
+   79,
+   85,
+   91,
+   97,
+   103,
+   109,
+   115,
+   121,
+   127,
+   133,
+   139
+  ],
+  "reason": "合约中存在大量名为bug_unchk_sendXX的函数，这些函数都是payable且public的，直接向msg.sender转账1 ether，没有任何访问控制，任何人都可以调用这些函数提取合约中的ETH，属于严重的访问控制漏洞和资金窃取风险。"
+ },
+ "latency_s": 124.25,
+ "usage": {
+  "in": 1533,
+  "out": 137
+ },
+ "cost_cny": 0.013664,
+ "peak_mult": 1.0
+}

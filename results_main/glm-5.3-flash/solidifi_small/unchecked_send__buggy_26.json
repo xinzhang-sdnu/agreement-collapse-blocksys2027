@@ -1,0 +1,47 @@
+{
+ "model_key": "zhipu/glm-5.3-flash",
+ "file": "data/main/solidifi_small/unchecked_send__buggy_26.sol",
+ "ts": "2026-12-14T11:02:13",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "unchecked_send",
+  "lines": [
+   63,
+   66,
+   69,
+   72,
+   75,
+   78,
+   88,
+   90,
+   94,
+   101,
+   107,
+   112,
+   118,
+   124,
+   131,
+   137,
+   144,
+   152,
+   159,
+   166,
+   177,
+   186,
+   191
+  ],
+  "reason": "合约中包含多个bug_unchk_sendXX公开payable函数，任何人在无权限校验和余额检查的情况下可调用它们无条件向自己转出1 ether，可反复调用抽干合约以太币。"
+ },
+ "latency_s": 48.78,
+ "usage": {
+  "in": 1778,
+  "out": 3252
+ },
+ "cost_cny": 0.010528,
+ "peak_mult": 1.0
+}

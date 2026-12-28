@@ -1,0 +1,27 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/wild_truth73/0x0dd88f1d1cbc9bcdda5ddd9e9fc86e8183f8f3b9.sol",
+ "ts": "2026-12-23T15:03:38",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "free_tokens",
+  "lines": [
+   217,
+   218,
+   219
+  ],
+  "reason": "getTokens 在 tokens 为 0 时未要求 msg.value 即可免费领取代币"
+ },
+ "latency_s": 74.35,
+ "usage": {
+  "in": 2625,
+  "out": 21184
+ },
+ "cost_cny": 0.174722,
+ "peak_mult": 1.0
+}

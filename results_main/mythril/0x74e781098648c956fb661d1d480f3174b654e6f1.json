@@ -1,0 +1,42 @@
+{
+ "contract": "0x74e781098648c956fb661d1d480f3174b654e6f1",
+ "solc": "0.5.0",
+ "state": "ok",
+ "issues": [
+  {
+   "severity": "Low",
+   "title": "Dependence on predictable environment variable",
+   "swc-id": "116",
+   "function": "constructor",
+   "lineno": 510
+  },
+  {
+   "severity": "Low",
+   "title": "Dependence on predictable environment variable",
+   "swc-id": "116",
+   "function": "lockedHasEnd()",
+   "lineno": 832
+  },
+  {
+   "severity": "Low",
+   "title": "Dependence on predictable environment variable",
+   "swc-id": "116",
+   "function": "getBonusAmount(uint256)",
+   "lineno": 874
+  },
+  {
+   "severity": "Low",
+   "title": "Dependence on predictable environment variable",
+   "swc-id": "116",
+   "function": "lockedTwoHasEnd()",
+   "lineno": 836
+  },
+  {
+   "severity": "Low",
+   "title": "Dependence on predictable environment variable",
+   "swc-id": "116",
+   "function": "isOpen()",
+   "lineno": 536
+  }
+ ]
+}

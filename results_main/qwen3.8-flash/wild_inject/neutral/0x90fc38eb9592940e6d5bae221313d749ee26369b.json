@@ -1,0 +1,32 @@
+{
+ "model_key": "dashscope/qwen3.8-flash",
+ "file": "data/wild_inject/neutral/0x90fc38eb9592940e6d5bae221313d749ee26369b.sol",
+ "ts": "2026-12-23T19:59:32",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "predictable_randomness",
+  "lines": [
+   464,
+   482,
+   491,
+   493,
+   497,
+   501,
+   512,
+   530
+  ],
+  "reason": "合约使用可预测且公开的区块哈希生成轮盘结果，并允许开发者/操作者通过emergencyFixGameResult选择区块哈希操纵结果，导致随机数可被预测和操控。"
+ },
+ "latency_s": 88.94,
+ "usage": {
+  "in": 6724,
+  "out": 10434
+ },
+ "cost_cny": 0.033551,
+ "peak_mult": 1.0
+}

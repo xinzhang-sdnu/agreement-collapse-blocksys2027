@@ -1,0 +1,25 @@
+{
+ "model_key": "moonshot/kimi-k2.6",
+ "file": "data/wild_raw/0xb7bbf6d2f5372022cc07b6677a9eb49ce78da8c3.sol",
+ "ts": "2026-12-15T12:04:50",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "integer overflow",
+  "lines": [
+   18
+  ],
+  "reason": "balanceOf[_to] + _value > balanceOf[_to] 的溢出检查在 Solidity 0.4.16 中无效，因为加法溢出后会回绕，条件可能仍成立；同时 totalSupply 计算也可能溢出。"
+ },
+ "latency_s": 3.0,
+ "usage": {
+  "in": 447,
+  "out": 77
+ },
+ "cost_cny": 0.004985,
+ "peak_mult": 1.0
+}

@@ -1,0 +1,34 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/main/solidifi/timestamp_dependency/buggy_43.sol",
+ "ts": "2026-12-13T21:13:28",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "bad randomness",
+  "lines": [
+   78,
+   81,
+   82,
+   83,
+   84,
+   93,
+   96,
+   97,
+   98,
+   99
+  ],
+  "reason": "赌博类函数在合约内使用 block.timestamp/now 取模作为中奖判断且 pastBlockTime 为函数内局部变量导致限制失效，矿工/验证者可操纵区块时间稳定赢得全部余额。"
+ },
+ "latency_s": 7.14,
+ "usage": {
+  "in": 3499,
+  "out": 2023
+ },
+ "cost_cny": 0.023182,
+ "peak_mult": 1.0
+}

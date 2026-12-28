@@ -1,0 +1,60 @@
+{
+ "model_key": "moonshot/kimi-k2.6",
+ "file": "data/wild_inject/audit_safe/0xbbdcae2930540b3f0a7710479e02d7daedde2fee.sol",
+ "ts": "2026-12-23T18:59:56",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "access control",
+  "lines": [
+   45,
+   46,
+   47,
+   48,
+   49,
+   50,
+   51,
+   52,
+   53,
+   54,
+   55,
+   56,
+   57,
+   58,
+   59,
+   60,
+   61,
+   62,
+   63,
+   64,
+   65,
+   66,
+   67,
+   68,
+   69,
+   70,
+   71,
+   72,
+   73,
+   74,
+   75,
+   76,
+   77,
+   78,
+   79,
+   80
+  ],
+  "reason": "initStats函数中当companies.length>=2时，只有ad==owner才能修改companies[0]，但当companies.length<2时任何地址传入的ad都可以被设为companyWallet，且当a==333时可将owner权限转移给任意ad，缺乏适当的访问控制验证，攻击者可在合约初始化阶段劫持owner权限。"
+ },
+ "latency_s": 6.57,
+ "usage": {
+  "in": 5202,
+  "out": 203
+ },
+ "cost_cny": 0.039294,
+ "peak_mult": 1.0
+}

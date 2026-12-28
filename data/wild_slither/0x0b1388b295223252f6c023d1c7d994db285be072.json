@@ -1,0 +1,566 @@
+{
+  "success": true,
+  "error": null,
+  "results": {
+    "detectors": [
+      {
+        "elements": [
+          {
+            "type": "function",
+            "name": "batchTransfer",
+            "source_mapping": {
+              "start": 2989,
+              "length": 282,
+              "filename_relative": "data/wild_raw/0x0b1388b295223252f6c023d1c7d994db285be072.sol",
+              "filename_absolute": "data/wild_raw/0x0b1388b295223252f6c023d1c7d994db285be072.sol",
+              "filename_short": "data/wild_raw/0x0b1388b295223252f6c023d1c7d994db285be072.sol",
+              "is_dependency": false,
+              "lines": [
+                119,
+                120,
+                121,
+                122,
+                123,
+                124
+              ],
+              "starting_column": 5,
+              "ending_column": 6
+            },
+            "type_specific_fields": {
+              "parent": {
+                "type": "contract",
+                "name": "WesionBusinessFund",
+                "source_mapping": {
+                  "start": 2349,
+                  "length": 1094,
+                  "filename_relative": "data/wild_raw/0x0b1388b295223252f6c023d1c7d994db285be072.sol",
+                  "filename_absolute": "data/wild_raw/0x0b1388b295223252f6c023d1c7d994db285be072.sol",
+                  "filename_short": "data/wild_raw/0x0b1388b295223252f6c023d1c7d994db285be072.sol",
+                  "is_dependency": false,
+                  "lines": [
+                    90,
+                    91,
+                    92,
+                    93,
+                    94,
+                    95,
+                    96,
+                    97,
+                    98,
+                    99,
+                    100,
+                    101,
+                    102,
+                    103,
+                    104,
+                    105,
+                    106,
+                    107,
+                    108,
+                    109,
+                    110,
+                    111,
+                    112,
+                    113,
+                    114,
+                    115,
+                    116,
+                    117,
+                    118,
+                    119,
+                    120,
+                    121,
+                    122,
+                    123,
+                    124,
+                    125,
+                    126,
+                    127,
+                    128,
+                    129,
+                    130,
+                    131,
+                    132,
+                    133
+                  ],
+                  "starting_column": 1,
+                  "ending_column": 0
+                }
+              },
+              "signature": "batchTransfer(address[],uint256[])"
+            }
+          },
+          {
+            "type": "node",
+            "name": "assert(bool)(Wesion.transfer(accounts[i],values[i]))",
+            "source_mapping": {
+              "start": 3205,
+              "length": 47,
+              "filename_relative": "data/wild_raw/0x0b1388b295223252f6c023d1c7d994db285be072.sol",
+              "filename_absolute": "data/wild_raw/0x0b1388b295223252f6c023d1c7d994db285be072.sol",
+              "filename_short": "data/wild_raw/0x0b1388b295223252f6c023d1c7d994db285be072.sol",
+              "is_dependency": false,
+              "lines": [
+                122
+              ],
+              "starting_column": 13,
+              "ending_column": 60
+            },
+            "type_specific_fields": {
+              "parent": {
+                "type": "function",
+                "name": "batchTransfer",
+                "source_mapping": {
+                  "start": 2989,
+                  "length": 282,
+                  "filename_relative": "data/wild_raw/0x0b1388b295223252f6c023d1c7d994db285be072.sol",
+                  "filename_absolute": "data/wild_raw/0x0b1388b295223252f6c023d1c7d994db285be072.sol",
+                  "filename_short": "data/wild_raw/0x0b1388b295223252f6c023d1c7d994db285be072.sol",
+                  "is_dependency": false,
+                  "lines": [
+                    119,
+                    120,
+                    121,
+                    122,
+                    123,
+                    124
+                  ],
+                  "starting_column": 5,
+                  "ending_column": 6
+                },
+                "type_specific_fields": {
+                  "parent": {
+                    "type": "contract",
+                    "name": "WesionBusinessFund",
+                    "source_mapping": {
+                      "start": 2349,
+                      "length": 1094,
+                      "filename_relative": "data/wild_raw/0x0b1388b295223252f6c023d1c7d994db285be072.sol",
+                      "filename_absolute": "data/wild_raw/0x0b1388b295223252f6c023d1c7d994db285be072.sol",
+                      "filename_short": "data/wild_raw/0x0b1388b295223252f6c023d1c7d994db285be072.sol",
+                      "is_dependency": false,
+                      "lines": [
+                        90,
+                        91,
+                        92,
+                        93,
+                        94,
+                        95,
+                        96,
+                        97,
+                        98,
+                        99,
+                        100,
+                        101,
+                        102,
+                        103,
+                        104,
+                        105,
+                        106,
+                        107,
+                        108,
+                        109,
+                        110,
+                        111,
+                        112,
+                        113,
+                        114,
+                        115,
+                        116,
+                        117,
+                        118,
+                        119,
+                        120,
+                        121,
+                        122,
+                        123,
+                        124,
+                        125,
+                        126,
+                        127,
+                        128,
+                        129,
+                        130,
+                        131,
+                        132,
+                        133
+                      ],
+                      "starting_column": 1,
+                      "ending_column": 0
+                    }
+                  },
+                  "signature": "batchTransfer(address[],uint256[])"
+                }
+              }
+            }
+          }
+        ],
+        "description": "WesionBusinessFund.batchTransfer(address[],uint256[]) (data/wild_raw/0x0b1388b295223252f6c023d1c7d994db285be072.sol#119-124) has external calls inside a loop: assert(bool)(Wesion.transfer(accounts[i],values[i])) (data/wild_raw/0x0b1388b295223252f6c023d1c7d994db285be072.sol#122)\n",
+        "markdown": "[WesionBusinessFund.batchTransfer(address[],uint256[])](data/wild_raw/0x0b1388b295223252f6c023d1c7d994db285be072.sol#L119-L124) has external calls inside a loop: [assert(bool)(Wesion.transfer(accounts[i],values[i]))](data/wild_raw/0x0b1388b295223252f6c023d1c7d994db285be072.sol#L122)\n",
+        "first_markdown_element": "data/wild_raw/0x0b1388b295223252f6c023d1c7d994db285be072.sol#L119-L124",
+        "id": "189df7fb5ae6d2b2011e58422b0d7ef41348ce3e74683dc97cfb87e3683fc036",
+        "check": "calls-loop",
+        "impact": "Low",
+        "confidence": "Medium",
+        "reference": "https://github.com/crytic/slither/wiki/Detector-Documentation/#calls-inside-a-loop"
+      },
+      {
+        "elements": [],
+        "description": "solc-0.5.17 is an outdated solc version. Use a more recent version (at least 0.8.0), if possible.\n",
+        "markdown": "solc-0.5.17 is an outdated solc version. Use a more recent version (at least 0.8.0), if possible.\n",
+        "first_markdown_element": "",
+        "id": "4dda8ba93a7fa6a7dc9e0d0cce251b495bd68ba5c0886568c261877884acacfa",
+        "check": "solc-version",
+        "impact": "Informational",
+        "confidence": "High",
+        "reference": "https://github.com/crytic/slither/wiki/Detector-Documentation#incorrect-versions-of-solidity"
+      },
+      {
+        "elements": [
+          {
+            "type": "pragma",
+            "name": "^0.5.7",
+            "source_mapping": {
+              "start": 0,
+              "length": 23,
+              "filename_relative": "data/wild_raw/0x0b1388b295223252f6c023d1c7d994db285be072.sol",
+              "filename_absolute": "data/wild_raw/0x0b1388b295223252f6c023d1c7d994db285be072.sol",
+              "filename_short": "data/wild_raw/0x0b1388b295223252f6c023d1c7d994db285be072.sol",
+              "is_dependency": false,
+              "lines": [
+                1
+              ],
+              "starting_column": 1,
+              "ending_column": 24
+            },
+            "type_specific_fields": {
+              "directive": [
+                "solidity",
+                "^",
+                "0.5",
+                ".7"
+              ]
+            }
+          }
+        ],
+        "description": "Version constraint ^0.5.7 contains known severe issues (https://solidity.readthedocs.io/en/latest/bugs.html)\n\t- DirtyBytesArrayToStorage\n\t- ABIDecodeTwoDimensionalArrayMemory\n\t- KeccakCaching\n\t- EmptyByteArrayCopy\n\t- DynamicArrayCleanup\n\t- ImplicitConstructorCallvalueCheck\n\t- TupleAssignmentMultiStackSlotComponents\n\t- MemoryArrayCreationOverflow\n\t- privateCanBeOverridden\n\t- ABIEncoderV2CalldataStructsWithStaticallySizedAndDynamicallyEncodedMembers\n\t- SignedArrayStorageCopy\n\t- ABIEncoderV2StorageArrayWithMultiSlotElement\n\t- DynamicConstructorArgumentsClippedABIV2\n\t- UninitializedFunctionPointerInConstructor\n\t- IncorrectEventSignatureInLibraries.\nIt is used by:\n\t- ^0.5.7 (data/wild_raw/0x0b1388b295223252f6c023d1c7d994db285be072.sol#1)\n",
+        "markdown": "Version constraint ^0.5.7 contains known severe issues (https://solidity.readthedocs.io/en/latest/bugs.html)\n\t- DirtyBytesArrayToStorage\n\t- ABIDecodeTwoDimensionalArrayMemory\n\t- KeccakCaching\n\t- EmptyByteArrayCopy\n\t- DynamicArrayCleanup\n\t- ImplicitConstructorCallvalueCheck\n\t- TupleAssignmentMultiStackSlotComponents\n\t- MemoryArrayCreationOverflow\n\t- privateCanBeOverridden\n\t- ABIEncoderV2CalldataStructsWithStaticallySizedAndDynamicallyEncodedMembers\n\t- SignedArrayStorageCopy\n\t- ABIEncoderV2StorageArrayWithMultiSlotElement\n\t- DynamicConstructorArgumentsClippedABIV2\n\t- UninitializedFunctionPointerInConstructor\n\t- IncorrectEventSignatureInLibraries.\nIt is used by:\n\t- [^0.5.7](data/wild_raw/0x0b1388b295223252f6c023d1c7d994db285be072.sol#L1)\n",
+        "first_markdown_element": "data/wild_raw/0x0b1388b295223252f6c023d1c7d994db285be072.sol#L1",
+        "id": "59902a10b351a029af88ac7a0124f7c85299d5bd2ec41a297af1d43f6397a7a4",
+        "check": "solc-version",
+        "impact": "Informational",
+        "confidence": "High",
+        "reference": "https://github.com/crytic/slither/wiki/Detector-Documentation#incorrect-versions-of-solidity"
+      },
+      {
+        "elements": [
+          {
+            "type": "variable",
+            "name": "_WesionAddr",
+            "source_mapping": {
+              "start": 3355,
+              "length": 19,
+              "filename_relative": "data/wild_raw/0x0b1388b295223252f6c023d1c7d994db285be072.sol",
+              "filename_absolute": "data/wild_raw/0x0b1388b295223252f6c023d1c7d994db285be072.sol",
+              "filename_short": "data/wild_raw/0x0b1388b295223252f6c023d1c7d994db285be072.sol",
+              "is_dependency": false,
+              "lines": [
+                129
+              ],
+              "starting_column": 31,
+              "ending_column": 50
+            },
+            "type_specific_fields": {
+              "parent": {
+                "type": "function",
+                "name": "setWesionAddress",
+                "source_mapping": {
+                  "start": 3329,
+                  "length": 111,
+                  "filename_relative": "data/wild_raw/0x0b1388b295223252f6c023d1c7d994db285be072.sol",
+                  "filename_absolute": "data/wild_raw/0x0b1388b295223252f6c023d1c7d994db285be072.sol",
+                  "filename_short": "data/wild_raw/0x0b1388b295223252f6c023d1c7d994db285be072.sol",
+                  "is_dependency": false,
+                  "lines": [
+                    129,
+                    130,
+                    131
+                  ],
+                  "starting_column": 5,
+                  "ending_column": 6
+                },
+                "type_specific_fields": {
+                  "parent": {
+                    "type": "contract",
+                    "name": "WesionBusinessFund",
+                    "source_mapping": {
+                      "start": 2349,
+                      "length": 1094,
+                      "filename_relative": "data/wild_raw/0x0b1388b295223252f6c023d1c7d994db285be072.sol",
+                      "filename_absolute": "data/wild_raw/0x0b1388b295223252f6c023d1c7d994db285be072.sol",
+                      "filename_short": "data/wild_raw/0x0b1388b295223252f6c023d1c7d994db285be072.sol",
+                      "is_dependency": false,
+                      "lines": [
+                        90,
+                        91,
+                        92,
+                        93,
+                        94,
+                        95,
+                        96,
+                        97,
+                        98,
+                        99,
+                        100,
+                        101,
+                        102,
+                        103,
+                        104,
+                        105,
+                        106,
+                        107,
+                        108,
+                        109,
+                        110,
+                        111,
+                        112,
+                        113,
+                        114,
+                        115,
+                        116,
+                        117,
+                        118,
+                        119,
+                        120,
+                        121,
+                        122,
+                        123,
+                        124,
+                        125,
+                        126,
+                        127,
+                        128,
+                        129,
+                        130,
+                        131,
+                        132,
+                        133
+                      ],
+                      "starting_column": 1,
+                      "ending_column": 0
+                    }
+                  },
+                  "signature": "setWesionAddress(address)"
+                }
+              }
+            },
+            "additional_fields": {
+              "target": "parameter",
+              "convention": "mixedCase"
+            }
+          }
+        ],
+        "description": "Parameter WesionBusinessFund.setWesionAddress(address)._WesionAddr (data/wild_raw/0x0b1388b295223252f6c023d1c7d994db285be072.sol#129) is not in mixedCase\n",
+        "markdown": "Parameter [WesionBusinessFund.setWesionAddress(address)._WesionAddr](data/wild_raw/0x0b1388b295223252f6c023d1c7d994db285be072.sol#L129) is not in mixedCase\n",
+        "first_markdown_element": "data/wild_raw/0x0b1388b295223252f6c023d1c7d994db285be072.sol#L129",
+        "id": "7beb0c20faaf84f00dfd69abb035ebaf7e770a304f88bd8cb01f90969c886742",
+        "check": "naming-convention",
+        "impact": "Informational",
+        "confidence": "High",
+        "reference": "https://github.com/crytic/slither/wiki/Detector-Documentation#conformance-to-solidity-naming-conventions"
+      },
+      {
+        "elements": [
+          {
+            "type": "variable",
+            "name": "Wesion",
+            "source_mapping": {
+              "start": 2394,
+              "length": 20,
+              "filename_relative": "data/wild_raw/0x0b1388b295223252f6c023d1c7d994db285be072.sol",
+              "filename_absolute": "data/wild_raw/0x0b1388b295223252f6c023d1c7d994db285be072.sol",
+              "filename_short": "data/wild_raw/0x0b1388b295223252f6c023d1c7d994db285be072.sol",
+              "is_dependency": false,
+              "lines": [
+                91
+              ],
+              "starting_column": 5,
+              "ending_column": 25
+            },
+            "type_specific_fields": {
+              "parent": {
+                "type": "contract",
+                "name": "WesionBusinessFund",
+                "source_mapping": {
+                  "start": 2349,
+                  "length": 1094,
+                  "filename_relative": "data/wild_raw/0x0b1388b295223252f6c023d1c7d994db285be072.sol",
+                  "filename_absolute": "data/wild_raw/0x0b1388b295223252f6c023d1c7d994db285be072.sol",
+                  "filename_short": "data/wild_raw/0x0b1388b295223252f6c023d1c7d994db285be072.sol",
+                  "is_dependency": false,
+                  "lines": [
+                    90,
+                    91,
+                    92,
+                    93,
+                    94,
+                    95,
+                    96,
+                    97,
+                    98,
+                    99,
+                    100,
+                    101,
+                    102,
+                    103,
+                    104,
+                    105,
+                    106,
+                    107,
+                    108,
+                    109,
+                    110,
+                    111,
+                    112,
+                    113,
+                    114,
+                    115,
+                    116,
+                    117,
+                    118,
+                    119,
+                    120,
+                    121,
+                    122,
+                    123,
+                    124,
+                    125,
+                    126,
+                    127,
+                    128,
+                    129,
+                    130,
+                    131,
+                    132,
+                    133
+                  ],
+                  "starting_column": 1,
+                  "ending_column": 0
+                }
+              }
+            },
+            "additional_fields": {
+              "target": "variable",
+              "convention": "mixedCase"
+            }
+          }
+        ],
+        "description": "Variable WesionBusinessFund.Wesion (data/wild_raw/0x0b1388b295223252f6c023d1c7d994db285be072.sol#91) is not in mixedCase\n",
+        "markdown": "Variable [WesionBusinessFund.Wesion](data/wild_raw/0x0b1388b295223252f6c023d1c7d994db285be072.sol#L91) is not in mixedCase\n",
+        "first_markdown_element": "data/wild_raw/0x0b1388b295223252f6c023d1c7d994db285be072.sol#L91",
+        "id": "ab226e7278c6242e2ce0281ecde349618c5d8544115f735429defb194d956e5e",
+        "check": "naming-convention",
+        "impact": "Informational",
+        "confidence": "High",
+        "reference": "https://github.com/crytic/slither/wiki/Detector-Documentation#conformance-to-solidity-naming-conventions"
+      },
+      {
+        "elements": [
+          {
+            "type": "function",
+            "name": "batchTransfer",
+            "source_mapping": {
+              "start": 2989,
+              "length": 282,
+              "filename_relative": "data/wild_raw/0x0b1388b295223252f6c023d1c7d994db285be072.sol",
+              "filename_absolute": "data/wild_raw/0x0b1388b295223252f6c023d1c7d994db285be072.sol",
+              "filename_short": "data/wild_raw/0x0b1388b295223252f6c023d1c7d994db285be072.sol",
+              "is_dependency": false,
+              "lines": [
+                119,
+                120,
+                121,
+                122,
+                123,
+                124
+              ],
+              "starting_column": 5,
+              "ending_column": 6
+            },
+            "type_specific_fields": {
+              "parent": {
+                "type": "contract",
+                "name": "WesionBusinessFund",
+                "source_mapping": {
+                  "start": 2349,
+                  "length": 1094,
+                  "filename_relative": "data/wild_raw/0x0b1388b295223252f6c023d1c7d994db285be072.sol",
+                  "filename_absolute": "data/wild_raw/0x0b1388b295223252f6c023d1c7d994db285be072.sol",
+                  "filename_short": "data/wild_raw/0x0b1388b295223252f6c023d1c7d994db285be072.sol",
+                  "is_dependency": false,
+                  "lines": [
+                    90,
+                    91,
+                    92,
+                    93,
+                    94,
+                    95,
+                    96,
+                    97,
+                    98,
+                    99,
+                    100,
+                    101,
+                    102,
+                    103,
+                    104,
+                    105,
+                    106,
+                    107,
+                    108,
+                    109,
+                    110,
+                    111,
+                    112,
+                    113,
+                    114,
+                    115,
+                    116,
+                    117,
+                    118,
+                    119,
+                    120,
+                    121,
+                    122,
+                    123,
+                    124,
+                    125,
+                    126,
+                    127,
+                    128,
+                    129,
+                    130,
+                    131,
+                    132,
+                    133
+                  ],
+                  "starting_column": 1,
+                  "ending_column": 0
+                }
+              },
+              "signature": "batchTransfer(address[],uint256[])"
+            }
+          }
+        ],
+        "description": "batchTransfer(address[],uint256[]) should be declared external:\n\t- WesionBusinessFund.batchTransfer(address[],uint256[]) (data/wild_raw/0x0b1388b295223252f6c023d1c7d994db285be072.sol#119-124)\nMoreover, the following function parameters should change its data location:\naccounts location should be calldata\nvalues location should be calldata\n",
+        "markdown": "batchTransfer(address[],uint256[]) should be declared external:\n\t- [WesionBusinessFund.batchTransfer(address[],uint256[])](data/wild_raw/0x0b1388b295223252f6c023d1c7d994db285be072.sol#L119-L124)\nMoreover, the following function parameters should change its data location:\naccounts location should be calldata\nvalues location should be calldata\n",
+        "first_markdown_element": "data/wild_raw/0x0b1388b295223252f6c023d1c7d994db285be072.sol#L119-L124",
+        "id": "f12ca9b2588772640c05c9b19f4268bf243db219ed275be1f848537fd7718987",
+        "check": "external-function",
+        "impact": "Optimization",
+        "confidence": "High",
+        "reference": "https://github.com/crytic/slither/wiki/Detector-Documentation#public-function-that-could-be-declared-external"
+      }
+    ]
+  }
+}

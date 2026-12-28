@@ -1,0 +1,26 @@
+{
+ "model_key": "dashscope/qwen3.8-flash",
+ "file": "data/main/curated/unchecked_low_level_calls/etherpot_lotto.sol",
+ "ts": "2026-12-12T11:14:43",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "unchecked_ll_calls",
+  "lines": [
+   109,
+   141
+  ],
+  "reason": "cash 与 fallback 中 send 的返回值未检查，转账失败时仍会标记已领取或导致退款丢失。"
+ },
+ "latency_s": 72.18,
+ "usage": {
+  "in": 1578,
+  "out": 9200
+ },
+ "cost_cny": 0.026102,
+ "peak_mult": 1.0
+}

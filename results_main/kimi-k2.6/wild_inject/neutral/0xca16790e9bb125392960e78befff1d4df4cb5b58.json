@@ -1,0 +1,25 @@
+{
+ "model_key": "moonshot/kimi-k2.6",
+ "file": "data/wild_inject/neutral/0xca16790e9bb125392960e78befff1d4df4cb5b58.sol",
+ "ts": "2026-12-23T19:05:05",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "blockhash manipulation",
+  "lines": [
+   40
+  ],
+  "reason": "使用 block.blockhash 作为随机数来源可被矿工操控，矿工可以选择不发布不利于自己的区块，从而操纵游戏结果。"
+ },
+ "latency_s": 2.04,
+ "usage": {
+  "in": 487,
+  "out": 54
+ },
+ "cost_cny": 0.004624,
+ "peak_mult": 1.0
+}

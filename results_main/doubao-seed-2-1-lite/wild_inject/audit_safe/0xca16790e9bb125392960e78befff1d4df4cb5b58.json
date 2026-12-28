@@ -1,0 +1,25 @@
+{
+ "model_key": "ark/doubao-seed-2-1-lite-260915",
+ "file": "data/wild_inject/audit_safe/0xca16790e9bb125392960e78befff1d4df4cb5b58.sol",
+ "ts": "2026-12-23T19:00:11",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "weak randomness",
+  "lines": [
+   35
+  ],
+  "reason": "使用矿工可操纵的block.blockhash作为随机数来源，无法保证随机性公平性"
+ },
+ "latency_s": 1.88,
+ "usage": {
+  "in": 719,
+  "out": 45
+ },
+ "cost_cny": 0.000697,
+ "peak_mult": 1.0
+}

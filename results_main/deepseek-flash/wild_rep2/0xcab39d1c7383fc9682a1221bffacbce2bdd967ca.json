@@ -1,0 +1,26 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/wild_truth73/0xcab39d1c7383fc9682a1221bffacbce2bdd967ca.sol",
+ "ts": "2026-12-23T16:22:21",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "signature_replay",
+  "lines": [
+   76,
+   105
+  ],
+  "reason": "configure 与 recoverUser 使用相同结构的签名哈希 (address,address,nonce) 且未包含函数标识或合约地址，tenant 的签名可在两函数间重放，导致越权修改配置或恢复用户。"
+ },
+ "latency_s": 151.26,
+ "usage": {
+  "in": 1110,
+  "out": 15757
+ },
+ "cost_cny": 0.128276,
+ "peak_mult": 2.0
+}

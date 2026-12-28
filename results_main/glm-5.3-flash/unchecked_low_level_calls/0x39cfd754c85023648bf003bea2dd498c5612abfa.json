@@ -1,0 +1,26 @@
+{
+ "model_key": "zhipu/glm-5.3-flash",
+ "file": "data/main/curated/unchecked_low_level_calls/0x39cfd754c85023648bf003bea2dd498c5612abfa.sol",
+ "ts": "2026-12-12T11:17:32",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "unchecked low-level call",
+  "lines": [
+   44,
+   97
+  ],
+  "reason": "第44行token.call与第97行_addr.call.value的低级调用返回值均未检查，调用失败不会回滚，且第97行在外部转账后才更新Holders余额，可造成账目不一致与重入风险。"
+ },
+ "latency_s": 27.64,
+ "usage": {
+  "in": 559,
+  "out": 1928
+ },
+ "cost_cny": 0.005846,
+ "peak_mult": 1.0
+}

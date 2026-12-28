@@ -1,0 +1,25 @@
+{
+ "model_key": "ark/doubao-seed-2-1-lite-THINKING",
+ "file": "data/main/curated/arithmetic/integer_overflow_mapping_sym_1.sol",
+ "ts": "2026-12-17T13:32:53",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "integer_underflow",
+  "lines": [
+   16
+  ],
+  "reason": "合约使用无内置整数溢出检查的Solidity 0.4.11版本，第16行对默认值为0的mapping元素执行减法操作时会触发无符号整数下溢，攻击者可构造参数生成异常大的数值。"
+ },
+ "latency_s": 36.69,
+ "usage": {
+  "in": 420,
+  "out": 3240
+ },
+ "cost_cny": 0.009084,
+ "peak_mult": 1.0
+}

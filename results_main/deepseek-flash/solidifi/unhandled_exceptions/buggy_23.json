@@ -1,0 +1,37 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/main/solidifi/unhandled_exceptions/buggy_23.sol",
+ "ts": "2026-12-13T22:00:09",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "unchecked_low_level_calls",
+  "lines": [
+   121,
+   126,
+   181,
+   195,
+   256,
+   274,
+   337,
+   353,
+   369,
+   432,
+   442,
+   465,
+   505
+  ],
+  "reason": "多个 public 函数使用 send/call.value 向任意地址转账且未检查返回值、未限制调用者，任意人可转走合约 ETH 或导致资金卡住。"
+ },
+ "latency_s": 28.35,
+ "usage": {
+  "in": 4219,
+  "out": 8969
+ },
+ "cost_cny": 0.040095,
+ "peak_mult": 1.0
+}

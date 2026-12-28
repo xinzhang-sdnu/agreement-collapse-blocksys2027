@@ -1,0 +1,25 @@
+{
+ "model_key": "moonshot/kimi-k2.6",
+ "file": "data/main/curated/access_control/mycontract.sol",
+ "ts": "2026-12-12T10:53:55",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "access_control",
+  "lines": [
+   20
+  ],
+  "reason": "使用tx.origin进行权限校验存在钓鱼攻击风险，恶意合约可诱导用户在不知情的情况下绕过访问控制并调用敏感转账功能。"
+ },
+ "latency_s": 22.26,
+ "usage": {
+  "in": 220,
+  "out": 834
+ },
+ "cost_cny": 0.023948,
+ "peak_mult": 1.0
+}

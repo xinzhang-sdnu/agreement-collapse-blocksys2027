@@ -1,0 +1,28 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/main/solidifi/overflow_underflow/buggy_15.sol",
+ "ts": "2026-12-13T17:17:22",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "integer_underflow",
+  "lines": [
+   26,
+   27,
+   96,
+   97
+  ],
+  "reason": "Solidity 0.5.x 无溢出检查，transfer_intou14/transfer_intou38 中 require(balances - _value >= 0) 恒为真，可下溢任意铸造余额。"
+ },
+ "latency_s": 4.74,
+ "usage": {
+  "in": 2617,
+  "out": 1537
+ },
+ "cost_cny": 0.008765,
+ "peak_mult": 1.0
+}

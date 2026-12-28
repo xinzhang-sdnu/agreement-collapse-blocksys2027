@@ -1,0 +1,26 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/main/curated/reentrancy/0xf015c35649c82f5467c9c74b7f28ee67665aad68.sol",
+ "ts": "2026-12-12T09:41:37",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   29,
+   31
+  ],
+  "reason": "Collect 在扣减余额之前通过 call 向 msg.sender 发送以太币，攻击者可重入并重复提取资金。"
+ },
+ "latency_s": 3.24,
+ "usage": {
+  "in": 550,
+  "out": 904
+ },
+ "cost_cny": 0.004166,
+ "peak_mult": 1.0
+}

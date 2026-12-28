@@ -1,0 +1,52 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/main/solidifi/tx_origin/buggy_15.sol",
+ "ts": "2026-12-14T10:05:38",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "tx.origin",
+  "lines": [
+   14,
+   18,
+   22,
+   23,
+   28,
+   34,
+   35,
+   39,
+   40,
+   46,
+   47,
+   53,
+   54,
+   60,
+   61,
+   81,
+   82,
+   106,
+   107,
+   123,
+   142,
+   143,
+   161,
+   183,
+   184,
+   202,
+   223,
+   224
+  ],
+  "reason": "多个函数使用 tx.origin 作为身份校验，攻击者可诱导受害者发起交易并代为调用转账或提币函数。"
+ },
+ "latency_s": 26.31,
+ "usage": {
+  "in": 2133,
+  "out": 7363
+ },
+ "cost_cny": 0.06317,
+ "peak_mult": 1.0
+}

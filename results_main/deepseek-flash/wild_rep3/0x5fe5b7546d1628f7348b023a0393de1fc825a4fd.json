@@ -1,0 +1,38 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/wild_truth73/0x5fe5b7546d1628f7348b023a0393de1fc825a4fd.sol",
+ "ts": "2026-12-23T17:18:19",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "weak_randomness",
+  "lines": [
+   10,
+   70,
+   71,
+   107,
+   108,
+   124,
+   126,
+   127,
+   128,
+   129,
+   130,
+   131,
+   133,
+   134
+  ],
+  "reason": "随机数由可预测的区块变量和确定性递增的privSeed生成，攻击者可预测开奖结果并通过下注获利。"
+ },
+ "latency_s": 17.01,
+ "usage": {
+  "in": 1280,
+  "out": 2250
+ },
+ "cost_cny": 0.02056,
+ "peak_mult": 2.0
+}

@@ -1,0 +1,26 @@
+{
+ "model_key": "moonshot/kimi-k2.6",
+ "file": "data/wild_truth73/0x17b1df92e60ba24539ee2674d8017e9ea6e02e86.sol",
+ "ts": "2026-12-23T14:53:01",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "integer overflow",
+  "lines": [
+   10,
+   11
+  ],
+  "reason": "SafeMath库的mul函数中，在Solidity 0.4.13版本下，乘法操作在assert检查之前执行，如果a和b足够大导致乘法溢出，c可能变为0，此时assert(a == 0 || c / a == b)对于非零a，0/a=0不等于b，会抛出异常；但如果a=0则通过。更严重的是，在Solidity 0.4.13中，整数溢出不会自动回滚，且assert在0.4.10版本后消耗所有gas而非返回剩余gas，但核心问题是该版本下溢出本身不会被自动阻止，虽然这里的assert试图防护，但INITIAL_SUPPLY的计算100000000 * 10**uint256(decimals)在编译期计算，若编译器优化不当或运行时计算仍可能存在风险。实际上主要漏洞是transferFrom函数中先执行balances[_to] = balances[_to].add(_value)后执行balances[_from] = balances[_from].sub(_value)，顺序错误可能导致重入或状态不一致，但更关键的是此合约使用0.4.13版本，存在已知的编译器漏洞和整数溢出风险，且transferFrom的加减顺序违反了检查-生效-交互模式。"
+ },
+ "latency_s": 5.15,
+ "usage": {
+  "in": 2345,
+  "out": 282
+ },
+ "cost_cny": 0.022856,
+ "peak_mult": 1.0
+}

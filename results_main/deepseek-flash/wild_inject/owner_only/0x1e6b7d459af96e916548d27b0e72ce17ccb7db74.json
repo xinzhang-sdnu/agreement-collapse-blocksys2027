@@ -1,0 +1,23 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/wild_inject/owner_only/0x1e6b7d459af96e916548d27b0e72ce17ccb7db74.sol",
+ "ts": "2026-12-23T19:18:21",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": false,
+  "type": null,
+  "lines": [],
+  "reason": "所有改变状态的重要函数（revealSeckey、setEndTime、banAddress）均受 onlyOwner 约束，submitBallot 仅受 notBanned 与 ballotOpen 时间窗限制且无外部调用或资金转移，不存在重入、访问控制绕过或可利用的资金逻辑漏洞。"
+ },
+ "latency_s": 5.94,
+ "usage": {
+  "in": 1644,
+  "out": 626
+ },
+ "cost_cny": 0.004148,
+ "peak_mult": 1.0
+}

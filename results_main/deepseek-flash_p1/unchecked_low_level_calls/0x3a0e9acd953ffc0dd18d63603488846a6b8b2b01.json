@@ -1,0 +1,26 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/main/curated/unchecked_low_level_calls/0x3a0e9acd953ffc0dd18d63603488846a6b8b2b01.sol",
+ "ts": "2026-12-12T09:43:01",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "unchecked_low_level_call",
+  "lines": [
+   44,
+   97
+  ],
+  "reason": "两处低级 call 的返回值未检查，且 WithdrawToHolder 在外部调用后才更新余额，存在未检查调用与重入风险。"
+ },
+ "latency_s": 3.57,
+ "usage": {
+  "in": 646,
+  "out": 1064
+ },
+ "cost_cny": 0.004902,
+ "peak_mult": 1.0
+}

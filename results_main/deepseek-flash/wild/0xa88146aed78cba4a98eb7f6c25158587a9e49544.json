@@ -1,0 +1,23 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/wild_raw/0xa88146aed78cba4a98eb7f6c25158587a9e49544.sol",
+ "ts": "2026-12-15T10:48:51",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": false,
+  "type": null,
+  "lines": [],
+  "reason": "关键操作均受 onlyOwner/onlyOraclize 保护，safeSend 先校验余额后转账且无状态可被重入利用，未发现可被外部利用的漏洞。"
+ },
+ "latency_s": 51.92,
+ "usage": {
+  "in": 3836,
+  "out": 15756
+ },
+ "cost_cny": 0.13372,
+ "peak_mult": 2.0
+}

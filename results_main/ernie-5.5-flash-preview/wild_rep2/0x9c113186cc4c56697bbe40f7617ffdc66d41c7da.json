@@ -1,0 +1,25 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/wild_truth73/0x9c113186cc4c56697bbe40f7617ffdc66d41c7da.sol",
+ "ts": "2026-12-23T16:24:39",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   53
+  ],
+  "reason": "approveAndCall 在调用外部合约 receiveApproval 时缺乏重入保护，恶意 spender 可重入转移或销毁已授权代币。"
+ },
+ "latency_s": 92.02,
+ "usage": {
+  "in": 1077,
+  "out": 25560
+ },
+ "cost_cny": 0.206634,
+ "peak_mult": 1.0
+}

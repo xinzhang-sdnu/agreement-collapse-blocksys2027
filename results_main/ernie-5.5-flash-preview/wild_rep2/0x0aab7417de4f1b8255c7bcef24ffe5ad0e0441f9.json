@@ -1,0 +1,25 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/wild_truth73/0x0aab7417de4f1b8255c7bcef24ffe5ad0e0441f9.sol",
+ "ts": "2026-12-23T14:52:13",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "incorrect_transfer_amount",
+  "lines": [
+   175
+  ],
+  "reason": "卖出时错误地将 tokenAmount 作为以太币转账金额，应使用 etherAmount，可能导致资金损失或被恶意利用。"
+ },
+ "latency_s": 104.69,
+ "usage": {
+  "in": 2640,
+  "out": 30556
+ },
+ "cost_cny": 0.249728,
+ "peak_mult": 1.0
+}

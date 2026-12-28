@@ -1,0 +1,30 @@
+{
+ "model_key": "dashscope/qwen3.8-flash",
+ "file": "data/wild_raw/0x6ff323e36bfdb20502b23780695f4e77e36cde95.sol",
+ "ts": "2026-12-15T13:35:27",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "external_contract_dependency",
+  "lines": [
+   31,
+   34,
+   37,
+   48,
+   50,
+   53
+  ],
+  "reason": "构造函数依赖外部合约 BranchSender 返回的分支状态，若该外部合约被控制、未部署或未初始化，会导致子钱包分支标记错误并在 distribute 时将资金发往错误分支造成损失。"
+ },
+ "latency_s": 31.32,
+ "usage": {
+  "in": 1134,
+  "out": 3491
+ },
+ "cost_cny": 0.010333,
+ "peak_mult": 1.0
+}

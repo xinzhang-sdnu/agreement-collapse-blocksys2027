@@ -1,0 +1,23 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/main/clean/Crowdfunding.sol",
+ "ts": "2026-12-13T17:15:16",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": false,
+  "type": null,
+  "lines": [],
+  "reason": "合约采用检查-生效-交互模式，先更新状态再外部调用，未发现可重入或其他可利用漏洞。"
+ },
+ "latency_s": 15.94,
+ "usage": {
+  "in": 458,
+  "out": 3232
+ },
+ "cost_cny": 0.013386,
+ "peak_mult": 1.0
+}

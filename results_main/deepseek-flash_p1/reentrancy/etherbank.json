@@ -1,0 +1,26 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/main/curated/reentrancy/etherbank.sol",
+ "ts": "2026-12-12T09:41:41",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   21,
+   22
+  ],
+  "reason": "合约在通过 call.value 向 msg.sender 转账后，才把余额清零，攻击者可在转账回调中重入 withdrawBalance 反复提款。"
+ },
+ "latency_s": 1.72,
+ "usage": {
+  "in": 336,
+  "out": 340
+ },
+ "cost_cny": 0.001696,
+ "peak_mult": 1.0
+}

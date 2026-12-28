@@ -1,0 +1,25 @@
+{
+ "model_key": "dashscope/qwen3.8-flash",
+ "file": "data/main/curated/unchecked_low_level_calls/0x4b71ad9c1a84b9b643aa54fdd66e2dec96e8b152.sol",
+ "ts": "2026-12-12T11:05:37",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "unchecked_low_level_calls",
+  "lines": [
+   17
+  ],
+  "reason": "低层 call 的返回值未检查，外部调用失败时函数仍返回 true，可能导致静默失败或不可预期行为。"
+ },
+ "latency_s": 7.65,
+ "usage": {
+  "in": 311,
+  "out": 694
+ },
+ "cost_cny": 0.002123,
+ "peak_mult": 1.0
+}

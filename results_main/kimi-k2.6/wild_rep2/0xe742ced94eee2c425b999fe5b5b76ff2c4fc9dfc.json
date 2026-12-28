@@ -1,0 +1,25 @@
+{
+ "model_key": "moonshot/kimi-k2.6",
+ "file": "data/wild_truth73/0xe742ced94eee2c425b999fe5b5b76ff2c4fc9dfc.sol",
+ "ts": "2026-12-23T14:59:35",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "access control",
+  "lines": [
+   153
+  ],
+  "reason": "transferOwnership函数未验证_newOwner是否为非零地址，可能导致owner被意外设置为0地址，造成合约所有权永久丢失且无法恢复。"
+ },
+ "latency_s": 1.87,
+ "usage": {
+  "in": 1632,
+  "out": 56
+ },
+ "cost_cny": 0.01212,
+ "peak_mult": 1.0
+}

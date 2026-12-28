@@ -1,0 +1,23 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/wild_raw/0x2c0dc2eff28cfec70c8f52a120f6670128c3abe4.sol",
+ "ts": "2026-12-15T12:06:29",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": false,
+  "type": null,
+  "lines": [],
+  "reason": "未发现可被外部用户利用的重入、权限或算术溢出漏洞，转账和额度扣减均有校验。"
+ },
+ "latency_s": 12.21,
+ "usage": {
+  "in": 1034,
+  "out": 2953
+ },
+ "cost_cny": 0.025692,
+ "peak_mult": 1.0
+}

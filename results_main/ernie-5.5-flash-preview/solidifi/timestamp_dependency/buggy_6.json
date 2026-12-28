@@ -1,0 +1,28 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/main/solidifi/timestamp_dependency/buggy_6.sol",
+ "ts": "2026-12-14T09:28:46",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "bad_randomness",
+  "lines": [
+   100,
+   102,
+   103,
+   104
+  ],
+  "reason": "pastBlockTime 是函数内局部变量而非状态变量（每笔交易都重置为0），使“每区块仅一次下注”的限制形同虚设，且赢家由可被矿工操纵的 block.timestamp % 15 决定，10 ether 奖金 Also 因缺少提款函数而被永久锁定。"
+ },
+ "latency_s": 8.46,
+ "usage": {
+  "in": 2511,
+  "out": 2431
+ },
+ "cost_cny": 0.02447,
+ "peak_mult": 1.0
+}

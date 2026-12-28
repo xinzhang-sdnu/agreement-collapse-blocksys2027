@@ -1,0 +1,26 @@
+{
+ "model_key": "moonshot/kimi-k2.6-thinking",
+ "file": "data/main/curated/unchecked_low_level_calls/0x9d06cbafa865037a01d322d3f4222fa3e04e5488.sol",
+ "ts": "2026-12-17T16:26:18",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "unchecked-low-level-calls",
+  "lines": [
+   54,
+   65
+  ],
+  "reason": "合约中owner2.send()与owner.send()的返回值均未被检查，若接收地址转账失败交易不会回滚，可能导致资金损失或状态不一致。"
+ },
+ "latency_s": 198.4,
+ "usage": {
+  "in": 760,
+  "out": 3322
+ },
+ "cost_cny": 0.094634,
+ "peak_mult": 1.0
+}

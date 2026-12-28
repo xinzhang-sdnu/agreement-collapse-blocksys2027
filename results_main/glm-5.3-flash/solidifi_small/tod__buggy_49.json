@@ -1,0 +1,57 @@
+{
+ "model_key": "zhipu/glm-5.3-flash",
+ "file": "data/main/solidifi_small/tod__buggy_49.sol",
+ "ts": "2026-12-14T10:59:49",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "tod",
+  "lines": [
+   11,
+   19,
+   23,
+   31,
+   39,
+   43,
+   50,
+   58,
+   62,
+   67,
+   75,
+   77,
+   83,
+   91,
+   93,
+   102,
+   110,
+   112,
+   125,
+   133,
+   137,
+   142,
+   150,
+   152,
+   159,
+   167,
+   171,
+   185,
+   193,
+   195,
+   212,
+   220,
+   222
+  ],
+  "reason": "合约存在交易顺序依赖(TOD)竞态漏洞：任何人可抢先调用claimReward领取奖励，且猜谜谜底'hello'完全可预测，任意攻击者可将自身设为winner获取转账资金。"
+ },
+ "latency_s": 112.29,
+ "usage": {
+  "in": 1535,
+  "out": 7642
+ },
+ "cost_cny": 0.022626,
+ "peak_mult": 1.0
+}

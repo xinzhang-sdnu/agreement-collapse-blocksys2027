@@ -1,0 +1,25 @@
+{
+ "model_key": "moonshot/kimi-k2.6",
+ "file": "data/main/solidifi/overflow_underflow/buggy_31.sol",
+ "ts": "2026-12-14T00:24:51",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "signature replay",
+  "lines": [
+   310
+  ],
+  "reason": "execute函数中的哈希计算未包含nonce或链ID等唯一标识，导致同一签名可被重放多次；同时未验证_to地址，签名可能被用于不同场景。"
+ },
+ "latency_s": 2.67,
+ "usage": {
+  "in": 2824,
+  "out": 62
+ },
+ "cost_cny": 0.02003,
+ "peak_mult": 1.0
+}

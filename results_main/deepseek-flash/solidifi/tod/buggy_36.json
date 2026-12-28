@@ -1,0 +1,33 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/main/solidifi/tod/buggy_36.sol",
+ "ts": "2026-12-13T21:11:55",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "governance_attack",
+  "lines": [
+   831,
+   838,
+   841,
+   843,
+   880,
+   894,
+   896,
+   906,
+   913
+  ],
+  "reason": "vote() 只登记投票人，但投票权重是在 executeProposal() 执行时按投票人当时的代币余额计算，因此同一批代币可分散到多个地址重复投票（或通过闪电贷借入大量代币），从而操纵任意提案通过，并通过 p.recipient.call.value(p.amount) 转走合约资金；此外 executeProposal 未校验 p.signedByChairman，主席签名机制可绕过。"
+ },
+ "latency_s": 34.88,
+ "usage": {
+  "in": 6905,
+  "out": 12130
+ },
+ "cost_cny": 0.055425,
+ "peak_mult": 1.0
+}

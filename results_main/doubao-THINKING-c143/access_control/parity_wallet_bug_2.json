@@ -1,0 +1,26 @@
+{
+ "model_key": "ark/doubao-seed-2-1-lite-THINKING",
+ "file": "data/main/curated/access_control/parity_wallet_bug_2.sol",
+ "ts": "2026-12-17T13:22:11",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "access_control",
+  "lines": [
+   226,
+   233
+  ],
+  "reason": "初始化函数仅通过only_uninitialized修饰符保护，若合约部署后未被初始化，任何人可调用initWallet等函数设置自身为所有者，进而控制合约资产"
+ },
+ "latency_s": 119.59,
+ "usage": {
+  "in": 4386,
+  "out": 11074
+ },
+ "cost_cny": 0.033409,
+ "peak_mult": 1.0
+}

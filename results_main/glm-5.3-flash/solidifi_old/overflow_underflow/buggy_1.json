@@ -1,0 +1,32 @@
+{
+ "model_key": "zhipu/glm-5.3-flash",
+ "file": "data/main/solidifi/overflow_underflow/buggy_1.sol",
+ "ts": "2026-12-13T17:15:09",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "integer underflow",
+  "lines": [
+   46,
+   47,
+   60,
+   61,
+   99,
+   100,
+   124,
+   125
+  ],
+  "reason": "transfer_intou系列函数中 require(balances[msg.sender] - _value >= 0) 先做无符号减法再比较，下溢使检查恒为真，余额可被下溢操纵（此外 increaseLockTime_intou13/33 也存在加法溢出绕过时间锁的问题）。"
+ },
+ "latency_s": 61.92,
+ "usage": {
+  "in": 2257,
+  "out": 5321
+ },
+ "cost_cny": 0.016704,
+ "peak_mult": 1.0
+}

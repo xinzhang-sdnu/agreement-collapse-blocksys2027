@@ -1,0 +1,23 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/main/clean_v3/MultisigPayout.sol",
+ "ts": "2026-12-13T20:41:38",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": false,
+  "type": null,
+  "lines": [],
+  "reason": "合约在外部调用前已将 pendingAmount 清零，且提案会重置审批状态，未发现可利用的重入或权限漏洞。"
+ },
+ "latency_s": 53.76,
+ "usage": {
+  "in": 696,
+  "out": 13693
+ },
+ "cost_cny": 0.055468,
+ "peak_mult": 1.0
+}

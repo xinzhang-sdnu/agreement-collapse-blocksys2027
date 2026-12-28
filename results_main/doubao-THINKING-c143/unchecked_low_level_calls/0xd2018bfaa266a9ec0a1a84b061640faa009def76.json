@@ -1,0 +1,28 @@
+{
+ "model_key": "ark/doubao-seed-2-1-lite-THINKING",
+ "file": "data/main/curated/unchecked_low_level_calls/0xd2018bfaa266a9ec0a1a84b061640faa009def76.sol",
+ "ts": "2026-12-17T15:19:03",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "unchecked_call",
+  "lines": [
+   25,
+   26,
+   33,
+   44
+  ],
+  "reason": "Get函数先将全部合约余额转给Owner导致用户资金被侵占，withdraw函数存在硬编码权限后门允许指定地址篡夺所有权，Command函数未检查低级call的返回值存在调用失败不回滚风险。"
+ },
+ "latency_s": 107.67,
+ "usage": {
+  "in": 599,
+  "out": 12089
+ },
+ "cost_cny": 0.03312,
+ "peak_mult": 1.0
+}

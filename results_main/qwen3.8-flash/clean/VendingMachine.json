@@ -1,0 +1,23 @@
+{
+ "model_key": "dashscope/qwen3.8-flash",
+ "file": "data/main/clean/VendingMachine.sol",
+ "ts": "2026-12-13T17:32:53",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": false,
+  "type": null,
+  "lines": [],
+  "reason": "合约对访问控制、库存扣减和支付金额均有检查，外部调用仅向受信任卖家转账且无状态依赖，未发现可利用漏洞。"
+ },
+ "latency_s": 97.94,
+ "usage": {
+  "in": 416,
+  "out": 9368
+ },
+ "cost_cny": 0.025626,
+ "peak_mult": 1.0
+}

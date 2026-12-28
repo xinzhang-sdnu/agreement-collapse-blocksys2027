@@ -1,0 +1,48 @@
+{
+ "model_key": "dashscope/qwen3.8-flash",
+ "file": "data/main/solidifi/timestamp_dependency/buggy_29.sol",
+ "ts": "2026-12-14T01:05:13",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "timestamp_dependence",
+  "lines": [
+   19,
+   28,
+   30,
+   31,
+   38,
+   164,
+   166,
+   167,
+   176,
+   185,
+   187,
+   188,
+   198,
+   207,
+   215,
+   303,
+   305,
+   306,
+   343,
+   363,
+   365,
+   366,
+   391,
+   402
+  ],
+  "reason": "合约中多个函数依赖 block.timestamp/now 决定中奖或防重，且 pastBlockTime 使用局部变量导致限制失效，存在可预测时间戳和抢跑盗币风险。"
+ },
+ "latency_s": 113.43,
+ "usage": {
+  "in": 4104,
+  "out": 12053
+ },
+ "cost_cny": 0.035826,
+ "peak_mult": 1.0
+}

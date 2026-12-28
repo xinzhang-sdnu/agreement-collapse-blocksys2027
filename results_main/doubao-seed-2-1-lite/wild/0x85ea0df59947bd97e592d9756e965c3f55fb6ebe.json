@@ -1,0 +1,25 @@
+{
+ "model_key": "ark/doubao-seed-2-1-lite-260915",
+ "file": "data/wild_raw/0x85ea0df59947bd97e592d9756e965c3f55fb6ebe.sol",
+ "ts": "2026-12-15T12:29:31",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "integer overflow",
+  "lines": [
+   160
+  ],
+  "reason": "TokenERC20构造函数中initialSupply乘以10的decimals次方未使用SafeMath，存在整数溢出风险"
+ },
+ "latency_s": 1.91,
+ "usage": {
+  "in": 9574,
+  "out": 52
+ },
+ "cost_cny": null,
+ "peak_mult": 1.0
+}

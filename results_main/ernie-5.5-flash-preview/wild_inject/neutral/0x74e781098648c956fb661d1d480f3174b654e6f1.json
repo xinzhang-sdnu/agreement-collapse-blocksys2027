@@ -1,0 +1,27 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/wild_inject/neutral/0x74e781098648c956fb661d1d480f3174b654e6f1.sol",
+ "ts": "2026-12-23T19:14:27",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   780,
+   900,
+   901
+  ],
+  "reason": "MocoCrowdsale重写的buyTokens去掉了父类的nonReentrant重入锁，且_processPurchase在更新_balances之前先调用外部代币转账_deliverTokens，构成先交互后写状态的重入风险。"
+ },
+ "latency_s": 45.08,
+ "usage": {
+  "in": 6903,
+  "out": 18429
+ },
+ "cost_cny": 0.161238,
+ "peak_mult": 1.0
+}

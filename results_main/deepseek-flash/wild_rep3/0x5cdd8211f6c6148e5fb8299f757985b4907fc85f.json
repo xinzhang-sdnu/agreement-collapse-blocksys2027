@@ -1,0 +1,23 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/wild_truth73/0x5cdd8211f6c6148e5fb8299f757985b4907fc85f.sol",
+ "ts": "2026-12-23T17:11:45",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": false,
+  "type": null,
+  "lines": [],
+  "reason": "该合约为基于 Zeppelin 标准组件的众筹实现，使用 SafeMath 与标准检查（状态先更新后外部调用、transfer 转发资金、owner 权限与额度校验完备），未发现可被利用的重入、溢出、未检查调用或权限绕过漏洞。"
+ },
+ "latency_s": 60.54,
+ "usage": {
+  "in": 5498,
+  "out": 6255
+ },
+ "cost_cny": 0.061036,
+ "peak_mult": 2.0
+}

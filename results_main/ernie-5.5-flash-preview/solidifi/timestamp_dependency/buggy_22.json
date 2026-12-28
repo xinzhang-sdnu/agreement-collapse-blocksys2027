@@ -1,0 +1,52 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/main/solidifi/timestamp_dependency/buggy_22.sol",
+ "ts": "2026-12-13T20:57:23",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "timestamp",
+  "lines": [
+   81,
+   82,
+   83,
+   84,
+   91,
+   92,
+   93,
+   94,
+   106,
+   107,
+   108,
+   109,
+   211,
+   212,
+   213,
+   214,
+   349,
+   350,
+   351,
+   352,
+   422,
+   423,
+   424,
+   425,
+   488,
+   489,
+   490,
+   491
+  ],
+  "reason": "多个函数依赖 now/block.timestamp 判断中奖并向调用者转移全部余额，区块时间戳可被矿工操纵导致资金被窃取。"
+ },
+ "latency_s": 38.91,
+ "usage": {
+  "in": 4893,
+  "out": 10981
+ },
+ "cost_cny": 0.097634,
+ "peak_mult": 1.0
+}

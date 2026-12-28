@@ -1,0 +1,25 @@
+{
+ "model_key": "dashscope/qwen3.8-flash",
+ "file": "data/wild_inject/neutral/0x9c113186cc4c56697bbe40f7617ffdc66d41c7da.sol",
+ "ts": "2026-12-23T19:21:40",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   55
+  ],
+  "reason": "approveAndCall 在修改授权后直接调用外部合约 receiveApproval，未做重入保护，恶意合约可回调重入消耗授权并转移代币。"
+ },
+ "latency_s": 87.19,
+ "usage": {
+  "in": 1189,
+  "out": 7431
+ },
+ "cost_cny": 0.021015,
+ "peak_mult": 1.0
+}

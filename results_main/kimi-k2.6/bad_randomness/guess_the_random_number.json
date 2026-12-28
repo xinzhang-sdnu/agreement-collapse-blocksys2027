@@ -1,0 +1,25 @@
+{
+ "model_key": "moonshot/kimi-k2.6",
+ "file": "data/main/curated/bad_randomness/guess_the_random_number.sol",
+ "ts": "2026-12-12T11:18:15",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "bad_randomness",
+  "lines": [
+   15
+  ],
+  "reason": "使用block.blockhash和now作为随机数种子是可预测的，攻击者可以预先计算出answer的值，导致合约安全性完全依赖于伪随机数生成。"
+ },
+ "latency_s": 109.65,
+ "usage": {
+  "in": 274,
+  "out": 59
+ },
+ "cost_cny": 0.003374,
+ "peak_mult": 1.0
+}

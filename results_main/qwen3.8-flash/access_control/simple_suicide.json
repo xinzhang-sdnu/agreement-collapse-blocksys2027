@@ -1,0 +1,26 @@
+{
+ "model_key": "dashscope/qwen3.8-flash",
+ "file": "data/main/curated/access_control/simple_suicide.sol",
+ "ts": "2026-12-12T10:49:11",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "access_control",
+  "lines": [
+   12,
+   13
+  ],
+  "reason": "任意账户可调用自毁函数导致合约被销毁，缺少访问控制。"
+ },
+ "latency_s": 4.31,
+ "usage": {
+  "in": 261,
+  "out": 334
+ },
+ "cost_cny": 0.001111,
+ "peak_mult": 1.0
+}

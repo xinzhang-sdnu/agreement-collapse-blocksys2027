@@ -1,0 +1,25 @@
+{
+ "model_key": "ark/doubao-seed-2-1-lite-260915",
+ "file": "data/main/curated/reentrancy/etherstore.sol",
+ "ts": "2026-12-12T11:04:47",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   27
+  ],
+  "reason": "合约在第27行使用call.value()向用户转账，且未先更新用户的余额和上次提现时间，攻击者可通过恶意合约的fallback函数在余额更新前重复调用withdrawFunds，实现重入攻击，超额提取合约资金。"
+ },
+ "latency_s": 1.98,
+ "usage": {
+  "in": 548,
+  "out": 83
+ },
+ "cost_cny": null,
+ "peak_mult": 1.0
+}

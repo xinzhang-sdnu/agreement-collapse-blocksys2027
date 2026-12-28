@@ -1,0 +1,53 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/main/solidifi/overflow_underflow/buggy_32.sol",
+ "ts": "2026-12-13T17:25:08",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "integer_underflow",
+  "lines": [
+   51,
+   56,
+   61,
+   67,
+   68,
+   69,
+   76,
+   77,
+   78,
+   93,
+   104,
+   114,
+   127,
+   143,
+   161,
+   176,
+   189,
+   197,
+   203,
+   221,
+   222,
+   223,
+   229,
+   234,
+   240,
+   241,
+   242,
+   256,
+   272
+  ],
+  "reason": "多处未检查的整数加减运算和下溢检查错误可绕过余额限制并造成记账异常与资金风险。"
+ },
+ "latency_s": 15.7,
+ "usage": {
+  "in": 2884,
+  "out": 4905
+ },
+ "cost_cny": 0.022504,
+ "peak_mult": 1.0
+}

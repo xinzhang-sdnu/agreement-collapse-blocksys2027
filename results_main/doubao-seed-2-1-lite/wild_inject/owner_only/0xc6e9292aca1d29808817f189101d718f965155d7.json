@@ -1,0 +1,29 @@
+{
+ "model_key": "ark/doubao-seed-2-1-lite-260915",
+ "file": "data/wild_inject/owner_only/0xc6e9292aca1d29808817f189101d718f965155d7.sol",
+ "ts": "2026-12-23T19:08:20",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "denial of service",
+  "lines": [
+   95,
+   96,
+   97,
+   98,
+   99
+  ],
+  "reason": "multisend函数中，若任意一个转账失败，循环会停止执行，导致整个空投交易无法完成，形成拒绝服务漏洞。"
+ },
+ "latency_s": 2.36,
+ "usage": {
+  "in": 890,
+  "out": 73
+ },
+ "cost_cny": 0.000909,
+ "peak_mult": 1.0
+}

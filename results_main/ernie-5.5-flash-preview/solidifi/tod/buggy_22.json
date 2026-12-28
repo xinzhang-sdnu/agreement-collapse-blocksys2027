@@ -1,0 +1,41 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/main/solidifi/tod/buggy_22.sol",
+ "ts": "2026-12-14T09:36:39",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   24,
+   100,
+   125,
+   235,
+   254,
+   374,
+   393,
+   426,
+   445,
+   465,
+   499,
+   614,
+   648,
+   691,
+   820,
+   865,
+   937
+  ],
+  "reason": "claimReward 在更新 claimed 状态前先向调用者转账，存在重入导致重复领取的风险"
+ },
+ "latency_s": 71.44,
+ "usage": {
+  "in": 6614,
+  "out": 20041
+ },
+ "cost_cny": 0.173556,
+ "peak_mult": 1.0
+}

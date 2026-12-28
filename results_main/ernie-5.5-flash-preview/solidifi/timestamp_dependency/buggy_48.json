@@ -1,0 +1,30 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/main/solidifi/timestamp_dependency/buggy_48.sol",
+ "ts": "2026-12-13T21:14:46",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "timestamp_dependence",
+  "lines": [
+   63,
+   64,
+   66,
+   67,
+   68,
+   69
+  ],
+  "reason": "多个 payable 的 bug_tmstmp 函数使用局部变量保存时间戳导致每区块限制失效，并在 block.timestamp 满足条件时将合约全部余额转给调用者，存在 Ether 被提取漏洞。"
+ },
+ "latency_s": 60.65,
+ "usage": {
+  "in": 3815,
+  "out": 17490
+ },
+ "cost_cny": 0.14755,
+ "peak_mult": 1.0
+}

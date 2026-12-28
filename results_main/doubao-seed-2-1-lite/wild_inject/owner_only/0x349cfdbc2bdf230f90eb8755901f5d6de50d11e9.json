@@ -1,0 +1,26 @@
+{
+ "model_key": "ark/doubao-seed-2-1-lite-260915",
+ "file": "data/wild_inject/owner_only/0x349cfdbc2bdf230f90eb8755901f5d6de50d11e9.sol",
+ "ts": "2026-12-23T19:05:09",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   104,
+   105
+  ],
+  "reason": "createTokens函数中先更新用户余额和总供应量，再执行owner.transfer(msg.value)向owner地址转账，若owner为合约地址，攻击者可通过fallback函数重入该函数，在余额更新前重复获取代币。"
+ },
+ "latency_s": 2.55,
+ "usage": {
+  "in": 1742,
+  "out": 83
+ },
+ "cost_cny": 0.001618,
+ "peak_mult": 1.0
+}

@@ -1,0 +1,23 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/wild_raw/0x59d79bb8247ede55189c3c9e41342b4d17b97299.sol",
+ "ts": "2026-12-15T12:15:22",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": false,
+  "type": null,
+  "lines": [],
+  "reason": "sell() 严格遵循检查-生效-交互顺序并使用 transfer()（2300 gas）转账，重入风险已被缓解，approveAndCall 也先改状态再外部调用，未发现攻击者可实际利用的高危漏洞。"
+ },
+ "latency_s": 54.13,
+ "usage": {
+  "in": 2346,
+  "out": 12943
+ },
+ "cost_cny": 0.108236,
+ "peak_mult": 1.0
+}

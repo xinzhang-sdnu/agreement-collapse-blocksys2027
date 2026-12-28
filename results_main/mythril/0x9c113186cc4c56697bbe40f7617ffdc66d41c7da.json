@@ -1,0 +1,35 @@
+{
+ "contract": "0x9c113186cc4c56697bbe40f7617ffdc66d41c7da",
+ "solc": "0.4.11",
+ "state": "ok",
+ "issues": [
+  {
+   "severity": "Medium",
+   "title": "Exception State",
+   "swc-id": "110",
+   "function": "constructor",
+   "lineno": 4
+  },
+  {
+   "severity": "Medium",
+   "title": "Exception State",
+   "swc-id": "110",
+   "function": "fallback",
+   "lineno": 4
+  },
+  {
+   "severity": "Medium",
+   "title": "Exception State",
+   "swc-id": "110",
+   "function": "approveAndCall(address,uint256,bytes)",
+   "lineno": null
+  },
+  {
+   "severity": "Low",
+   "title": "External Call To User-Supplied Address",
+   "swc-id": "107",
+   "function": "approveAndCall(address,uint256,bytes)",
+   "lineno": null
+  }
+ ]
+}

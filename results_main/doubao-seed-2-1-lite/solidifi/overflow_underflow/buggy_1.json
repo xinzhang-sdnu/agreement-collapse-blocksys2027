@@ -1,0 +1,51 @@
+{
+ "model_key": "ark/doubao-seed-2-1-lite-260915",
+ "file": "data/main/solidifi/overflow_underflow/buggy_1.sol",
+ "ts": "2026-12-13T17:15:09",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "integer overflow and underflow",
+  "lines": [
+   21,
+   31,
+   44,
+   45,
+   46,
+   59,
+   60,
+   61,
+   73,
+   81,
+   90,
+   91,
+   104,
+   105,
+   106,
+   119,
+   127,
+   136,
+   144,
+   153,
+   161,
+   170,
+   178,
+   187,
+   195,
+   204,
+   212
+  ],
+  "reason": "合约中存在多处未做溢出/下溢检查的整数运算，包括uint8类型的直接加减、转账时的余额校验逻辑错误、锁时间累加无溢出防护等，可被利用导致余额异常、锁时间失效等安全问题。"
+ },
+ "latency_s": 3.85,
+ "usage": {
+  "in": 2720,
+  "out": 201
+ },
+ "cost_cny": null,
+ "peak_mult": 1.0
+}

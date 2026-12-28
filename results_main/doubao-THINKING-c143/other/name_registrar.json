@@ -1,0 +1,30 @@
+{
+ "model_key": "ark/doubao-seed-2-1-lite-THINKING",
+ "file": "data/main/curated/other/name_registrar.sol",
+ "ts": "2026-12-17T13:51:03",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "uninitialized_storage",
+  "lines": [
+   17,
+   18,
+   19,
+   21,
+   22,
+   24
+  ],
+  "reason": "函数内声明的NameRecord局部变量未显式指定memory数据位置，在Solidity 0.4.x版本中默认成为未初始化的storage指针，对其字段的赋值会直接覆盖存储中的unlocked锁标志，绕过锁限制实现未授权注册，同时篡改其他存储槽内容。"
+ },
+ "latency_s": 102.13,
+ "usage": {
+  "in": 532,
+  "out": 9623
+ },
+ "cost_cny": 0.026408,
+ "peak_mult": 1.0
+}

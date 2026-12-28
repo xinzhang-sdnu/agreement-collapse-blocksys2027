@@ -1,0 +1,34 @@
+{
+ "model_key": "dashscope/qwen3.8-flash",
+ "file": "data/main/solidifi/unhandled_exceptions/buggy_39.sol",
+ "ts": "2026-12-14T10:56:44",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "unchecked_external_call",
+  "lines": [
+   14,
+   20,
+   23,
+   27,
+   36,
+   46,
+   65,
+   69,
+   79,
+   93
+  ],
+  "reason": "多处 send/call 外部调用返回值未检查或失败未处理，转账失败时仍可能更新状态或忽略错误，造成资金丢失。"
+ },
+ "latency_s": 50.97,
+ "usage": {
+  "in": 1122,
+  "out": 4445
+ },
+ "cost_cny": 0.012899,
+ "peak_mult": 1.0
+}

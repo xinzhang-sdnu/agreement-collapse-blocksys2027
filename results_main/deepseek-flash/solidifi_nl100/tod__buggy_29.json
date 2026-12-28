@@ -1,0 +1,25 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/main/solidifi_nl100/tod__buggy_29.sol",
+ "ts": "2026-12-14T09:44:07",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "integer_overflow",
+  "lines": [
+   405
+  ],
+  "reason": "buyRaffle 中 amountToPay 使用未受 SafeMath 保护的乘法，可整数溢出导致少付 ETH 换取代币。"
+ },
+ "latency_s": 21.93,
+ "usage": {
+  "in": 3569,
+  "out": 8142
+ },
+ "cost_cny": 0.072274,
+ "peak_mult": 2.0
+}

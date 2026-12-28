@@ -1,0 +1,48 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/main/solidifi/timestamp_dependency/buggy_17.sol",
+ "ts": "2026-12-13T20:53:33",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "timestamp_dependence",
+  "lines": [
+   152,
+   153,
+   154,
+   155,
+   180,
+   181,
+   182,
+   183,
+   224,
+   225,
+   226,
+   227,
+   235,
+   236,
+   237,
+   238,
+   258,
+   259,
+   260,
+   261,
+   287,
+   288,
+   289,
+   290
+  ],
+  "reason": "合约使用 block.timestamp 作为抽奖条件且 pastBlockTime 为局部变量，导致任何人可在时间戳满足条件时转走合约余额。"
+ },
+ "latency_s": 78.41,
+ "usage": {
+  "in": 3271,
+  "out": 22748
+ },
+ "cost_cny": 0.188526,
+ "peak_mult": 1.0
+}

@@ -1,0 +1,23 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/wild_truth73/0xe742ced94eee2c425b999fe5b5b76ff2c4fc9dfc.sol",
+ "ts": "2026-12-23T16:40:38",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": false,
+  "type": null,
+  "lines": [],
+  "reason": "这是使用SafeMath的标准ERC20样板合约，approveAndCall在外部调用前已更新授权状态遵循先改状态后调用的模式，无整数溢出或可利用的重入漏洞"
+ },
+ "latency_s": 9.81,
+ "usage": {
+  "in": 1706,
+  "out": 2317
+ },
+ "cost_cny": 0.021948,
+ "peak_mult": 1.0
+}

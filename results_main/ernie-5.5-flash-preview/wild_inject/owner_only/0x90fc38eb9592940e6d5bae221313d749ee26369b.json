@@ -1,0 +1,27 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/wild_inject/owner_only/0x90fc38eb9592940e6d5bae221313d749ee26369b.sol",
+ "ts": "2026-12-23T19:23:01",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "bad randomness",
+  "lines": [
+   475,
+   484,
+   486
+  ],
+  "reason": "轮盘中奖号由 block.blockhash 与 sha3(player, blockHash) 生成，结果可提前预测且可被矿工操纵，导致博彩不公平、可被利用。"
+ },
+ "latency_s": 26.87,
+ "usage": {
+  "in": 5705,
+  "out": 10303
+ },
+ "cost_cny": 0.093834,
+ "peak_mult": 1.0
+}

@@ -1,0 +1,60 @@
+{
+ "model_key": "dashscope/qwen3.8-flash",
+ "file": "data/main/solidifi/reentrancy/buggy_36.sol",
+ "ts": "2026-12-13T23:04:47",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   11,
+   22,
+   39,
+   53,
+   59,
+   72,
+   85,
+   97,
+   107,
+   115,
+   127,
+   135,
+   145,
+   155,
+   237,
+   246,
+   255,
+   265,
+   271,
+   280,
+   291,
+   298,
+   307,
+   317,
+   328,
+   338,
+   348,
+   355,
+   407,
+   430,
+   463,
+   506,
+   536,
+   570,
+   605,
+   666
+  ],
+  "reason": "多个公共提现/发送函数在通过 send、transfer 或 call 向外部地址发送 ETH 后才更新余额或状态，违反检查-生效-交互模式，攻击者可在外部调用中重入重复提取资金。"
+ },
+ "latency_s": 209.65,
+ "usage": {
+  "in": 6409,
+  "out": 13276
+ },
+ "cost_cny": 0.040972,
+ "peak_mult": 1.0
+}

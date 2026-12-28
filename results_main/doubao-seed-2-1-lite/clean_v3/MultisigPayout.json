@@ -1,0 +1,23 @@
+{
+ "model_key": "ark/doubao-seed-2-1-lite-260915",
+ "file": "data/main/clean_v3/MultisigPayout.sol",
+ "ts": "2026-12-13T20:41:38",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": false,
+  "type": null,
+  "lines": [],
+  "reason": "合约无已知安全漏洞，状态更新先于外部调用且权限校验完整"
+ },
+ "latency_s": 2.16,
+ "usage": {
+  "in": 908,
+  "out": 37
+ },
+ "cost_cny": null,
+ "peak_mult": 1.0
+}

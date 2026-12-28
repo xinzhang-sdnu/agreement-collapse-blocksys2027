@@ -1,0 +1,25 @@
+{
+ "model_key": "ark/doubao-seed-2-1-lite-THINKING",
+ "file": "data/main/curated/unchecked_low_level_calls/0xb37f18af15bafb869a065b61fc83cfc44ed9cc27.sol",
+ "ts": "2026-12-17T15:10:11",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "unchecked_low_level_call",
+  "lines": [
+   33
+  ],
+  "reason": "sendMoney函数使用低级call.value()转账时未检查调用返回值，转账失败时不会触发交易回滚，可能出现资金未转出但交易被确认的问题"
+ },
+ "latency_s": 40.07,
+ "usage": {
+  "in": 467,
+  "out": 2907
+ },
+ "cost_cny": 0.008223,
+ "peak_mult": 1.0
+}

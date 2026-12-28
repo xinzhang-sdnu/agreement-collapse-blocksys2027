@@ -1,0 +1,23 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/wild_truth73/0x0000610024bae4de00eb00ee7ee8321e4cc900b9.sol",
+ "ts": "2026-12-23T15:00:07",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": false,
+  "type": null,
+  "lines": [],
+  "reason": "该合约为标准可升级代理（TrustToken 风格 OwnedUpgradeabilityProxy），权限修饰符完整，fallback 中 returndatasize 在调用入口处恒为 0，使其 calldatacopy/delegatecall 参数等价于标准写法，delegatecall 返回值与 revert/return 处理正确，未发现可利用漏洞。"
+ },
+ "latency_s": 103.77,
+ "usage": {
+  "in": 1468,
+  "out": 10465
+ },
+ "cost_cny": 0.086656,
+ "peak_mult": 2.0
+}

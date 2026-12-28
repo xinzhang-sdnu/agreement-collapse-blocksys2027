@@ -1,0 +1,25 @@
+{
+ "model_key": "ark/doubao-seed-2-1-lite-260915",
+ "file": "data/main/curated/access_control/incorrect_constructor_name3.sol",
+ "ts": "2026-12-12T10:47:27",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "access control",
+  "lines": [
+   17
+  ],
+  "reason": "合约中用于初始化owner的函数名与合约名不匹配，未被识别为构造函数，成为任何人可公开调用的普通函数，攻击者可调用该函数篡夺owner权限，进而转走合约内的全部余额。"
+ },
+ "latency_s": 33.88,
+ "usage": {
+  "in": 440,
+  "out": 2658
+ },
+ "cost_cny": null,
+ "peak_mult": 1.0
+}

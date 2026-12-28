@@ -1,0 +1,29 @@
+{
+ "model_key": "moonshot/kimi-k2.6",
+ "file": "data/wild_truth73/0xc6e9292aca1d29808817f189101d718f965155d7.sol",
+ "ts": "2026-12-23T14:57:39",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "denial of service",
+  "lines": [
+   102,
+   103,
+   104,
+   105,
+   106
+  ],
+  "reason": "multisend函数中如果某个transfer调用失败（如目标地址为合约且未实现接收逻辑），i不会递增，导致无限循环消耗所有gas，造成DoS攻击；同时缺少dests和values长度校验，可能导致数组越界或资金分配错误。"
+ },
+ "latency_s": 2.16,
+ "usage": {
+  "in": 564,
+  "out": 97
+ },
+ "cost_cny": 0.006285,
+ "peak_mult": 1.0
+}

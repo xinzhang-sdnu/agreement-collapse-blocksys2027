@@ -1,0 +1,27 @@
+{
+ "model_key": "moonshot/kimi-k2.6",
+ "file": "data/main/curated/bad_randomness/blackjack.sol",
+ "ts": "2026-12-12T11:18:07",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "bad_randomness",
+  "lines": [
+   17,
+   19,
+   21
+  ],
+  "reason": "合约使用block.number、block.timestamp和block.blockhash等可预测区块信息生成伪随机数，攻击者可以预先计算结果并操纵游戏结果。"
+ },
+ "latency_s": 2.61,
+ "usage": {
+  "in": 2620,
+  "out": 64
+ },
+ "cost_cny": 0.018758,
+ "peak_mult": 1.0
+}

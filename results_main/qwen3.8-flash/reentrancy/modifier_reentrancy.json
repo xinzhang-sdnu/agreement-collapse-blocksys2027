@@ -1,0 +1,25 @@
+{
+ "model_key": "dashscope/qwen3.8-flash",
+ "file": "data/main/curated/reentrancy/modifier_reentrancy.sol",
+ "ts": "2026-12-12T11:00:42",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   15
+  ],
+  "reason": "函数执行前通过 modifier 调用外部合约，允许攻击合约回调 airDrop，导致重复领取空投。"
+ },
+ "latency_s": 9.04,
+ "usage": {
+  "in": 543,
+  "out": 618
+ },
+ "cost_cny": 0.002103,
+ "peak_mult": 1.0
+}

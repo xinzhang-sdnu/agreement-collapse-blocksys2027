@@ -1,0 +1,54 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/main/solidifi/overflow_underflow/buggy_30.sol",
+ "ts": "2026-12-13T17:24:12",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "integer_underflow",
+  "lines": [
+   343,
+   344,
+   345,
+   387,
+   388,
+   389,
+   475,
+   476,
+   477,
+   537,
+   538,
+   539,
+   567,
+   568,
+   569,
+   657,
+   658,
+   659,
+   812,
+   813,
+   814,
+   845,
+   846,
+   847,
+   909,
+   910,
+   911,
+   935,
+   936,
+   937
+  ],
+  "reason": "多处未使用 SafeMath 的余额减法在 Solidity 0.5 中会下溢，使 require 判断失效并操纵 balances_intou* 余额。"
+ },
+ "latency_s": 42.34,
+ "usage": {
+  "in": 7292,
+  "out": 14294
+ },
+ "cost_cny": 0.064468,
+ "peak_mult": 1.0
+}

@@ -1,0 +1,26 @@
+{
+ "model_key": "moonshot/kimi-k2.6-thinking",
+ "file": "data/main/curated/access_control/simple_suicide.sol",
+ "ts": "2026-12-17T13:22:30",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "access_control",
+  "lines": [
+   12,
+   13
+  ],
+  "reason": "selfdestruct 函数缺少访问控制，任何用户都可调用并销毁合约转移资金。"
+ },
+ "latency_s": 10.34,
+ "usage": {
+  "in": 190,
+  "out": 448
+ },
+ "cost_cny": 0.013331,
+ "peak_mult": 1.0
+}

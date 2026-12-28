@@ -1,0 +1,23 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/wild_truth73/0xa88146aed78cba4a98eb7f6c25158587a9e49544.sol",
+ "ts": "2026-12-23T16:07:18",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": false,
+  "type": null,
+  "lines": [],
+  "reason": "回调函数受 onlyOraclize 保护，divest、destruct 和 count 受 onlyOwner 保护；safeSend 对低级调用的返回值做了检查，且只向 owner 地址转账，因此未发现可被利用的重入、未授权访问或可窃取资金的漏洞。"
+ },
+ "latency_s": 84.35,
+ "usage": {
+  "in": 3836,
+  "out": 8886
+ },
+ "cost_cny": 0.07876,
+ "peak_mult": 2.0
+}

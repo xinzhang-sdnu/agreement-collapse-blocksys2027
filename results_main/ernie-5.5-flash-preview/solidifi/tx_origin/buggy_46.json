@@ -1,0 +1,31 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/main/solidifi/tx_origin/buggy_46.sol",
+ "ts": "2026-12-14T10:19:01",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "tx.origin",
+  "lines": [
+   20,
+   33,
+   81,
+   105,
+   132,
+   152,
+   177
+  ],
+  "reason": "多个函数使用 tx.origin 进行身份验证，易受钓鱼攻击（恶意合约可代用户发起调用），且 transferTo/sendto 系列函数还配合 arbitrary call/transfer 可被滥用。"
+ },
+ "latency_s": 5.3,
+ "usage": {
+  "in": 1395,
+  "out": 1234
+ },
+ "cost_cny": 0.012662,
+ "peak_mult": 1.0
+}

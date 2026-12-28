@@ -1,0 +1,30 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/wild_raw/0x90fc38eb9592940e6d5bae221313d749ee26369b.sol",
+ "ts": "2026-12-15T10:43:45",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "weak_randomness",
+  "lines": [
+   461,
+   479,
+   488,
+   490,
+   496,
+   498
+  ],
+  "reason": "开奖结果由 block.blockhash(playerblock+BlockDelay) 与玩家地址一起做 sha3 后对 37 取模生成；在开奖前，这个结果既能被玩家自己通过 calculateRandomNumberByBlockhash/preliminaryGameResult 提前算出，也可能被矿工或交易排序者影响，因此随机性可预测、可操纵。"
+ },
+ "latency_s": 91.87,
+ "usage": {
+  "in": 5832,
+  "out": 19812
+ },
+ "cost_cny": 0.17016,
+ "peak_mult": 2.0
+}

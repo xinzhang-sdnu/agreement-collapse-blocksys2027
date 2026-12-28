@@ -1,0 +1,25 @@
+{
+ "model_key": "dashscope/qwen3.8-flash",
+ "file": "data/main/curated/unchecked_low_level_calls/0xec329ffc97d75fe03428ae155fc7793431487f63.sol",
+ "ts": "2026-12-12T11:13:54",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "unchecked_low_level_calls",
+  "lines": [
+   30
+  ],
+  "reason": "execute 函数使用低层 call 但未检查返回值，调用失败时可能被静默忽略。"
+ },
+ "latency_s": 8.92,
+ "usage": {
+  "in": 1207,
+  "out": 911
+ },
+ "cost_cny": 0.003425,
+ "peak_mult": 1.0
+}

@@ -1,0 +1,26 @@
+{
+ "model_key": "ark/doubao-seed-2-1-lite-THINKING",
+ "file": "data/main/curated/reentrancy/spank_chain_payment.sol",
+ "ts": "2026-12-17T14:12:23",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   426,
+   430
+  ],
+  "reason": "LCOpenTimeout函数未遵循检查-生效-交互模式，先执行外部转账后才删除通道状态，攻击者可通过恶意合约的回调函数重入该函数重复提取资金。"
+ },
+ "latency_s": 21.05,
+ "usage": {
+  "in": 10377,
+  "out": 1706
+ },
+ "cost_cny": 0.012908,
+ "peak_mult": 1.0
+}

@@ -1,0 +1,56 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/main/solidifi/tod/buggy_32.sol",
+ "ts": "2026-12-14T09:45:54",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "access control",
+  "lines": [
+   60,
+   64,
+   77,
+   79,
+   91,
+   93,
+   199,
+   203,
+   225,
+   227,
+   254,
+   259,
+   280,
+   282,
+   304,
+   308,
+   322,
+   324,
+   334,
+   336,
+   357,
+   362,
+   377,
+   382,
+   397,
+   402,
+   417,
+   422,
+   440,
+   442,
+   458,
+   460
+  ],
+  "reason": "claimReward 与 getReward 函数缺少访问控制，任何人都能调用并转走合约中的 ETH 余额，且 guess 为固定值 'hello' 可轻易预测。"
+ },
+ "latency_s": 14.26,
+ "usage": {
+  "in": 3578,
+  "out": 4921
+ },
+ "cost_cny": 0.046524,
+ "peak_mult": 1.0
+}

@@ -1,0 +1,27 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/wild_inject/owner_only/0xc6e9292aca1d29808817f189101d718f965155d7.sol",
+ "ts": "2026-12-23T19:26:51",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "denial_of_service",
+  "lines": [
+   82,
+   83,
+   84
+  ],
+  "reason": "multisend 仅在 transfer 返回 true 时才递增 i，代币返回 false 会导致无限循环、空数组时返回不了结果，且循环长度不受限制，可造成交易卡死或 gas 耗尽（攻击者无法利用，仅影响 owner 自身调用）。"
+ },
+ "latency_s": 7.06,
+ "usage": {
+  "in": 650,
+  "out": 2019
+ },
+ "cost_cny": 0.017452,
+ "peak_mult": 1.0
+}

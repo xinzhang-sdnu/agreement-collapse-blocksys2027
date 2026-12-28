@@ -1,0 +1,47 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/main/solidifi/reentrancy/buggy_26.sol",
+ "ts": "2026-12-13T20:32:31",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   66,
+   76,
+   84,
+   96,
+   104,
+   114,
+   131,
+   140,
+   148,
+   164,
+   175,
+   186,
+   196,
+   208,
+   221,
+   233,
+   245,
+   260,
+   270,
+   277,
+   295,
+   312,
+   324
+  ],
+  "reason": "多个函数先向外部地址发送或调用资金并转移控制权，之后才更新余额或标志，存在重入漏洞。"
+ },
+ "latency_s": 46.8,
+ "usage": {
+  "in": 3188,
+  "out": 14516
+ },
+ "cost_cny": 0.122504,
+ "peak_mult": 1.0
+}

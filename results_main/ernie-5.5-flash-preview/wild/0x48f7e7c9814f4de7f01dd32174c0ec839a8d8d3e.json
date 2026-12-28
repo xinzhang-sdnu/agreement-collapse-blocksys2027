@@ -1,0 +1,32 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/wild_raw/0x48f7e7c9814f4de7f01dd32174c0ec839a8d8d3e.sol",
+ "ts": "2026-12-15T12:11:13",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   117,
+   135,
+   138,
+   144,
+   148,
+   149,
+   165,
+   166
+  ],
+  "reason": "sendReward 和 checkEndOfChallenge 在重置投票状态和 isVotingPeriod 之前先执行外部转账/forward 调用，违反 Checks-Effects-Interactions 且缺少重入锁，存在重入风险。"
+ },
+ "latency_s": 14.94,
+ "usage": {
+  "in": 1904,
+  "out": 4160
+ },
+ "cost_cny": 0.037088,
+ "peak_mult": 1.0
+}

@@ -1,0 +1,55 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/main/solidifi/unhandled_exceptions/buggy_5.sol",
+ "ts": "2026-12-13T22:12:57",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "unchecked_external_call",
+  "lines": [
+   11,
+   22,
+   34,
+   60,
+   69,
+   74,
+   79,
+   85,
+   90,
+   94,
+   99,
+   105,
+   115,
+   140,
+   165,
+   182,
+   203,
+   227,
+   250,
+   271,
+   285,
+   289,
+   295,
+   302,
+   315,
+   338,
+   352,
+   362,
+   373,
+   387,
+   401
+  ],
+  "reason": "合约多处使用 send/call 进行外部调用但未检查返回值，且部分函数使用未初始化地址变量，可能导致转账失败被忽略或资金异常转出。"
+ },
+ "latency_s": 13.82,
+ "usage": {
+  "in": 3672,
+  "out": 4820
+ },
+ "cost_cny": 0.022952,
+ "peak_mult": 1.0
+}

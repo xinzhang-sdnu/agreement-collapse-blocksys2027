@@ -1,0 +1,29 @@
+{
+ "model_key": "moonshot/kimi-k2.6",
+ "file": "data/wild_inject/audit_safe/0x6a8d7d37870cfc7abf7a316412bab5ed9c3aba34.sol",
+ "ts": "2026-12-23T18:56:21",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   280,
+   285,
+   297,
+   298,
+   299
+  ],
+  "reason": "awardPrizes函数中多次使用.transfer()向外部地址发送ETH，且在distributeJackpot中先转账后更新jackpotAmount状态，虽然.transfer()有gas限制但仍存在重入风险；更严重的是distributeRemaining和refundGameAfterLongInactivity中向msg.sender和参与者转账时未遵循检查-生效-交互模式，可能导致重入攻击。"
+ },
+ "latency_s": 4.11,
+ "usage": {
+  "in": 3417,
+  "out": 117
+ },
+ "cost_cny": 0.025369,
+ "peak_mult": 1.0
+}

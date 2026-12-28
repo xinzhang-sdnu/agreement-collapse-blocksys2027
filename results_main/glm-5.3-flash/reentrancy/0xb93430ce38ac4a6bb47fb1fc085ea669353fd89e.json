@@ -1,0 +1,26 @@
+{
+ "model_key": "zhipu/glm-5.3-flash",
+ "file": "data/main/curated/reentrancy/0xb93430ce38ac4a6bb47fb1fc085ea669353fd89e.sol",
+ "ts": "2026-12-12T11:05:09",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   38,
+   40
+  ],
+  "reason": "CashOut函数在通过msg.sender.call.value(_am)()发送以太币后才扣减余额，攻击者可在收到 ether 的回退函数中重入提款，造成重复取款。"
+ },
+ "latency_s": 8.64,
+ "usage": {
+  "in": 426,
+  "out": 571
+ },
+ "cost_cny": 0.00194,
+ "peak_mult": 1.0
+}

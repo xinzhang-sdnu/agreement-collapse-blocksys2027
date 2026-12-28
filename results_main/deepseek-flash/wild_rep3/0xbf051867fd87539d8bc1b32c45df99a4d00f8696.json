@@ -1,0 +1,26 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/wild_truth73/0xbf051867fd87539d8bc1b32c45df99a4d00f8696.sol",
+ "ts": "2026-12-23T17:44:30",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "logic",
+  "lines": [
+   108,
+   151
+  ],
+  "reason": "emergency stop只拦截了被重写的transfer(msg.sender,...)，transferFrom直接调用内部_transfer，绕过isRunning，任何被授权的地址在暂停期间仍可转账。"
+ },
+ "latency_s": 40.03,
+ "usage": {
+  "in": 1421,
+  "out": 5624
+ },
+ "cost_cny": 0.047834,
+ "peak_mult": 2.0
+}

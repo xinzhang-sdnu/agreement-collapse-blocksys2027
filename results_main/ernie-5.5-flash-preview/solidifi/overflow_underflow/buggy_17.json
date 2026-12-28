@@ -1,0 +1,45 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/main/solidifi/overflow_underflow/buggy_17.sol",
+ "ts": "2026-12-13T17:18:32",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "integer_underflow",
+  "lines": [
+   50,
+   51,
+   52,
+   89,
+   90,
+   91,
+   120,
+   121,
+   122,
+   171,
+   172,
+   173,
+   217,
+   218,
+   219,
+   234,
+   235,
+   236,
+   305,
+   306,
+   307
+  ],
+  "reason": "transfer_intou* 函数用无符号减法做余额校验，未阻止下溢，导致可凭空增加余额。"
+ },
+ "latency_s": 56.17,
+ "usage": {
+  "in": 3687,
+  "out": 16871
+ },
+ "cost_cny": 0.142342,
+ "peak_mult": 1.0
+}

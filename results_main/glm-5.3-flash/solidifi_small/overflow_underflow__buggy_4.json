@@ -1,0 +1,38 @@
+{
+ "model_key": "zhipu/glm-5.3-flash",
+ "file": "data/main/solidifi_small/overflow_underflow__buggy_4.sol",
+ "ts": "2026-12-14T09:25:22",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "integer overflow/underflow",
+  "lines": [
+   32,
+   33,
+   34,
+   52,
+   53,
+   54,
+   77,
+   78,
+   79,
+   87,
+   88,
+   89,
+   154,
+   214
+  ],
+  "reason": "transfer_intou26/38/14/30 中 require(balances[msg.sender] - _value >= 0) 先减法后判断，Solidity 0.5.x 无溢出检查导致 uint 下溢回绕使校验恒通过，任何人可凭空铸造余额，且 lockTime 累加加法溢出可绕过时间锁。"
+ },
+ "latency_s": 226.82,
+ "usage": {
+  "in": 2125,
+  "out": 8593
+ },
+ "cost_cny": 0.02576,
+ "peak_mult": 1.0
+}

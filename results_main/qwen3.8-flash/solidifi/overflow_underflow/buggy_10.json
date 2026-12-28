@@ -1,0 +1,32 @@
+{
+ "model_key": "dashscope/qwen3.8-flash",
+ "file": "data/main/solidifi/overflow_underflow/buggy_10.sol",
+ "ts": "2026-12-13T17:15:54",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "integer_overflow_underflow",
+  "lines": [
+   10,
+   15,
+   26,
+   32,
+   50,
+   62,
+   72,
+   85
+  ],
+  "reason": "合约使用旧版 Solidity 且未采用 SafeMath，存在 uint8 下溢/溢出以及 uint 累加溢出风险。"
+ },
+ "latency_s": 16.07,
+ "usage": {
+  "in": 1057,
+  "out": 2022
+ },
+ "cost_cny": 0.006305,
+ "peak_mult": 1.0
+}

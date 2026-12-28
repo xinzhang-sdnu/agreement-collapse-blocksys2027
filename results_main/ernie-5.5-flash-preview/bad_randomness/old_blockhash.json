@@ -1,0 +1,26 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/main/curated/bad_randomness/old_blockhash.sol",
+ "ts": "2026-12-12T10:48:56",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "bad randomness",
+  "lines": [
+   30,
+   36
+  ],
+  "reason": "blockhash 对超过 256 个区块的历史区块返回 0，攻击者猜 0 并等待超过 256 个区块后必然赢得 2 ether，随机源可预测。"
+ },
+ "latency_s": 3.04,
+ "usage": {
+  "in": 455,
+  "out": 737
+ },
+ "cost_cny": 0.006806,
+ "peak_mult": 1.0
+}

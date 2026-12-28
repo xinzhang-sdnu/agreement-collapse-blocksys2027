@@ -1,0 +1,58 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/main/solidifi/unchecked_send/buggy_13.sol",
+ "ts": "2026-12-13T21:42:07",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "access_control",
+  "lines": [
+   13,
+   14,
+   16,
+   17,
+   19,
+   20,
+   23,
+   24,
+   28,
+   29,
+   31,
+   32,
+   36,
+   37,
+   41,
+   42,
+   46,
+   47,
+   65,
+   66,
+   88,
+   89,
+   103,
+   104,
+   121,
+   122,
+   138,
+   139,
+   159,
+   160,
+   176,
+   177,
+   196,
+   197
+  ],
+  "reason": "存在多个公开 payable 函数直接向 msg.sender 转账 1 ether，缺少权限控制，可被任意人调用盗取合约 ETH。"
+ },
+ "latency_s": 10.11,
+ "usage": {
+  "in": 2008,
+  "out": 3527
+ },
+ "cost_cny": 0.016116,
+ "peak_mult": 1.0
+}

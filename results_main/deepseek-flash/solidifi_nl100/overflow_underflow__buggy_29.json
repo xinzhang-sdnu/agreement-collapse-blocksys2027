@@ -1,0 +1,44 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/main/solidifi_nl100/overflow_underflow__buggy_29.sol",
+ "ts": "2026-12-14T09:21:56",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "integer_overflow",
+  "lines": [
+   14,
+   22,
+   28,
+   100,
+   109,
+   120,
+   128,
+   137,
+   148,
+   202,
+   207,
+   214,
+   250,
+   272,
+   288,
+   307,
+   320,
+   331,
+   340,
+   353
+  ],
+  "reason": "多处 public 函数存在未检查的 uint8/uint 下溢/上溢，且 buyRaffle 的乘法未使用 SafeMath，可导致余额检查绕过或支付金额被溢出。"
+ },
+ "latency_s": 42.62,
+ "usage": {
+  "in": 2578,
+  "out": 11375
+ },
+ "cost_cny": 0.096156,
+ "peak_mult": 2.0
+}

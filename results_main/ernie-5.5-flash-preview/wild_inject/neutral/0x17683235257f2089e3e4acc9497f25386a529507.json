@@ -1,0 +1,27 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/wild_inject/neutral/0x17683235257f2089e3e4acc9497f25386a529507.sol",
+ "ts": "2026-12-23T19:07:36",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "access control",
+  "lines": [
+   49,
+   50,
+   51
+  ],
+  "reason": "noone_else 修饰器在非所有者调用时不 revert 而是静默跳过，访问控制逻辑失效"
+ },
+ "latency_s": 12.01,
+ "usage": {
+  "in": 675,
+  "out": 3384
+ },
+ "cost_cny": 0.028422,
+ "peak_mult": 1.0
+}

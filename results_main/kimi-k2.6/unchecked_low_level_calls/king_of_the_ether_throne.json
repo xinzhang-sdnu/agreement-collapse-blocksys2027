@@ -1,0 +1,28 @@
+{
+ "model_key": "moonshot/kimi-k2.6",
+ "file": "data/main/curated/unchecked_low_level_calls/king_of_the_ether_throne.sol",
+ "ts": "2026-12-13T15:33:13",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "unchecked_low_level_calls",
+  "lines": [
+   110,
+   118,
+   132,
+   174
+  ],
+  "reason": "合约中多处使用 send() 进行转账但未检查返回值，若接收方为合约且 fallback 函数执行失败（如 gas 不足或故意 revert），send() 返回 false 但合约未处理，导致资金可能永久锁在合约中或用户未收到应得退款。"
+ },
+ "latency_s": 113.6,
+ "usage": {
+  "in": 1734,
+  "out": 97
+ },
+ "cost_cny": 0.01389,
+ "peak_mult": 1.0
+}

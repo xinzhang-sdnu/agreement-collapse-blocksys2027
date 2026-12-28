@@ -1,0 +1,23 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/wild_truth73/0xc8fe4a2d14cb9027ef955d15e8bf811a6db0bf74.sol",
+ "ts": "2026-12-23T17:45:25",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": false,
+  "type": null,
+  "lines": [],
+  "reason": "buy()遵循checks-effects-interactions顺序（先更新investorBalances与totalInvestedInWei再forwardFunds转账），且vault转移用transfer仅2300gas，无重入；initialize/governance均为onlyOwner且一次初始化，未发现可利用漏洞。"
+ },
+ "latency_s": 9.48,
+ "usage": {
+  "in": 1664,
+  "out": 1073
+ },
+ "cost_cny": 0.011912,
+ "peak_mult": 2.0
+}

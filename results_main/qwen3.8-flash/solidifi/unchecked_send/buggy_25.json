@@ -1,0 +1,45 @@
+{
+ "model_key": "dashscope/qwen3.8-flash",
+ "file": "data/main/solidifi/unchecked_send/buggy_25.sol",
+ "ts": "2026-12-14T07:27:33",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "unauthorized_transfer",
+  "lines": [
+   14,
+   36,
+   48,
+   53,
+   56,
+   59,
+   62,
+   65,
+   68,
+   71,
+   79,
+   86,
+   101,
+   119,
+   161,
+   197,
+   210,
+   217,
+   224,
+   231,
+   240
+  ],
+  "reason": "多个公开函数未做权限校验，任意地址可调用直接转账1 ether给调用者，导致合约资金被任意提取。"
+ },
+ "latency_s": 106.27,
+ "usage": {
+  "in": 3135,
+  "out": 10589
+ },
+ "cost_cny": 0.031098,
+ "peak_mult": 1.0
+}

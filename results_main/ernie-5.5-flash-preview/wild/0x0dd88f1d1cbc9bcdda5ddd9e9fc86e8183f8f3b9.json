@@ -1,0 +1,23 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/wild_raw/0x0dd88f1d1cbc9bcdda5ddd9e9fc86e8183f8f3b9.sol",
+ "ts": "2026-12-15T11:54:11",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": false,
+  "type": null,
+  "lines": [],
+  "reason": "合约使用SafeMath进行余额与代币计算、sensitive函数均有onlyOwner与canDistr权限控制，转账/授权逻辑正确且状态变更函数中无对外部不可信合约的调用，未发现可被利用的重入、溢出或越权漏洞。"
+ },
+ "latency_s": 31.23,
+ "usage": {
+  "in": 2625,
+  "out": 6259
+ },
+ "cost_cny": 0.055322,
+ "peak_mult": 1.0
+}

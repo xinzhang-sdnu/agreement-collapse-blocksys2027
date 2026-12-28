@@ -1,0 +1,23 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/wild_raw/0x0b1388b295223252f6c023d1c7d994db285be072.sol",
+ "ts": "2026-12-15T11:54:04",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": false,
+  "type": null,
+  "lines": [],
+  "reason": "所有敏感函数均有 onlyOwner 保护、无整数运算与重入入口，仅存在 transferOwnership 事件参数顺序错误和用 assert 校验外部调用返回值的代码质量瑕疵，不构成可利用的安全漏洞。"
+ },
+ "latency_s": 5.62,
+ "usage": {
+  "in": 909,
+  "out": 1082
+ },
+ "cost_cny": 0.010474,
+ "peak_mult": 1.0
+}

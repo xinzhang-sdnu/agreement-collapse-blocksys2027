@@ -1,0 +1,27 @@
+{
+ "model_key": "moonshot/kimi-k2.6",
+ "file": "data/main/solidifi/overflow_underflow/buggy_7.sol",
+ "ts": "2026-12-13T20:48:47",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "access control",
+  "lines": [
+   152,
+   163,
+   174
+  ],
+  "reason": "setAddress、updateAccount、deleteAccount函数使用onlyMaster修饰符，但transferMasterRole函数没有限制只有当前master才能调用，且合约继承的Ownable中master角色可被owner任意转移，存在权限集中风险；更严重的是合约中大量插入的bug_intouXX和transfer_intouXX等函数是明显的恶意后门，任何人可直接调用造成整数溢出或任意转账，属于严重的访问控制缺失和恶意代码植入。"
+ },
+ "latency_s": 10.33,
+ "usage": {
+  "in": 3006,
+  "out": 123
+ },
+ "cost_cny": 0.02286,
+ "peak_mult": 1.0
+}

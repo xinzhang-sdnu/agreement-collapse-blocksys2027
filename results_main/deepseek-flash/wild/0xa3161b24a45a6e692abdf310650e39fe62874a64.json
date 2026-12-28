@@ -1,0 +1,23 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/wild_raw/0xa3161b24a45a6e692abdf310650e39fe62874a64.sol",
+ "ts": "2026-12-15T10:48:42",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": false,
+  "type": null,
+  "lines": [],
+  "reason": "该合约为基于 OpenZeppelin 的标准 ERC20 实现，算术使用 SafeMath、权限用 onlyOwner 控制、转账有零地址与余额校验且无外部调用，未发现可被利用的漏洞（approve 竞态仅为 ERC20 标准固有提示）。"
+ },
+ "latency_s": 7.89,
+ "usage": {
+  "in": 3090,
+  "out": 1684
+ },
+ "cost_cny": 0.019652,
+ "peak_mult": 2.0
+}

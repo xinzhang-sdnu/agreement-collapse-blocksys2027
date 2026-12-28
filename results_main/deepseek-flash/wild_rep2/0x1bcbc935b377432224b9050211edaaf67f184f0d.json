@@ -1,0 +1,30 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/wild_truth73/0x1bcbc935b377432224b9050211edaaf67f184f0d.sol",
+ "ts": "2026-12-23T15:03:19",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   92,
+   93,
+   95,
+   96,
+   97,
+   98
+  ],
+  "reason": "subBuy 先向 admin 和 originalOwner（可被攻击者控制）转账并调用 ENS 外部接口，之后才更新 records[newNode] 状态，攻击者可在接收转账的回退中重入 subBuy 重复购买或绕过 regPeriod 检查。"
+ },
+ "latency_s": 52.94,
+ "usage": {
+  "in": 915,
+  "out": 5406
+ },
+ "cost_cny": 0.045078,
+ "peak_mult": 2.0
+}

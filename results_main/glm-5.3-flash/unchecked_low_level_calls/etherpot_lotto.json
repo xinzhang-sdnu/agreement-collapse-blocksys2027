@@ -1,0 +1,26 @@
+{
+ "model_key": "zhipu/glm-5.3-flash",
+ "file": "data/main/curated/unchecked_low_level_calls/etherpot_lotto.sol",
+ "ts": "2026-12-13T20:48:18",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "unchecked_low_level_calls",
+  "lines": [
+   109,
+   141
+  ],
+  "reason": "winner.send(subpot) 和 msg.sender.send(msg.value-value) 的返回值均未检查，转账失败时奖励或退款会丢失且回合仍被标记为已兑现。"
+ },
+ "latency_s": 26.11,
+ "usage": {
+  "in": 1393,
+  "out": 2287
+ },
+ "cost_cny": 0.007518,
+ "peak_mult": 1.0
+}

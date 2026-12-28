@@ -1,0 +1,29 @@
+{
+ "model_key": "dashscope/qwen3.8-flash",
+ "file": "data/main/solidifi/timestamp_dependency/buggy_49.sol",
+ "ts": "2026-12-14T01:51:18",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "timestamp_dependence",
+  "lines": [
+   16,
+   18,
+   19,
+   20,
+   21
+  ],
+  "reason": "bug_tmstmp40 使用可预测的 now/block.timestamp 判定中奖，且 pastBlockTime 为局部变量无法限制每块一次，攻击者可在满足条件的块调用并转移合约全部余额。"
+ },
+ "latency_s": 32.13,
+ "usage": {
+  "in": 1052,
+  "out": 4008
+ },
+ "cost_cny": 0.011663,
+ "peak_mult": 1.0
+}

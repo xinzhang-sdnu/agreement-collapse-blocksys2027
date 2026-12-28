@@ -1,0 +1,25 @@
+{
+ "model_key": "ark/doubao-seed-2-1-lite-THINKING",
+ "file": "data/main/curated/arithmetic/integer_overflow_multitx_multifunc_feasible.sol",
+ "ts": "2026-12-17T13:34:46",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "integer overflow",
+  "lines": [
+   25
+  ],
+  "reason": "合约的init函数无访问控制可被任意调用将initialized置为1，后续调用run时传入大于当前count的input会触发uint256无符号整数下溢，且所用Solidity 0.4.x版本未默认开启算术溢出检查"
+ },
+ "latency_s": 14.59,
+ "usage": {
+  "in": 455,
+  "out": 1179
+ },
+ "cost_cny": 0.003547,
+ "peak_mult": 1.0
+}

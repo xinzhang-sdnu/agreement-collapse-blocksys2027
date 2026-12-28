@@ -1,0 +1,25 @@
+{
+ "model_key": "moonshot/kimi-k2.6",
+ "file": "data/main/solidifi/overflow_underflow/buggy_30.sol",
+ "ts": "2026-12-14T00:24:41",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "integer_overflow",
+  "lines": [
+   1
+  ],
+  "reason": "合约中存在大量整数溢出漏洞，包括transfer_intou18/transfer_intou62/transfer_intou6/transfer_intou34/transfer_intou10/transfer_intou22/transfer_intou26/transfer_intou38/transfer_intou30/transfer_intou14/transfer_undrflow2等函数使用uint类型进行减法操作时未使用SafeMath，且require(balances_intouXX[msg.sender] - _value >= 0)在Solidity 0.5.11中由于无符号整数下溢会自动回滚但实际减法仍会下溢；bug_intou16/bug_intou24/bug_intou40/bug_intou28/bug_intou12/bug_intou20/bug_intou32/bug_intou4/bug_intou8/bug_intou36等函数存在uint8溢出；bug_intou35/bug_intou15/bug_intou11/bug_intou3/bug_intou19/bug_intou27/bug_intou7/bug_intou31/bug_intou23/bug_intou39等函数存在uint8下溢；increaseLockTime_intou29/increaseLockTime_intou5/increaseLockTime_intou21/increaseLockTime_intou1/increaseLockTime_intou17/increaseLockTime_intou37/increaseLockTime_intou9/increaseLockTime_intou25/increaseLockTime_intou33/increaseLockTime_intou13等函数存在时间锁整数溢出；这些函数虽然与主ERC777逻辑分离但存在于同一合约中可被调用。"
+ },
+ "latency_s": 8.0,
+ "usage": {
+  "in": 6863,
+  "out": 355
+ },
+ "cost_cny": 0.054194,
+ "peak_mult": 1.0
+}

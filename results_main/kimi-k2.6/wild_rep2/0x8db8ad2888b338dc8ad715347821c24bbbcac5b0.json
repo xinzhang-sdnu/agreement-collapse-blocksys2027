@@ -1,0 +1,26 @@
+{
+ "model_key": "moonshot/kimi-k2.6",
+ "file": "data/wild_truth73/0x8db8ad2888b338dc8ad715347821c24bbbcac5b0.sol",
+ "ts": "2026-12-23T14:56:28",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "integer underflow",
+  "lines": [
+   107,
+   108
+  ],
+  "reason": "aidrop函数未检查balances[msg.sender]是否足够且未检查_amount>0，当_amount大于余额时会导致整数下溢；同时未检查addresses[i]是否为0地址，且循环中可能gas耗尽。"
+ },
+ "latency_s": 2.31,
+ "usage": {
+  "in": 950,
+  "out": 76
+ },
+ "cost_cny": 0.008227,
+ "peak_mult": 1.0
+}

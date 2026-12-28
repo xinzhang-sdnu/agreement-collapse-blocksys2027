@@ -1,0 +1,36 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/main/solidifi/reentrancy/buggy_4.sol",
+ "ts": "2026-12-13T20:39:44",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   33,
+   54,
+   63,
+   72,
+   89,
+   108,
+   116,
+   126,
+   132,
+   179,
+   193,
+   245
+  ],
+  "reason": "多处函数在把余额清零或扣减之前就通过 call.value/send/transfer 向 msg.sender 转账，攻击者可在 fallback 中重入重复提款，构成重入漏洞（其中第33、116、179、193行的 call.value 转发全部 gas 最易被利用）。"
+ },
+ "latency_s": 13.77,
+ "usage": {
+  "in": 2442,
+  "out": 4520
+ },
+ "cost_cny": 0.041044,
+ "peak_mult": 1.0
+}

@@ -1,0 +1,25 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/wild_raw/0xc726ac92955fc07ad09c5af4827418f581e37017.sol",
+ "ts": "2026-12-15T12:47:46",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   67
+  ],
+  "reason": "第67行在重置 startingTime 和 leader 状态之前直接以 send 向 leader 转账，且转账结果被忽略，若 leader 是合约则可重入，导致状态更新前资金被重复操作。"
+ },
+ "latency_s": 75.87,
+ "usage": {
+  "in": 1267,
+  "out": 18023
+ },
+ "cost_cny": 0.146718,
+ "peak_mult": 1.0
+}

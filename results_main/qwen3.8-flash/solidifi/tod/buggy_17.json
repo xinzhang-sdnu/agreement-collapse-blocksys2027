@@ -1,0 +1,54 @@
+{
+ "model_key": "dashscope/qwen3.8-flash",
+ "file": "data/main/solidifi/tod/buggy_17.sol",
+ "ts": "2026-12-14T02:28:14",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "transaction-ordering-dependency",
+  "lines": [
+   168,
+   174,
+   182,
+   188,
+   216,
+   222,
+   231,
+   237,
+   261,
+   267,
+   330,
+   336,
+   350,
+   356,
+   424,
+   430,
+   438,
+   444,
+   453,
+   459,
+   468,
+   474,
+   482,
+   488,
+   568,
+   574,
+   617,
+   623,
+   660,
+   666
+  ],
+  "reason": "合约中多个 play_TOD/getReward_TOD 逻辑允许任何人抢注 winner 并在 getReward 时转走 ETH，存在交易顺序依赖/竞态漏洞。"
+ },
+ "latency_s": 204.33,
+ "usage": {
+  "in": 5608,
+  "out": 12727
+ },
+ "cost_cny": 0.038849,
+ "peak_mult": 1.0
+}

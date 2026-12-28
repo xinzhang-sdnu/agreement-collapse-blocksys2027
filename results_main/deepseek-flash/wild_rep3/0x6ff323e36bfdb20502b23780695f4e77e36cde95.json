@@ -1,0 +1,23 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/wild_truth73/0x6ff323e36bfdb20502b23780695f4e77e36cde95.sol",
+ "ts": "2026-12-23T17:19:19",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": false,
+  "type": null,
+  "lines": [],
+  "reason": "该合约通过 BranchSender 分支判断区分两个子钱包，BranchWallet 的 send/execute 均受 owner 和 isRightBranch 双重访问控制，distribute 仅能将余额转入固定的正确子钱包，未发现可利用漏洞。"
+ },
+ "latency_s": 105.04,
+ "usage": {
+  "in": 1066,
+  "out": 11801
+ },
+ "cost_cny": 0.09654,
+ "peak_mult": 2.0
+}

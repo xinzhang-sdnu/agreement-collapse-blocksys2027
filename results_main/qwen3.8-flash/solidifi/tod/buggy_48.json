@@ -1,0 +1,58 @@
+{
+ "model_key": "dashscope/qwen3.8-flash",
+ "file": "data/main/solidifi/tod/buggy_48.sol",
+ "ts": "2026-12-14T04:59:36",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "transaction-ordering-dependence",
+  "lines": [
+   49,
+   57,
+   63,
+   71,
+   77,
+   85,
+   91,
+   99,
+   105,
+   113,
+   119,
+   127,
+   133,
+   141,
+   147,
+   155,
+   215,
+   223,
+   230,
+   238,
+   384,
+   392,
+   399,
+   407,
+   471,
+   479,
+   492,
+   500,
+   605,
+   613,
+   663,
+   671,
+   715,
+   723
+  ],
+  "reason": "合约中公开的 play_TODxx 可被抢注 winner，随后 getReward_TODxx 将 ETH 转给当前 winner，存在交易顺序依赖/抢跑漏洞。"
+ },
+ "latency_s": 100.62,
+ "usage": {
+  "in": 6097,
+  "out": 11822
+ },
+ "cost_cny": 0.036797,
+ "peak_mult": 1.0
+}

@@ -1,0 +1,25 @@
+{
+ "model_key": "moonshot/kimi-k2.6",
+ "file": "data/main/solidifi/unhandled_exceptions/buggy_8.sol",
+ "ts": "2026-12-14T13:38:54",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   287
+  ],
+  "reason": "sell函数中先执行_transfer转移代币，再使用transfer发送ETH，虽然转账在代币转移之后，但msg.sender.transfer仍可能被重入攻击，且合约中存在多个unchecked send调用存在潜在风险；更关键的是sell函数中_transfer后使用transfer发送ETH，若接收方为恶意合约仍可导致重入，同时多个函数存在未检查send返回值的问题。"
+ },
+ "latency_s": 4.36,
+ "usage": {
+  "in": 3515,
+  "out": 103
+ },
+ "cost_cny": 0.025628,
+ "peak_mult": 1.0
+}

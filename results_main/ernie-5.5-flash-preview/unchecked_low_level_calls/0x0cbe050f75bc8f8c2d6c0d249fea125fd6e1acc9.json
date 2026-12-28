@@ -1,0 +1,25 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/main/curated/unchecked_low_level_calls/0x0cbe050f75bc8f8c2d6c0d249fea125fd6e1acc9.sol",
+ "ts": "2026-12-12T10:55:01",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "unchecked_ll_calls",
+  "lines": [
+   12
+  ],
+  "reason": "低层 call 的返回值未检查，调用失败时不会回滚且无法感知。"
+ },
+ "latency_s": 1.33,
+ "usage": {
+  "in": 199,
+  "out": 153
+ },
+ "cost_cny": 0.001622,
+ "peak_mult": 1.0
+}

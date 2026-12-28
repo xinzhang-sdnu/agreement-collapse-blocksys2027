@@ -1,0 +1,25 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/main/curated/arithmetic/BECToken.sol",
+ "ts": "2026-12-12T09:38:26",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "integer_overflow",
+  "lines": [
+   264
+  ],
+  "reason": "batchTransfer 中 uint256 amount = uint256(cnt) * _value 未使用 SafeMath，乘法溢出可使 amount 归零，从而绕过余额检查凭空增发代币。"
+ },
+ "latency_s": 1.21,
+ "usage": {
+  "in": 2479,
+  "out": 155
+ },
+ "cost_cny": 0.003099,
+ "peak_mult": 1.0
+}

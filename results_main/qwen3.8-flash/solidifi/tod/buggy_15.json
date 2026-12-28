@@ -1,0 +1,58 @@
+{
+ "model_key": "dashscope/qwen3.8-flash",
+ "file": "data/main/solidifi/tod/buggy_15.sol",
+ "ts": "2026-12-14T02:20:02",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "time-dependent",
+  "lines": [
+   16,
+   24,
+   35,
+   43,
+   54,
+   62,
+   74,
+   82,
+   93,
+   101,
+   107,
+   115,
+   123,
+   131,
+   139,
+   147,
+   155,
+   163,
+   187,
+   195,
+   226,
+   234,
+   257,
+   265,
+   289,
+   297,
+   319,
+   327,
+   354,
+   362,
+   384,
+   392,
+   418,
+   426
+  ],
+  "reason": "合约多处 reward/winner 状态依赖交易顺序，claimReward 和 getReward 可被抢跑或重排导致资金被错误领取。"
+ },
+ "latency_s": 88.8,
+ "usage": {
+  "in": 3815,
+  "out": 12404
+ },
+ "cost_cny": 0.036543,
+ "peak_mult": 1.0
+}

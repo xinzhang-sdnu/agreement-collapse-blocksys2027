@@ -1,0 +1,26 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/main/curated/reentrancy/reentrancy_insecure.sol",
+ "ts": "2026-12-12T09:42:04",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   17,
+   19
+  ],
+  "reason": "合约在通过 call 向 msg.sender 转账之后才将 userBalances[msg.sender] 清零，攻击者可在回调中重入 withdrawBalance 重复提取资金。"
+ },
+ "latency_s": 1.06,
+ "usage": {
+  "in": 321,
+  "out": 70
+ },
+ "cost_cny": 0.000601,
+ "peak_mult": 1.0
+}

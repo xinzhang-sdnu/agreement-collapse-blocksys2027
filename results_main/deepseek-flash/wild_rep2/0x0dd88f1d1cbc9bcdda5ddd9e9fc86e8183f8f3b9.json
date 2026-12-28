@@ -1,0 +1,23 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/wild_truth73/0x0dd88f1d1cbc9bcdda5ddd9e9fc86e8183f8f3b9.sol",
+ "ts": "2026-12-23T14:53:06",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": false,
+  "type": null,
+  "lines": [],
+  "reason": "合约统一使用SafeMath，所有敏感函数均有onlyOwner保护，提现用transfer（2300 gas防重入），approve已针对竞态做保护；getTokens中零值空投属于受target0drop限制的既定推广功能，未发现可利用漏洞。"
+ },
+ "latency_s": 73.67,
+ "usage": {
+  "in": 2726,
+  "out": 7294
+ },
+ "cost_cny": 0.063804,
+ "peak_mult": 2.0
+}

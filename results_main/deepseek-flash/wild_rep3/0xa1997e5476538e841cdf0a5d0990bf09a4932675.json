@@ -1,0 +1,27 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/wild_truth73/0xa1997e5476538e841cdf0a5d0990bf09a4932675.sol",
+ "ts": "2026-12-23T17:34:27",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   93,
+   97,
+   118
+  ],
+  "reason": "buy() 与 update() 里先用 transfer 向外部地址转账，之后才更新 owner/lastwinner 等状态，违反 Checks-Effects-Interactions，存在重入风险（虽被 isHuman 与 transfer 的 gas 限制部分缓解）。"
+ },
+ "latency_s": 91.51,
+ "usage": {
+  "in": 2600,
+  "out": 11747
+ },
+ "cost_cny": 0.099176,
+ "peak_mult": 2.0
+}

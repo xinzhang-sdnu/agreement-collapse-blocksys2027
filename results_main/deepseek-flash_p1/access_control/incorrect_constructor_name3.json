@@ -1,0 +1,26 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/main/curated/access_control/incorrect_constructor_name3.sol",
+ "ts": "2026-12-12T09:37:33",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "access_control",
+  "lines": [
+   17,
+   20
+  ],
+  "reason": "构造函数使用了非合约名 Constructor() 而非 Missing()，因此只是一个任何人都能调用的普通函数，可借此把 owner 设为任意地址并调用 withdraw 转走合约余额。"
+ },
+ "latency_s": 1.58,
+ "usage": {
+  "in": 287,
+  "out": 330
+ },
+ "cost_cny": 0.001607,
+ "peak_mult": 1.0
+}

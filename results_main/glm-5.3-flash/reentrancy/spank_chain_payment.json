@@ -1,0 +1,26 @@
+{
+ "model_key": "zhipu/glm-5.3-flash",
+ "file": "data/main/curated/reentrancy/spank_chain_payment.sol",
+ "ts": "2026-12-12T11:07:27",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   426,
+   430
+  ],
+  "reason": "LCOpenTimeout 函数在删除通道状态前先通过 ETH transfer 和外部代币 transfer 向 partyA 发送资金，外部调用可被恶意方重入以再次提取通道资金。"
+ },
+ "latency_s": 77.27,
+ "usage": {
+  "in": 8956,
+  "out": 7370
+ },
+ "cost_cny": 0.027801,
+ "peak_mult": 1.0
+}

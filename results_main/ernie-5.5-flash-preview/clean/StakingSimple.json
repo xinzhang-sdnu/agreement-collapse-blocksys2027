@@ -1,0 +1,23 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/main/clean/StakingSimple.sol",
+ "ts": "2026-12-13T17:18:41",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": false,
+  "type": null,
+  "lines": [],
+  "reason": "unstake 遵循先清零状态再外部转账的检查-生效-交互模式，不存在重入风险，rewardQuote 主动 revert 属于有意设计而非漏洞"
+ },
+ "latency_s": 1.32,
+ "usage": {
+  "in": 288,
+  "out": 191
+ },
+ "cost_cny": 0.002104,
+ "peak_mult": 1.0
+}

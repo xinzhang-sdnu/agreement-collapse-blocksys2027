@@ -1,0 +1,28 @@
+{
+ "model_key": "moonshot/kimi-k2.6",
+ "file": "data/wild_raw/0xf2956001f8cf0ff7ec7742a32f2040c81c65d4f2.sol",
+ "ts": "2026-12-15T12:08:11",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "integer underflow",
+  "lines": [
+   272,
+   273,
+   280,
+   281
+  ],
+  "reason": "transfer和transferFrom函数中使用减法检查锁仓余额时未使用SafeMath，当balances小于balanceLocked时会导致整数下溢；getFreeBalances函数同样存在减法下溢风险。"
+ },
+ "latency_s": 3.0,
+ "usage": {
+  "in": 2957,
+  "out": 76
+ },
+ "cost_cny": 0.021272,
+ "peak_mult": 1.0
+}

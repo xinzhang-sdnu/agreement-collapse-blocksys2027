@@ -1,0 +1,26 @@
+{
+ "model_key": "ark/doubao-seed-2-1-lite-260915",
+ "file": "data/main/solidifi/timestamp_dependency/buggy_37.sol",
+ "ts": "2026-12-14T02:14:37",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "arbitrary external call",
+  "lines": [
+   409,
+   410
+  ],
+  "reason": "transferAnyERC20Token函数未校验tokenAddress是否为合约自身，owner可将合约内的AUC代币转走，导致代币被任意转移。"
+ },
+ "latency_s": 243.64,
+ "usage": {
+  "in": 4451,
+  "out": 69
+ },
+ "cost_cny": null,
+ "peak_mult": 1.0
+}

@@ -1,0 +1,33 @@
+{
+ "model_key": "zhipu/glm-5.4",
+ "file": "data/main/solidifi100/overflow_underflow__buggy_41.sol",
+ "ts": "2026-12-14T09:26:52",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "integer underflow",
+  "lines": [
+   30,
+   31,
+   32,
+   100,
+   101,
+   102,
+   129,
+   130,
+   131
+  ],
+  "reason": "transfer_intou38/14/30 中 require(balances[msg.sender] - _value >= 0) 对无符号整数恒成立，无法防止下溢，攻击者可透支余额并给任意地址增发"
+ },
+ "latency_s": 22.19,
+ "usage": {
+  "in": 2505,
+  "out": 2683
+ },
+ "cost_cny": 0.095164,
+ "peak_mult": 1.0
+}

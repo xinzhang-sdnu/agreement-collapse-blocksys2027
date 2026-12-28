@@ -1,0 +1,50 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/main/solidifi/unhandled_exceptions/buggy_23.sol",
+ "ts": "2026-12-14T11:25:04",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "unchecked_low_level_call",
+  "lines": [
+   115,
+   120,
+   127,
+   143,
+   161,
+   175,
+   189,
+   208,
+   231,
+   250,
+   268,
+   287,
+   313,
+   331,
+   347,
+   363,
+   390,
+   404,
+   426,
+   431,
+   436,
+   449,
+   459,
+   469,
+   483,
+   498
+  ],
+  "reason": "多处 send/call 低层调用未检查返回值（部分未初始化地址转账），失败被静默忽略，且部分提现函数无权限控制，可被任意调用。"
+ },
+ "latency_s": 16.83,
+ "usage": {
+  "in": 4121,
+  "out": 5595
+ },
+ "cost_cny": 0.053002,
+ "peak_mult": 1.0
+}

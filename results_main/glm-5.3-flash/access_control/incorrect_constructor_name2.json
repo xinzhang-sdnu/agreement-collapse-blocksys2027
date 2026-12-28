@@ -1,0 +1,25 @@
+{
+ "model_key": "zhipu/glm-5.3-flash",
+ "file": "data/main/curated/access_control/incorrect_constructor_name2.sol",
+ "ts": "2026-12-12T10:45:35",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "incorrect constructor name",
+  "lines": [
+   18
+  ],
+  "reason": "函数名 missing 与合约名 Missing 大小写不一致，未成为构造函数，任何人可调用它将 owner 设为自己并提取合约全部余额。"
+ },
+ "latency_s": 7.53,
+ "usage": {
+  "in": 237,
+  "out": 585
+ },
+ "cost_cny": 0.001828,
+ "peak_mult": 1.0
+}

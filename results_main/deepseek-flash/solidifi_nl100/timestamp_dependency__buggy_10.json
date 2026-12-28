@@ -1,0 +1,32 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/main/solidifi_nl100/timestamp_dependency__buggy_10.sol",
+ "ts": "2026-12-14T09:33:12",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "timestamp_dependency",
+  "lines": [
+   11,
+   12,
+   13,
+   14,
+   36,
+   37,
+   38,
+   39
+  ],
+  "reason": "play_tmstmp27/31 用 block.timestamp 的相等条件决定 winner，调用者可构造 startTime 触发条件。"
+ },
+ "latency_s": 12.44,
+ "usage": {
+  "in": 730,
+  "out": 3566
+ },
+ "cost_cny": 0.029988,
+ "peak_mult": 2.0
+}

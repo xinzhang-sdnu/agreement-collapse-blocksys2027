@@ -1,0 +1,56 @@
+{
+ "model_key": "dashscope/qwen3.8-flash",
+ "file": "data/main/solidifi/overflow_underflow/buggy_9.sol",
+ "ts": "2026-12-13T21:31:12",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "integer_overflow",
+  "lines": [
+   58,
+   72,
+   88,
+   98,
+   104,
+   116,
+   126,
+   134,
+   135,
+   136,
+   142,
+   149,
+   156,
+   164,
+   207,
+   208,
+   209,
+   221,
+   234,
+   248,
+   263,
+   264,
+   265,
+   285,
+   286,
+   287,
+   306,
+   324,
+   342,
+   362,
+   380,
+   394
+  ],
+  "reason": "合约中存在多处未使用 SafeMath 的 uint8/uint 加减运算，导致整数溢出或下溢。"
+ },
+ "latency_s": 100.75,
+ "usage": {
+  "in": 4169,
+  "out": 12937
+ },
+ "cost_cny": 0.038265,
+ "peak_mult": 1.0
+}

@@ -1,0 +1,23 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/wild_raw/0x0000610024bae4de00eb00ee7ee8321e4cc900b9.sol",
+ "ts": "2026-12-15T10:10:51",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": false,
+  "type": null,
+  "lines": [],
+  "reason": "该合约为标准的 OwnedUpgradeabilityProxy 实现：所有管理函数均有 onlyProxyOwner/onlyPendingProxyOwner 权限校验，实现地址与所有者存储在 keccak256 派生的命名槽位避免冲突，fallback 中 delegatecall 使用正确的 implementation 槽位，calldatacopy/delegatecall 里的 returndatasize 在调用帧入口恒为 0，功能等价于安全写法，未发现可利用漏洞（仅存在 upgradeTo 未校验零地址、implementation() 未声明 view 等非安全性小问题）。"
+ },
+ "latency_s": 27.66,
+ "usage": {
+  "in": 1468,
+  "out": 6866
+ },
+ "cost_cny": 0.057864,
+ "peak_mult": 2.0
+}

@@ -1,0 +1,14 @@
+{
+ "contract": "0xc6e9292aca1d29808817f189101d718f965155d7",
+ "solc": "0.4.25",
+ "state": "ok",
+ "issues": [
+  {
+   "severity": "Medium",
+   "title": "Exception State",
+   "swc-id": "110",
+   "function": "multisend(address,address[],uint256[])",
+   "lineno": 76
+  }
+ ]
+}

@@ -1,0 +1,30 @@
+{
+ "model_key": "ark/doubao-seed-2-1-lite-260915",
+ "file": "data/main/solidifi/timestamp_dependency/buggy_6.sol",
+ "ts": "2026-12-14T03:12:00",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "unprotected ether withdrawal",
+  "lines": [
+   119,
+   132,
+   145,
+   165,
+   213,
+   226
+  ],
+  "reason": "合约中存在多个未受权限控制的 payable 函数，满足条件时可直接转走合约全部余额，存在资金被盗风险。"
+ },
+ "latency_s": 2.08,
+ "usage": {
+  "in": 3140,
+  "out": 83
+ },
+ "cost_cny": null,
+ "peak_mult": 1.0
+}

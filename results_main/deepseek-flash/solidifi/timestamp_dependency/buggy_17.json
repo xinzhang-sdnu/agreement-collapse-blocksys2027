@@ -1,0 +1,45 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/main/solidifi/timestamp_dependency/buggy_17.sol",
+ "ts": "2026-12-13T20:36:19",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "timestamp_dependency",
+  "lines": [
+   149,
+   152,
+   153,
+   154,
+   155,
+   177,
+   180,
+   182,
+   183,
+   221,
+   225,
+   226,
+   227,
+   232,
+   236,
+   237,
+   238,
+   255,
+   259,
+   260,
+   261
+  ],
+  "reason": "公开的 bug_tmstmp* 派奖函数以 block.timestamp/now 作为随机与发奖条件（矿工可操纵、可预测），且 pastBlockTime_* 只是每次调用都重置的局部变量，导致 now%15==0 时任何人都能构造交易拿走合约全部 ETH 余额。"
+ },
+ "latency_s": 11.85,
+ "usage": {
+  "in": 3518,
+  "out": 4785
+ },
+ "cost_cny": 0.022658,
+ "peak_mult": 1.0
+}

@@ -1,0 +1,25 @@
+{
+ "model_key": "dashscope/qwen3.8-flash",
+ "file": "data/main/curated/arithmetic/integer_overflow_minimal.sol",
+ "ts": "2026-12-12T10:51:26",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "integer_underflow",
+  "lines": [
+   17
+  ],
+  "reason": "在Solidity 0.4.19中count -= input未检查下溢，当input大于1时count会下溢为极大值。"
+ },
+ "latency_s": 4.11,
+ "usage": {
+  "in": 288,
+  "out": 375
+ },
+ "cost_cny": 0.001243,
+ "peak_mult": 1.0
+}

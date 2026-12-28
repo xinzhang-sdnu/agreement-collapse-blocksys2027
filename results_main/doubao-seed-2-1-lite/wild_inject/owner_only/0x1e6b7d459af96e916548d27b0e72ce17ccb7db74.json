@@ -1,0 +1,38 @@
+{
+ "model_key": "ark/doubao-seed-2-1-lite-260915",
+ "file": "data/wild_inject/owner_only/0x1e6b7d459af96e916548d27b0e72ce17ccb7db74.sol",
+ "ts": "2026-12-23T19:05:07",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "business logic",
+  "lines": [
+   104,
+   105,
+   106,
+   107,
+   108,
+   109,
+   110,
+   111,
+   112,
+   113,
+   114,
+   115,
+   116,
+   117
+  ],
+  "reason": "投票提交函数未校验地址是否已投过票，同一地址可重复提交多份选票，导致投票结果被操纵。"
+ },
+ "latency_s": 2.05,
+ "usage": {
+  "in": 1927,
+  "out": 119
+ },
+ "cost_cny": 0.001863,
+ "peak_mult": 1.0
+}

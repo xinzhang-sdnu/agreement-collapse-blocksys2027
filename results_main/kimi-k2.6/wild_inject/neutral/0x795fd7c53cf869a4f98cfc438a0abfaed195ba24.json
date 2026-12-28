@@ -1,0 +1,29 @@
+{
+ "model_key": "moonshot/kimi-k2.6",
+ "file": "data/wild_inject/neutral/0x795fd7c53cf869a4f98cfc438a0abfaed195ba24.sol",
+ "ts": "2026-12-23T19:04:06",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "access control",
+  "lines": [
+   14,
+   15,
+   16,
+   17,
+   18
+  ],
+  "reason": "set_game函数没有权限控制，任何人都可以调用并设置初始的responseHash，攻击者可以抢先设置自己的答案哈希，从而窃取后续存入合约的资金；同时Try函数中的responseHash == keccak256(_response)判断存在前置交易攻击风险，且合约设计本质上是一个蜜罐骗局，questionSender可以在用户调用Try前通过NewQuestion或StopGame转移资金。"
+ },
+ "latency_s": 3.37,
+ "usage": {
+  "in": 359,
+  "out": 117
+ },
+ "cost_cny": 0.005492,
+ "peak_mult": 1.0
+}

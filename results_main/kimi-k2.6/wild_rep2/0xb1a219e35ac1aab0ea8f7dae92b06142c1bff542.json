@@ -1,0 +1,25 @@
+{
+ "model_key": "moonshot/kimi-k2.6",
+ "file": "data/wild_truth73/0xb1a219e35ac1aab0ea8f7dae92b06142c1bff542.sol",
+ "ts": "2026-12-23T14:57:15",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "erc20-api-violation",
+  "lines": [
+   117
+  ],
+  "reason": "transferFrom函数在调用_transfer之后才减少allowance，违反了ERC20标准且存在竞态条件风险，应先更新allowance再执行转账；此外合约缺少对transfer返回值false的处理，但主要问题是approve/transferFrom的竞态条件（虽然代码注释提到了race condition，但approve函数本身未实现forceApprove模式来要求先置0）"
+ },
+ "latency_s": 3.07,
+ "usage": {
+  "in": 2188,
+  "out": 104
+ },
+ "cost_cny": 0.01703,
+ "peak_mult": 1.0
+}

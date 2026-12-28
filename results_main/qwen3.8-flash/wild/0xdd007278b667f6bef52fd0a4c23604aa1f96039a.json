@@ -1,0 +1,25 @@
+{
+ "model_key": "dashscope/qwen3.8-flash",
+ "file": "data/wild_raw/0xdd007278b667f6bef52fd0a4c23604aa1f96039a.sol",
+ "ts": "2026-12-15T15:14:21",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "integer_overflow",
+  "lines": [
+   166
+  ],
+  "reason": "sell函数中amount * sellPrice未做溢出检查，可能因整数溢出导致向卖方发送错误数量的以太币。"
+ },
+ "latency_s": 219.71,
+ "usage": {
+  "in": 1942,
+  "out": 9276
+ },
+ "cost_cny": 0.026599,
+ "peak_mult": 1.0
+}

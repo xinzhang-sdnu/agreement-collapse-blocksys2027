@@ -1,0 +1,23 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/main/clean/Counter.sol",
+ "ts": "2026-12-13T17:15:14",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": false,
+  "type": null,
+  "lines": [],
+  "reason": "合约仅做状态自增并在 cap 上限处 require 校验，无外部调用、无转账、使用 0.8.x 自带溢出检查，不存在重入、溢出或访问控制漏洞。"
+ },
+ "latency_s": 1.13,
+ "usage": {
+  "in": 240,
+  "out": 180
+ },
+ "cost_cny": 0.00096,
+ "peak_mult": 1.0
+}

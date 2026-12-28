@@ -1,0 +1,31 @@
+{
+ "model_key": "moonshot/kimi-k2.6",
+ "file": "data/wild_inject/owner_only/0x7777777189c4e413bbe6ea9df6c2b4f34f53cdd3.sol",
+ "ts": "2026-12-23T19:07:32",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "access control",
+  "lines": [
+   345,
+   346,
+   347,
+   348,
+   349,
+   350,
+   351
+  ],
+  "reason": "MintableMasterToken的mint函数通过临时修改owner变量绕过onlyOwner权限检查，但存在重入风险且逻辑设计危险；更严重的是VanityToken的distribute函数在循环中调用mint时，由于MintableMasterToken继承链问题，若VanityToken被部署为MintableMasterToken则存在权限绕过，但实际主要漏洞是VanityToken继承的是MintableToken而非MintableMasterToken，不过distribute中直接调用mint且仅检查onlyOwner，而MintableMasterToken的mint函数设计存在严重的权限控制缺陷，允许mintMaster通过临时成为owner来执行任意owner操作。"
+ },
+ "latency_s": 5.71,
+ "usage": {
+  "in": 3407,
+  "out": 173
+ },
+ "cost_cny": 0.026817,
+ "peak_mult": 1.0
+}

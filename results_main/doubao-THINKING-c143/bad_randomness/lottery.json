@@ -1,0 +1,26 @@
+{
+ "model_key": "ark/doubao-seed-2-1-lite-THINKING",
+ "file": "data/main/curated/bad_randomness/lottery.sol",
+ "ts": "2026-12-17T13:40:03",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "bad_randomness",
+  "lines": [
+   38,
+   42
+  ],
+  "reason": "合约使用可被预测的block.number作为随机数来源，攻击者可通过控制交易打包时机或矿工操纵区块号来控制投注输赢，造成合约资金损失"
+ },
+ "latency_s": 44.95,
+ "usage": {
+  "in": 794,
+  "out": 3994
+ },
+ "cost_cny": 0.011419,
+ "peak_mult": 1.0
+}

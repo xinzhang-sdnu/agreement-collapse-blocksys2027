@@ -1,0 +1,25 @@
+{
+ "model_key": "ark/doubao-seed-2-1-lite-THINKING",
+ "file": "data/main/curated/arithmetic/integer_overflow_add.sol",
+ "ts": "2026-12-17T13:32:07",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "integer_overflow",
+  "lines": [
+   17
+  ],
+  "reason": "该合约基于0.4.19版本Solidity开发，未引入SafeMath库对加法操作进行溢出检查，第17行的count += input存在整数加法溢出漏洞，溢出结果会写入公开可读取的count存储变量"
+ },
+ "latency_s": 14.65,
+ "usage": {
+  "in": 409,
+  "out": 1376
+ },
+ "cost_cny": 0.004042,
+ "peak_mult": 1.0
+}

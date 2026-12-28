@@ -1,0 +1,25 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/wild_raw/0xc726ac92955fc07ad09c5af4827418f581e37017.sol",
+ "ts": "2026-12-15T11:52:12",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "replay_attack",
+  "lines": [
+   101
+  ],
+  "reason": "条件使用 > 而非 >=，允许异或值等于当前难度，攻击者可重放上一任 leaderHash 对应原像来以相同难度夺取 leader 并最终领奖。"
+ },
+ "latency_s": 14.63,
+ "usage": {
+  "in": 1302,
+  "out": 4003
+ },
+ "cost_cny": 0.034628,
+ "peak_mult": 2.0
+}

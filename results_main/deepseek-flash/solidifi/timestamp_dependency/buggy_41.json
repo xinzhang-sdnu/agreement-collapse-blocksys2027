@@ -1,0 +1,33 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/main/solidifi/timestamp_dependency/buggy_41.sol",
+ "ts": "2026-12-13T20:45:32",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "timestamp_dependency",
+  "lines": [
+   37,
+   39,
+   40,
+   55,
+   57,
+   58,
+   119,
+   121,
+   122
+  ],
+  "reason": "使用 now/block.timestamp 判断中奖并转账，矿工或攻击者可预测/操纵时间触发 now % 15 == 0，且 pastBlockTime 局部变量未初始化使每块限制失效。"
+ },
+ "latency_s": 18.35,
+ "usage": {
+  "in": 2532,
+  "out": 6737
+ },
+ "cost_cny": 0.02948,
+ "peak_mult": 1.0
+}

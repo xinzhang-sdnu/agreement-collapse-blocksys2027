@@ -1,0 +1,25 @@
+{
+ "model_key": "ark/doubao-seed-2-1-lite-260915",
+ "file": "data/main/solidifi/timestamp_dependency/buggy_22.sol",
+ "ts": "2026-12-14T01:29:22",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   500
+  ],
+  "reason": "executeProposal函数中使用call.value向外部地址转账时未遵循检查-生效-交互模式，外部合约可在回调中重入该函数，重复执行提案逻辑。"
+ },
+ "latency_s": 2.49,
+ "usage": {
+  "in": 5837,
+  "out": 65
+ },
+ "cost_cny": null,
+ "peak_mult": 1.0
+}

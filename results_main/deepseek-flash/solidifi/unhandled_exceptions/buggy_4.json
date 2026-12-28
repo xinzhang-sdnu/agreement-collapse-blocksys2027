@@ -1,0 +1,42 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/main/solidifi/unhandled_exceptions/buggy_4.sol",
+ "ts": "2026-12-13T22:08:25",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "unchecked_low_level_calls",
+  "lines": [
+   30,
+   35,
+   41,
+   52,
+   57,
+   61,
+   68,
+   80,
+   86,
+   89,
+   93,
+   102,
+   135,
+   150,
+   157,
+   184,
+   201,
+   212
+  ],
+  "reason": "合约包含多个未检查send/call返回值的函数，且部分函数无访问控制，任意用户可转移合约余额。"
+ },
+ "latency_s": 22.56,
+ "usage": {
+  "in": 1879,
+  "out": 6644
+ },
+ "cost_cny": 0.028455,
+ "peak_mult": 1.0
+}

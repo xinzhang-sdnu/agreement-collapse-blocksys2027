@@ -1,0 +1,25 @@
+{
+ "model_key": "moonshot/kimi-k2.6",
+ "file": "data/wild_truth73/0x97683a370239817cf33ec2c2ad3b3a1884571f69.sol",
+ "ts": "2026-12-23T15:03:30",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "storage collision",
+  "lines": [
+   1
+  ],
+  "reason": "OwnedResolver继承多个合约时，由于所有父合约都继承自ResolverBase，而ResolverBase包含状态变量INTERFACE_META_ID，且多个父合约各自定义了不同的常量接口ID，但最关键的是OwnedResolver通过多重继承组合多个resolver合约，这些合约各自有独立的状态变量（如abis、addresses、hashes、interfaces、names、pubkeys、texts等映射），虽然这些映射本身不会冲突，但整个继承链中缺乏明确的存储布局规划，在Solidity 0.5.x版本下，如果未来升级合约（如使用代理模式）可能导致存储槽位冲突；更严重的是，OwnedResolver同时继承Ownable和多个Resolver，而InterfaceResolver又继承AddrResolver，导致AddrResolver被继承两次（一次直接，一次通过InterfaceResolver），虽然Solidity 0.5.x的线性化继承（C3线性化）会处理重复继承，但存储布局仍然复杂，存在潜在的存储碰撞风险，特别是在可升级合约场景中。此外，当前合约没有使用代理模式，但在现代审计标准下，这种复杂的多重继承结构被认为存在存储布局风险。"
+ },
+ "latency_s": 5.01,
+ "usage": {
+  "in": 3217,
+  "out": 255
+ },
+ "cost_cny": 0.027796,
+ "peak_mult": 1.0
+}

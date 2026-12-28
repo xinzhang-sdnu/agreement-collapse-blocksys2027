@@ -1,0 +1,54 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/main/solidifi/timestamp_dependency/buggy_30.sol",
+ "ts": "2026-12-13T20:41:24",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "timestamp_dependency",
+  "lines": [
+   336,
+   341,
+   342,
+   350,
+   355,
+   356,
+   403,
+   408,
+   409,
+   464,
+   469,
+   470,
+   712,
+   717,
+   718,
+   725,
+   730,
+   731,
+   748,
+   753,
+   754,
+   812,
+   817,
+   818,
+   848,
+   853,
+   854,
+   885,
+   890,
+   891
+  ],
+  "reason": "多个公开可支付函数在 block.timestamp % 15 == 0 时把合约全部余额转给调用者，存在可预测的定时盗币后门。"
+ },
+ "latency_s": 26.5,
+ "usage": {
+  "in": 7170,
+  "out": 10249
+ },
+ "cost_cny": 0.048166,
+ "peak_mult": 1.0
+}

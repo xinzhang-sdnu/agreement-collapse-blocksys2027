@@ -1,0 +1,32 @@
+{
+ "model_key": "moonshot/kimi-k2.6",
+ "file": "data/wild_inject/neutral/0x9c113186cc4c56697bbe40f7617ffdc66d41c7da.sol",
+ "ts": "2026-12-23T19:04:47",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "arithmetic",
+  "lines": [
+   30,
+   31,
+   53,
+   54,
+   67,
+   68,
+   77,
+   78
+  ],
+  "reason": "多处使用 > 而非 >= 进行余额检查，导致当余额等于转账金额时交易失败；更严重的是 transferFrom 和 burnFrom 中 allowance 检查使用 < 而非 <=，导致当 allowance 恰好等于 _value 时检查通过但后续减法可能下溢（Solidity 0.4.8 无溢出保护），且 burn 和 burnFrom 未检查 totalSupply 下溢，同时所有 require 条件使用严格大于导致逻辑错误和潜在的整数下溢漏洞。"
+ },
+ "latency_s": 4.15,
+ "usage": {
+  "in": 1037,
+  "out": 153
+ },
+ "cost_cny": 0.010871,
+ "peak_mult": 1.0
+}

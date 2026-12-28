@@ -1,0 +1,48 @@
+{
+ "model_key": "dashscope/qwen3.8-flash",
+ "file": "data/main/solidifi/unhandled_exceptions/buggy_45.sol",
+ "ts": "2026-12-14T11:18:56",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "unchecked-low-level-call",
+  "lines": [
+   10,
+   19,
+   25,
+   37,
+   41,
+   54,
+   58,
+   78,
+   83,
+   86,
+   91,
+   98,
+   103,
+   113,
+   123,
+   133,
+   172,
+   182,
+   194,
+   222,
+   234,
+   279,
+   290,
+   296
+  ],
+  "reason": "多个 send/call 低层调用未检查或忽略返回值，转账失败时合约仍可能更新状态或导致资金损失。"
+ },
+ "latency_s": 233.36,
+ "usage": {
+  "in": 2520,
+  "out": 16346
+ },
+ "cost_cny": 0.04615,
+ "peak_mult": 1.0
+}

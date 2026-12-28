@@ -1,0 +1,23 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/wild_truth73/0x1343a86d1837fa3b15d2a3349e48fbcb3d970a88.sol",
+ "ts": "2026-12-23T16:45:37",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": false,
+  "type": null,
+  "lines": [],
+  "reason": "合约遵循checks-effects-interactions，_transfer状态更新与授权清除均发生在onERC721Received外部回调之前，且权限修饰符、有效性与地址校验完整，未发现可利用的重入、访问控制或溢出漏洞。"
+ },
+ "latency_s": 114.17,
+ "usage": {
+  "in": 4721,
+  "out": 13273
+ },
+ "cost_cny": 0.115626,
+ "peak_mult": 2.0
+}

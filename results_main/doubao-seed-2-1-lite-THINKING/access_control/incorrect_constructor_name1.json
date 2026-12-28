@@ -1,0 +1,25 @@
+{
+ "model_key": "ark/doubao-seed-2-1-lite-260915",
+ "file": "data/main/curated/access_control/incorrect_constructor_name1.sol",
+ "ts": "2026-12-12T10:46:38",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "access_control",
+  "lines": [
+   20
+  ],
+  "reason": "Solidity 0.4.24版本中构造函数需与合约同名，此处IamMissing函数名与合约名Missing不一致，并非构造函数，部署后任何人都可调用该函数将owner设置为自身地址，进而通过权限校验提走合约内全部资金。"
+ },
+ "latency_s": 21.54,
+ "usage": {
+  "in": 469,
+  "out": 1840
+ },
+ "cost_cny": null,
+ "peak_mult": 1.0
+}

@@ -1,0 +1,50 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/main/solidifi/unhandled_exceptions/buggy_24.sol",
+ "ts": "2026-12-13T22:00:38",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "unchecked_external_call",
+  "lines": [
+   262,
+   263,
+   275,
+   277,
+   312,
+   313,
+   330,
+   331,
+   402,
+   403,
+   424,
+   425,
+   473,
+   474,
+   549,
+   550,
+   561,
+   563,
+   695,
+   696,
+   743,
+   744,
+   912,
+   913,
+   980,
+   981
+  ],
+  "reason": "多个 public 函数直接向任意地址发送 ETH 且忽略 send/call 返回值，任何人都可调用并转走合约资金。"
+ },
+ "latency_s": 35.12,
+ "usage": {
+  "in": 9090,
+  "out": 14107
+ },
+ "cost_cny": 0.065518,
+ "peak_mult": 1.0
+}

@@ -1,0 +1,26 @@
+{
+ "model_key": "ark/doubao-seed-2-1-lite-260915",
+ "file": "data/main/solidifi/tod/buggy_30.sol",
+ "ts": "2026-12-14T04:11:35",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "access control",
+  "lines": [
+   1017,
+   1026
+  ],
+  "reason": "setReward_TOD18函数未初始化owner_TOD18，且未校验调用者身份，任何人可调用该函数转移合约内的奖励资金。"
+ },
+ "latency_s": 2.79,
+ "usage": {
+  "in": 10280,
+  "out": 68
+ },
+ "cost_cny": null,
+ "peak_mult": 1.0
+}

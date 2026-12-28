@@ -1,0 +1,56 @@
+{
+ "model_key": "ark/doubao-seed-2-1-lite-260915",
+ "file": "data/main/solidifi/unchecked_send/buggy_50.sol",
+ "ts": "2026-12-14T07:02:43",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "unchecked-call-return",
+  "lines": [
+   7,
+   11,
+   15,
+   19,
+   27,
+   31,
+   35,
+   39,
+   43,
+   70,
+   82,
+   94,
+   106,
+   118,
+   130,
+   142,
+   154,
+   166,
+   178,
+   190,
+   202,
+   214,
+   226,
+   238,
+   250,
+   262,
+   274,
+   286,
+   298,
+   310,
+   322,
+   334
+  ],
+  "reason": "所有bug_unchk_send系列函数未检查transfer返回值，若转账失败会静默失败，导致资金损失或状态不一致。"
+ },
+ "latency_s": 2.51,
+ "usage": {
+  "in": 1894,
+  "out": 199
+ },
+ "cost_cny": null,
+ "peak_mult": 1.0
+}

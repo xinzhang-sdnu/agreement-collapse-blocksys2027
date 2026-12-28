@@ -1,0 +1,26 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/wild_truth73/0xc9059beddc6b00535bd6221a064eac2a891b3eea.sol",
+ "ts": "2026-12-23T15:50:15",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   104,
+   106
+  ],
+  "reason": "release 中先调用外部 token 合约 transfer，再更新 isReleased，存在重入风险。"
+ },
+ "latency_s": 54.05,
+ "usage": {
+  "in": 904,
+  "out": 13388
+ },
+ "cost_cny": 0.108912,
+ "peak_mult": 1.0
+}

@@ -1,0 +1,23 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/wild_raw/0xe4c94d45f7aef7018a5d66f44af780ec6023378e.sol",
+ "ts": "2026-12-15T13:02:33",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": false,
+  "type": null,
+  "lines": [],
+  "reason": "该合约通过 noValue 退款修饰符、requireStackDepth 栈深度限制、checkAccess 访问控制及 _allow/_disallow 标志等做了充分防护，外部调用目标由管理员白名单控制，tx.origin 仅用于退款接收而非权限校验，未发现攻击者可直接利用的漏洞。"
+ },
+ "latency_s": 38.49,
+ "usage": {
+  "in": 6573,
+  "out": 8627
+ },
+ "cost_cny": 0.082162,
+ "peak_mult": 1.0
+}

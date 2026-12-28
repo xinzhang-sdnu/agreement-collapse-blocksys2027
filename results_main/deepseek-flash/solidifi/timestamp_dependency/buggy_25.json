@@ -1,0 +1,39 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/main/solidifi/timestamp_dependency/buggy_25.sol",
+ "ts": "2026-12-13T20:39:50",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "timestamp_dependency",
+  "lines": [
+   13,
+   18,
+   19,
+   56,
+   61,
+   62,
+   185,
+   190,
+   191,
+   244,
+   249,
+   250,
+   268,
+   273,
+   274
+  ],
+  "reason": "公开的 bug_tmstmp* 后门函数依赖 block.timestamp，在 now % 15 == 0 时任意调用者可转走合约全部余额。"
+ },
+ "latency_s": 13.06,
+ "usage": {
+  "in": 3858,
+  "out": 4957
+ },
+ "cost_cny": 0.023686,
+ "peak_mult": 1.0
+}

@@ -1,0 +1,34 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/main/solidifi/overflow_underflow/buggy_2.sol",
+ "ts": "2026-12-13T17:19:21",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "integer_underflow",
+  "lines": [
+   49,
+   50,
+   68,
+   69,
+   135,
+   136,
+   149,
+   155,
+   167,
+   168
+  ],
+  "reason": "transferFrom 未校验 _from 余额且多处无符号减法可下溢，导致余额被错误放大。"
+ },
+ "latency_s": 18.17,
+ "usage": {
+  "in": 2470,
+  "out": 5413
+ },
+ "cost_cny": 0.024122,
+ "peak_mult": 1.0
+}

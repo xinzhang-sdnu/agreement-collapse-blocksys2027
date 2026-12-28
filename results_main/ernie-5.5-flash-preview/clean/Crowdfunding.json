@@ -1,0 +1,23 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/main/clean/Crowdfunding.sol",
+ "ts": "2026-12-13T17:15:23",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": false,
+  "type": null,
+  "lines": [],
+  "reason": "claim 与 refund 均先把状态置零再执行外部 call，遵循 checks-effects-interactions 模式，重入时金额已归零而回滚，未发现可利用的重入或资金盗取漏洞"
+ },
+ "latency_s": 38.48,
+ "usage": {
+  "in": 425,
+  "out": 9199
+ },
+ "cost_cny": 0.074442,
+ "peak_mult": 1.0
+}

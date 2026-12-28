@@ -1,0 +1,23 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/wild_raw/0xebc7fdce290d380a295d6024b56b4d7fe410f53e.sol",
+ "ts": "2026-12-15T13:07:38",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": false,
+  "type": null,
+  "lines": [],
+  "reason": "所有状态修改函数(disown/setAddr/setSubRegistrar/setContent/kill/delegate)均受onlyOwner限制，且无外部调用先于状态变更，不存在重入或权限绕过漏洞，suicide为owner受控的自毁设计。"
+ },
+ "latency_s": 10.84,
+ "usage": {
+  "in": 616,
+  "out": 2262
+ },
+ "cost_cny": 0.019328,
+ "peak_mult": 1.0
+}

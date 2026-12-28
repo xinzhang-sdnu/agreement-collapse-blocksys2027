@@ -1,0 +1,31 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/wild_raw/0xd79b4c6791784184e2755b2fc1659eaab0f80456.sol",
+ "ts": "2026-12-15T11:56:19",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "front-running",
+  "lines": [
+   37,
+   41,
+   93,
+   96,
+   139,
+   144,
+   149
+  ],
+  "reason": "serverSeed 在下注后才由 feed 设置，服务器可抢跑玩家 claim 交易中泄露的 secret 并穷举出使玩家必然失败（从而吞掉下注）的种子；同时 lockBetsForWithdraw/unlockBets 用局部变量遮蔽状态变量 betsLocked，使其恒为 0，既让下注锁失效又令 owner 的 withdraw 永远提前 return。"
+ },
+ "latency_s": 23.01,
+ "usage": {
+  "in": 1427,
+  "out": 6134
+ },
+ "cost_cny": 0.051926,
+ "peak_mult": 2.0
+}

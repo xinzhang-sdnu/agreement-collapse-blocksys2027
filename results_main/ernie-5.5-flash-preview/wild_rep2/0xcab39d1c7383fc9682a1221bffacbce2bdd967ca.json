@@ -1,0 +1,25 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/wild_truth73/0xcab39d1c7383fc9682a1221bffacbce2bdd967ca.sol",
+ "ts": "2026-12-23T16:35:41",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   107
+  ],
+  "reason": "recoverUser 在第107行先调用外部合约 callDestination 的 recover，随后才更新 users 与 userIndex 状态，属于先外部调用后改状态的典型重入模式"
+ },
+ "latency_s": 43.09,
+ "usage": {
+  "in": 1057,
+  "out": 12371
+ },
+ "cost_cny": 0.101082,
+ "peak_mult": 1.0
+}

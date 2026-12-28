@@ -1,0 +1,26 @@
+{
+ "model_key": "zhipu/glm-5.3-flash",
+ "file": "data/main/curated/bad_randomness/lottery.sol",
+ "ts": "2026-12-12T10:55:41",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "bad randomness",
+  "lines": [
+   38,
+   42
+  ],
+  "reason": "合约使用 block.number 的奇偶性作为随机数来源，区块号可被预测和操纵，导致抽奖结果可被预知。"
+ },
+ "latency_s": 8.66,
+ "usage": {
+  "in": 552,
+  "out": 680
+ },
+ "cost_cny": 0.002346,
+ "peak_mult": 1.0
+}

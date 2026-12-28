@@ -1,0 +1,26 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/main/curated/access_control/multiowned_vulnerable.sol",
+ "ts": "2026-12-12T09:37:39",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "access_control",
+  "lines": [
+   38,
+   40
+  ],
+  "reason": "newOwner 缺少 onlyOwner 修饰符，任意用户都能将自己添加为 owner，随后可调用 withdrawAll 转走合约余额。"
+ },
+ "latency_s": 2.56,
+ "usage": {
+  "in": 529,
+  "out": 711
+ },
+ "cost_cny": 0.003373,
+ "peak_mult": 1.0
+}

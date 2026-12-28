@@ -1,0 +1,26 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/wild_raw/0xc6e9292aca1d29808817f189101d718f965155d7.sol",
+ "ts": "2026-12-15T12:47:29",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "denial_of_service",
+  "lines": [
+   80,
+   81
+  ],
+  "reason": "multisend 在 transfer 返回 false 时不递增循环变量，导致 while 无限循环耗尽 gas，形成拒绝服务。"
+ },
+ "latency_s": 15.22,
+ "usage": {
+  "in": 613,
+  "out": 3004
+ },
+ "cost_cny": 0.025258,
+ "peak_mult": 1.0
+}

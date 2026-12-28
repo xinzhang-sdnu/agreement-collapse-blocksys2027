@@ -1,0 +1,36 @@
+{
+ "model_key": "moonshot/kimi-k2.6",
+ "file": "data/main/curated/bad_randomness/smart_billions.sol",
+ "ts": "2026-12-12T11:21:09",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "bad_randomness",
+  "lines": [
+   523,
+   560,
+   700,
+   702,
+   704,
+   706,
+   708,
+   710,
+   712,
+   714,
+   716,
+   718
+  ],
+  "reason": "合约多处使用block.blockhash和block.number作为随机数来源，包括calcHashes函数和betOf/won函数中的抽奖逻辑，矿工可以操控这些值来预测或操纵结果；同时transfer和transferFrom函数存在重入风险，因commitDividend可能调用外部代码且状态更新顺序不当。"
+ },
+ "latency_s": 4.66,
+ "usage": {
+  "in": 6587,
+  "out": 115
+ },
+ "cost_cny": 0.045921,
+ "peak_mult": 1.0
+}

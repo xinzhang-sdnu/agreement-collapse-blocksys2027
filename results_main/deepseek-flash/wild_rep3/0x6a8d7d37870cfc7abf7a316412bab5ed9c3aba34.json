@@ -1,0 +1,27 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/wild_truth73/0x6a8d7d37870cfc7abf7a316412bab5ed9c3aba34.sol",
+ "ts": "2026-12-23T17:18:37",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "weak_randomness",
+  "lines": [
+   355,
+   359,
+   361
+  ],
+  "reason": "rand() 依赖 block.blockhash(block.number-1) 等可被矿工预知/操纵的区块数据作为随机源，导致抽奖结果可被预测和操控。"
+ },
+ "latency_s": 41.23,
+ "usage": {
+  "in": 3601,
+  "out": 6398
+ },
+ "cost_cny": 0.058386,
+ "peak_mult": 2.0
+}

@@ -1,0 +1,28 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/wild_truth73/0x74e781098648c956fb661d1d480f3174b654e6f1.sol",
+ "ts": "2026-12-23T17:23:20",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "time_check_bypass",
+  "lines": [
+   779,
+   805,
+   860,
+   870
+  ],
+  "reason": "MocoCrowdsale 重载的 _preValidatePurchase 未调用 TimedCrowdsale 的 onlyWhileOpen 时间校验，导致 buyTokens/buyTokensAsset 可在开放时间外购买代币。"
+ },
+ "latency_s": 90.07,
+ "usage": {
+  "in": 7171,
+  "out": 14081
+ },
+ "cost_cny": 0.12699,
+ "peak_mult": 2.0
+}

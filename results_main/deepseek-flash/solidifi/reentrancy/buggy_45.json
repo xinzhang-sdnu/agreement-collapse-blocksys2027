@@ -1,0 +1,52 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/main/solidifi/reentrancy/buggy_45.sol",
+ "ts": "2026-12-14T09:18:45",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   14,
+   20,
+   27,
+   37,
+   48,
+   58,
+   69,
+   76,
+   101,
+   109,
+   118,
+   128,
+   139,
+   148,
+   158,
+   166,
+   179,
+   187,
+   230,
+   245,
+   262,
+   275,
+   292,
+   307,
+   340,
+   352,
+   367,
+   378
+  ],
+  "reason": "多个提款/奖励函数在外部转账或 call 之后才更新余额或状态，攻击者可通过重入重复取款。"
+ },
+ "latency_s": 17.87,
+ "usage": {
+  "in": 3525,
+  "out": 5305
+ },
+ "cost_cny": 0.04949,
+ "peak_mult": 2.0
+}

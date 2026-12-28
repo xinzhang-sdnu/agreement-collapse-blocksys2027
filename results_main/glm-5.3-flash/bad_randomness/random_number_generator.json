@@ -1,0 +1,28 @@
+{
+ "model_key": "zhipu/glm-5.3-flash",
+ "file": "data/main/curated/bad_randomness/random_number_generator.sol",
+ "ts": "2026-12-12T10:56:25",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "bad randomness",
+  "lines": [
+   12,
+   18,
+   20,
+   22
+  ],
+  "reason": "随机数使用 block.timestamp 和 block.number 等链上可预测数据作为种子，矿工或攻击者可预测甚至操纵随机结果。"
+ },
+ "latency_s": 9.46,
+ "usage": {
+  "in": 373,
+  "out": 627
+ },
+ "cost_cny": 0.002054,
+ "peak_mult": 1.0
+}

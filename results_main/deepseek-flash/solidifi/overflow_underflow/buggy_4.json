@@ -1,0 +1,36 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/main/solidifi/overflow_underflow/buggy_4.sol",
+ "ts": "2026-12-13T17:27:44",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "integer_underflow",
+  "lines": [
+   32,
+   33,
+   34,
+   52,
+   53,
+   54,
+   77,
+   78,
+   79,
+   87,
+   88,
+   89
+  ],
+  "reason": "多个 transfer_intou* 函数先做 uint 减法再检查 >=0，下溢后条件恒真，可绕过余额限制并任意增加目标地址余额。"
+ },
+ "latency_s": 9.32,
+ "usage": {
+  "in": 2226,
+  "out": 3268
+ },
+ "cost_cny": 0.015298,
+ "peak_mult": 1.0
+}

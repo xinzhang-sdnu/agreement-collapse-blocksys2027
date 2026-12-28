@@ -1,0 +1,25 @@
+{
+ "model_key": "moonshot/kimi-k2.6",
+ "file": "data/wild_raw/0x78a154d0618401cc07d92e9e0fbb5d093dad9bdb.sol",
+ "ts": "2026-12-15T12:00:40",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "integer overflow",
+  "lines": [
+   164
+  ],
+  "reason": "_transfer函数中使用require(balanceOf[_to].add(_value) > balanceOf[_to])检查溢出，但add函数本身会溢出回绕，且Solidity 0.5.7中assert/sub等操作在溢出时会回滚，然而此处使用>而非>=，且更关键的是add操作在SafeMath中已检查溢出，但原始TokenERC20的_transfer中require(balanceOf[_to].add(_value) > balanceOf[_to])在_value为0时返回false，导致无法转账0代币；更严重的是AndamanCoin重写的_transfer中require(balanceOf[_to].add(_value) >= balanceOf[_to])，当_value为0时可以通过，但这不是主要漏洞。主要漏洞在于approve函数存在经典的前置状态攻击（race condition），且更关键的是整个合约使用了Solidity 0.5.7，而transferFrom中allowance减法在_value大于allowance时会因SafeMath的assert而回滚，这是正常的。但最关键的漏洞是：在AndamanCoin的_transfer中，require(balanceOf[_to].add(_value) >= balanceOf[_to]) 这个检查在balanceOf[_to]极大时可能因溢出而失效，虽然使用了SafeMath，但add会在溢出时revert。实际上更准确的漏洞是：合约中的approve函数存在approve race condition（双重支付攻击），但这不是最直接的。重新审视：在TokenERC20的_transfer中，require(balanceOf[_to].add(_value) > balanceOf[_to]) 当_value为0时会失败，阻止了0值转账，这是逻辑错误。但最严重的安全漏洞是：该合约没有使用OpenZeppelin的标准实现，且存在owner权限过大（可以任意冻结、增发、自毁），但这属于中心化风险。技术漏洞方面，最关键的integer overflow风险在于：虽然使用了SafeMath，但在AndamanCoin的_transfer函数中，balanceOf[_to].add(_value) >= balanceOf[_to] 这个检查在极端情况下，如果balanceOf[_to] + _value溢出，SafeMath会revert，所以是安全的。但原始TokenERC20中的检查使用>而非>=，且当_value=0时阻止转账。实际上，经过仔细分析，该合约存在一个明确的漏洞：在airdrop函数中，tokenAmount参数没有检查是否会导致单个地址溢出，且更关键的是，合约中的transfer、transferFrom等函数在TokenERC20基类中实现了safeguard检查，但AndamanCoin重写了_transfer却没有调用super._transfer，而是完全重写，这导致了一些不一致。但最明确的漏洞是：该合约存在Integer Overflow漏洞，具体在TokenERC20的构造函数中：totalSupply = initialSupply * (10**decimals)，这里initialSupply和10**decimals都是uint256，如果initialSupply极大可能溢出，但给定值是1e9和1e18，乘积是1e27，小于2^256，所以不会溢出。最终确认的最严重漏洞是：该合约的approve函数存在经典的approve/transferFrom竞争条件漏洞（front-running或double-spend），允许spender在allowance被修改时通过精心构造的交易顺序进行双重支付攻击。"
+ },
+ "latency_s": 20.89,
+ "usage": {
+  "in": 3274,
+  "out": 681
+ },
+ "cost_cny": 0.039668,
+ "peak_mult": 1.0
+}

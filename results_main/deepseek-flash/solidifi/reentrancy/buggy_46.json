@@ -1,0 +1,32 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/main/solidifi/reentrancy/buggy_46.sol",
+ "ts": "2026-12-13T20:31:11",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   82,
+   86,
+   105,
+   109,
+   153,
+   154,
+   180,
+   184
+  ],
+  "reason": "合约中混入了 withdrawBalance_re_ent40、withdrawBalance_re_ent33、withdrawFunds_re_ent31、bug_re_ent13 等多个函数：它们先向 msg.sender 外部发送以太，再更新余额或状态；在状态更新前没有加锁，因此可被重入攻击反复提款。"
+ },
+ "latency_s": 6.11,
+ "usage": {
+  "in": 1798,
+  "out": 1876
+ },
+ "cost_cny": 0.009302,
+ "peak_mult": 1.0
+}

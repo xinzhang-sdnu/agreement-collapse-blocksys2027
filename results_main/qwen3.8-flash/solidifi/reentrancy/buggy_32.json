@@ -1,0 +1,45 @@
+{
+ "model_key": "dashscope/qwen3.8-flash",
+ "file": "data/main/solidifi/reentrancy/buggy_32.sol",
+ "ts": "2026-12-13T22:52:26",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   54,
+   61,
+   70,
+   79,
+   88,
+   105,
+   117,
+   125,
+   141,
+   162,
+   181,
+   198,
+   216,
+   230,
+   237,
+   255,
+   265,
+   276,
+   284,
+   299,
+   315
+  ],
+  "reason": "多个函数在发送ETH或低层调用后才更新余额/状态，存在重入提取资金风险"
+ },
+ "latency_s": 111.05,
+ "usage": {
+  "in": 3458,
+  "out": 15391
+ },
+ "cost_cny": 0.044322,
+ "peak_mult": 1.0
+}

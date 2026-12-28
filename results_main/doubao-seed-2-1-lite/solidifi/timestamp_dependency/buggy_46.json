@@ -1,0 +1,29 @@
+{
+ "model_key": "ark/doubao-seed-2-1-lite-260915",
+ "file": "data/main/solidifi/timestamp_dependency/buggy_46.sol",
+ "ts": "2026-12-14T02:51:57",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "business logic",
+  "lines": [
+   14,
+   15,
+   16,
+   17,
+   18
+  ],
+  "reason": "play_tmstmp31函数无访问控制，任意用户可在满足时间条件时直接设置winner_tmstmp31为自己的地址，存在业务逻辑漏洞。"
+ },
+ "latency_s": 1.98,
+ "usage": {
+  "in": 1668,
+  "out": 81
+ },
+ "cost_cny": null,
+ "peak_mult": 1.0
+}

@@ -1,0 +1,36 @@
+{
+ "model_key": "dashscope/qwen3.8-flash",
+ "file": "data/main/solidifi/timestamp_dependency/buggy_21.sol",
+ "ts": "2026-12-14T00:43:39",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "timestamp_dependence",
+  "lines": [
+   114,
+   120,
+   138,
+   144,
+   149,
+   155,
+   166,
+   172,
+   201,
+   207,
+   233,
+   239
+  ],
+  "reason": "多个公开函数依赖可预测的 block.timestamp/now 且区块时间检查使用未持久化的局部变量，导致任意用户可在满足条件时转走合约全部余额。"
+ },
+ "latency_s": 94.53,
+ "usage": {
+  "in": 5567,
+  "out": 10880
+ },
+ "cost_cny": 0.03383,
+ "peak_mult": 1.0
+}

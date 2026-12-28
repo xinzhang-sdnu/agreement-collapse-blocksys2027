@@ -1,0 +1,25 @@
+{
+ "model_key": "ark/doubao-seed-2-1-lite-260915",
+ "file": "data/main/curated/arithmetic/integer_overflow_multitx_onefunc_feasible.sol",
+ "ts": "2026-12-12T11:02:44",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "integer overflow",
+  "lines": [
+   22
+  ],
+  "reason": "count -= input 未检查下溢，当 input 大于 count 时会发生整数下溢，导致 count 变为极大值。"
+ },
+ "latency_s": 1.58,
+ "usage": {
+  "in": 445,
+  "out": 55
+ },
+ "cost_cny": null,
+ "peak_mult": 1.0
+}

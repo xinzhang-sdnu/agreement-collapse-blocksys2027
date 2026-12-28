@@ -1,0 +1,33 @@
+{
+ "model_key": "moonshot/kimi-k2.6",
+ "file": "data/wild_truth73/0x1e6b7d459af96e916548d27b0e72ce17ccb7db74.sol",
+ "ts": "2026-12-23T14:53:18",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "access control",
+  "lines": [
+   125,
+   126,
+   127,
+   128,
+   129,
+   130,
+   131,
+   132,
+   133
+  ],
+  "reason": "addBallotAndVoter函数允许同一地址重复投票，会覆盖之前的投票记录，因为voterToBallotID映射直接覆盖而不检查是否已存在，导致用户可以多次投票且只有最后一次有效，但更关键的是合约没有防止重复投票的机制。"
+ },
+ "latency_s": 2.96,
+ "usage": {
+  "in": 1482,
+  "out": 104
+ },
+ "cost_cny": 0.012441,
+ "peak_mult": 1.0
+}

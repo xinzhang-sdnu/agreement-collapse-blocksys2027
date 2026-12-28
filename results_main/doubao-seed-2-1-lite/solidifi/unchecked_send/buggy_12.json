@@ -1,0 +1,57 @@
+{
+ "model_key": "ark/doubao-seed-2-1-lite-260915",
+ "file": "data/main/solidifi/unchecked_send/buggy_12.sol",
+ "ts": "2026-12-14T06:57:10",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "unchecked-send",
+  "lines": [
+   106,
+   109,
+   112,
+   115,
+   118,
+   121,
+   124,
+   126,
+   129,
+   137,
+   140,
+   143,
+   145,
+   184,
+   196,
+   207,
+   210,
+   220,
+   223,
+   233,
+   236,
+   246,
+   249,
+   259,
+   262,
+   272,
+   275,
+   285,
+   288,
+   298,
+   301,
+   311,
+   314
+  ],
+  "reason": "合约中存在大量未检查返回值的transfer调用，若转账失败会静默失败，导致资金损失或状态不一致。"
+ },
+ "latency_s": 2.96,
+ "usage": {
+  "in": 3559,
+  "out": 214
+ },
+ "cost_cny": null,
+ "peak_mult": 1.0
+}

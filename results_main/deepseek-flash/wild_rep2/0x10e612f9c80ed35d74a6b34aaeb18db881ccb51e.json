@@ -1,0 +1,28 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/wild_truth73/0x10e612f9c80ed35d74a6b34aaeb18db881ccb51e.sol",
+ "ts": "2026-12-23T14:54:20",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "logic_error",
+  "lines": [
+   381,
+   382,
+   383,
+   498
+  ],
+  "reason": "scoreAndSortEntry 提取 scoreA/scoreB 时位偏移写反(381-383行)，且 isScoreBetter 第498行重复了 '<' 比较应为 '>'，导致决胜分差排序错误、较差条目仍可能插进前三并影响奖品分配。"
+ },
+ "latency_s": 74.42,
+ "usage": {
+  "in": 5394,
+  "out": 9960
+ },
+ "cost_cny": 0.090468,
+ "peak_mult": 2.0
+}

@@ -1,0 +1,25 @@
+{
+ "model_key": "moonshot/kimi-k2.6",
+ "file": "data/wild_truth73/0xbf051867fd87539d8bc1b32c45df99a4d00f8696.sol",
+ "ts": "2026-12-23T14:57:29",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "access control",
+  "lines": [
+   138
+  ],
+  "reason": "transfer函数使用ERC20Token.transfer(to, value)内部调用时未使用super关键字，导致调用的是ERC20Token合约的transfer函数而非当前合约的_transfer函数，但更严重的漏洞是init函数可以被owner在任意时间调用（只要totalSupply==0），以及stop/start后没有事件通知；最关键的是ERC20Token的approve函数没有检查spender是否为0地址，且存在经典的approve/transferFrom竞态条件漏洞（未先置0再设置），但最致命的是AnsforceIntelligenceToken的transfer函数通过ERC20Token.transfer调用时，由于Solidity 0.4.x的函数调用机制，这会调用外部合约的函数而非继承的函数，导致绕过isRunning检查——实际上这是错误的，应该是super.transfer。实际上真正的漏洞是：ERC20Token合约的transferFrom在allowance不足时会revert，但approve存在众所周知的front-running漏洞，且init函数没有事件。最严重的漏洞是：AnsforceIntelligenceToken.transfer()调用ERC20Token.transfer()时，由于ERC20Token是父合约，这种调用方式在Solidity 0.4.x中实际上是通过super调用，但这里直接写ERC20Token.transfer()会被编译器解析为外部调用（delegatecall风格的外部调用），这会导致msg.sender变为当前合约，造成权限绕过和逻辑错误。"
+ },
+ "latency_s": 6.63,
+ "usage": {
+  "in": 1300,
+  "out": 297
+ },
+ "cost_cny": 0.016469,
+ "peak_mult": 1.0
+}

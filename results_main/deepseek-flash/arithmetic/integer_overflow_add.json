@@ -1,0 +1,25 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/main/curated/arithmetic/integer_overflow_add.sol",
+ "ts": "2026-12-12T09:38:32",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "integer_overflow",
+  "lines": [
+   17
+  ],
+  "reason": "Solidity 0.4.19 下 count += input 未使用 SafeMath，可能发生整数溢出。"
+ },
+ "latency_s": 1.2,
+ "usage": {
+  "in": 269,
+  "out": 251
+ },
+ "cost_cny": 0.001273,
+ "peak_mult": 1.0
+}

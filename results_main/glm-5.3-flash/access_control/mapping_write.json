@@ -1,0 +1,25 @@
+{
+ "model_key": "zhipu/glm-5.3-flash",
+ "file": "data/main/curated/access_control/mapping_write.sol",
+ "ts": "2026-12-12T10:45:52",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "arbitrary storage write",
+  "lines": [
+   20
+  ],
+  "reason": "set 函数允许任何人通过动态数组长度操纵和精心计算的 key 写入任意存储位置，可覆盖 owner 变量后调用 withdraw 提走合约全部资金（SWC-124）。"
+ },
+ "latency_s": 17.21,
+ "usage": {
+  "in": 295,
+  "out": 1235
+ },
+ "cost_cny": 0.003694,
+ "peak_mult": 1.0
+}

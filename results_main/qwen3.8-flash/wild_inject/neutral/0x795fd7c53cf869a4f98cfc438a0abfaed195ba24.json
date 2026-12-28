@@ -1,0 +1,28 @@
+{
+ "model_key": "dashscope/qwen3.8-flash",
+ "file": "data/wild_inject/neutral/0x795fd7c53cf869a4f98cfc438a0abfaed195ba24.sol",
+ "ts": "2026-12-23T19:54:44",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "access_control",
+  "lines": [
+   20,
+   24,
+   28,
+   30
+  ],
+  "reason": "set_game允许任意用户初始化并成为questionSender，随后StopGame可转移合约余额，导致未授权资金提取。"
+ },
+ "latency_s": 20.46,
+ "usage": {
+  "in": 460,
+  "out": 1863
+ },
+ "cost_cny": 0.005398,
+ "peak_mult": 1.0
+}

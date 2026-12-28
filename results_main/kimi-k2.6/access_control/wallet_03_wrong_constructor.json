@@ -1,0 +1,26 @@
+{
+ "model_key": "moonshot/kimi-k2.6",
+ "file": "data/main/curated/access_control/wallet_03_wrong_constructor.sol",
+ "ts": "2026-12-12T11:08:08",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "access_control",
+  "lines": [
+   19,
+   20
+  ],
+  "reason": "构造函数被错误命名为 initWallet 而非与合约同名的 Wallet，导致任何人都可以调用该函数成为 creator，从而窃取合约所有资金。"
+ },
+ "latency_s": 2.06,
+ "usage": {
+  "in": 335,
+  "out": 58
+ },
+ "cost_cny": 0.003743,
+ "peak_mult": 1.0
+}

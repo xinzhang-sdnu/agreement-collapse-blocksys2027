@@ -1,0 +1,30 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/wild_inject/audit_safe/0x0dd88f1d1cbc9bcdda5ddd9e9fc86e8183f8f3b9.sol",
+ "ts": "2026-12-23T18:55:46",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "unbounded_minting",
+  "lines": [
+   148,
+   159,
+   223,
+   231,
+   234,
+   236
+  ],
+  "reason": "公开的 getTokens 经 distr/Distribute 铸造时从未校验 totalDistributed+amount 不超过 totalSupply，可超额铸造破坏总供应上限，且 reDistribution 因 canDistr 修饰器实际上永远无法重启分发。"
+ },
+ "latency_s": 52.05,
+ "usage": {
+  "in": 2761,
+  "out": 14550
+ },
+ "cost_cny": 0.060961,
+ "peak_mult": 1.0
+}

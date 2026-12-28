@@ -1,0 +1,25 @@
+{
+ "model_key": "ark/doubao-seed-2-1-lite-THINKING",
+ "file": "data/main/curated/reentrancy/0x93c32845fae42c83a70e5f06214c8433665c2ab5.sol",
+ "ts": "2026-12-17T14:02:02",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   29
+  ],
+  "reason": "Collect函数遵循错误的检查-交互-更新顺序，先通过msg.sender.call.value(_am)()向用户转账，转账成功后才扣减用户账户余额，攻击者可构造恶意合约在收到转账时触发fallback函数重入Collect，在余额未扣减的情况下重复提取资金"
+ },
+ "latency_s": 28.45,
+ "usage": {
+  "in": 732,
+  "out": 2112
+ },
+ "cost_cny": 0.006288,
+ "peak_mult": 1.0
+}

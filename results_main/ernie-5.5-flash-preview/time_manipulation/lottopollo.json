@@ -1,0 +1,26 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/main/curated/time_manipulation/lottopollo.sol",
+ "ts": "2026-12-12T10:54:40",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "bad randomness",
+  "lines": [
+   13,
+   27
+  ],
+  "reason": "随机数直接取 block.timestamp 并用 now 判断开奖时间，用户和矿工可操纵区块时间控制开奖结果。"
+ },
+ "latency_s": 1.82,
+ "usage": {
+  "in": 356,
+  "out": 294
+ },
+ "cost_cny": 0.003064,
+ "peak_mult": 1.0
+}

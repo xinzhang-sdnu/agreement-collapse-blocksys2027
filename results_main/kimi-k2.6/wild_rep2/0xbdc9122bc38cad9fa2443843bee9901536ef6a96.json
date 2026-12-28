@@ -1,0 +1,33 @@
+{
+ "model_key": "moonshot/kimi-k2.6",
+ "file": "data/wild_truth73/0xbdc9122bc38cad9fa2443843bee9901536ef6a96.sol",
+ "ts": "2026-12-23T14:57:25",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "integer overflow",
+  "lines": [
+   134,
+   135,
+   148,
+   149,
+   163,
+   164,
+   179,
+   180,
+   181
+  ],
+  "reason": "distr函数中totalDistributed和totalRemaining的累加/累减操作存在整数溢出风险，且多个分发函数在循环中重复检查amount <= totalRemaining但使用无符号整数运算，当totalRemaining被减至接近0时继续操作可能导致下溢；更严重的是distributeAmounts函数使用uint8循环变量i，当addresses.length超过255时会导致无限循环或溢出，同时distr函数中return true后的代码永远不会执行导致distributionFinished状态更新失效。"
+ },
+ "latency_s": 3.79,
+ "usage": {
+  "in": 2183,
+  "out": 151
+ },
+ "cost_cny": 0.018267,
+ "peak_mult": 1.0
+}

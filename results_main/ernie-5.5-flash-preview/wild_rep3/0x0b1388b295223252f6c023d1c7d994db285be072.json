@@ -1,0 +1,23 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/wild_truth73/0x0b1388b295223252f6c023d1c7d994db285be072.sol",
+ "ts": "2026-12-23T15:02:31",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": false,
+  "type": null,
+  "lines": [],
+  "reason": "未发现漏洞：所有资金操作均受 onlyOwner 保护，外部调用后无状态依赖且未形成可被攻击者利用的重入路径。"
+ },
+ "latency_s": 66.62,
+ "usage": {
+  "in": 909,
+  "out": 17172
+ },
+ "cost_cny": 0.139194,
+ "peak_mult": 1.0
+}

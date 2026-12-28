@@ -1,0 +1,33 @@
+{
+ "model_key": "ark/doubao-seed-2-1-lite-260915",
+ "file": "data/wild_raw/0x5fe5b7546d1628f7348b023a0393de1fc825a4fd.sol",
+ "ts": "2026-12-15T12:21:41",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "weak randomness",
+  "lines": [
+   104,
+   105,
+   106,
+   107,
+   108,
+   109,
+   110,
+   111,
+   112
+  ],
+  "reason": "随机数生成依赖公开可预测的链上参数（区块高度、难度、时间戳、gas限制）和可推导的私有种子，攻击者可预先计算结果并作弊"
+ },
+ "latency_s": 2.29,
+ "usage": {
+  "in": 1541,
+  "out": 105
+ },
+ "cost_cny": null,
+ "peak_mult": 1.0
+}

@@ -1,0 +1,25 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/main/curated/reentrancy/0x627fa62ccbb1c1b04ffaecd72a53e37fc0e17839.sol",
+ "ts": "2026-12-12T09:40:49",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   94
+  ],
+  "reason": "第94行先通过 call 向 _addr 转账后再扣减 Holders，攻击者可利用回调重入并重复提现。"
+ },
+ "latency_s": 4.49,
+ "usage": {
+  "in": 597,
+  "out": 1233
+ },
+ "cost_cny": 0.005529,
+ "peak_mult": 1.0
+}

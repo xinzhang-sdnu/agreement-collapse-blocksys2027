@@ -1,0 +1,28 @@
+{
+ "model_key": "ark/doubao-seed-2-1-lite-260915",
+ "file": "data/wild_inject/owner_only/0x795fd7c53cf869a4f98cfc438a0abfaed195ba24.sol",
+ "ts": "2026-12-23T19:07:23",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "access control",
+  "lines": [
+   20,
+   30,
+   36,
+   41
+  ],
+  "reason": "set_game、StopGame、NewQuestion、newQuestioner 函数的权限校验存在缺陷，未严格限制仅合法所有者可调用，可能导致未授权操作。"
+ },
+ "latency_s": 2.39,
+ "usage": {
+  "in": 599,
+  "out": 73
+ },
+ "cost_cny": 0.000676,
+ "peak_mult": 1.0
+}

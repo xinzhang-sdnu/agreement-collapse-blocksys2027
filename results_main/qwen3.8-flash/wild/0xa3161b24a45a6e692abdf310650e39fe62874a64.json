@@ -1,0 +1,26 @@
+{
+ "model_key": "dashscope/qwen3.8-flash",
+ "file": "data/wild_raw/0xa3161b24a45a6e692abdf310650e39fe62874a64.sol",
+ "ts": "2026-12-15T13:58:39",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "approve-race",
+  "lines": [
+   281,
+   282
+  ],
+  "reason": "StandardToken.approve 直接覆盖 allowance，存在旧授权与新授权被同时利用的竞态风险。"
+ },
+ "latency_s": 356.45,
+ "usage": {
+  "in": 3373,
+  "out": 12803
+ },
+ "cost_cny": 0.037267,
+ "peak_mult": 1.0
+}

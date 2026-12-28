@@ -1,0 +1,11 @@
+{
+ "model_key": "zhipu/glm-5.3-flash",
+ "file": "data/main/solidifi/overflow_underflow/buggy_12.sol",
+ "ts": "2026-12-13T21:32:13",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "timeout",
+ "error": "WallClockTimeout: exceeded wall clock 120s (endpoint stall)"
+}

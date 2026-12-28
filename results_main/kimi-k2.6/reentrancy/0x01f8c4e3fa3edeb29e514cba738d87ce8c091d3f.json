@@ -1,0 +1,25 @@
+{
+ "model_key": "moonshot/kimi-k2.6",
+ "file": "data/main/curated/reentrancy/0x01f8c4e3fa3edeb29e514cba738d87ce8c091d3f.sol",
+ "ts": "2026-12-12T11:28:09",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   54
+  ],
+  "reason": "Collect函数在第54行使用call.value()向msg.sender发送以太币后，才在下一行更新balances[msg.sender]，存在重入攻击漏洞，攻击者可在fallback函数中递归调用Collect函数重复取款。"
+ },
+ "latency_s": 2.37,
+ "usage": {
+  "in": 539,
+  "out": 73
+ },
+ "cost_cny": 0.005475,
+ "peak_mult": 1.0
+}

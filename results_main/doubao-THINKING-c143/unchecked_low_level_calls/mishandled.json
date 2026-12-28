@@ -1,0 +1,25 @@
+{
+ "model_key": "ark/doubao-seed-2-1-lite-THINKING",
+ "file": "data/main/curated/unchecked_low_level_calls/mishandled.sol",
+ "ts": "2026-12-17T15:39:51",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "unchecked_low_level_call",
+  "lines": [
+   14
+  ],
+  "reason": "调用msg.sender.send时未检查返回值，若转账失败用户余额已被清零但未收到对应资金，造成用户资金损失"
+ },
+ "latency_s": 44.25,
+ "usage": {
+  "in": 422,
+  "out": 3926
+ },
+ "cost_cny": 0.010938,
+ "peak_mult": 1.0
+}

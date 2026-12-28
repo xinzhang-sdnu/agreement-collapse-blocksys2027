@@ -1,0 +1,25 @@
+{
+ "model_key": "dashscope/qwen3.8-flash",
+ "file": "data/main/curated/bad_randomness/guess_the_random_number.sol",
+ "ts": "2026-12-12T10:53:18",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "bad_randomness",
+  "lines": [
+   15
+  ],
+  "reason": "合约使用 block.blockhash 和 now 等链上可预测数据生成随机数，攻击者可在构造函数同块内计算并猜中答案。"
+ },
+ "latency_s": 3.61,
+ "usage": {
+  "in": 358,
+  "out": 329
+ },
+ "cost_cny": 0.001175,
+ "peak_mult": 1.0
+}

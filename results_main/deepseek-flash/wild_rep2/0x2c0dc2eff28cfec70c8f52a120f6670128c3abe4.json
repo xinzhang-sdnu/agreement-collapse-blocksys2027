@@ -1,0 +1,23 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/wild_truth73/0x2c0dc2eff28cfec70c8f52a120f6670128c3abe4.sol",
+ "ts": "2026-12-23T15:04:53",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": false,
+  "type": null,
+  "lines": [],
+  "reason": "该合约为标准 ERC20 实现，所有算术运算使用 SafeMath 防溢出，状态变更遵循先检查后写入，转账校验了零地址与余额，未发现重入、溢出或授权绕过等漏洞。"
+ },
+ "latency_s": 4.75,
+ "usage": {
+  "in": 1065,
+  "out": 341
+ },
+ "cost_cny": 0.004858,
+ "peak_mult": 2.0
+}

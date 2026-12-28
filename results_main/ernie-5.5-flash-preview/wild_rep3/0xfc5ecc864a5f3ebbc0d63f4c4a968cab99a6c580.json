@@ -1,0 +1,26 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/wild_truth73/0xfc5ecc864a5f3ebbc0d63f4c4a968cab99a6c580.sol",
+ "ts": "2026-12-23T16:02:43",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "uninitialized_variable",
+  "lines": [
+   296,
+   298
+  ],
+  "reason": "构造函数未将_minimumFundingGoal赋值给minimumFundingGoal，导致最低融资目标恒为0，众筹失败后投资者无法退款"
+ },
+ "latency_s": 45.28,
+ "usage": {
+  "in": 7107,
+  "out": 12702
+ },
+ "cost_cny": 0.11583,
+ "peak_mult": 1.0
+}

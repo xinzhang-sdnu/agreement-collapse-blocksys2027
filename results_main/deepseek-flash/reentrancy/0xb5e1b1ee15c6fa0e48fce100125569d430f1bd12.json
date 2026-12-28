@@ -1,0 +1,25 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/main/curated/reentrancy/0xb5e1b1ee15c6fa0e48fce100125569d430f1bd12.sol",
+ "ts": "2026-12-12T09:41:22",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   40
+  ],
+  "reason": "CashOut 在扣除余额前先通过 call.value 向 msg.sender 转账，攻击者可利用回退函数重入并重复提款。"
+ },
+ "latency_s": 2.85,
+ "usage": {
+  "in": 497,
+  "out": 550
+ },
+ "cost_cny": 0.002697,
+ "peak_mult": 1.0
+}

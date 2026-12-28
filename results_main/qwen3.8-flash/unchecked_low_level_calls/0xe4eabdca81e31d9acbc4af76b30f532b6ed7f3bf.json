@@ -1,0 +1,25 @@
+{
+ "model_key": "dashscope/qwen3.8-flash",
+ "file": "data/main/curated/unchecked_low_level_calls/0xe4eabdca81e31d9acbc4af76b30f532b6ed7f3bf.sol",
+ "ts": "2026-12-12T11:13:09",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "unchecked_ll_calls",
+  "lines": [
+   44
+  ],
+  "reason": "Command 函数使用低层 call 执行任意调用但未检查返回值，可能导致调用失败而状态不一致。"
+ },
+ "latency_s": 10.65,
+ "usage": {
+  "in": 520,
+  "out": 1335
+ },
+ "cost_cny": 0.004021,
+ "peak_mult": 1.0
+}

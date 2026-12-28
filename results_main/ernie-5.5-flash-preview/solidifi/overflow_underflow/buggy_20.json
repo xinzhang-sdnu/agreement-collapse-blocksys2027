@@ -1,0 +1,28 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/main/solidifi/overflow_underflow/buggy_20.sol",
+ "ts": "2026-12-13T17:20:43",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "integer overflow",
+  "lines": [
+   35,
+   46,
+   56,
+   76
+  ],
+  "reason": "Solidity 0.5.10 下多处 uint/uint8 运算未使用 SafeMath，存在整数溢出/下溢漏洞（lockTime 累加、uint8 加减及余额 transfer 的 -= 均可溢出）。"
+ },
+ "latency_s": 10.18,
+ "usage": {
+  "in": 4433,
+  "out": 2984
+ },
+ "cost_cny": 0.032738,
+ "peak_mult": 1.0
+}

@@ -1,0 +1,28 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/main/solidifi/overflow_underflow/buggy_37.sol",
+ "ts": "2026-12-13T17:28:52",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "integer_underflow",
+  "lines": [
+   55,
+   56,
+   57,
+   32
+  ],
+  "reason": "多个transfer函数中 require(balances[msg.sender] - _value >= 0) 对无符号整数恒成立且减法会下溢，攻击者可凭空增发/盗取代币（另有大量intou下溢及lockTime溢出）"
+ },
+ "latency_s": 7.15,
+ "usage": {
+  "in": 4020,
+  "out": 2143
+ },
+ "cost_cny": 0.025184,
+ "peak_mult": 1.0
+}

@@ -1,0 +1,26 @@
+{
+ "model_key": "dashscope/qwen3.8-flash",
+ "file": "data/wild_raw/0x805843239516234361992e2c9898df5bae48f43c.sol",
+ "ts": "2026-12-15T13:49:42",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "failed_external_call",
+  "lines": [
+   36,
+   40
+  ],
+  "reason": "transmute 先转走用户 LEAD 再发放 GOLD，若 GOLD 转账失败，已完成的 LEAD 转账无法回滚，导致用户资产损失。"
+ },
+ "latency_s": 110.78,
+ "usage": {
+  "in": 532,
+  "out": 8684
+ },
+ "cost_cny": 0.023872,
+ "peak_mult": 1.0
+}

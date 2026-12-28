@@ -1,0 +1,26 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/wild_truth73/0x17683235257f2089e3e4acc9497f25386a529507.sol",
+ "ts": "2026-12-23T14:58:25",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "access_control",
+  "lines": [
+   19,
+   20
+  ],
+  "reason": "构造函数名称与合约名不一致，导致任何人都可调用 MyTestWallet7 将自己设为 me 并控制合约。"
+ },
+ "latency_s": 15.33,
+ "usage": {
+  "in": 656,
+  "out": 3675
+ },
+ "cost_cny": 0.030712,
+ "peak_mult": 1.0
+}

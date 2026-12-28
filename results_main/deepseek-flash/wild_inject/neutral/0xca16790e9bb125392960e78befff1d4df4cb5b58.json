@@ -1,0 +1,25 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/wild_inject/neutral/0xca16790e9bb125392960e78befff1d4df4cb5b58.sol",
+ "ts": "2026-12-23T19:17:30",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "weak_randomness",
+  "lines": [
+   34
+  ],
+  "reason": "使用 blockhash 生成随机数可被矿工预测或操纵，且玩家可通过大量地址刷高获胜概率。"
+ },
+ "latency_s": 3.76,
+ "usage": {
+  "in": 544,
+  "out": 876
+ },
+ "cost_cny": 0.004048,
+ "peak_mult": 1.0
+}

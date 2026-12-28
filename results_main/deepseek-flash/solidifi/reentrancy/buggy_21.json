@@ -1,0 +1,37 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/main/solidifi/reentrancy/buggy_21.sol",
+ "ts": "2026-12-13T17:37:53",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   19,
+   27,
+   36,
+   78,
+   120,
+   177,
+   199,
+   219,
+   289,
+   320,
+   517,
+   540,
+   567
+  ],
+  "reason": "多个提现或奖励函数在更新余额状态前向 msg.sender 发送 ETH，可被重入反复提取资金。"
+ },
+ "latency_s": 20.63,
+ "usage": {
+  "in": 6018,
+  "out": 7671
+ },
+ "cost_cny": 0.036702,
+ "peak_mult": 1.0
+}

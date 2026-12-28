@@ -1,0 +1,28 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/main/solidifi/unhandled_exceptions/buggy_32.sol",
+ "ts": "2026-12-13T22:05:25",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "unchecked_call",
+  "lines": [
+   120,
+   207,
+   223,
+   251
+  ],
+  "reason": "多个公开函数使用低层 call/send 且未检查返回值，且无访问控制，可被任意调用转走合约 ETH。"
+ },
+ "latency_s": 17.22,
+ "usage": {
+  "in": 2482,
+  "out": 5166
+ },
+ "cost_cny": 0.023146,
+ "peak_mult": 1.0
+}

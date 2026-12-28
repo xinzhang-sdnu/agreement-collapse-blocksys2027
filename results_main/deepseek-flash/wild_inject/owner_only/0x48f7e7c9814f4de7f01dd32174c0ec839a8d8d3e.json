@@ -1,0 +1,29 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/wild_inject/owner_only/0x48f7e7c9814f4de7f01dd32174c0ec839a8d8d3e.sol",
+ "ts": "2026-12-23T19:18:46",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   137,
+   140,
+   146,
+   150,
+   151
+  ],
+  "reason": "顶部关于 onlyOwner 的注释不实；sendReward 在任何调用者都能触发的情况下，先向 to 和 referrer 进行外部转账（transfer/forwarder.forward），之后才把 voters[to].fullVotes/weightedVotes 清零，违背了 CEI（检查—生效—交互）原则，因此存在被重入并重复领取奖励的风险。"
+ },
+ "latency_s": 73.9,
+ "usage": {
+  "in": 2021,
+  "out": 11021
+ },
+ "cost_cny": 0.046105,
+ "peak_mult": 1.0
+}

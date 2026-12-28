@@ -1,0 +1,26 @@
+{
+ "model_key": "moonshot/kimi-k2.6",
+ "file": "data/wild_truth73/0xc8fe4a2d14cb9027ef955d15e8bf811a6db0bf74.sol",
+ "ts": "2026-12-23T14:57:44",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "integer overflow",
+  "lines": [
+   125,
+   126
+  ],
+  "reason": "buy函数中investorBalances和totalInvestedInWei使用+=运算符直接累加msg.value，未使用SafeMath库，可能导致整数溢出；同时forwardFunds使用transfer在0.4.18版本中对合约地址可能失败，但这不是主要漏洞"
+ },
+ "latency_s": 2.29,
+ "usage": {
+  "in": 1531,
+  "out": 83
+ },
+ "cost_cny": 0.012193,
+ "peak_mult": 1.0
+}

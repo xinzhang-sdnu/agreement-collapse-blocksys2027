@@ -1,0 +1,23 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/wild_truth73/0xc8fe4a2d14cb9027ef955d15e8bf811a6db0bf74.sol",
+ "ts": "2026-12-23T15:49:53",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": false,
+  "type": null,
+  "lines": [],
+  "reason": "合约使用SafeMath防止溢出，buy()遵循先更新状态再做外部调用（且vault由owner控制），并配有完整的onlyOwner/两步转移所有权权限控制，未发现可利用漏洞。"
+ },
+ "latency_s": 21.63,
+ "usage": {
+  "in": 1579,
+  "out": 5182
+ },
+ "cost_cny": 0.044614,
+ "peak_mult": 1.0
+}

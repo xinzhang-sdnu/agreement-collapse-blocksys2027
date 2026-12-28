@@ -1,0 +1,26 @@
+{
+ "model_key": "moonshot/kimi-k2.6",
+ "file": "data/wild_truth73/0x8017f24a47c889b1ee80501ff84beb3c017edf0b.sol",
+ "ts": "2026-12-23T15:03:09",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "access control",
+  "lines": [
+   498,
+   520
+  ],
+  "reason": "insert和remove函数使用msg.sender计算indexId，但query、exists等函数直接接受任意indexId参数，导致任何用户都可以查询或操作其他用户的索引；更严重的是，remove函数中虽然用msg.sender计算indexId，但GroveLib.remove操作的是传入的storage引用，而合约中的node_to_index映射在remove时未被清理，且insert中node_to_index的映射可以被任意覆盖。最主要漏洞是insert函数允许任何人向任意索引插入节点（因为indexId由调用者地址派生，但index_lookup[indexId]的访问是合法的），但实际上更严重的是remove函数没有正确验证权限，且query函数完全无权限控制可查询任意索引。但核心漏洞在于insert函数中，恶意用户可以构造indexName使得computeIndexId与受害者相同（实际上不可能，因为包含msg.sender），所以更准确的是query/exists等函数缺乏访问控制。重新审视：主要漏洞是remove函数中，攻击者可以计算受害者的indexId（知道其地址和indexName），但无法通过权限检查，因为msg.sender必须匹配。然而query函数完全公开。但最关键的漏洞是：在insert中，node_to_index[computeNodeId(indexId, id)] = indexId; 这里如果攻击者重复调用相同id但不同value，会先remove再insert，但权限检查在GroveLib.insert中不存在的。实际上核心漏洞是合约缺乏对索引的访问控制，query/exists/getNode*等函数都是公开的。但最致命的实现漏洞是：remove函数没有从node_to_index中删除映射，导致状态不一致；以及insert函数中如果index已存在同名但不同id的情况处理不当。经过仔细分析，最严重的安全漏洞是访问控制缺失：query、exists、getNode*等函数允许任意用户查询任何索引的数据，缺乏隐私保护。但这不是资金风险。实际上，此合约的主要漏洞类型是\"access control\"缺失，特别是所有getter和query函数都未限制只能由索引所有者访问。"
+ },
+ "latency_s": 6.88,
+ "usage": {
+  "in": 7008,
+  "out": 439
+ },
+ "cost_cny": 0.057405,
+ "peak_mult": 1.0
+}

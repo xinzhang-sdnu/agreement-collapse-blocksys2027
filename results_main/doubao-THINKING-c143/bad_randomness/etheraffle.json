@@ -1,0 +1,30 @@
+{
+ "model_key": "ark/doubao-seed-2-1-lite-THINKING",
+ "file": "data/main/curated/bad_randomness/etheraffle.sol",
+ "ts": "2026-12-17T13:39:21",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "bad randomness",
+  "lines": [
+   49,
+   99,
+   101,
+   103,
+   114,
+   158
+  ],
+  "reason": "合约使用block.number、block.coinbase、block.difficulty、msg.sender等链上可预测的公开参数生成随机数，攻击者可提前计算中奖结果，操纵抽奖。"
+ },
+ "latency_s": 10.64,
+ "usage": {
+  "in": 1691,
+  "out": 909
+ },
+ "cost_cny": 0.003807,
+ "peak_mult": 1.0
+}

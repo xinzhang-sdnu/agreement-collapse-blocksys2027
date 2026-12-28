@@ -1,0 +1,25 @@
+{
+ "model_key": "dashscope/qwen3.8-flash",
+ "file": "data/main/curated/unchecked_low_level_calls/unchecked_return_value.sol",
+ "ts": "2026-12-12T11:16:20",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "unchecked_low_level_calls",
+  "lines": [
+   17
+  ],
+  "reason": "函数 callnotchecked 忽略 callee.call() 的返回值，未检查外部调用是否成功，可能导致静默失败。"
+ },
+ "latency_s": 6.0,
+ "usage": {
+  "in": 274,
+  "out": 485
+ },
+ "cost_cny": 0.001529,
+ "peak_mult": 1.0
+}

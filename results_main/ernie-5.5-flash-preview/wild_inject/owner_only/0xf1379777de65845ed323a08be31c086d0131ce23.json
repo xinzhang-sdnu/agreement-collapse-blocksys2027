@@ -1,0 +1,25 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/wild_inject/owner_only/0xf1379777de65845ed323a08be31c086d0131ce23.sol",
+ "ts": "2026-12-23T19:27:40",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   100
+  ],
+  "reason": "approveAndCall 在写入授权后直接外部调用 _spender，缺少重入保护，可被恶意调用者重入利用。"
+ },
+ "latency_s": 68.33,
+ "usage": {
+  "in": 1341,
+  "out": 17780
+ },
+ "cost_cny": 0.144922,
+ "peak_mult": 1.0
+}

@@ -1,0 +1,27 @@
+{
+ "model_key": "moonshot/kimi-k2.6",
+ "file": "data/wild_truth73/0x5cdd8211f6c6148e5fb8299f757985b4907fc85f.sol",
+ "ts": "2026-12-23T15:02:39",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "integer overflow",
+  "lines": [
+   387,
+   388,
+   389
+  ],
+  "reason": "PreSaleExtended.setExtendedTokenCap中extendedTokenCap初始为0，第一次调用时require(_extendedTokenCap > extendedTokenCap)恒成立，但tokensRemaining()执行extendedTokenCap.sub(tokensSold)时若extendedTokenCap未设置且tokensSold>0会导致下溢，且applyExchangeRate中的remaining < min_tokens_purchasable判断后tokens = tokens.add(remaining)可能因remaining为极大值（下溢后）而异常增发代币；更关键的是extendedTokenCap未初始化时默认为0，tokensRemaining()返回0.sub(tokensSold)造成整数下溢，使remaining变为极大值，绕过代币销售上限检查。"
+ },
+ "latency_s": 2.97,
+ "usage": {
+  "in": 5180,
+  "out": 167
+ },
+ "cost_cny": 0.038179,
+ "peak_mult": 1.0
+}

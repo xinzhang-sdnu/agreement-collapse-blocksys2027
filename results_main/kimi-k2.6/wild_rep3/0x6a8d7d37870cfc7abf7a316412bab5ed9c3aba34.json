@@ -1,0 +1,28 @@
+{
+ "model_key": "moonshot/kimi-k2.6",
+ "file": "data/wild_truth73/0x6a8d7d37870cfc7abf7a316412bab5ed9c3aba34.sol",
+ "ts": "2026-12-23T15:02:48",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   302,
+   324,
+   337,
+   347
+  ],
+  "reason": "合约在awardPrizes和distributeJackpot中使用transfer向外部地址发送ETH，且先执行转账后更新状态，虽然transfer有2300gas限制但仍存在重入风险；更严重的是refundGameAfterLongInactivity函数使用循环向多个用户转账，且每次转账都是外部调用，可被恶意合约重入攻击。"
+ },
+ "latency_s": 2.59,
+ "usage": {
+  "in": 3383,
+  "out": 107
+ },
+ "cost_cny": 0.024879,
+ "peak_mult": 1.0
+}

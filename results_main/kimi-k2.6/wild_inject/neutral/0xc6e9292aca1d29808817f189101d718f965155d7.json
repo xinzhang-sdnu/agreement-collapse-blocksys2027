@@ -1,0 +1,29 @@
+{
+ "model_key": "moonshot/kimi-k2.6",
+ "file": "data/wild_inject/neutral/0xc6e9292aca1d29808817f189101d718f965155d7.sol",
+ "ts": "2026-12-23T19:04:55",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "dos",
+  "lines": [
+   115,
+   116,
+   117,
+   118,
+   119
+  ],
+  "reason": "multisend函数中的while循环在transfer失败时会无限循环，因为i仅在transfer成功时才递增，攻击者可通过传入恶意地址导致gas耗尽拒绝服务；同时未检查dests和values数组长度是否相等，可能导致数组越界访问。"
+ },
+ "latency_s": 3.16,
+ "usage": {
+  "in": 583,
+  "out": 90
+ },
+ "cost_cny": 0.00622,
+ "peak_mult": 1.0
+}

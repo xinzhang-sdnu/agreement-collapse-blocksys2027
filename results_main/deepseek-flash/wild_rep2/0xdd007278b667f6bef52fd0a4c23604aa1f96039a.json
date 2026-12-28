@@ -1,0 +1,28 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/wild_truth73/0xdd007278b667f6bef52fd0a4c23604aa1f96039a.sol",
+ "ts": "2026-12-23T16:33:51",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "integer_overflow",
+  "lines": [
+   138,
+   139,
+   157,
+   166
+  ],
+  "reason": "Solidity 0.4.2 未使用 SafeMath，mintToken 的余额/总量累加、buy 的余额累加及 sell 中 amount * sellPrice 乘法均无溢出检查，且 buyPrice 未校验非零（可致除零回退）。"
+ },
+ "latency_s": 59.02,
+ "usage": {
+  "in": 1846,
+  "out": 6870
+ },
+ "cost_cny": 0.058652,
+ "peak_mult": 2.0
+}

@@ -1,0 +1,36 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/main/solidifi/timestamp_dependency/buggy_34.sol",
+ "ts": "2026-12-13T20:43:00",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "timestamp_dependence",
+  "lines": [
+   12,
+   14,
+   15,
+   29,
+   145,
+   169,
+   171,
+   172,
+   239,
+   240,
+   256,
+   257
+  ],
+  "reason": "多个函数使用 now/block.timestamp 决定中奖或转账，攻击者可选择时间调用以领取合约余额。"
+ },
+ "latency_s": 23.22,
+ "usage": {
+  "in": 5815,
+  "out": 8318
+ },
+ "cost_cny": 0.039087,
+ "peak_mult": 1.0
+}

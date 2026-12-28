@@ -1,0 +1,4613 @@
+{
+  "success": true,
+  "error": null,
+  "results": {
+    "detectors": [
+      {
+        "elements": [
+          {
+            "type": "variable",
+            "name": "cap",
+            "source_mapping": {
+              "start": 12224,
+              "length": 35,
+              "filename_relative": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol",
+              "filename_absolute": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol",
+              "filename_short": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol",
+              "is_dependency": false,
+              "lines": [
+                419
+              ],
+              "starting_column": 5,
+              "ending_column": 40
+            },
+            "type_specific_fields": {
+              "parent": {
+                "type": "contract",
+                "name": "MedCoin",
+                "source_mapping": {
+                  "start": 12079,
+                  "length": 241,
+                  "filename_relative": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol",
+                  "filename_absolute": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol",
+                  "filename_short": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol",
+                  "is_dependency": false,
+                  "lines": [
+                    415,
+                    416,
+                    417,
+                    418,
+                    419,
+                    420,
+                    421,
+                    422,
+                    423,
+                    424
+                  ],
+                  "starting_column": 1,
+                  "ending_column": 0
+                }
+              }
+            }
+          },
+          {
+            "type": "variable",
+            "name": "cap",
+            "source_mapping": {
+              "start": 11499,
+              "length": 18,
+              "filename_relative": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol",
+              "filename_absolute": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol",
+              "filename_short": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol",
+              "is_dependency": false,
+              "lines": [
+                386
+              ],
+              "starting_column": 3,
+              "ending_column": 21
+            },
+            "type_specific_fields": {
+              "parent": {
+                "type": "contract",
+                "name": "CappedToken",
+                "source_mapping": {
+                  "start": 11454,
+                  "length": 587,
+                  "filename_relative": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol",
+                  "filename_absolute": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol",
+                  "filename_short": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol",
+                  "is_dependency": false,
+                  "lines": [
+                    384,
+                    385,
+                    386,
+                    387,
+                    388,
+                    389,
+                    390,
+                    391,
+                    392,
+                    393,
+                    394,
+                    395,
+                    396,
+                    397,
+                    398,
+                    399,
+                    400,
+                    401,
+                    402,
+                    403,
+                    404,
+                    405,
+                    406,
+                    407,
+                    408,
+                    409,
+                    410,
+                    411
+                  ],
+                  "starting_column": 1,
+                  "ending_column": 2
+                }
+              }
+            }
+          }
+        ],
+        "description": "MedCoin.cap (data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol#419) shadows:\n\t- CappedToken.cap (data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol#386)\n",
+        "markdown": "[MedCoin.cap](data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol#L419) shadows:\n\t- [CappedToken.cap](data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol#L386)\n",
+        "first_markdown_element": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol#L419",
+        "id": "474c4b22dd030617f56a9f948e98c9ac903b62793586044aae6d7c84cfae2406",
+        "check": "shadowing-state",
+        "impact": "High",
+        "confidence": "High",
+        "reference": "https://github.com/crytic/slither/wiki/Detector-Documentation#state-variable-shadowing"
+      },
+      {
+        "elements": [],
+        "description": "solc-0.4.26 is an outdated solc version. Use a more recent version (at least 0.8.0), if possible.\n",
+        "markdown": "solc-0.4.26 is an outdated solc version. Use a more recent version (at least 0.8.0), if possible.\n",
+        "first_markdown_element": "",
+        "id": "c7d638b1e771d6abd47c965e1dc1d602dca6481f45f5718f0f579b9cf306ec28",
+        "check": "solc-version",
+        "impact": "Informational",
+        "confidence": "High",
+        "reference": "https://github.com/crytic/slither/wiki/Detector-Documentation#incorrect-versions-of-solidity"
+      },
+      {
+        "elements": [
+          {
+            "type": "pragma",
+            "name": "^0.4.24",
+            "source_mapping": {
+              "start": 0,
+              "length": 24,
+              "filename_relative": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol",
+              "filename_absolute": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol",
+              "filename_short": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol",
+              "is_dependency": false,
+              "lines": [
+                1
+              ],
+              "starting_column": 1,
+              "ending_column": 25
+            },
+            "type_specific_fields": {
+              "directive": [
+                "solidity",
+                "^",
+                "0.4",
+                ".24"
+              ]
+            }
+          }
+        ],
+        "description": "Version constraint ^0.4.24 contains known severe issues (https://solidity.readthedocs.io/en/latest/bugs.html)\n\t- DirtyBytesArrayToStorage\n\t- ABIDecodeTwoDimensionalArrayMemory\n\t- KeccakCaching\n\t- EmptyByteArrayCopy\n\t- DynamicArrayCleanup\n\t- ImplicitConstructorCallvalueCheck\n\t- TupleAssignmentMultiStackSlotComponents\n\t- MemoryArrayCreationOverflow\n\t- privateCanBeOverridden\n\t- SignedArrayStorageCopy\n\t- ABIEncoderV2StorageArrayWithMultiSlotElement\n\t- DynamicConstructorArgumentsClippedABIV2\n\t- UninitializedFunctionPointerInConstructor_0.4.x\n\t- IncorrectEventSignatureInLibraries_0.4.x\n\t- ABIEncoderV2PackedStorage_0.4.x\n\t- ExpExponentCleanup\n\t- EventStructWrongData.\nIt is used by:\n\t- ^0.4.24 (data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol#1)\n",
+        "markdown": "Version constraint ^0.4.24 contains known severe issues (https://solidity.readthedocs.io/en/latest/bugs.html)\n\t- DirtyBytesArrayToStorage\n\t- ABIDecodeTwoDimensionalArrayMemory\n\t- KeccakCaching\n\t- EmptyByteArrayCopy\n\t- DynamicArrayCleanup\n\t- ImplicitConstructorCallvalueCheck\n\t- TupleAssignmentMultiStackSlotComponents\n\t- MemoryArrayCreationOverflow\n\t- privateCanBeOverridden\n\t- SignedArrayStorageCopy\n\t- ABIEncoderV2StorageArrayWithMultiSlotElement\n\t- DynamicConstructorArgumentsClippedABIV2\n\t- UninitializedFunctionPointerInConstructor_0.4.x\n\t- IncorrectEventSignatureInLibraries_0.4.x\n\t- ABIEncoderV2PackedStorage_0.4.x\n\t- ExpExponentCleanup\n\t- EventStructWrongData.\nIt is used by:\n\t- [^0.4.24](data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol#L1)\n",
+        "first_markdown_element": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol#L1",
+        "id": "ef9b23bccdeccdcd1a735cd3f96d5a0720ede096e05b13d196c30e96151b3499",
+        "check": "solc-version",
+        "impact": "Informational",
+        "confidence": "High",
+        "reference": "https://github.com/crytic/slither/wiki/Detector-Documentation#incorrect-versions-of-solidity"
+      },
+      {
+        "elements": [
+          {
+            "type": "variable",
+            "name": "_spender",
+            "source_mapping": {
+              "start": 6251,
+              "length": 16,
+              "filename_relative": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol",
+              "filename_absolute": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol",
+              "filename_short": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol",
+              "is_dependency": false,
+              "lines": [
+                198
+              ],
+              "starting_column": 5,
+              "ending_column": 21
+            },
+            "type_specific_fields": {
+              "parent": {
+                "type": "function",
+                "name": "allowance",
+                "source_mapping": {
+                  "start": 6205,
+                  "length": 162,
+                  "filename_relative": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol",
+                  "filename_absolute": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol",
+                  "filename_short": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol",
+                  "is_dependency": false,
+                  "lines": [
+                    196,
+                    197,
+                    198,
+                    199,
+                    200,
+                    201,
+                    202,
+                    203,
+                    204,
+                    205
+                  ],
+                  "starting_column": 3,
+                  "ending_column": 4
+                },
+                "type_specific_fields": {
+                  "parent": {
+                    "type": "contract",
+                    "name": "StandardToken",
+                    "source_mapping": {
+                      "start": 4167,
+                      "length": 3890,
+                      "filename_relative": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol",
+                      "filename_absolute": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol",
+                      "filename_short": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol",
+                      "is_dependency": false,
+                      "lines": [
+                        145,
+                        146,
+                        147,
+                        148,
+                        149,
+                        150,
+                        151,
+                        152,
+                        153,
+                        154,
+                        155,
+                        156,
+                        157,
+                        158,
+                        159,
+                        160,
+                        161,
+                        162,
+                        163,
+                        164,
+                        165,
+                        166,
+                        167,
+                        168,
+                        169,
+                        170,
+                        171,
+                        172,
+                        173,
+                        174,
+                        175,
+                        176,
+                        177,
+                        178,
+                        179,
+                        180,
+                        181,
+                        182,
+                        183,
+                        184,
+                        185,
+                        186,
+                        187,
+                        188,
+                        189,
+                        190,
+                        191,
+                        192,
+                        193,
+                        194,
+                        195,
+                        196,
+                        197,
+                        198,
+                        199,
+                        200,
+                        201,
+                        202,
+                        203,
+                        204,
+                        205,
+                        206,
+                        207,
+                        208,
+                        209,
+                        210,
+                        211,
+                        212,
+                        213,
+                        214,
+                        215,
+                        216,
+                        217,
+                        218,
+                        219,
+                        220,
+                        221,
+                        222,
+                        223,
+                        224,
+                        225,
+                        226,
+                        227,
+                        228,
+                        229,
+                        230,
+                        231,
+                        232,
+                        233,
+                        234,
+                        235,
+                        236,
+                        237,
+                        238,
+                        239,
+                        240,
+                        241,
+                        242,
+                        243,
+                        244,
+                        245,
+                        246,
+                        247,
+                        248,
+                        249,
+                        250,
+                        251,
+                        252,
+                        253,
+                        254,
+                        255
+                      ],
+                      "starting_column": 1,
+                      "ending_column": 2
+                    }
+                  },
+                  "signature": "allowance(address,address)"
+                }
+              }
+            },
+            "additional_fields": {
+              "target": "parameter",
+              "convention": "mixedCase"
+            }
+          }
+        ],
+        "description": "Parameter StandardToken.allowance(address,address)._spender (data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol#198) is not in mixedCase\n",
+        "markdown": "Parameter [StandardToken.allowance(address,address)._spender](data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol#L198) is not in mixedCase\n",
+        "first_markdown_element": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol#L198",
+        "id": "1dfe198c2dca57c55bebb6453f93f0f0fc9b1e67fc091a4bcfa314300d9a90a6",
+        "check": "naming-convention",
+        "impact": "Informational",
+        "confidence": "High",
+        "reference": "https://github.com/crytic/slither/wiki/Detector-Documentation#conformance-to-solidity-naming-conventions"
+      },
+      {
+        "elements": [
+          {
+            "type": "variable",
+            "name": "_value",
+            "source_mapping": {
+              "start": 5721,
+              "length": 14,
+              "filename_relative": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol",
+              "filename_absolute": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol",
+              "filename_short": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol",
+              "is_dependency": false,
+              "lines": [
+                184
+              ],
+              "starting_column": 38,
+              "ending_column": 52
+            },
+            "type_specific_fields": {
+              "parent": {
+                "type": "function",
+                "name": "approve",
+                "source_mapping": {
+                  "start": 5686,
+                  "length": 192,
+                  "filename_relative": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol",
+                  "filename_absolute": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol",
+                  "filename_short": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol",
+                  "is_dependency": false,
+                  "lines": [
+                    184,
+                    185,
+                    186,
+                    187,
+                    188
+                  ],
+                  "starting_column": 3,
+                  "ending_column": 4
+                },
+                "type_specific_fields": {
+                  "parent": {
+                    "type": "contract",
+                    "name": "StandardToken",
+                    "source_mapping": {
+                      "start": 4167,
+                      "length": 3890,
+                      "filename_relative": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol",
+                      "filename_absolute": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol",
+                      "filename_short": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol",
+                      "is_dependency": false,
+                      "lines": [
+                        145,
+                        146,
+                        147,
+                        148,
+                        149,
+                        150,
+                        151,
+                        152,
+                        153,
+                        154,
+                        155,
+                        156,
+                        157,
+                        158,
+                        159,
+                        160,
+                        161,
+                        162,
+                        163,
+                        164,
+                        165,
+                        166,
+                        167,
+                        168,
+                        169,
+                        170,
+                        171,
+                        172,
+                        173,
+                        174,
+                        175,
+                        176,
+                        177,
+                        178,
+                        179,
+                        180,
+                        181,
+                        182,
+                        183,
+                        184,
+                        185,
+                        186,
+                        187,
+                        188,
+                        189,
+                        190,
+                        191,
+                        192,
+                        193,
+                        194,
+                        195,
+                        196,
+                        197,
+                        198,
+                        199,
+                        200,
+                        201,
+                        202,
+                        203,
+                        204,
+                        205,
+                        206,
+                        207,
+                        208,
+                        209,
+                        210,
+                        211,
+                        212,
+                        213,
+                        214,
+                        215,
+                        216,
+                        217,
+                        218,
+                        219,
+                        220,
+                        221,
+                        222,
+                        223,
+                        224,
+                        225,
+                        226,
+                        227,
+                        228,
+                        229,
+                        230,
+                        231,
+                        232,
+                        233,
+                        234,
+                        235,
+                        236,
+                        237,
+                        238,
+                        239,
+                        240,
+                        241,
+                        242,
+                        243,
+                        244,
+                        245,
+                        246,
+                        247,
+                        248,
+                        249,
+                        250,
+                        251,
+                        252,
+                        253,
+                        254,
+                        255
+                      ],
+                      "starting_column": 1,
+                      "ending_column": 2
+                    }
+                  },
+                  "signature": "approve(address,uint256)"
+                }
+              }
+            },
+            "additional_fields": {
+              "target": "parameter",
+              "convention": "mixedCase"
+            }
+          }
+        ],
+        "description": "Parameter StandardToken.approve(address,uint256)._value (data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol#184) is not in mixedCase\n",
+        "markdown": "Parameter [StandardToken.approve(address,uint256)._value](data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol#L184) is not in mixedCase\n",
+        "first_markdown_element": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol#L184",
+        "id": "1fa3f5bb048f68171399fc7d36b8e34d891cac5b9e22c65b41391d16050e7922",
+        "check": "naming-convention",
+        "impact": "Informational",
+        "confidence": "High",
+        "reference": "https://github.com/crytic/slither/wiki/Detector-Documentation#conformance-to-solidity-naming-conventions"
+      },
+      {
+        "elements": [
+          {
+            "type": "variable",
+            "name": "_b",
+            "source_mapping": {
+              "start": 1683,
+              "length": 10,
+              "filename_relative": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol",
+              "filename_absolute": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol",
+              "filename_short": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol",
+              "is_dependency": false,
+              "lines": [
+                54
+              ],
+              "starting_column": 28,
+              "ending_column": 38
+            },
+            "type_specific_fields": {
+              "parent": {
+                "type": "function",
+                "name": "sub",
+                "source_mapping": {
+                  "start": 1658,
+                  "length": 119,
+                  "filename_relative": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol",
+                  "filename_absolute": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol",
+                  "filename_short": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol",
+                  "is_dependency": false,
+                  "lines": [
+                    54,
+                    55,
+                    56,
+                    57
+                  ],
+                  "starting_column": 3,
+                  "ending_column": 4
+                },
+                "type_specific_fields": {
+                  "parent": {
+                    "type": "contract",
+                    "name": "SafeMath",
+                    "source_mapping": {
+                      "start": 684,
+                      "length": 1295,
+                      "filename_relative": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol",
+                      "filename_absolute": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol",
+                      "filename_short": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol",
+                      "is_dependency": false,
+                      "lines": [
+                        23,
+                        24,
+                        25,
+                        26,
+                        27,
+                        28,
+                        29,
+                        30,
+                        31,
+                        32,
+                        33,
+                        34,
+                        35,
+                        36,
+                        37,
+                        38,
+                        39,
+                        40,
+                        41,
+                        42,
+                        43,
+                        44,
+                        45,
+                        46,
+                        47,
+                        48,
+                        49,
+                        50,
+                        51,
+                        52,
+                        53,
+                        54,
+                        55,
+                        56,
+                        57,
+                        58,
+                        59,
+                        60,
+                        61,
+                        62,
+                        63,
+                        64,
+                        65,
+                        66,
+                        67
+                      ],
+                      "starting_column": 1,
+                      "ending_column": 2
+                    }
+                  },
+                  "signature": "sub(uint256,uint256)"
+                }
+              }
+            },
+            "additional_fields": {
+              "target": "parameter",
+              "convention": "mixedCase"
+            }
+          }
+        ],
+        "description": "Parameter SafeMath.sub(uint256,uint256)._b (data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol#54) is not in mixedCase\n",
+        "markdown": "Parameter [SafeMath.sub(uint256,uint256)._b](data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol#L54) is not in mixedCase\n",
+        "first_markdown_element": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol#L54",
+        "id": "200717ab2f8e3e3e3dd081e15a946777f7fc843c0961045073878636ddc6d5a8",
+        "check": "naming-convention",
+        "impact": "Informational",
+        "confidence": "High",
+        "reference": "https://github.com/crytic/slither/wiki/Detector-Documentation#conformance-to-solidity-naming-conventions"
+      },
+      {
+        "elements": [
+          {
+            "type": "variable",
+            "name": "_value",
+            "source_mapping": {
+              "start": 2644,
+              "length": 14,
+              "filename_relative": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol",
+              "filename_absolute": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol",
+              "filename_short": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol",
+              "is_dependency": false,
+              "lines": [
+                94
+              ],
+              "starting_column": 34,
+              "ending_column": 48
+            },
+            "type_specific_fields": {
+              "parent": {
+                "type": "function",
+                "name": "transfer",
+                "source_mapping": {
+                  "start": 2613,
+                  "length": 329,
+                  "filename_relative": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol",
+                  "filename_absolute": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol",
+                  "filename_short": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol",
+                  "is_dependency": false,
+                  "lines": [
+                    94,
+                    95,
+                    96,
+                    97,
+                    98,
+                    99,
+                    100,
+                    101,
+                    102
+                  ],
+                  "starting_column": 3,
+                  "ending_column": 4
+                },
+                "type_specific_fields": {
+                  "parent": {
+                    "type": "contract",
+                    "name": "BasicToken",
+                    "source_mapping": {
+                      "start": 2148,
+                      "length": 1109,
+                      "filename_relative": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol",
+                      "filename_absolute": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol",
+                      "filename_short": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol",
+                      "is_dependency": false,
+                      "lines": [
+                        75,
+                        76,
+                        77,
+                        78,
+                        79,
+                        80,
+                        81,
+                        82,
+                        83,
+                        84,
+                        85,
+                        86,
+                        87,
+                        88,
+                        89,
+                        90,
+                        91,
+                        92,
+                        93,
+                        94,
+                        95,
+                        96,
+                        97,
+                        98,
+                        99,
+                        100,
+                        101,
+                        102,
+                        103,
+                        104,
+                        105,
+                        106,
+                        107,
+                        108,
+                        109,
+                        110,
+                        111,
+                        112,
+                        113
+                      ],
+                      "starting_column": 1,
+                      "ending_column": 2
+                    }
+                  },
+                  "signature": "transfer(address,uint256)"
+                }
+              }
+            },
+            "additional_fields": {
+              "target": "parameter",
+              "convention": "mixedCase"
+            }
+          }
+        ],
+        "description": "Parameter BasicToken.transfer(address,uint256)._value (data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol#94) is not in mixedCase\n",
+        "markdown": "Parameter [BasicToken.transfer(address,uint256)._value](data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol#L94) is not in mixedCase\n",
+        "first_markdown_element": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol#L94",
+        "id": "2525bb88bf13ac589b8b10ace92928eab5e1e6a42b10ca3d8b6a6122b9dde16c",
+        "check": "naming-convention",
+        "impact": "Informational",
+        "confidence": "High",
+        "reference": "https://github.com/crytic/slither/wiki/Detector-Documentation#conformance-to-solidity-naming-conventions"
+      },
+      {
+        "elements": [
+          {
+            "type": "variable",
+            "name": "_amount",
+            "source_mapping": {
+              "start": 11886,
+              "length": 15,
+              "filename_relative": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol",
+              "filename_absolute": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol",
+              "filename_short": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol",
+              "is_dependency": false,
+              "lines": [
+                401
+              ],
+              "starting_column": 5,
+              "ending_column": 20
+            },
+            "type_specific_fields": {
+              "parent": {
+                "type": "function",
+                "name": "mint",
+                "source_mapping": {
+                  "start": 11848,
+                  "length": 188,
+                  "filename_relative": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol",
+                  "filename_absolute": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol",
+                  "filename_short": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol",
+                  "is_dependency": false,
+                  "lines": [
+                    399,
+                    400,
+                    401,
+                    402,
+                    403,
+                    404,
+                    405,
+                    406,
+                    407,
+                    408,
+                    409
+                  ],
+                  "starting_column": 3,
+                  "ending_column": 4
+                },
+                "type_specific_fields": {
+                  "parent": {
+                    "type": "contract",
+                    "name": "CappedToken",
+                    "source_mapping": {
+                      "start": 11454,
+                      "length": 587,
+                      "filename_relative": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol",
+                      "filename_absolute": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol",
+                      "filename_short": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol",
+                      "is_dependency": false,
+                      "lines": [
+                        384,
+                        385,
+                        386,
+                        387,
+                        388,
+                        389,
+                        390,
+                        391,
+                        392,
+                        393,
+                        394,
+                        395,
+                        396,
+                        397,
+                        398,
+                        399,
+                        400,
+                        401,
+                        402,
+                        403,
+                        404,
+                        405,
+                        406,
+                        407,
+                        408,
+                        409,
+                        410,
+                        411
+                      ],
+                      "starting_column": 1,
+                      "ending_column": 2
+                    }
+                  },
+                  "signature": "mint(address,uint256)"
+                }
+              }
+            },
+            "additional_fields": {
+              "target": "parameter",
+              "convention": "mixedCase"
+            }
+          }
+        ],
+        "description": "Parameter CappedToken.mint(address,uint256)._amount (data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol#401) is not in mixedCase\n",
+        "markdown": "Parameter [CappedToken.mint(address,uint256)._amount](data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol#L401) is not in mixedCase\n",
+        "first_markdown_element": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol#L401",
+        "id": "2a08916a1741e71e0496f7acfc997680443a64a2535f4f28bb1886b63b320e6b",
+        "check": "naming-convention",
+        "impact": "Informational",
+        "confidence": "High",
+        "reference": "https://github.com/crytic/slither/wiki/Detector-Documentation#conformance-to-solidity-naming-conventions"
+      },
+      {
+        "elements": [
+          {
+            "type": "variable",
+            "name": "_b",
+            "source_mapping": {
+              "start": 800,
+              "length": 10,
+              "filename_relative": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol",
+              "filename_absolute": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol",
+              "filename_short": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol",
+              "is_dependency": false,
+              "lines": [
+                28
+              ],
+              "starting_column": 28,
+              "ending_column": 38
+            },
+            "type_specific_fields": {
+              "parent": {
+                "type": "function",
+                "name": "mul",
+                "source_mapping": {
+                  "start": 775,
+                  "length": 391,
+                  "filename_relative": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol",
+                  "filename_absolute": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol",
+                  "filename_short": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol",
+                  "is_dependency": false,
+                  "lines": [
+                    28,
+                    29,
+                    30,
+                    31,
+                    32,
+                    33,
+                    34,
+                    35,
+                    36,
+                    37,
+                    38,
+                    39
+                  ],
+                  "starting_column": 3,
+                  "ending_column": 4
+                },
+                "type_specific_fields": {
+                  "parent": {
+                    "type": "contract",
+                    "name": "SafeMath",
+                    "source_mapping": {
+                      "start": 684,
+                      "length": 1295,
+                      "filename_relative": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol",
+                      "filename_absolute": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol",
+                      "filename_short": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol",
+                      "is_dependency": false,
+                      "lines": [
+                        23,
+                        24,
+                        25,
+                        26,
+                        27,
+                        28,
+                        29,
+                        30,
+                        31,
+                        32,
+                        33,
+                        34,
+                        35,
+                        36,
+                        37,
+                        38,
+                        39,
+                        40,
+                        41,
+                        42,
+                        43,
+                        44,
+                        45,
+                        46,
+                        47,
+                        48,
+                        49,
+                        50,
+                        51,
+                        52,
+                        53,
+                        54,
+                        55,
+                        56,
+                        57,
+                        58,
+                        59,
+                        60,
+                        61,
+                        62,
+                        63,
+                        64,
+                        65,
+                        66,
+                        67
+                      ],
+                      "starting_column": 1,
+                      "ending_column": 2
+                    }
+                  },
+                  "signature": "mul(uint256,uint256)"
+                }
+              }
+            },
+            "additional_fields": {
+              "target": "parameter",
+              "convention": "mixedCase"
+            }
+          }
+        ],
+        "description": "Parameter SafeMath.mul(uint256,uint256)._b (data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol#28) is not in mixedCase\n",
+        "markdown": "Parameter [SafeMath.mul(uint256,uint256)._b](data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol#L28) is not in mixedCase\n",
+        "first_markdown_element": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol#L28",
+        "id": "30b1a0f02286eee2f869f134e89855dd105d7016987e894bdc12f117e6a82949",
+        "check": "naming-convention",
+        "impact": "Informational",
+        "confidence": "High",
+        "reference": "https://github.com/crytic/slither/wiki/Detector-Documentation#conformance-to-solidity-naming-conventions"
+      },
+      {
+        "elements": [
+          {
+            "type": "variable",
+            "name": "_owner",
+            "source_mapping": {
+              "start": 6230,
+              "length": 14,
+              "filename_relative": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol",
+              "filename_absolute": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol",
+              "filename_short": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol",
+              "is_dependency": false,
+              "lines": [
+                197
+              ],
+              "starting_column": 5,
+              "ending_column": 19
+            },
+            "type_specific_fields": {
+              "parent": {
+                "type": "function",
+                "name": "allowance",
+                "source_mapping": {
+                  "start": 6205,
+                  "length": 162,
+                  "filename_relative": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol",
+                  "filename_absolute": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol",
+                  "filename_short": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol",
+                  "is_dependency": false,
+                  "lines": [
+                    196,
+                    197,
+                    198,
+                    199,
+                    200,
+                    201,
+                    202,
+                    203,
+                    204,
+                    205
+                  ],
+                  "starting_column": 3,
+                  "ending_column": 4
+                },
+                "type_specific_fields": {
+                  "parent": {
+                    "type": "contract",
+                    "name": "StandardToken",
+                    "source_mapping": {
+                      "start": 4167,
+                      "length": 3890,
+                      "filename_relative": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol",
+                      "filename_absolute": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol",
+                      "filename_short": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol",
+                      "is_dependency": false,
+                      "lines": [
+                        145,
+                        146,
+                        147,
+                        148,
+                        149,
+                        150,
+                        151,
+                        152,
+                        153,
+                        154,
+                        155,
+                        156,
+                        157,
+                        158,
+                        159,
+                        160,
+                        161,
+                        162,
+                        163,
+                        164,
+                        165,
+                        166,
+                        167,
+                        168,
+                        169,
+                        170,
+                        171,
+                        172,
+                        173,
+                        174,
+                        175,
+                        176,
+                        177,
+                        178,
+                        179,
+                        180,
+                        181,
+                        182,
+                        183,
+                        184,
+                        185,
+                        186,
+                        187,
+                        188,
+                        189,
+                        190,
+                        191,
+                        192,
+                        193,
+                        194,
+                        195,
+                        196,
+                        197,
+                        198,
+                        199,
+                        200,
+                        201,
+                        202,
+                        203,
+                        204,
+                        205,
+                        206,
+                        207,
+                        208,
+                        209,
+                        210,
+                        211,
+                        212,
+                        213,
+                        214,
+                        215,
+                        216,
+                        217,
+                        218,
+                        219,
+                        220,
+                        221,
+                        222,
+                        223,
+                        224,
+                        225,
+                        226,
+                        227,
+                        228,
+                        229,
+                        230,
+                        231,
+                        232,
+                        233,
+                        234,
+                        235,
+                        236,
+                        237,
+                        238,
+                        239,
+                        240,
+                        241,
+                        242,
+                        243,
+                        244,
+                        245,
+                        246,
+                        247,
+                        248,
+                        249,
+                        250,
+                        251,
+                        252,
+                        253,
+                        254,
+                        255
+                      ],
+                      "starting_column": 1,
+                      "ending_column": 2
+                    }
+                  },
+                  "signature": "allowance(address,address)"
+                }
+              }
+            },
+            "additional_fields": {
+              "target": "parameter",
+              "convention": "mixedCase"
+            }
+          }
+        ],
+        "description": "Parameter StandardToken.allowance(address,address)._owner (data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol#197) is not in mixedCase\n",
+        "markdown": "Parameter [StandardToken.allowance(address,address)._owner](data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol#L197) is not in mixedCase\n",
+        "first_markdown_element": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol#L197",
+        "id": "317c0e860cb8a5338f5dfaf51d2249bbf1eb4e87ed588c7a888b367544a25740",
+        "check": "naming-convention",
+        "impact": "Informational",
+        "confidence": "High",
+        "reference": "https://github.com/crytic/slither/wiki/Detector-Documentation#conformance-to-solidity-naming-conventions"
+      },
+      {
+        "elements": [
+          {
+            "type": "variable",
+            "name": "_b",
+            "source_mapping": {
+              "start": 1278,
+              "length": 10,
+              "filename_relative": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol",
+              "filename_absolute": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol",
+              "filename_short": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol",
+              "is_dependency": false,
+              "lines": [
+                44
+              ],
+              "starting_column": 28,
+              "ending_column": 38
+            },
+            "type_specific_fields": {
+              "parent": {
+                "type": "function",
+                "name": "div",
+                "source_mapping": {
+                  "start": 1253,
+                  "length": 288,
+                  "filename_relative": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol",
+                  "filename_absolute": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol",
+                  "filename_short": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol",
+                  "is_dependency": false,
+                  "lines": [
+                    44,
+                    45,
+                    46,
+                    47,
+                    48,
+                    49
+                  ],
+                  "starting_column": 3,
+                  "ending_column": 4
+                },
+                "type_specific_fields": {
+                  "parent": {
+                    "type": "contract",
+                    "name": "SafeMath",
+                    "source_mapping": {
+                      "start": 684,
+                      "length": 1295,
+                      "filename_relative": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol",
+                      "filename_absolute": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol",
+                      "filename_short": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol",
+                      "is_dependency": false,
+                      "lines": [
+                        23,
+                        24,
+                        25,
+                        26,
+                        27,
+                        28,
+                        29,
+                        30,
+                        31,
+                        32,
+                        33,
+                        34,
+                        35,
+                        36,
+                        37,
+                        38,
+                        39,
+                        40,
+                        41,
+                        42,
+                        43,
+                        44,
+                        45,
+                        46,
+                        47,
+                        48,
+                        49,
+                        50,
+                        51,
+                        52,
+                        53,
+                        54,
+                        55,
+                        56,
+                        57,
+                        58,
+                        59,
+                        60,
+                        61,
+                        62,
+                        63,
+                        64,
+                        65,
+                        66,
+                        67
+                      ],
+                      "starting_column": 1,
+                      "ending_column": 2
+                    }
+                  },
+                  "signature": "div(uint256,uint256)"
+                }
+              }
+            },
+            "additional_fields": {
+              "target": "parameter",
+              "convention": "mixedCase"
+            }
+          }
+        ],
+        "description": "Parameter SafeMath.div(uint256,uint256)._b (data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol#44) is not in mixedCase\n",
+        "markdown": "Parameter [SafeMath.div(uint256,uint256)._b](data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol#L44) is not in mixedCase\n",
+        "first_markdown_element": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol#L44",
+        "id": "394b5d26d872579a2cc125adae2d13b82af824901af38c49db462f7631a1c11f",
+        "check": "naming-convention",
+        "impact": "Informational",
+        "confidence": "High",
+        "reference": "https://github.com/crytic/slither/wiki/Detector-Documentation#conformance-to-solidity-naming-conventions"
+      },
+      {
+        "elements": [
+          {
+            "type": "variable",
+            "name": "_b",
+            "source_mapping": {
+              "start": 1869,
+              "length": 10,
+              "filename_relative": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol",
+              "filename_absolute": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol",
+              "filename_short": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol",
+              "is_dependency": false,
+              "lines": [
+                62
+              ],
+              "starting_column": 28,
+              "ending_column": 38
+            },
+            "type_specific_fields": {
+              "parent": {
+                "type": "function",
+                "name": "add",
+                "source_mapping": {
+                  "start": 1844,
+                  "length": 132,
+                  "filename_relative": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol",
+                  "filename_absolute": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol",
+                  "filename_short": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol",
+                  "is_dependency": false,
+                  "lines": [
+                    62,
+                    63,
+                    64,
+                    65,
+                    66
+                  ],
+                  "starting_column": 3,
+                  "ending_column": 4
+                },
+                "type_specific_fields": {
+                  "parent": {
+                    "type": "contract",
+                    "name": "SafeMath",
+                    "source_mapping": {
+                      "start": 684,
+                      "length": 1295,
+                      "filename_relative": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol",
+                      "filename_absolute": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol",
+                      "filename_short": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol",
+                      "is_dependency": false,
+                      "lines": [
+                        23,
+                        24,
+                        25,
+                        26,
+                        27,
+                        28,
+                        29,
+                        30,
+                        31,
+                        32,
+                        33,
+                        34,
+                        35,
+                        36,
+                        37,
+                        38,
+                        39,
+                        40,
+                        41,
+                        42,
+                        43,
+                        44,
+                        45,
+                        46,
+                        47,
+                        48,
+                        49,
+                        50,
+                        51,
+                        52,
+                        53,
+                        54,
+                        55,
+                        56,
+                        57,
+                        58,
+                        59,
+                        60,
+                        61,
+                        62,
+                        63,
+                        64,
+                        65,
+                        66,
+                        67
+                      ],
+                      "starting_column": 1,
+                      "ending_column": 2
+                    }
+                  },
+                  "signature": "add(uint256,uint256)"
+                }
+              }
+            },
+            "additional_fields": {
+              "target": "parameter",
+              "convention": "mixedCase"
+            }
+          }
+        ],
+        "description": "Parameter SafeMath.add(uint256,uint256)._b (data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol#62) is not in mixedCase\n",
+        "markdown": "Parameter [SafeMath.add(uint256,uint256)._b](data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol#L62) is not in mixedCase\n",
+        "first_markdown_element": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol#L62",
+        "id": "3a1613f0531d9b7d78b786dc1fe6e8385041a539e3171181ddb87caa908ebf3b",
+        "check": "naming-convention",
+        "impact": "Informational",
+        "confidence": "High",
+        "reference": "https://github.com/crytic/slither/wiki/Detector-Documentation#conformance-to-solidity-naming-conventions"
+      },
+      {
+        "elements": [
+          {
+            "type": "variable",
+            "name": "_to",
+            "source_mapping": {
+              "start": 10729,
+              "length": 11,
+              "filename_relative": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol",
+              "filename_absolute": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol",
+              "filename_short": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol",
+              "is_dependency": false,
+              "lines": [
+                352
+              ],
+              "starting_column": 5,
+              "ending_column": 16
+            },
+            "type_specific_fields": {
+              "parent": {
+                "type": "function",
+                "name": "mint",
+                "source_mapping": {
+                  "start": 10709,
+                  "length": 326,
+                  "filename_relative": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol",
+                  "filename_absolute": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol",
+                  "filename_short": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol",
+                  "is_dependency": false,
+                  "lines": [
+                    351,
+                    352,
+                    353,
+                    354,
+                    355,
+                    356,
+                    357,
+                    358,
+                    359,
+                    360,
+                    361,
+                    362,
+                    363,
+                    364,
+                    365
+                  ],
+                  "starting_column": 3,
+                  "ending_column": 4
+                },
+                "type_specific_fields": {
+                  "parent": {
+                    "type": "contract",
+                    "name": "MintableToken",
+                    "source_mapping": {
+                      "start": 10140,
+                      "length": 1162,
+                      "filename_relative": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol",
+                      "filename_absolute": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol",
+                      "filename_short": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol",
+                      "is_dependency": false,
+                      "lines": [
+                        328,
+                        329,
+                        330,
+                        331,
+                        332,
+                        333,
+                        334,
+                        335,
+                        336,
+                        337,
+                        338,
+                        339,
+                        340,
+                        341,
+                        342,
+                        343,
+                        344,
+                        345,
+                        346,
+                        347,
+                        348,
+                        349,
+                        350,
+                        351,
+                        352,
+                        353,
+                        354,
+                        355,
+                        356,
+                        357,
+                        358,
+                        359,
+                        360,
+                        361,
+                        362,
+                        363,
+                        364,
+                        365,
+                        366,
+                        367,
+                        368,
+                        369,
+                        370,
+                        371,
+                        372,
+                        373,
+                        374,
+                        375,
+                        376
+                      ],
+                      "starting_column": 1,
+                      "ending_column": 2
+                    }
+                  },
+                  "signature": "mint(address,uint256)"
+                }
+              }
+            },
+            "additional_fields": {
+              "target": "parameter",
+              "convention": "mixedCase"
+            }
+          }
+        ],
+        "description": "Parameter MintableToken.mint(address,uint256)._to (data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol#352) is not in mixedCase\n",
+        "markdown": "Parameter [MintableToken.mint(address,uint256)._to](data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol#L352) is not in mixedCase\n",
+        "first_markdown_element": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol#L352",
+        "id": "44d1320288221ff033dfa39110d87f6c7ba2075689751acdcf6fbb4b17f3b083",
+        "check": "naming-convention",
+        "impact": "Informational",
+        "confidence": "High",
+        "reference": "https://github.com/crytic/slither/wiki/Detector-Documentation#conformance-to-solidity-naming-conventions"
+      },
+      {
+        "elements": [
+          {
+            "type": "variable",
+            "name": "_from",
+            "source_mapping": {
+              "start": 4598,
+              "length": 13,
+              "filename_relative": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol",
+              "filename_absolute": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol",
+              "filename_short": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol",
+              "is_dependency": false,
+              "lines": [
+                157
+              ],
+              "starting_column": 5,
+              "ending_column": 18
+            },
+            "type_specific_fields": {
+              "parent": {
+                "type": "function",
+                "name": "transferFrom",
+                "source_mapping": {
+                  "start": 4570,
+                  "length": 487,
+                  "filename_relative": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol",
+                  "filename_absolute": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol",
+                  "filename_short": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol",
+                  "is_dependency": false,
+                  "lines": [
+                    156,
+                    157,
+                    158,
+                    159,
+                    160,
+                    161,
+                    162,
+                    163,
+                    164,
+                    165,
+                    166,
+                    167,
+                    168,
+                    169,
+                    170,
+                    171,
+                    172,
+                    173
+                  ],
+                  "starting_column": 3,
+                  "ending_column": 4
+                },
+                "type_specific_fields": {
+                  "parent": {
+                    "type": "contract",
+                    "name": "StandardToken",
+                    "source_mapping": {
+                      "start": 4167,
+                      "length": 3890,
+                      "filename_relative": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol",
+                      "filename_absolute": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol",
+                      "filename_short": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol",
+                      "is_dependency": false,
+                      "lines": [
+                        145,
+                        146,
+                        147,
+                        148,
+                        149,
+                        150,
+                        151,
+                        152,
+                        153,
+                        154,
+                        155,
+                        156,
+                        157,
+                        158,
+                        159,
+                        160,
+                        161,
+                        162,
+                        163,
+                        164,
+                        165,
+                        166,
+                        167,
+                        168,
+                        169,
+                        170,
+                        171,
+                        172,
+                        173,
+                        174,
+                        175,
+                        176,
+                        177,
+                        178,
+                        179,
+                        180,
+                        181,
+                        182,
+                        183,
+                        184,
+                        185,
+                        186,
+                        187,
+                        188,
+                        189,
+                        190,
+                        191,
+                        192,
+                        193,
+                        194,
+                        195,
+                        196,
+                        197,
+                        198,
+                        199,
+                        200,
+                        201,
+                        202,
+                        203,
+                        204,
+                        205,
+                        206,
+                        207,
+                        208,
+                        209,
+                        210,
+                        211,
+                        212,
+                        213,
+                        214,
+                        215,
+                        216,
+                        217,
+                        218,
+                        219,
+                        220,
+                        221,
+                        222,
+                        223,
+                        224,
+                        225,
+                        226,
+                        227,
+                        228,
+                        229,
+                        230,
+                        231,
+                        232,
+                        233,
+                        234,
+                        235,
+                        236,
+                        237,
+                        238,
+                        239,
+                        240,
+                        241,
+                        242,
+                        243,
+                        244,
+                        245,
+                        246,
+                        247,
+                        248,
+                        249,
+                        250,
+                        251,
+                        252,
+                        253,
+                        254,
+                        255
+                      ],
+                      "starting_column": 1,
+                      "ending_column": 2
+                    }
+                  },
+                  "signature": "transferFrom(address,address,uint256)"
+                }
+              }
+            },
+            "additional_fields": {
+              "target": "parameter",
+              "convention": "mixedCase"
+            }
+          }
+        ],
+        "description": "Parameter StandardToken.transferFrom(address,address,uint256)._from (data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol#157) is not in mixedCase\n",
+        "markdown": "Parameter [StandardToken.transferFrom(address,address,uint256)._from](data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol#L157) is not in mixedCase\n",
+        "first_markdown_element": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol#L157",
+        "id": "4dd3d547c81f2913d544b98793a5c021fe472f59b45114f773a817330cf34bfc",
+        "check": "naming-convention",
+        "impact": "Informational",
+        "confidence": "High",
+        "reference": "https://github.com/crytic/slither/wiki/Detector-Documentation#conformance-to-solidity-naming-conventions"
+      },
+      {
+        "elements": [
+          {
+            "type": "variable",
+            "name": "_a",
+            "source_mapping": {
+              "start": 1671,
+              "length": 10,
+              "filename_relative": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol",
+              "filename_absolute": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol",
+              "filename_short": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol",
+              "is_dependency": false,
+              "lines": [
+                54
+              ],
+              "starting_column": 16,
+              "ending_column": 26
+            },
+            "type_specific_fields": {
+              "parent": {
+                "type": "function",
+                "name": "sub",
+                "source_mapping": {
+                  "start": 1658,
+                  "length": 119,
+                  "filename_relative": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol",
+                  "filename_absolute": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol",
+                  "filename_short": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol",
+                  "is_dependency": false,
+                  "lines": [
+                    54,
+                    55,
+                    56,
+                    57
+                  ],
+                  "starting_column": 3,
+                  "ending_column": 4
+                },
+                "type_specific_fields": {
+                  "parent": {
+                    "type": "contract",
+                    "name": "SafeMath",
+                    "source_mapping": {
+                      "start": 684,
+                      "length": 1295,
+                      "filename_relative": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol",
+                      "filename_absolute": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol",
+                      "filename_short": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol",
+                      "is_dependency": false,
+                      "lines": [
+                        23,
+                        24,
+                        25,
+                        26,
+                        27,
+                        28,
+                        29,
+                        30,
+                        31,
+                        32,
+                        33,
+                        34,
+                        35,
+                        36,
+                        37,
+                        38,
+                        39,
+                        40,
+                        41,
+                        42,
+                        43,
+                        44,
+                        45,
+                        46,
+                        47,
+                        48,
+                        49,
+                        50,
+                        51,
+                        52,
+                        53,
+                        54,
+                        55,
+                        56,
+                        57,
+                        58,
+                        59,
+                        60,
+                        61,
+                        62,
+                        63,
+                        64,
+                        65,
+                        66,
+                        67
+                      ],
+                      "starting_column": 1,
+                      "ending_column": 2
+                    }
+                  },
+                  "signature": "sub(uint256,uint256)"
+                }
+              }
+            },
+            "additional_fields": {
+              "target": "parameter",
+              "convention": "mixedCase"
+            }
+          }
+        ],
+        "description": "Parameter SafeMath.sub(uint256,uint256)._a (data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol#54) is not in mixedCase\n",
+        "markdown": "Parameter [SafeMath.sub(uint256,uint256)._a](data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol#L54) is not in mixedCase\n",
+        "first_markdown_element": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol#L54",
+        "id": "4e6a3024c5918ea89eaca84c2b223251d5b3c8b343a88527e3dcf9465591f5aa",
+        "check": "naming-convention",
+        "impact": "Informational",
+        "confidence": "High",
+        "reference": "https://github.com/crytic/slither/wiki/Detector-Documentation#conformance-to-solidity-naming-conventions"
+      },
+      {
+        "elements": [
+          {
+            "type": "variable",
+            "name": "_to",
+            "source_mapping": {
+              "start": 4618,
+              "length": 11,
+              "filename_relative": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol",
+              "filename_absolute": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol",
+              "filename_short": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol",
+              "is_dependency": false,
+              "lines": [
+                158
+              ],
+              "starting_column": 5,
+              "ending_column": 16
+            },
+            "type_specific_fields": {
+              "parent": {
+                "type": "function",
+                "name": "transferFrom",
+                "source_mapping": {
+                  "start": 4570,
+                  "length": 487,
+                  "filename_relative": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol",
+                  "filename_absolute": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol",
+                  "filename_short": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol",
+                  "is_dependency": false,
+                  "lines": [
+                    156,
+                    157,
+                    158,
+                    159,
+                    160,
+                    161,
+                    162,
+                    163,
+                    164,
+                    165,
+                    166,
+                    167,
+                    168,
+                    169,
+                    170,
+                    171,
+                    172,
+                    173
+                  ],
+                  "starting_column": 3,
+                  "ending_column": 4
+                },
+                "type_specific_fields": {
+                  "parent": {
+                    "type": "contract",
+                    "name": "StandardToken",
+                    "source_mapping": {
+                      "start": 4167,
+                      "length": 3890,
+                      "filename_relative": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol",
+                      "filename_absolute": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol",
+                      "filename_short": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol",
+                      "is_dependency": false,
+                      "lines": [
+                        145,
+                        146,
+                        147,
+                        148,
+                        149,
+                        150,
+                        151,
+                        152,
+                        153,
+                        154,
+                        155,
+                        156,
+                        157,
+                        158,
+                        159,
+                        160,
+                        161,
+                        162,
+                        163,
+                        164,
+                        165,
+                        166,
+                        167,
+                        168,
+                        169,
+                        170,
+                        171,
+                        172,
+                        173,
+                        174,
+                        175,
+                        176,
+                        177,
+                        178,
+                        179,
+                        180,
+                        181,
+                        182,
+                        183,
+                        184,
+                        185,
+                        186,
+                        187,
+                        188,
+                        189,
+                        190,
+                        191,
+                        192,
+                        193,
+                        194,
+                        195,
+                        196,
+                        197,
+                        198,
+                        199,
+                        200,
+                        201,
+                        202,
+                        203,
+                        204,
+                        205,
+                        206,
+                        207,
+                        208,
+                        209,
+                        210,
+                        211,
+                        212,
+                        213,
+                        214,
+                        215,
+                        216,
+                        217,
+                        218,
+                        219,
+                        220,
+                        221,
+                        222,
+                        223,
+                        224,
+                        225,
+                        226,
+                        227,
+                        228,
+                        229,
+                        230,
+                        231,
+                        232,
+                        233,
+                        234,
+                        235,
+                        236,
+                        237,
+                        238,
+                        239,
+                        240,
+                        241,
+                        242,
+                        243,
+                        244,
+                        245,
+                        246,
+                        247,
+                        248,
+                        249,
+                        250,
+                        251,
+                        252,
+                        253,
+                        254,
+                        255
+                      ],
+                      "starting_column": 1,
+                      "ending_column": 2
+                    }
+                  },
+                  "signature": "transferFrom(address,address,uint256)"
+                }
+              }
+            },
+            "additional_fields": {
+              "target": "parameter",
+              "convention": "mixedCase"
+            }
+          }
+        ],
+        "description": "Parameter StandardToken.transferFrom(address,address,uint256)._to (data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol#158) is not in mixedCase\n",
+        "markdown": "Parameter [StandardToken.transferFrom(address,address,uint256)._to](data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol#L158) is not in mixedCase\n",
+        "first_markdown_element": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol#L158",
+        "id": "6150a62fc365f4a97437d70d15bfe1ca02b48e7695b0f9d432eb82ac34404d51",
+        "check": "naming-convention",
+        "impact": "Informational",
+        "confidence": "High",
+        "reference": "https://github.com/crytic/slither/wiki/Detector-Documentation#conformance-to-solidity-naming-conventions"
+      },
+      {
+        "elements": [
+          {
+            "type": "variable",
+            "name": "_spender",
+            "source_mapping": {
+              "start": 5703,
+              "length": 16,
+              "filename_relative": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol",
+              "filename_absolute": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol",
+              "filename_short": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol",
+              "is_dependency": false,
+              "lines": [
+                184
+              ],
+              "starting_column": 20,
+              "ending_column": 36
+            },
+            "type_specific_fields": {
+              "parent": {
+                "type": "function",
+                "name": "approve",
+                "source_mapping": {
+                  "start": 5686,
+                  "length": 192,
+                  "filename_relative": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol",
+                  "filename_absolute": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol",
+                  "filename_short": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol",
+                  "is_dependency": false,
+                  "lines": [
+                    184,
+                    185,
+                    186,
+                    187,
+                    188
+                  ],
+                  "starting_column": 3,
+                  "ending_column": 4
+                },
+                "type_specific_fields": {
+                  "parent": {
+                    "type": "contract",
+                    "name": "StandardToken",
+                    "source_mapping": {
+                      "start": 4167,
+                      "length": 3890,
+                      "filename_relative": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol",
+                      "filename_absolute": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol",
+                      "filename_short": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol",
+                      "is_dependency": false,
+                      "lines": [
+                        145,
+                        146,
+                        147,
+                        148,
+                        149,
+                        150,
+                        151,
+                        152,
+                        153,
+                        154,
+                        155,
+                        156,
+                        157,
+                        158,
+                        159,
+                        160,
+                        161,
+                        162,
+                        163,
+                        164,
+                        165,
+                        166,
+                        167,
+                        168,
+                        169,
+                        170,
+                        171,
+                        172,
+                        173,
+                        174,
+                        175,
+                        176,
+                        177,
+                        178,
+                        179,
+                        180,
+                        181,
+                        182,
+                        183,
+                        184,
+                        185,
+                        186,
+                        187,
+                        188,
+                        189,
+                        190,
+                        191,
+                        192,
+                        193,
+                        194,
+                        195,
+                        196,
+                        197,
+                        198,
+                        199,
+                        200,
+                        201,
+                        202,
+                        203,
+                        204,
+                        205,
+                        206,
+                        207,
+                        208,
+                        209,
+                        210,
+                        211,
+                        212,
+                        213,
+                        214,
+                        215,
+                        216,
+                        217,
+                        218,
+                        219,
+                        220,
+                        221,
+                        222,
+                        223,
+                        224,
+                        225,
+                        226,
+                        227,
+                        228,
+                        229,
+                        230,
+                        231,
+                        232,
+                        233,
+                        234,
+                        235,
+                        236,
+                        237,
+                        238,
+                        239,
+                        240,
+                        241,
+                        242,
+                        243,
+                        244,
+                        245,
+                        246,
+                        247,
+                        248,
+                        249,
+                        250,
+                        251,
+                        252,
+                        253,
+                        254,
+                        255
+                      ],
+                      "starting_column": 1,
+                      "ending_column": 2
+                    }
+                  },
+                  "signature": "approve(address,uint256)"
+                }
+              }
+            },
+            "additional_fields": {
+              "target": "parameter",
+              "convention": "mixedCase"
+            }
+          }
+        ],
+        "description": "Parameter StandardToken.approve(address,uint256)._spender (data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol#184) is not in mixedCase\n",
+        "markdown": "Parameter [StandardToken.approve(address,uint256)._spender](data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol#L184) is not in mixedCase\n",
+        "first_markdown_element": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol#L184",
+        "id": "70a9b4c8c2d4dca0d12170ecce3b3b3e56f16721a930795c44e5e7b45a10a5c1",
+        "check": "naming-convention",
+        "impact": "Informational",
+        "confidence": "High",
+        "reference": "https://github.com/crytic/slither/wiki/Detector-Documentation#conformance-to-solidity-naming-conventions"
+      },
+      {
+        "elements": [
+          {
+            "type": "variable",
+            "name": "_spender",
+            "source_mapping": {
+              "start": 6862,
+              "length": 16,
+              "filename_relative": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol",
+              "filename_absolute": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol",
+              "filename_short": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol",
+              "is_dependency": false,
+              "lines": [
+                217
+              ],
+              "starting_column": 5,
+              "ending_column": 21
+            },
+            "type_specific_fields": {
+              "parent": {
+                "type": "function",
+                "name": "increaseApproval",
+                "source_mapping": {
+                  "start": 6830,
+                  "length": 307,
+                  "filename_relative": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol",
+                  "filename_absolute": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol",
+                  "filename_short": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol",
+                  "is_dependency": false,
+                  "lines": [
+                    216,
+                    217,
+                    218,
+                    219,
+                    220,
+                    221,
+                    222,
+                    223,
+                    224,
+                    225,
+                    226,
+                    227
+                  ],
+                  "starting_column": 3,
+                  "ending_column": 4
+                },
+                "type_specific_fields": {
+                  "parent": {
+                    "type": "contract",
+                    "name": "StandardToken",
+                    "source_mapping": {
+                      "start": 4167,
+                      "length": 3890,
+                      "filename_relative": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol",
+                      "filename_absolute": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol",
+                      "filename_short": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol",
+                      "is_dependency": false,
+                      "lines": [
+                        145,
+                        146,
+                        147,
+                        148,
+                        149,
+                        150,
+                        151,
+                        152,
+                        153,
+                        154,
+                        155,
+                        156,
+                        157,
+                        158,
+                        159,
+                        160,
+                        161,
+                        162,
+                        163,
+                        164,
+                        165,
+                        166,
+                        167,
+                        168,
+                        169,
+                        170,
+                        171,
+                        172,
+                        173,
+                        174,
+                        175,
+                        176,
+                        177,
+                        178,
+                        179,
+                        180,
+                        181,
+                        182,
+                        183,
+                        184,
+                        185,
+                        186,
+                        187,
+                        188,
+                        189,
+                        190,
+                        191,
+                        192,
+                        193,
+                        194,
+                        195,
+                        196,
+                        197,
+                        198,
+                        199,
+                        200,
+                        201,
+                        202,
+                        203,
+                        204,
+                        205,
+                        206,
+                        207,
+                        208,
+                        209,
+                        210,
+                        211,
+                        212,
+                        213,
+                        214,
+                        215,
+                        216,
+                        217,
+                        218,
+                        219,
+                        220,
+                        221,
+                        222,
+                        223,
+                        224,
+                        225,
+                        226,
+                        227,
+                        228,
+                        229,
+                        230,
+                        231,
+                        232,
+                        233,
+                        234,
+                        235,
+                        236,
+                        237,
+                        238,
+                        239,
+                        240,
+                        241,
+                        242,
+                        243,
+                        244,
+                        245,
+                        246,
+                        247,
+                        248,
+                        249,
+                        250,
+                        251,
+                        252,
+                        253,
+                        254,
+                        255
+                      ],
+                      "starting_column": 1,
+                      "ending_column": 2
+                    }
+                  },
+                  "signature": "increaseApproval(address,uint256)"
+                }
+              }
+            },
+            "additional_fields": {
+              "target": "parameter",
+              "convention": "mixedCase"
+            }
+          }
+        ],
+        "description": "Parameter StandardToken.increaseApproval(address,uint256)._spender (data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol#217) is not in mixedCase\n",
+        "markdown": "Parameter [StandardToken.increaseApproval(address,uint256)._spender](data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol#L217) is not in mixedCase\n",
+        "first_markdown_element": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol#L217",
+        "id": "81d5ce1851b7db9550d0b5dc79356bebecb8c8b57e3b166c81d5a34a173bcd24",
+        "check": "naming-convention",
+        "impact": "Informational",
+        "confidence": "High",
+        "reference": "https://github.com/crytic/slither/wiki/Detector-Documentation#conformance-to-solidity-naming-conventions"
+      },
+      {
+        "elements": [
+          {
+            "type": "variable",
+            "name": "_to",
+            "source_mapping": {
+              "start": 2631,
+              "length": 11,
+              "filename_relative": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol",
+              "filename_absolute": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol",
+              "filename_short": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol",
+              "is_dependency": false,
+              "lines": [
+                94
+              ],
+              "starting_column": 21,
+              "ending_column": 32
+            },
+            "type_specific_fields": {
+              "parent": {
+                "type": "function",
+                "name": "transfer",
+                "source_mapping": {
+                  "start": 2613,
+                  "length": 329,
+                  "filename_relative": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol",
+                  "filename_absolute": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol",
+                  "filename_short": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol",
+                  "is_dependency": false,
+                  "lines": [
+                    94,
+                    95,
+                    96,
+                    97,
+                    98,
+                    99,
+                    100,
+                    101,
+                    102
+                  ],
+                  "starting_column": 3,
+                  "ending_column": 4
+                },
+                "type_specific_fields": {
+                  "parent": {
+                    "type": "contract",
+                    "name": "BasicToken",
+                    "source_mapping": {
+                      "start": 2148,
+                      "length": 1109,
+                      "filename_relative": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol",
+                      "filename_absolute": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol",
+                      "filename_short": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol",
+                      "is_dependency": false,
+                      "lines": [
+                        75,
+                        76,
+                        77,
+                        78,
+                        79,
+                        80,
+                        81,
+                        82,
+                        83,
+                        84,
+                        85,
+                        86,
+                        87,
+                        88,
+                        89,
+                        90,
+                        91,
+                        92,
+                        93,
+                        94,
+                        95,
+                        96,
+                        97,
+                        98,
+                        99,
+                        100,
+                        101,
+                        102,
+                        103,
+                        104,
+                        105,
+                        106,
+                        107,
+                        108,
+                        109,
+                        110,
+                        111,
+                        112,
+                        113
+                      ],
+                      "starting_column": 1,
+                      "ending_column": 2
+                    }
+                  },
+                  "signature": "transfer(address,uint256)"
+                }
+              }
+            },
+            "additional_fields": {
+              "target": "parameter",
+              "convention": "mixedCase"
+            }
+          }
+        ],
+        "description": "Parameter BasicToken.transfer(address,uint256)._to (data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol#94) is not in mixedCase\n",
+        "markdown": "Parameter [BasicToken.transfer(address,uint256)._to](data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol#L94) is not in mixedCase\n",
+        "first_markdown_element": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol#L94",
+        "id": "8783382f8455795c3d032eb66ff742383d17802a5253d518dc864075a741f12b",
+        "check": "naming-convention",
+        "impact": "Informational",
+        "confidence": "High",
+        "reference": "https://github.com/crytic/slither/wiki/Detector-Documentation#conformance-to-solidity-naming-conventions"
+      },
+      {
+        "elements": [
+          {
+            "type": "variable",
+            "name": "_a",
+            "source_mapping": {
+              "start": 788,
+              "length": 10,
+              "filename_relative": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol",
+              "filename_absolute": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol",
+              "filename_short": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol",
+              "is_dependency": false,
+              "lines": [
+                28
+              ],
+              "starting_column": 16,
+              "ending_column": 26
+            },
+            "type_specific_fields": {
+              "parent": {
+                "type": "function",
+                "name": "mul",
+                "source_mapping": {
+                  "start": 775,
+                  "length": 391,
+                  "filename_relative": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol",
+                  "filename_absolute": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol",
+                  "filename_short": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol",
+                  "is_dependency": false,
+                  "lines": [
+                    28,
+                    29,
+                    30,
+                    31,
+                    32,
+                    33,
+                    34,
+                    35,
+                    36,
+                    37,
+                    38,
+                    39
+                  ],
+                  "starting_column": 3,
+                  "ending_column": 4
+                },
+                "type_specific_fields": {
+                  "parent": {
+                    "type": "contract",
+                    "name": "SafeMath",
+                    "source_mapping": {
+                      "start": 684,
+                      "length": 1295,
+                      "filename_relative": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol",
+                      "filename_absolute": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol",
+                      "filename_short": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol",
+                      "is_dependency": false,
+                      "lines": [
+                        23,
+                        24,
+                        25,
+                        26,
+                        27,
+                        28,
+                        29,
+                        30,
+                        31,
+                        32,
+                        33,
+                        34,
+                        35,
+                        36,
+                        37,
+                        38,
+                        39,
+                        40,
+                        41,
+                        42,
+                        43,
+                        44,
+                        45,
+                        46,
+                        47,
+                        48,
+                        49,
+                        50,
+                        51,
+                        52,
+                        53,
+                        54,
+                        55,
+                        56,
+                        57,
+                        58,
+                        59,
+                        60,
+                        61,
+                        62,
+                        63,
+                        64,
+                        65,
+                        66,
+                        67
+                      ],
+                      "starting_column": 1,
+                      "ending_column": 2
+                    }
+                  },
+                  "signature": "mul(uint256,uint256)"
+                }
+              }
+            },
+            "additional_fields": {
+              "target": "parameter",
+              "convention": "mixedCase"
+            }
+          }
+        ],
+        "description": "Parameter SafeMath.mul(uint256,uint256)._a (data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol#28) is not in mixedCase\n",
+        "markdown": "Parameter [SafeMath.mul(uint256,uint256)._a](data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol#L28) is not in mixedCase\n",
+        "first_markdown_element": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol#L28",
+        "id": "928ec9ef038f27da7bcea033cc1dcffdc684b00e7af3d63a40c360dfcca8cfd3",
+        "check": "naming-convention",
+        "impact": "Informational",
+        "confidence": "High",
+        "reference": "https://github.com/crytic/slither/wiki/Detector-Documentation#conformance-to-solidity-naming-conventions"
+      },
+      {
+        "elements": [
+          {
+            "type": "variable",
+            "name": "_spender",
+            "source_mapping": {
+              "start": 7637,
+              "length": 16,
+              "filename_relative": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol",
+              "filename_absolute": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol",
+              "filename_short": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol",
+              "is_dependency": false,
+              "lines": [
+                239
+              ],
+              "starting_column": 5,
+              "ending_column": 21
+            },
+            "type_specific_fields": {
+              "parent": {
+                "type": "function",
+                "name": "decreaseApproval",
+                "source_mapping": {
+                  "start": 7605,
+                  "length": 447,
+                  "filename_relative": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol",
+                  "filename_absolute": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol",
+                  "filename_short": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol",
+                  "is_dependency": false,
+                  "lines": [
+                    238,
+                    239,
+                    240,
+                    241,
+                    242,
+                    243,
+                    244,
+                    245,
+                    246,
+                    247,
+                    248,
+                    249,
+                    250,
+                    251,
+                    252,
+                    253
+                  ],
+                  "starting_column": 3,
+                  "ending_column": 4
+                },
+                "type_specific_fields": {
+                  "parent": {
+                    "type": "contract",
+                    "name": "StandardToken",
+                    "source_mapping": {
+                      "start": 4167,
+                      "length": 3890,
+                      "filename_relative": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol",
+                      "filename_absolute": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol",
+                      "filename_short": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol",
+                      "is_dependency": false,
+                      "lines": [
+                        145,
+                        146,
+                        147,
+                        148,
+                        149,
+                        150,
+                        151,
+                        152,
+                        153,
+                        154,
+                        155,
+                        156,
+                        157,
+                        158,
+                        159,
+                        160,
+                        161,
+                        162,
+                        163,
+                        164,
+                        165,
+                        166,
+                        167,
+                        168,
+                        169,
+                        170,
+                        171,
+                        172,
+                        173,
+                        174,
+                        175,
+                        176,
+                        177,
+                        178,
+                        179,
+                        180,
+                        181,
+                        182,
+                        183,
+                        184,
+                        185,
+                        186,
+                        187,
+                        188,
+                        189,
+                        190,
+                        191,
+                        192,
+                        193,
+                        194,
+                        195,
+                        196,
+                        197,
+                        198,
+                        199,
+                        200,
+                        201,
+                        202,
+                        203,
+                        204,
+                        205,
+                        206,
+                        207,
+                        208,
+                        209,
+                        210,
+                        211,
+                        212,
+                        213,
+                        214,
+                        215,
+                        216,
+                        217,
+                        218,
+                        219,
+                        220,
+                        221,
+                        222,
+                        223,
+                        224,
+                        225,
+                        226,
+                        227,
+                        228,
+                        229,
+                        230,
+                        231,
+                        232,
+                        233,
+                        234,
+                        235,
+                        236,
+                        237,
+                        238,
+                        239,
+                        240,
+                        241,
+                        242,
+                        243,
+                        244,
+                        245,
+                        246,
+                        247,
+                        248,
+                        249,
+                        250,
+                        251,
+                        252,
+                        253,
+                        254,
+                        255
+                      ],
+                      "starting_column": 1,
+                      "ending_column": 2
+                    }
+                  },
+                  "signature": "decreaseApproval(address,uint256)"
+                }
+              }
+            },
+            "additional_fields": {
+              "target": "parameter",
+              "convention": "mixedCase"
+            }
+          }
+        ],
+        "description": "Parameter StandardToken.decreaseApproval(address,uint256)._spender (data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol#239) is not in mixedCase\n",
+        "markdown": "Parameter [StandardToken.decreaseApproval(address,uint256)._spender](data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol#L239) is not in mixedCase\n",
+        "first_markdown_element": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol#L239",
+        "id": "946983a5cef3a45f9c6459d1c711b88d64b5ddabd920b7f1ffa86f4f4bf1c20f",
+        "check": "naming-convention",
+        "impact": "Informational",
+        "confidence": "High",
+        "reference": "https://github.com/crytic/slither/wiki/Detector-Documentation#conformance-to-solidity-naming-conventions"
+      },
+      {
+        "elements": [
+          {
+            "type": "variable",
+            "name": "_owner",
+            "source_mapping": {
+              "start": 3170,
+              "length": 14,
+              "filename_relative": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol",
+              "filename_absolute": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol",
+              "filename_short": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol",
+              "is_dependency": false,
+              "lines": [
+                109
+              ],
+              "starting_column": 22,
+              "ending_column": 36
+            },
+            "type_specific_fields": {
+              "parent": {
+                "type": "function",
+                "name": "balanceOf",
+                "source_mapping": {
+                  "start": 3151,
+                  "length": 101,
+                  "filename_relative": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol",
+                  "filename_absolute": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol",
+                  "filename_short": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol",
+                  "is_dependency": false,
+                  "lines": [
+                    109,
+                    110,
+                    111
+                  ],
+                  "starting_column": 3,
+                  "ending_column": 4
+                },
+                "type_specific_fields": {
+                  "parent": {
+                    "type": "contract",
+                    "name": "BasicToken",
+                    "source_mapping": {
+                      "start": 2148,
+                      "length": 1109,
+                      "filename_relative": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol",
+                      "filename_absolute": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol",
+                      "filename_short": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol",
+                      "is_dependency": false,
+                      "lines": [
+                        75,
+                        76,
+                        77,
+                        78,
+                        79,
+                        80,
+                        81,
+                        82,
+                        83,
+                        84,
+                        85,
+                        86,
+                        87,
+                        88,
+                        89,
+                        90,
+                        91,
+                        92,
+                        93,
+                        94,
+                        95,
+                        96,
+                        97,
+                        98,
+                        99,
+                        100,
+                        101,
+                        102,
+                        103,
+                        104,
+                        105,
+                        106,
+                        107,
+                        108,
+                        109,
+                        110,
+                        111,
+                        112,
+                        113
+                      ],
+                      "starting_column": 1,
+                      "ending_column": 2
+                    }
+                  },
+                  "signature": "balanceOf(address)"
+                }
+              }
+            },
+            "additional_fields": {
+              "target": "parameter",
+              "convention": "mixedCase"
+            }
+          }
+        ],
+        "description": "Parameter BasicToken.balanceOf(address)._owner (data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol#109) is not in mixedCase\n",
+        "markdown": "Parameter [BasicToken.balanceOf(address)._owner](data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol#L109) is not in mixedCase\n",
+        "first_markdown_element": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol#L109",
+        "id": "abbd939db096de46e4f2f8b9aad1cab79514425fd73ff984859c702aca7eb080",
+        "check": "naming-convention",
+        "impact": "Informational",
+        "confidence": "High",
+        "reference": "https://github.com/crytic/slither/wiki/Detector-Documentation#conformance-to-solidity-naming-conventions"
+      },
+      {
+        "elements": [
+          {
+            "type": "variable",
+            "name": "_amount",
+            "source_mapping": {
+              "start": 10747,
+              "length": 15,
+              "filename_relative": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol",
+              "filename_absolute": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol",
+              "filename_short": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol",
+              "is_dependency": false,
+              "lines": [
+                353
+              ],
+              "starting_column": 5,
+              "ending_column": 20
+            },
+            "type_specific_fields": {
+              "parent": {
+                "type": "function",
+                "name": "mint",
+                "source_mapping": {
+                  "start": 10709,
+                  "length": 326,
+                  "filename_relative": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol",
+                  "filename_absolute": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol",
+                  "filename_short": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol",
+                  "is_dependency": false,
+                  "lines": [
+                    351,
+                    352,
+                    353,
+                    354,
+                    355,
+                    356,
+                    357,
+                    358,
+                    359,
+                    360,
+                    361,
+                    362,
+                    363,
+                    364,
+                    365
+                  ],
+                  "starting_column": 3,
+                  "ending_column": 4
+                },
+                "type_specific_fields": {
+                  "parent": {
+                    "type": "contract",
+                    "name": "MintableToken",
+                    "source_mapping": {
+                      "start": 10140,
+                      "length": 1162,
+                      "filename_relative": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol",
+                      "filename_absolute": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol",
+                      "filename_short": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol",
+                      "is_dependency": false,
+                      "lines": [
+                        328,
+                        329,
+                        330,
+                        331,
+                        332,
+                        333,
+                        334,
+                        335,
+                        336,
+                        337,
+                        338,
+                        339,
+                        340,
+                        341,
+                        342,
+                        343,
+                        344,
+                        345,
+                        346,
+                        347,
+                        348,
+                        349,
+                        350,
+                        351,
+                        352,
+                        353,
+                        354,
+                        355,
+                        356,
+                        357,
+                        358,
+                        359,
+                        360,
+                        361,
+                        362,
+                        363,
+                        364,
+                        365,
+                        366,
+                        367,
+                        368,
+                        369,
+                        370,
+                        371,
+                        372,
+                        373,
+                        374,
+                        375,
+                        376
+                      ],
+                      "starting_column": 1,
+                      "ending_column": 2
+                    }
+                  },
+                  "signature": "mint(address,uint256)"
+                }
+              }
+            },
+            "additional_fields": {
+              "target": "parameter",
+              "convention": "mixedCase"
+            }
+          }
+        ],
+        "description": "Parameter MintableToken.mint(address,uint256)._amount (data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol#353) is not in mixedCase\n",
+        "markdown": "Parameter [MintableToken.mint(address,uint256)._amount](data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol#L353) is not in mixedCase\n",
+        "first_markdown_element": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol#L353",
+        "id": "aeec3af3e6bd446dc78727fc9355608834cc1b55951b95ee032d2449640e4d49",
+        "check": "naming-convention",
+        "impact": "Informational",
+        "confidence": "High",
+        "reference": "https://github.com/crytic/slither/wiki/Detector-Documentation#conformance-to-solidity-naming-conventions"
+      },
+      {
+        "elements": [
+          {
+            "type": "variable",
+            "name": "_a",
+            "source_mapping": {
+              "start": 1857,
+              "length": 10,
+              "filename_relative": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol",
+              "filename_absolute": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol",
+              "filename_short": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol",
+              "is_dependency": false,
+              "lines": [
+                62
+              ],
+              "starting_column": 16,
+              "ending_column": 26
+            },
+            "type_specific_fields": {
+              "parent": {
+                "type": "function",
+                "name": "add",
+                "source_mapping": {
+                  "start": 1844,
+                  "length": 132,
+                  "filename_relative": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol",
+                  "filename_absolute": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol",
+                  "filename_short": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol",
+                  "is_dependency": false,
+                  "lines": [
+                    62,
+                    63,
+                    64,
+                    65,
+                    66
+                  ],
+                  "starting_column": 3,
+                  "ending_column": 4
+                },
+                "type_specific_fields": {
+                  "parent": {
+                    "type": "contract",
+                    "name": "SafeMath",
+                    "source_mapping": {
+                      "start": 684,
+                      "length": 1295,
+                      "filename_relative": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol",
+                      "filename_absolute": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol",
+                      "filename_short": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol",
+                      "is_dependency": false,
+                      "lines": [
+                        23,
+                        24,
+                        25,
+                        26,
+                        27,
+                        28,
+                        29,
+                        30,
+                        31,
+                        32,
+                        33,
+                        34,
+                        35,
+                        36,
+                        37,
+                        38,
+                        39,
+                        40,
+                        41,
+                        42,
+                        43,
+                        44,
+                        45,
+                        46,
+                        47,
+                        48,
+                        49,
+                        50,
+                        51,
+                        52,
+                        53,
+                        54,
+                        55,
+                        56,
+                        57,
+                        58,
+                        59,
+                        60,
+                        61,
+                        62,
+                        63,
+                        64,
+                        65,
+                        66,
+                        67
+                      ],
+                      "starting_column": 1,
+                      "ending_column": 2
+                    }
+                  },
+                  "signature": "add(uint256,uint256)"
+                }
+              }
+            },
+            "additional_fields": {
+              "target": "parameter",
+              "convention": "mixedCase"
+            }
+          }
+        ],
+        "description": "Parameter SafeMath.add(uint256,uint256)._a (data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol#62) is not in mixedCase\n",
+        "markdown": "Parameter [SafeMath.add(uint256,uint256)._a](data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol#L62) is not in mixedCase\n",
+        "first_markdown_element": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol#L62",
+        "id": "b4fa605e33b4bcafc6d727a55303dbd767ab8fbcd5072060f995702da3e99f19",
+        "check": "naming-convention",
+        "impact": "Informational",
+        "confidence": "High",
+        "reference": "https://github.com/crytic/slither/wiki/Detector-Documentation#conformance-to-solidity-naming-conventions"
+      },
+      {
+        "elements": [
+          {
+            "type": "variable",
+            "name": "_addedValue",
+            "source_mapping": {
+              "start": 6885,
+              "length": 19,
+              "filename_relative": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol",
+              "filename_absolute": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol",
+              "filename_short": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol",
+              "is_dependency": false,
+              "lines": [
+                218
+              ],
+              "starting_column": 5,
+              "ending_column": 24
+            },
+            "type_specific_fields": {
+              "parent": {
+                "type": "function",
+                "name": "increaseApproval",
+                "source_mapping": {
+                  "start": 6830,
+                  "length": 307,
+                  "filename_relative": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol",
+                  "filename_absolute": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol",
+                  "filename_short": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol",
+                  "is_dependency": false,
+                  "lines": [
+                    216,
+                    217,
+                    218,
+                    219,
+                    220,
+                    221,
+                    222,
+                    223,
+                    224,
+                    225,
+                    226,
+                    227
+                  ],
+                  "starting_column": 3,
+                  "ending_column": 4
+                },
+                "type_specific_fields": {
+                  "parent": {
+                    "type": "contract",
+                    "name": "StandardToken",
+                    "source_mapping": {
+                      "start": 4167,
+                      "length": 3890,
+                      "filename_relative": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol",
+                      "filename_absolute": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol",
+                      "filename_short": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol",
+                      "is_dependency": false,
+                      "lines": [
+                        145,
+                        146,
+                        147,
+                        148,
+                        149,
+                        150,
+                        151,
+                        152,
+                        153,
+                        154,
+                        155,
+                        156,
+                        157,
+                        158,
+                        159,
+                        160,
+                        161,
+                        162,
+                        163,
+                        164,
+                        165,
+                        166,
+                        167,
+                        168,
+                        169,
+                        170,
+                        171,
+                        172,
+                        173,
+                        174,
+                        175,
+                        176,
+                        177,
+                        178,
+                        179,
+                        180,
+                        181,
+                        182,
+                        183,
+                        184,
+                        185,
+                        186,
+                        187,
+                        188,
+                        189,
+                        190,
+                        191,
+                        192,
+                        193,
+                        194,
+                        195,
+                        196,
+                        197,
+                        198,
+                        199,
+                        200,
+                        201,
+                        202,
+                        203,
+                        204,
+                        205,
+                        206,
+                        207,
+                        208,
+                        209,
+                        210,
+                        211,
+                        212,
+                        213,
+                        214,
+                        215,
+                        216,
+                        217,
+                        218,
+                        219,
+                        220,
+                        221,
+                        222,
+                        223,
+                        224,
+                        225,
+                        226,
+                        227,
+                        228,
+                        229,
+                        230,
+                        231,
+                        232,
+                        233,
+                        234,
+                        235,
+                        236,
+                        237,
+                        238,
+                        239,
+                        240,
+                        241,
+                        242,
+                        243,
+                        244,
+                        245,
+                        246,
+                        247,
+                        248,
+                        249,
+                        250,
+                        251,
+                        252,
+                        253,
+                        254,
+                        255
+                      ],
+                      "starting_column": 1,
+                      "ending_column": 2
+                    }
+                  },
+                  "signature": "increaseApproval(address,uint256)"
+                }
+              }
+            },
+            "additional_fields": {
+              "target": "parameter",
+              "convention": "mixedCase"
+            }
+          }
+        ],
+        "description": "Parameter StandardToken.increaseApproval(address,uint256)._addedValue (data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol#218) is not in mixedCase\n",
+        "markdown": "Parameter [StandardToken.increaseApproval(address,uint256)._addedValue](data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol#L218) is not in mixedCase\n",
+        "first_markdown_element": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol#L218",
+        "id": "b524397130c0c5c9f0919b919484848b3e9318673888e649c3317d73854383a0",
+        "check": "naming-convention",
+        "impact": "Informational",
+        "confidence": "High",
+        "reference": "https://github.com/crytic/slither/wiki/Detector-Documentation#conformance-to-solidity-naming-conventions"
+      },
+      {
+        "elements": [
+          {
+            "type": "variable",
+            "name": "_to",
+            "source_mapping": {
+              "start": 11868,
+              "length": 11,
+              "filename_relative": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol",
+              "filename_absolute": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol",
+              "filename_short": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol",
+              "is_dependency": false,
+              "lines": [
+                400
+              ],
+              "starting_column": 5,
+              "ending_column": 16
+            },
+            "type_specific_fields": {
+              "parent": {
+                "type": "function",
+                "name": "mint",
+                "source_mapping": {
+                  "start": 11848,
+                  "length": 188,
+                  "filename_relative": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol",
+                  "filename_absolute": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol",
+                  "filename_short": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol",
+                  "is_dependency": false,
+                  "lines": [
+                    399,
+                    400,
+                    401,
+                    402,
+                    403,
+                    404,
+                    405,
+                    406,
+                    407,
+                    408,
+                    409
+                  ],
+                  "starting_column": 3,
+                  "ending_column": 4
+                },
+                "type_specific_fields": {
+                  "parent": {
+                    "type": "contract",
+                    "name": "CappedToken",
+                    "source_mapping": {
+                      "start": 11454,
+                      "length": 587,
+                      "filename_relative": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol",
+                      "filename_absolute": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol",
+                      "filename_short": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol",
+                      "is_dependency": false,
+                      "lines": [
+                        384,
+                        385,
+                        386,
+                        387,
+                        388,
+                        389,
+                        390,
+                        391,
+                        392,
+                        393,
+                        394,
+                        395,
+                        396,
+                        397,
+                        398,
+                        399,
+                        400,
+                        401,
+                        402,
+                        403,
+                        404,
+                        405,
+                        406,
+                        407,
+                        408,
+                        409,
+                        410,
+                        411
+                      ],
+                      "starting_column": 1,
+                      "ending_column": 2
+                    }
+                  },
+                  "signature": "mint(address,uint256)"
+                }
+              }
+            },
+            "additional_fields": {
+              "target": "parameter",
+              "convention": "mixedCase"
+            }
+          }
+        ],
+        "description": "Parameter CappedToken.mint(address,uint256)._to (data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol#400) is not in mixedCase\n",
+        "markdown": "Parameter [CappedToken.mint(address,uint256)._to](data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol#L400) is not in mixedCase\n",
+        "first_markdown_element": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol#L400",
+        "id": "bab5a9afebd3b2f36c122e426a8c0438e80c3ef528f70f2f45f42b1806a037f4",
+        "check": "naming-convention",
+        "impact": "Informational",
+        "confidence": "High",
+        "reference": "https://github.com/crytic/slither/wiki/Detector-Documentation#conformance-to-solidity-naming-conventions"
+      },
+      {
+        "elements": [
+          {
+            "type": "variable",
+            "name": "_subtractedValue",
+            "source_mapping": {
+              "start": 7660,
+              "length": 24,
+              "filename_relative": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol",
+              "filename_absolute": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol",
+              "filename_short": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol",
+              "is_dependency": false,
+              "lines": [
+                240
+              ],
+              "starting_column": 5,
+              "ending_column": 29
+            },
+            "type_specific_fields": {
+              "parent": {
+                "type": "function",
+                "name": "decreaseApproval",
+                "source_mapping": {
+                  "start": 7605,
+                  "length": 447,
+                  "filename_relative": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol",
+                  "filename_absolute": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol",
+                  "filename_short": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol",
+                  "is_dependency": false,
+                  "lines": [
+                    238,
+                    239,
+                    240,
+                    241,
+                    242,
+                    243,
+                    244,
+                    245,
+                    246,
+                    247,
+                    248,
+                    249,
+                    250,
+                    251,
+                    252,
+                    253
+                  ],
+                  "starting_column": 3,
+                  "ending_column": 4
+                },
+                "type_specific_fields": {
+                  "parent": {
+                    "type": "contract",
+                    "name": "StandardToken",
+                    "source_mapping": {
+                      "start": 4167,
+                      "length": 3890,
+                      "filename_relative": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol",
+                      "filename_absolute": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol",
+                      "filename_short": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol",
+                      "is_dependency": false,
+                      "lines": [
+                        145,
+                        146,
+                        147,
+                        148,
+                        149,
+                        150,
+                        151,
+                        152,
+                        153,
+                        154,
+                        155,
+                        156,
+                        157,
+                        158,
+                        159,
+                        160,
+                        161,
+                        162,
+                        163,
+                        164,
+                        165,
+                        166,
+                        167,
+                        168,
+                        169,
+                        170,
+                        171,
+                        172,
+                        173,
+                        174,
+                        175,
+                        176,
+                        177,
+                        178,
+                        179,
+                        180,
+                        181,
+                        182,
+                        183,
+                        184,
+                        185,
+                        186,
+                        187,
+                        188,
+                        189,
+                        190,
+                        191,
+                        192,
+                        193,
+                        194,
+                        195,
+                        196,
+                        197,
+                        198,
+                        199,
+                        200,
+                        201,
+                        202,
+                        203,
+                        204,
+                        205,
+                        206,
+                        207,
+                        208,
+                        209,
+                        210,
+                        211,
+                        212,
+                        213,
+                        214,
+                        215,
+                        216,
+                        217,
+                        218,
+                        219,
+                        220,
+                        221,
+                        222,
+                        223,
+                        224,
+                        225,
+                        226,
+                        227,
+                        228,
+                        229,
+                        230,
+                        231,
+                        232,
+                        233,
+                        234,
+                        235,
+                        236,
+                        237,
+                        238,
+                        239,
+                        240,
+                        241,
+                        242,
+                        243,
+                        244,
+                        245,
+                        246,
+                        247,
+                        248,
+                        249,
+                        250,
+                        251,
+                        252,
+                        253,
+                        254,
+                        255
+                      ],
+                      "starting_column": 1,
+                      "ending_column": 2
+                    }
+                  },
+                  "signature": "decreaseApproval(address,uint256)"
+                }
+              }
+            },
+            "additional_fields": {
+              "target": "parameter",
+              "convention": "mixedCase"
+            }
+          }
+        ],
+        "description": "Parameter StandardToken.decreaseApproval(address,uint256)._subtractedValue (data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol#240) is not in mixedCase\n",
+        "markdown": "Parameter [StandardToken.decreaseApproval(address,uint256)._subtractedValue](data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol#L240) is not in mixedCase\n",
+        "first_markdown_element": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol#L240",
+        "id": "bacc9d9ef276b25f644c6cdc16467fe2f6c0b661ea919be14c1d368caee34d61",
+        "check": "naming-convention",
+        "impact": "Informational",
+        "confidence": "High",
+        "reference": "https://github.com/crytic/slither/wiki/Detector-Documentation#conformance-to-solidity-naming-conventions"
+      },
+      {
+        "elements": [
+          {
+            "type": "variable",
+            "name": "_newOwner",
+            "source_mapping": {
+              "start": 9448,
+              "length": 17,
+              "filename_relative": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol",
+              "filename_absolute": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol",
+              "filename_short": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol",
+              "is_dependency": false,
+              "lines": [
+                306
+              ],
+              "starting_column": 30,
+              "ending_column": 47
+            },
+            "type_specific_fields": {
+              "parent": {
+                "type": "function",
+                "name": "transferOwnership",
+                "source_mapping": {
+                  "start": 9421,
+                  "length": 105,
+                  "filename_relative": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol",
+                  "filename_absolute": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol",
+                  "filename_short": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol",
+                  "is_dependency": false,
+                  "lines": [
+                    306,
+                    307,
+                    308
+                  ],
+                  "starting_column": 3,
+                  "ending_column": 4
+                },
+                "type_specific_fields": {
+                  "parent": {
+                    "type": "contract",
+                    "name": "Ownable",
+                    "source_mapping": {
+                      "start": 8322,
+                      "length": 1523,
+                      "filename_relative": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol",
+                      "filename_absolute": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol",
+                      "filename_short": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol",
+                      "is_dependency": false,
+                      "lines": [
+                        264,
+                        265,
+                        266,
+                        267,
+                        268,
+                        269,
+                        270,
+                        271,
+                        272,
+                        273,
+                        274,
+                        275,
+                        276,
+                        277,
+                        278,
+                        279,
+                        280,
+                        281,
+                        282,
+                        283,
+                        284,
+                        285,
+                        286,
+                        287,
+                        288,
+                        289,
+                        290,
+                        291,
+                        292,
+                        293,
+                        294,
+                        295,
+                        296,
+                        297,
+                        298,
+                        299,
+                        300,
+                        301,
+                        302,
+                        303,
+                        304,
+                        305,
+                        306,
+                        307,
+                        308,
+                        309,
+                        310,
+                        311,
+                        312,
+                        313,
+                        314,
+                        315,
+                        316,
+                        317,
+                        318,
+                        319
+                      ],
+                      "starting_column": 1,
+                      "ending_column": 2
+                    }
+                  },
+                  "signature": "transferOwnership(address)"
+                }
+              }
+            },
+            "additional_fields": {
+              "target": "parameter",
+              "convention": "mixedCase"
+            }
+          }
+        ],
+        "description": "Parameter Ownable.transferOwnership(address)._newOwner (data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol#306) is not in mixedCase\n",
+        "markdown": "Parameter [Ownable.transferOwnership(address)._newOwner](data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol#L306) is not in mixedCase\n",
+        "first_markdown_element": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol#L306",
+        "id": "d3c2fb5d8122c23f32efa2e8abca71edf28dfbf644c45f99af28a91029723542",
+        "check": "naming-convention",
+        "impact": "Informational",
+        "confidence": "High",
+        "reference": "https://github.com/crytic/slither/wiki/Detector-Documentation#conformance-to-solidity-naming-conventions"
+      },
+      {
+        "elements": [
+          {
+            "type": "variable",
+            "name": "_value",
+            "source_mapping": {
+              "start": 4636,
+              "length": 14,
+              "filename_relative": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol",
+              "filename_absolute": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol",
+              "filename_short": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol",
+              "is_dependency": false,
+              "lines": [
+                159
+              ],
+              "starting_column": 5,
+              "ending_column": 19
+            },
+            "type_specific_fields": {
+              "parent": {
+                "type": "function",
+                "name": "transferFrom",
+                "source_mapping": {
+                  "start": 4570,
+                  "length": 487,
+                  "filename_relative": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol",
+                  "filename_absolute": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol",
+                  "filename_short": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol",
+                  "is_dependency": false,
+                  "lines": [
+                    156,
+                    157,
+                    158,
+                    159,
+                    160,
+                    161,
+                    162,
+                    163,
+                    164,
+                    165,
+                    166,
+                    167,
+                    168,
+                    169,
+                    170,
+                    171,
+                    172,
+                    173
+                  ],
+                  "starting_column": 3,
+                  "ending_column": 4
+                },
+                "type_specific_fields": {
+                  "parent": {
+                    "type": "contract",
+                    "name": "StandardToken",
+                    "source_mapping": {
+                      "start": 4167,
+                      "length": 3890,
+                      "filename_relative": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol",
+                      "filename_absolute": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol",
+                      "filename_short": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol",
+                      "is_dependency": false,
+                      "lines": [
+                        145,
+                        146,
+                        147,
+                        148,
+                        149,
+                        150,
+                        151,
+                        152,
+                        153,
+                        154,
+                        155,
+                        156,
+                        157,
+                        158,
+                        159,
+                        160,
+                        161,
+                        162,
+                        163,
+                        164,
+                        165,
+                        166,
+                        167,
+                        168,
+                        169,
+                        170,
+                        171,
+                        172,
+                        173,
+                        174,
+                        175,
+                        176,
+                        177,
+                        178,
+                        179,
+                        180,
+                        181,
+                        182,
+                        183,
+                        184,
+                        185,
+                        186,
+                        187,
+                        188,
+                        189,
+                        190,
+                        191,
+                        192,
+                        193,
+                        194,
+                        195,
+                        196,
+                        197,
+                        198,
+                        199,
+                        200,
+                        201,
+                        202,
+                        203,
+                        204,
+                        205,
+                        206,
+                        207,
+                        208,
+                        209,
+                        210,
+                        211,
+                        212,
+                        213,
+                        214,
+                        215,
+                        216,
+                        217,
+                        218,
+                        219,
+                        220,
+                        221,
+                        222,
+                        223,
+                        224,
+                        225,
+                        226,
+                        227,
+                        228,
+                        229,
+                        230,
+                        231,
+                        232,
+                        233,
+                        234,
+                        235,
+                        236,
+                        237,
+                        238,
+                        239,
+                        240,
+                        241,
+                        242,
+                        243,
+                        244,
+                        245,
+                        246,
+                        247,
+                        248,
+                        249,
+                        250,
+                        251,
+                        252,
+                        253,
+                        254,
+                        255
+                      ],
+                      "starting_column": 1,
+                      "ending_column": 2
+                    }
+                  },
+                  "signature": "transferFrom(address,address,uint256)"
+                }
+              }
+            },
+            "additional_fields": {
+              "target": "parameter",
+              "convention": "mixedCase"
+            }
+          }
+        ],
+        "description": "Parameter StandardToken.transferFrom(address,address,uint256)._value (data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol#159) is not in mixedCase\n",
+        "markdown": "Parameter [StandardToken.transferFrom(address,address,uint256)._value](data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol#L159) is not in mixedCase\n",
+        "first_markdown_element": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol#L159",
+        "id": "e001d55ad5c9886aa799c28ded83887106a3cdbd6a17edfcc0db2c6ef55090d3",
+        "check": "naming-convention",
+        "impact": "Informational",
+        "confidence": "High",
+        "reference": "https://github.com/crytic/slither/wiki/Detector-Documentation#conformance-to-solidity-naming-conventions"
+      },
+      {
+        "elements": [
+          {
+            "type": "variable",
+            "name": "_a",
+            "source_mapping": {
+              "start": 1266,
+              "length": 10,
+              "filename_relative": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol",
+              "filename_absolute": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol",
+              "filename_short": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol",
+              "is_dependency": false,
+              "lines": [
+                44
+              ],
+              "starting_column": 16,
+              "ending_column": 26
+            },
+            "type_specific_fields": {
+              "parent": {
+                "type": "function",
+                "name": "div",
+                "source_mapping": {
+                  "start": 1253,
+                  "length": 288,
+                  "filename_relative": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol",
+                  "filename_absolute": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol",
+                  "filename_short": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol",
+                  "is_dependency": false,
+                  "lines": [
+                    44,
+                    45,
+                    46,
+                    47,
+                    48,
+                    49
+                  ],
+                  "starting_column": 3,
+                  "ending_column": 4
+                },
+                "type_specific_fields": {
+                  "parent": {
+                    "type": "contract",
+                    "name": "SafeMath",
+                    "source_mapping": {
+                      "start": 684,
+                      "length": 1295,
+                      "filename_relative": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol",
+                      "filename_absolute": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol",
+                      "filename_short": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol",
+                      "is_dependency": false,
+                      "lines": [
+                        23,
+                        24,
+                        25,
+                        26,
+                        27,
+                        28,
+                        29,
+                        30,
+                        31,
+                        32,
+                        33,
+                        34,
+                        35,
+                        36,
+                        37,
+                        38,
+                        39,
+                        40,
+                        41,
+                        42,
+                        43,
+                        44,
+                        45,
+                        46,
+                        47,
+                        48,
+                        49,
+                        50,
+                        51,
+                        52,
+                        53,
+                        54,
+                        55,
+                        56,
+                        57,
+                        58,
+                        59,
+                        60,
+                        61,
+                        62,
+                        63,
+                        64,
+                        65,
+                        66,
+                        67
+                      ],
+                      "starting_column": 1,
+                      "ending_column": 2
+                    }
+                  },
+                  "signature": "div(uint256,uint256)"
+                }
+              }
+            },
+            "additional_fields": {
+              "target": "parameter",
+              "convention": "mixedCase"
+            }
+          }
+        ],
+        "description": "Parameter SafeMath.div(uint256,uint256)._a (data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol#44) is not in mixedCase\n",
+        "markdown": "Parameter [SafeMath.div(uint256,uint256)._a](data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol#L44) is not in mixedCase\n",
+        "first_markdown_element": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol#L44",
+        "id": "fc4b762e7db2c587d9111850fa8c838b0825bcaaeb980ba55c1a3edd0a9974c2",
+        "check": "naming-convention",
+        "impact": "Informational",
+        "confidence": "High",
+        "reference": "https://github.com/crytic/slither/wiki/Detector-Documentation#conformance-to-solidity-naming-conventions"
+      },
+      {
+        "elements": [
+          {
+            "type": "function",
+            "name": "slitherConstructorVariables",
+            "source_mapping": {
+              "start": 12079,
+              "length": 241,
+              "filename_relative": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol",
+              "filename_absolute": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol",
+              "filename_short": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol",
+              "is_dependency": false,
+              "lines": [
+                415,
+                416,
+                417,
+                418,
+                419,
+                420,
+                421,
+                422,
+                423,
+                424
+              ],
+              "starting_column": 1,
+              "ending_column": 0
+            },
+            "type_specific_fields": {
+              "parent": {
+                "type": "contract",
+                "name": "MedCoin",
+                "source_mapping": {
+                  "start": 12079,
+                  "length": 241,
+                  "filename_relative": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol",
+                  "filename_absolute": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol",
+                  "filename_short": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol",
+                  "is_dependency": false,
+                  "lines": [
+                    415,
+                    416,
+                    417,
+                    418,
+                    419,
+                    420,
+                    421,
+                    422,
+                    423,
+                    424
+                  ],
+                  "starting_column": 1,
+                  "ending_column": 0
+                }
+              },
+              "signature": "slitherConstructorVariables()"
+            }
+          },
+          {
+            "type": "node",
+            "name": "cap = 50000000 * (10 ** 18)",
+            "source_mapping": {
+              "start": 12224,
+              "length": 35,
+              "filename_relative": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol",
+              "filename_absolute": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol",
+              "filename_short": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol",
+              "is_dependency": false,
+              "lines": [
+                419
+              ],
+              "starting_column": 5,
+              "ending_column": 40
+            },
+            "type_specific_fields": {
+              "parent": {
+                "type": "function",
+                "name": "slitherConstructorVariables",
+                "source_mapping": {
+                  "start": 12079,
+                  "length": 241,
+                  "filename_relative": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol",
+                  "filename_absolute": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol",
+                  "filename_short": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol",
+                  "is_dependency": false,
+                  "lines": [
+                    415,
+                    416,
+                    417,
+                    418,
+                    419,
+                    420,
+                    421,
+                    422,
+                    423,
+                    424
+                  ],
+                  "starting_column": 1,
+                  "ending_column": 0
+                },
+                "type_specific_fields": {
+                  "parent": {
+                    "type": "contract",
+                    "name": "MedCoin",
+                    "source_mapping": {
+                      "start": 12079,
+                      "length": 241,
+                      "filename_relative": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol",
+                      "filename_absolute": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol",
+                      "filename_short": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol",
+                      "is_dependency": false,
+                      "lines": [
+                        415,
+                        416,
+                        417,
+                        418,
+                        419,
+                        420,
+                        421,
+                        422,
+                        423,
+                        424
+                      ],
+                      "starting_column": 1,
+                      "ending_column": 0
+                    }
+                  },
+                  "signature": "slitherConstructorVariables()"
+                }
+              }
+            }
+          }
+        ],
+        "description": "MedCoin.slitherConstructorVariables() (data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol#415-424) uses literals with too many digits:\n\t- cap = 50000000 * (10 ** 18) (data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol#419)\n",
+        "markdown": "[MedCoin.slitherConstructorVariables()](data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol#L415-L424) uses literals with too many digits:\n\t- [cap = 50000000 * (10 ** 18)](data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol#L419)\n",
+        "first_markdown_element": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol#L415-L424",
+        "id": "b9b0d9e07bf0929001cd2f0f13b1727aa27d1bc72bbcbc28bdface55b92d0cd3",
+        "check": "too-many-digits",
+        "impact": "Informational",
+        "confidence": "Medium",
+        "reference": "https://github.com/crytic/slither/wiki/Detector-Documentation#too-many-digits"
+      },
+      {
+        "elements": [
+          {
+            "type": "variable",
+            "name": "name",
+            "source_mapping": {
+              "start": 12118,
+              "length": 30,
+              "filename_relative": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol",
+              "filename_absolute": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol",
+              "filename_short": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol",
+              "is_dependency": false,
+              "lines": [
+                416
+              ],
+              "starting_column": 5,
+              "ending_column": 35
+            },
+            "type_specific_fields": {
+              "parent": {
+                "type": "contract",
+                "name": "MedCoin",
+                "source_mapping": {
+                  "start": 12079,
+                  "length": 241,
+                  "filename_relative": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol",
+                  "filename_absolute": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol",
+                  "filename_short": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol",
+                  "is_dependency": false,
+                  "lines": [
+                    415,
+                    416,
+                    417,
+                    418,
+                    419,
+                    420,
+                    421,
+                    422,
+                    423,
+                    424
+                  ],
+                  "starting_column": 1,
+                  "ending_column": 0
+                }
+              }
+            }
+          }
+        ],
+        "description": "MedCoin.name (data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol#416) should be constant \n",
+        "markdown": "[MedCoin.name](data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol#L416) should be constant \n",
+        "first_markdown_element": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol#L416",
+        "id": "33d4cb110bb53452be1def51e94cdbfef020cc7e56b40ba77a54638a80af3c86",
+        "check": "constable-states",
+        "impact": "Optimization",
+        "confidence": "High",
+        "reference": "https://github.com/crytic/slither/wiki/Detector-Documentation#state-variables-that-could-be-declared-constant"
+      },
+      {
+        "elements": [
+          {
+            "type": "variable",
+            "name": "symbol",
+            "source_mapping": {
+              "start": 12155,
+              "length": 29,
+              "filename_relative": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol",
+              "filename_absolute": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol",
+              "filename_short": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol",
+              "is_dependency": false,
+              "lines": [
+                417
+              ],
+              "starting_column": 5,
+              "ending_column": 34
+            },
+            "type_specific_fields": {
+              "parent": {
+                "type": "contract",
+                "name": "MedCoin",
+                "source_mapping": {
+                  "start": 12079,
+                  "length": 241,
+                  "filename_relative": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol",
+                  "filename_absolute": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol",
+                  "filename_short": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol",
+                  "is_dependency": false,
+                  "lines": [
+                    415,
+                    416,
+                    417,
+                    418,
+                    419,
+                    420,
+                    421,
+                    422,
+                    423,
+                    424
+                  ],
+                  "starting_column": 1,
+                  "ending_column": 0
+                }
+              }
+            }
+          }
+        ],
+        "description": "MedCoin.symbol (data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol#417) should be constant \n",
+        "markdown": "[MedCoin.symbol](data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol#L417) should be constant \n",
+        "first_markdown_element": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol#L417",
+        "id": "c6e49cc6779cfd95dee9b7cb183f025f297140be1592f7e1c04982cc3a1adae7",
+        "check": "constable-states",
+        "impact": "Optimization",
+        "confidence": "High",
+        "reference": "https://github.com/crytic/slither/wiki/Detector-Documentation#state-variables-that-could-be-declared-constant"
+      },
+      {
+        "elements": [
+          {
+            "type": "variable",
+            "name": "decimals",
+            "source_mapping": {
+              "start": 12191,
+              "length": 26,
+              "filename_relative": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol",
+              "filename_absolute": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol",
+              "filename_short": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol",
+              "is_dependency": false,
+              "lines": [
+                418
+              ],
+              "starting_column": 5,
+              "ending_column": 31
+            },
+            "type_specific_fields": {
+              "parent": {
+                "type": "contract",
+                "name": "MedCoin",
+                "source_mapping": {
+                  "start": 12079,
+                  "length": 241,
+                  "filename_relative": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol",
+                  "filename_absolute": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol",
+                  "filename_short": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol",
+                  "is_dependency": false,
+                  "lines": [
+                    415,
+                    416,
+                    417,
+                    418,
+                    419,
+                    420,
+                    421,
+                    422,
+                    423,
+                    424
+                  ],
+                  "starting_column": 1,
+                  "ending_column": 0
+                }
+              }
+            }
+          }
+        ],
+        "description": "MedCoin.decimals (data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol#418) should be constant \n",
+        "markdown": "[MedCoin.decimals](data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol#L418) should be constant \n",
+        "first_markdown_element": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol#L418",
+        "id": "f914eb65d785a64a31c8be9caa9062534f29476cd0c32908f622aa398659ed4b",
+        "check": "constable-states",
+        "impact": "Optimization",
+        "confidence": "High",
+        "reference": "https://github.com/crytic/slither/wiki/Detector-Documentation#state-variables-that-could-be-declared-constant"
+      },
+      {
+        "elements": [
+          {
+            "type": "variable",
+            "name": "cap",
+            "source_mapping": {
+              "start": 12224,
+              "length": 35,
+              "filename_relative": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol",
+              "filename_absolute": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol",
+              "filename_short": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol",
+              "is_dependency": false,
+              "lines": [
+                419
+              ],
+              "starting_column": 5,
+              "ending_column": 40
+            },
+            "type_specific_fields": {
+              "parent": {
+                "type": "contract",
+                "name": "MedCoin",
+                "source_mapping": {
+                  "start": 12079,
+                  "length": 241,
+                  "filename_relative": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol",
+                  "filename_absolute": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol",
+                  "filename_short": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol",
+                  "is_dependency": false,
+                  "lines": [
+                    415,
+                    416,
+                    417,
+                    418,
+                    419,
+                    420,
+                    421,
+                    422,
+                    423,
+                    424
+                  ],
+                  "starting_column": 1,
+                  "ending_column": 0
+                }
+              }
+            }
+          }
+        ],
+        "description": "MedCoin.cap (data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol#419) should be constant \n",
+        "markdown": "[MedCoin.cap](data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol#L419) should be constant \n",
+        "first_markdown_element": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol#L419",
+        "id": "fa2673dbbad26206686e1b08bb984fc13e1693a71658088d88c13f363e5df5f6",
+        "check": "constable-states",
+        "impact": "Optimization",
+        "confidence": "High",
+        "reference": "https://github.com/crytic/slither/wiki/Detector-Documentation#state-variables-that-could-be-declared-constant"
+      }
+    ]
+  }
+}

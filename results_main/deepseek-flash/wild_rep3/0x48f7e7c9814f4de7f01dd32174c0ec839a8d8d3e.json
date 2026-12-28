@@ -1,0 +1,33 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/wild_truth73/0x48f7e7c9814f4de7f01dd32174c0ec839a8d8d3e.sol",
+ "ts": "2026-12-23T17:25:29",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   135,
+   138,
+   144,
+   148,
+   149,
+   155,
+   161,
+   165,
+   166
+  ],
+  "reason": "sendReward 在将 voters[to] 的 fullVotes/weightedVotes 清零（148-149、165-166 行）之前，就先通过 to.transfer 和 forwarder.forward 向外部地址发起转账（135、138、144、155、161 行），违反 checks-effects-interactions，存在重入（重复领取奖励）风险。"
+ },
+ "latency_s": 201.65,
+ "usage": {
+  "in": 1983,
+  "out": 21048
+ },
+ "cost_cny": 0.17235,
+ "peak_mult": 2.0
+}

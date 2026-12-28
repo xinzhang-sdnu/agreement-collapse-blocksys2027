@@ -1,0 +1,23 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/wild_raw/0x611ce695290729805e138c9c14dbddf132e76de3.sol",
+ "ts": "2026-12-15T10:33:55",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": false,
+  "type": null,
+  "lines": [],
+  "reason": "该合约仅包含由 onlyOwner 保护的状态设置函数与只读查询函数，没有任何外部调用、以太币转账或重入风险点，未发现可利用漏洞。"
+ },
+ "latency_s": 6.54,
+ "usage": {
+  "in": 531,
+  "out": 757
+ },
+ "cost_cny": 0.007118,
+ "peak_mult": 2.0
+}

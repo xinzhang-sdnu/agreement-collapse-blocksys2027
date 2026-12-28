@@ -1,0 +1,36 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/main/solidifi/timestamp_dependency/buggy_33.sol",
+ "ts": "2026-12-13T21:05:28",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "timestamp dependence",
+  "lines": [
+   89,
+   90,
+   118,
+   119,
+   128,
+   129,
+   144,
+   145,
+   178,
+   179,
+   210,
+   211
+  ],
+  "reason": "使用可被矿工操纵的 block.timestamp/now 模运算决定中奖并向调用者转出全部余额，存在时间戳依赖导致资金被盗的风险。"
+ },
+ "latency_s": 48.32,
+ "usage": {
+  "in": 2569,
+  "out": 13102
+ },
+ "cost_cny": 0.109954,
+ "peak_mult": 1.0
+}

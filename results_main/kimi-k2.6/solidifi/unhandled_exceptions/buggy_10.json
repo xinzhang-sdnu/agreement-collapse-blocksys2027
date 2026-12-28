@@ -1,0 +1,32 @@
+{
+ "model_key": "moonshot/kimi-k2.6",
+ "file": "data/main/solidifi/unhandled_exceptions/buggy_10.sol",
+ "ts": "2026-12-14T12:23:56",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "unchecked-low-level-call",
+  "lines": [
+   6,
+   17,
+   31,
+   41,
+   58,
+   74,
+   81,
+   88
+  ],
+  "reason": "合约中多处使用 send() 进行低级别调用但未检查返回值，包括向未初始化的地址发送以太币，可能导致资金丢失或转账失败未被察觉；同时存在 call.value() 未检查返回值的问题。"
+ },
+ "latency_s": 4.01,
+ "usage": {
+  "in": 777,
+  "out": 95
+ },
+ "cost_cny": 0.007615,
+ "peak_mult": 1.0
+}

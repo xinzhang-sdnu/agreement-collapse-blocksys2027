@@ -1,0 +1,56 @@
+{
+ "model_key": "dashscope/qwen3.8-flash",
+ "file": "data/main/solidifi/overflow_underflow/buggy_40.sol",
+ "ts": "2026-12-13T20:58:22",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "integer_overflow",
+  "lines": [
+   219,
+   231,
+   242,
+   255,
+   256,
+   257,
+   269,
+   286,
+   298,
+   299,
+   300,
+   317,
+   339,
+   360,
+   384,
+   385,
+   386,
+   415,
+   416,
+   417,
+   439,
+   462,
+   487,
+   502,
+   513,
+   524,
+   534,
+   550,
+   562,
+   579,
+   599,
+   610
+  ],
+  "reason": "合约多处使用 uint8/uint 直接加减且 require 对无符号数判断无效，存在整数溢出/下溢漏洞。"
+ },
+ "latency_s": 89.24,
+ "usage": {
+  "in": 6079,
+  "out": 11179
+ },
+ "cost_cny": 0.035047,
+ "peak_mult": 1.0
+}

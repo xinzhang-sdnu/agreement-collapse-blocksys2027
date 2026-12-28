@@ -1,0 +1,23 @@
+{
+ "model_key": "zhipu/glm-5.3-flash",
+ "file": "data/main/clean/Escrow.sol",
+ "ts": "2026-12-13T17:21:03",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": false,
+  "type": null,
+  "lines": [],
+  "reason": "合约遵循检查-生效-交互模式，released 状态在外部调用前更新，防止了重入双花，且调用权限仅限双方，未发现可利用漏洞。"
+ },
+ "latency_s": 45.44,
+ "usage": {
+  "in": 272,
+  "out": 2383
+ },
+ "cost_cny": 0.00689,
+ "peak_mult": 1.0
+}

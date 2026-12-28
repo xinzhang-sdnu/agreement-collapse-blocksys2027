@@ -1,0 +1,40 @@
+{
+ "model_key": "zhipu/glm-5.3-flash",
+ "file": "data/main/solidifi/overflow_underflow/buggy_14.sol",
+ "ts": "2026-12-13T21:21:40",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "integer overflow/underflow",
+  "lines": [
+   123,
+   124,
+   125,
+   163,
+   164,
+   165,
+   175,
+   176,
+   177,
+   236,
+   237,
+   238,
+   80,
+   94,
+   262,
+   310
+  ],
+  "reason": "transfer_intou系列函数用减法比较校验余额且无溢出保护，余额不足时发生下溢，攻击者可转出超过持有量的代币凭空增发，同时increaseLockTime的加法可溢出以绕过时间锁。"
+ },
+ "latency_s": 61.63,
+ "usage": {
+  "in": 2631,
+  "out": 5506
+ },
+ "cost_cny": 0.017522,
+ "peak_mult": 1.0
+}

@@ -1,0 +1,25 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/main/curated/arithmetic/integer_overflow_minimal.sol",
+ "ts": "2026-12-12T10:47:58",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "integer_overflow",
+  "lines": [
+   17
+  ],
+  "reason": "Solidity 0.4.19 不检查算术溢出，count -= input 在 input 大于 count 时会发生下溢并写入公开存储。"
+ },
+ "latency_s": 3.28,
+ "usage": {
+  "in": 250,
+  "out": 668
+ },
+ "cost_cny": 0.005844,
+ "peak_mult": 1.0
+}

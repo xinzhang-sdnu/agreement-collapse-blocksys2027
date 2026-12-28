@@ -1,0 +1,46 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/main/solidifi/unhandled_exceptions/buggy_42.sol",
+ "ts": "2026-12-14T11:14:42",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "unchecked external call",
+  "lines": [
+   9,
+   15,
+   31,
+   90,
+   94,
+   100,
+   109,
+   119,
+   128,
+   139,
+   144,
+   151,
+   155,
+   166,
+   183,
+   195,
+   208,
+   215,
+   227,
+   237,
+   252,
+   261
+  ],
+  "reason": "多处公开函数忽略 send/call 的返回结果，失败时不回滚，可能导致资金被任意地址转走或调用失败未处理。"
+ },
+ "latency_s": 37.52,
+ "usage": {
+  "in": 2221,
+  "out": 10713
+ },
+ "cost_cny": 0.090146,
+ "peak_mult": 1.0
+}

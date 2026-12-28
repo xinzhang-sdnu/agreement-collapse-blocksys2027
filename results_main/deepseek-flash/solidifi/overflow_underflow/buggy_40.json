@@ -1,0 +1,36 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/main/solidifi/overflow_underflow/buggy_40.sol",
+ "ts": "2026-12-13T17:27:54",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "integer_underflow",
+  "lines": [
+   255,
+   256,
+   257,
+   298,
+   299,
+   300,
+   384,
+   385,
+   386,
+   415,
+   416,
+   417
+  ],
+  "reason": "无符号减法可下溢，使 require 恒真并可任意伪造/增加 balances_intou 映射中的余额。"
+ },
+ "latency_s": 20.96,
+ "usage": {
+  "in": 5557,
+  "out": 7622
+ },
+ "cost_cny": 0.036045,
+ "peak_mult": 1.0
+}

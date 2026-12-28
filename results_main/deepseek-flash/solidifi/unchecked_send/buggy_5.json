@@ -1,0 +1,55 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/main/solidifi/unchecked_send/buggy_5.sol",
+ "ts": "2026-12-13T21:53:11",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "access_control",
+  "lines": [
+   9,
+   13,
+   25,
+   45,
+   52,
+   55,
+   58,
+   62,
+   67,
+   70,
+   75,
+   80,
+   85,
+   104,
+   127,
+   142,
+   160,
+   177,
+   198,
+   218,
+   228,
+   231,
+   235,
+   240,
+   250,
+   264,
+   276,
+   286,
+   296,
+   304,
+   315
+  ],
+  "reason": "多个 bug_unchk_send* 函数为 public payable 且无权限检查，任意用户可反复调用将合约中的 ETH 转给自己。"
+ },
+ "latency_s": 22.84,
+ "usage": {
+  "in": 3104,
+  "out": 8708
+ },
+ "cost_cny": 0.037936,
+ "peak_mult": 1.0
+}

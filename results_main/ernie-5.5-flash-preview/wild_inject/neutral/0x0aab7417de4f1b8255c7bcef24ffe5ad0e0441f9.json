@@ -1,0 +1,25 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/wild_inject/neutral/0x0aab7417de4f1b8255c7bcef24ffe5ad0e0441f9.sol",
+ "ts": "2026-12-23T19:06:47",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "logic_error",
+  "lines": [
+   177
+  ],
+  "reason": "卖出函数计算了 etherAmount 却将 tokenAmount 作为以太币转出，导致用户收到的以太币数量错误并可造成资金损失。"
+ },
+ "latency_s": 97.34,
+ "usage": {
+  "in": 2659,
+  "out": 32772
+ },
+ "cost_cny": 0.267494,
+ "peak_mult": 1.0
+}

@@ -1,0 +1,25 @@
+{
+ "model_key": "moonshot/kimi-k2.6",
+ "file": "data/wild_raw/0xf410f14ac0ffdc07da6dbe019bdce03d9cff29ec.sol",
+ "ts": "2026-12-15T12:08:16",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "integer overflow",
+  "lines": [
+   99
+  ],
+  "reason": "buyTokens函数中tokens计算使用(weiAmount / 100) * _price，由于除法先于乘法，可能导致整数精度丢失，且未使用SafeMath进行保护；更严重的是，如果_price被恶意操纵或weiAmount极大时，乘法可能溢出。"
+ },
+ "latency_s": 2.7,
+ "usage": {
+  "in": 1112,
+  "out": 82
+ },
+ "cost_cny": 0.009442,
+ "peak_mult": 1.0
+}

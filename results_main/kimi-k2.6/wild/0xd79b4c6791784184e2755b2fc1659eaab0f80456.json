@@ -1,0 +1,26 @@
+{
+ "model_key": "moonshot/kimi-k2.6",
+ "file": "data/wild_raw/0xd79b4c6791784184e2755b2fc1659eaab0f80456.sol",
+ "ts": "2026-12-15T12:06:25",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "access control",
+  "lines": [
+   125,
+   130
+  ],
+  "reason": "lockBetsForWithdraw和unlockBets函数中使用了uint betsLocked = block.number和uint betsLocked = 0的局部变量声明，而非修改状态变量betsLocked，导致投注锁定机制完全失效，owner可以随时withdraw资金。"
+ },
+ "latency_s": 2.8,
+ "usage": {
+  "in": 1299,
+  "out": 80
+ },
+ "cost_cny": 0.010604,
+ "peak_mult": 1.0
+}

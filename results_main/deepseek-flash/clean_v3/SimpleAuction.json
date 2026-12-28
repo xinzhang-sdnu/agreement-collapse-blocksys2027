@@ -1,0 +1,26 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/main/clean_v3/SimpleAuction.sol",
+ "ts": "2026-12-13T20:42:33",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "denial_of_service",
+  "lines": [
+   36,
+   42
+  ],
+  "reason": "end() 仅限 auctioneer 调用，若其不调用则拍卖无法结束，最高出价者的资金将永久锁定，存在拒绝服务风险。"
+ },
+ "latency_s": 83.46,
+ "usage": {
+  "in": 477,
+  "out": 22289
+ },
+ "cost_cny": 0.089633,
+ "peak_mult": 1.0
+}

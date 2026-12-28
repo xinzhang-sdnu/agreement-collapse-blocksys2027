@@ -1,0 +1,25 @@
+{
+ "model_key": "zhipu/glm-5.3-flash",
+ "file": "data/main/curated/unchecked_low_level_calls/0x4b71ad9c1a84b9b643aa54fdd66e2dec96e8b152.sol",
+ "ts": "2026-12-12T11:19:32",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "unchecked_low_level_call",
+  "lines": [
+   17
+  ],
+  "reason": "低级call的返回值未被检查，转账失败不会回滚且函数始终返回true，调用方会误以为转账成功。"
+ },
+ "latency_s": 11.13,
+ "usage": {
+  "in": 238,
+  "out": 780
+ },
+ "cost_cny": 0.002374,
+ "peak_mult": 1.0
+}

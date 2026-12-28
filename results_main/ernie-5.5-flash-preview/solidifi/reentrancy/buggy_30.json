@@ -1,0 +1,36 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/main/solidifi/reentrancy/buggy_30.sol",
+ "ts": "2026-12-13T20:34:46",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   351,
+   420,
+   519,
+   608,
+   702,
+   769,
+   825,
+   877,
+   934,
+   959,
+   968,
+   1059
+  ],
+  "reason": "合约大量使用 msg.sender.send/transfer/call 对外转账后才清零余额或置位标志，违反先改状态再外部调用的原则，可被重入重复提取资金"
+ },
+ "latency_s": 25.14,
+ "usage": {
+  "in": 7452,
+  "out": 9146
+ },
+ "cost_cny": 0.088072,
+ "peak_mult": 1.0
+}

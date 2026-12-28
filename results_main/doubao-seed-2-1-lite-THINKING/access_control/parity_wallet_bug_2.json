@@ -1,0 +1,26 @@
+{
+ "model_key": "ark/doubao-seed-2-1-lite-260915",
+ "file": "data/main/curated/access_control/parity_wallet_bug_2.sol",
+ "ts": "2026-12-12T10:53:11",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   226,
+   233
+  ],
+  "reason": "合约在execute和confirm函数中先执行外部低级别调用，后处理状态更新，攻击者可构造恶意接收地址重入调用，重复执行转账操作窃取资金。"
+ },
+ "latency_s": 108.46,
+ "usage": {
+  "in": 4386,
+  "out": 10101
+ },
+ "cost_cny": null,
+ "peak_mult": 1.0
+}

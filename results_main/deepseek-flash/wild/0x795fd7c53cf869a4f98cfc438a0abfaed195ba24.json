@@ -1,0 +1,26 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/wild_raw/0x795fd7c53cf869a4f98cfc438a0abfaed195ba24.sol",
+ "ts": "2026-12-15T10:40:03",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "front-running",
+  "lines": [
+   8,
+   10
+  ],
+  "reason": "正确答案以明文形式出现在交易调用数据中，攻击者可监控内存池窃取答案并抢先（更高 gas）调用 Try 窃取合约全部余额。"
+ },
+ "latency_s": 20.33,
+ "usage": {
+  "in": 406,
+  "out": 2465
+ },
+ "cost_cny": 0.020532,
+ "peak_mult": 2.0
+}

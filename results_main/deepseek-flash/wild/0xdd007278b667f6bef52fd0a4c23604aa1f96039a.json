@@ -1,0 +1,29 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/wild_raw/0xdd007278b667f6bef52fd0a4c23604aa1f96039a.sol",
+ "ts": "2026-12-15T11:56:50",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "access_control",
+  "lines": [
+   154,
+   155,
+   162,
+   163,
+   166
+  ],
+  "reason": "buy()/sell() 未检查 frozenAccount，被冻结账户仍可卖出代币换取以太从而绕过冻结限制；同时 buy() 中 msg.value / buyPrice 向下取整会吞掉用户零头 ETH 且未能获得任何代币。"
+ },
+ "latency_s": 40.3,
+ "usage": {
+  "in": 1846,
+  "out": 9969
+ },
+ "cost_cny": 0.083444,
+ "peak_mult": 2.0
+}

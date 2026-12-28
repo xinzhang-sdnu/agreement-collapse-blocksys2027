@@ -1,0 +1,11 @@
+{
+ "model_key": "dashscope/qwen3.8-flash",
+ "file": "data/main/clean/MultisigPayout.sol",
+ "ts": "2026-12-13T17:24:28",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "timeout",
+ "error": "APITimeoutError: Request timed out."
+}

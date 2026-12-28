@@ -1,0 +1,25 @@
+{
+ "model_key": "moonshot/kimi-k2.6-thinking",
+ "file": "data/main/curated/access_control/mycontract.sol",
+ "ts": "2026-12-17T13:17:52",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "txorigin",
+  "lines": [
+   20
+  ],
+  "reason": "使用 tx.origin 进行身份验证存在钓鱼攻击风险，恶意合约可通过中间调用利用所有者的 tx.origin 绕过权限检查"
+ },
+ "latency_s": 40.3,
+ "usage": {
+  "in": 220,
+  "out": 2484
+ },
+ "cost_cny": 0.068498,
+ "peak_mult": 1.0
+}

@@ -1,0 +1,25 @@
+{
+ "model_key": "moonshot/kimi-k2.6-thinking",
+ "file": "data/main/curated/reentrancy/0xb93430ce38ac4a6bb47fb1fc085ea669353fd89e.sol",
+ "ts": "2026-12-17T14:07:36",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   38
+  ],
+  "reason": "使用 call.value 发送以太币后才更新余额，存在重入攻击风险"
+ },
+ "latency_s": 10.29,
+ "usage": {
+  "in": 420,
+  "out": 452
+ },
+ "cost_cny": 0.014934,
+ "peak_mult": 1.0
+}

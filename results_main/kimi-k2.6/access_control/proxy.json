@@ -1,0 +1,25 @@
+{
+ "model_key": "moonshot/kimi-k2.6",
+ "file": "data/main/curated/access_control/proxy.sol",
+ "ts": "2026-12-12T11:05:11",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "delegatecall",
+  "lines": [
+   19
+  ],
+  "reason": "forward函数缺少访问控制，任意调用者都可以执行delegatecall调用任意目标合约，可能导致合约状态被恶意篡改或资金被盗"
+ },
+ "latency_s": 52.15,
+ "usage": {
+  "in": 216,
+  "out": 54
+ },
+ "cost_cny": 0.002862,
+ "peak_mult": 1.0
+}

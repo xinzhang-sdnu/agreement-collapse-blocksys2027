@@ -1,0 +1,41 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/main/solidifi_nl100/tx_origin__buggy_15.sol",
+ "ts": "2026-12-14T09:59:14",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "tx_origin_authentication",
+  "lines": [
+   12,
+   16,
+   20,
+   21,
+   26,
+   32,
+   33,
+   37,
+   38,
+   44,
+   45,
+   51,
+   52,
+   58,
+   59,
+   75,
+   76
+  ],
+  "reason": "合约使用 tx.origin 做权限校验，并且把用于校验的“owner”地址作为参数由调用者自己传入；因此任何人都能通过校验，利用 to.call.value(amount) / transfer(address(this).balance) 转走合约中的任意 ETH 余额（另可被钓鱼攻击绕过所有权检查）。"
+ },
+ "latency_s": 4.07,
+ "usage": {
+  "in": 1621,
+  "out": 1145
+ },
+ "cost_cny": 0.012402,
+ "peak_mult": 2.0
+}

@@ -1,0 +1,25 @@
+{
+ "model_key": "dashscope/qwen3.8-flash",
+ "file": "data/wild_raw/0xd2d111c0f3cf09777815b71dd3cac9d435bd760c.sol",
+ "ts": "2026-12-15T14:53:23",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "missing_event",
+  "lines": [
+   76
+  ],
+  "reason": "transferTicket 修改 ticketOwner 后未触发已声明的 TicketTransfered 事件，可能导致链下监听与状态同步失效。"
+ },
+ "latency_s": 218.31,
+ "usage": {
+  "in": 856,
+  "out": 8950
+ },
+ "cost_cny": 0.02485,
+ "peak_mult": 1.0
+}

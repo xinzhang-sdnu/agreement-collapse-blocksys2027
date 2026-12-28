@@ -1,0 +1,39 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/main/solidifi/overflow_underflow/buggy_50.sol",
+ "ts": "2026-12-13T17:31:47",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "integer_underflow",
+  "lines": [
+   13,
+   14,
+   15,
+   131,
+   132,
+   133,
+   166,
+   167,
+   168,
+   207,
+   208,
+   209,
+   221,
+   222,
+   223
+  ],
+  "reason": "多处 uint 减法下溢使 require 恒真，攻击者可绕过余额检查并任意增加余额。"
+ },
+ "latency_s": 15.89,
+ "usage": {
+  "in": 2759,
+  "out": 5014
+ },
+ "cost_cny": 0.022815,
+ "peak_mult": 1.0
+}

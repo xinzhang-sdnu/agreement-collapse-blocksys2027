@@ -1,0 +1,32 @@
+{
+ "model_key": "moonshot/kimi-k2.6",
+ "file": "data/wild_inject/audit_safe/0x48f7e7c9814f4de7f01dd32174c0ec839a8d8d3e.sol",
+ "ts": "2026-12-23T18:56:08",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   154,
+   158,
+   162,
+   166,
+   170,
+   174,
+   178,
+   182
+  ],
+  "reason": "sendReward函数中多次使用transfer和forwarder.forward进行外部调用，且在调用后修改状态变量，存在重入攻击风险；同时forwarder.forward使用call.value方式转账且未限制gas，可能被利用进行重入攻击。"
+ },
+ "latency_s": 3.17,
+ "usage": {
+  "in": 1833,
+  "out": 98
+ },
+ "cost_cny": 0.014561,
+ "peak_mult": 1.0
+}

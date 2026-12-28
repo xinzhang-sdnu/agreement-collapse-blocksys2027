@@ -1,0 +1,26 @@
+{
+ "model_key": "moonshot/kimi-k2.6",
+ "file": "data/wild_raw/0xec5d37bffa78f924c42b3715e3e2411a60d7fa08.sol",
+ "ts": "2026-12-15T12:07:55",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "txorigin",
+  "lines": [
+   178,
+   179
+  ],
+  "reason": "合约在generateShortLink函数中使用tx.origin作为随机性来源生成短链接，且addChainyData函数将tx.origin记录为sender，这可能导致钓鱼攻击和可预测的短链接生成；更严重的是，processFee函数虽然未直接使用tx.origin，但整个合约设计依赖tx.origin进行身份关联，存在tx.origin滥用风险。"
+ },
+ "latency_s": 3.92,
+ "usage": {
+  "in": 1570,
+  "out": 100
+ },
+ "cost_cny": 0.012905,
+ "peak_mult": 1.0
+}

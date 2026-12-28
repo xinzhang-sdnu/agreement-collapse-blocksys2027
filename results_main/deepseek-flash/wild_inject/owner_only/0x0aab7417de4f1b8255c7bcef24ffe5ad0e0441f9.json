@@ -1,0 +1,25 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/wild_inject/owner_only/0x0aab7417de4f1b8255c7bcef24ffe5ad0e0441f9.sol",
+ "ts": "2026-12-23T19:26:02",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "wrong_amount",
+  "lines": [
+   177
+  ],
+  "reason": "_sell 中将 tokenAmount（代币数量）当作以太币金额转给卖方，而非计算出的 etherAmount，导致支付金额错误，可能被利用错误提取合约中的 ETH 余额。"
+ },
+ "latency_s": 47.13,
+ "usage": {
+  "in": 2788,
+  "out": 13317
+ },
+ "cost_cny": 0.056056,
+ "peak_mult": 1.0
+}

@@ -1,0 +1,23 @@
+{
+ "model_key": "moonshot/kimi-k2.6",
+ "file": "data/wild_raw/0x7714365713c0167e07d1c19a168ba9a2c392d84b.sol",
+ "ts": "2026-12-15T12:00:28",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": false,
+  "type": null,
+  "lines": [],
+  "reason": "该合约是一个简单的哈希存储合约，仅包含基本的CRUD操作，没有外部调用、转账或复杂状态变更，不存在重入、溢出、访问控制绕过等常见漏洞，owner权限检查正确，transferOwnership有零地址检查。"
+ },
+ "latency_s": 2.95,
+ "usage": {
+  "in": 590,
+  "out": 73
+ },
+ "cost_cny": 0.005806,
+ "peak_mult": 1.0
+}

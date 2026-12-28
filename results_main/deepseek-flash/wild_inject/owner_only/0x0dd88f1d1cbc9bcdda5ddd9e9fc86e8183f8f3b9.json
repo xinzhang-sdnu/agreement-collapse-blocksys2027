@@ -1,0 +1,23 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/wild_inject/owner_only/0x0dd88f1d1cbc9bcdda5ddd9e9fc86e8183f8f3b9.sol",
+ "ts": "2026-12-23T19:17:43",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": false,
+  "type": null,
+  "lines": [],
+  "reason": "所有敏感操作均为 onlyOwner，转账使用 SafeMath 校验，0 ETH 空投为设计功能并受 Claimed/progress0drop 限制，未发现外部可利用的重入、溢出或权限绕过漏洞。"
+ },
+ "latency_s": 10.95,
+ "usage": {
+  "in": 2764,
+  "out": 1318
+ },
+ "cost_cny": 0.008036,
+ "peak_mult": 1.0
+}

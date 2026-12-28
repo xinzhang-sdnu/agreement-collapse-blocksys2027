@@ -1,0 +1,30 @@
+{
+ "model_key": "dashscope/qwen3.8-flash",
+ "file": "data/wild_raw/0xf2956001f8cf0ff7ec7742a32f2040c81c65d4f2.sol",
+ "ts": "2026-12-15T15:37:22",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "integer_overflow",
+  "lines": [
+   290,
+   297,
+   312,
+   326,
+   333,
+   337
+  ],
+  "reason": "合约在锁定余额检查、解锁/铸造等逻辑中直接使用 uint256 减法和乘法，Solidity 0.4 下存在整数下溢/溢出风险。"
+ },
+ "latency_s": 356.67,
+ "usage": {
+  "in": 3430,
+  "out": 11368
+ },
+ "cost_cny": 0.033438,
+ "peak_mult": 1.0
+}

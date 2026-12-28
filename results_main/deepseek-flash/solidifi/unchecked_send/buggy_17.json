@@ -1,0 +1,54 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/main/solidifi/unchecked_send/buggy_17.sol",
+ "ts": "2026-12-13T21:43:10",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "access_control",
+  "lines": [
+   50,
+   57,
+   68,
+   79,
+   82,
+   85,
+   88,
+   92,
+   95,
+   99,
+   103,
+   107,
+   117,
+   126,
+   133,
+   142,
+   151,
+   162,
+   173,
+   176,
+   180,
+   184,
+   187,
+   198,
+   220,
+   230,
+   242,
+   252,
+   262,
+   268
+  ],
+  "reason": "多个 public/payable 的 bug_unchk_sendX 函数缺少 onlyOwner 等权限控制，任何人都可调用把合约中的 ETH 转给 msg.sender。"
+ },
+ "latency_s": 28.12,
+ "usage": {
+  "in": 2453,
+  "out": 9499
+ },
+ "cost_cny": 0.040449,
+ "peak_mult": 1.0
+}

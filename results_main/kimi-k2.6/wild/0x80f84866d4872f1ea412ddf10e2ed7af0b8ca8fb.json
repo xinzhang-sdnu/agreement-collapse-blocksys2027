@@ -1,0 +1,29 @@
+{
+ "model_key": "moonshot/kimi-k2.6",
+ "file": "data/wild_raw/0x80f84866d4872f1ea412ddf10e2ed7af0b8ca8fb.sol",
+ "ts": "2026-12-15T12:01:35",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "access control",
+  "lines": [
+   45,
+   46,
+   47,
+   48,
+   49
+  ],
+  "reason": "addDoc函数中授权失败时仅返回错误bytes32值而非revert/throw，导致未授权调用者误以为操作成功，且docIndex从0开始使得sha256Docs[sha256(_docText)].docIndex > 0的检查无法正确检测索引为0的文档是否存在。"
+ },
+ "latency_s": 3.47,
+ "usage": {
+  "in": 931,
+  "out": 100
+ },
+ "cost_cny": 0.008752,
+ "peak_mult": 1.0
+}

@@ -1,0 +1,25 @@
+{
+ "model_key": "moonshot/kimi-k2.6",
+ "file": "data/wild_truth73/0xc8fe4a2d14cb9027ef955d15e8bf811a6db0bf74.sol",
+ "ts": "2026-12-23T15:04:53",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "integer overflow",
+  "lines": [
+   165
+  ],
+  "reason": "whitelistInvestors函数中使用uint8类型变量i循环遍历_investors数组，当_investors长度超过255时会发生整数溢出，导致循环无法正确执行或陷入死循环。"
+ },
+ "latency_s": 1.68,
+ "usage": {
+  "in": 1531,
+  "out": 66
+ },
+ "cost_cny": 0.011733,
+ "peak_mult": 1.0
+}

@@ -1,0 +1,25 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/main/curated/arithmetic/integer_overflow_mapping_sym_1.sol",
+ "ts": "2026-12-12T09:38:38",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "integer_underflow",
+  "lines": [
+   16
+  ],
+  "reason": "map[k] 默认为 0，执行 map[k] -= v 时若 v 大于当前值会发生无符号整数下溢，使数值变为极大值。"
+ },
+ "latency_s": 1.63,
+ "usage": {
+  "in": 272,
+  "out": 314
+ },
+ "cost_cny": 0.001528,
+ "peak_mult": 1.0
+}

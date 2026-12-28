@@ -1,0 +1,28 @@
+{
+ "model_key": "moonshot/kimi-k2.6",
+ "file": "data/main/solidifi/unhandled_exceptions/buggy_36.sol",
+ "ts": "2026-12-14T13:07:22",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   339,
+   340,
+   341,
+   342
+  ],
+  "reason": "executeProposal函数在p.recipient.call.value(p.amount)(transactionBytecode)外部调用后才更新p.executed状态，且使用call.value()发送ETH，存在重入攻击风险，攻击者可在fallback函数中重复调用executeProposal。"
+ },
+ "latency_s": 2.81,
+ "usage": {
+  "in": 4398,
+  "out": 86
+ },
+ "cost_cny": 0.030909,
+ "peak_mult": 1.0
+}

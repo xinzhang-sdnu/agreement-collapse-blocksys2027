@@ -1,0 +1,43 @@
+{
+ "model_key": "ark/doubao-seed-2-1-lite-260915",
+ "file": "data/main/solidifi/tod/buggy_31.sol",
+ "ts": "2026-12-14T04:22:24",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "signature replay",
+  "lines": [
+   343,
+   344,
+   345,
+   346,
+   347,
+   348,
+   349,
+   350,
+   351,
+   352,
+   353,
+   354,
+   355,
+   356,
+   357,
+   358,
+   359,
+   360,
+   361
+  ],
+  "reason": "execute函数的签名哈希未包含nonce、链ID等防重放参数，同一签名可被重复执行，导致代币被重复转走。"
+ },
+ "latency_s": 243.98,
+ "usage": {
+  "in": 4261,
+  "out": 149
+ },
+ "cost_cny": null,
+ "peak_mult": 1.0
+}

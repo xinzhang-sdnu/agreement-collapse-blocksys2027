@@ -1,0 +1,41 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/main/solidifi/unhandled_exceptions/buggy_13.sol",
+ "ts": "2026-12-14T10:54:27",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "unchecked_send",
+  "lines": [
+   15,
+   21,
+   31,
+   37,
+   43,
+   49,
+   59,
+   69,
+   75,
+   100,
+   125,
+   140,
+   159,
+   182,
+   206,
+   230,
+   251
+  ],
+  "reason": "多个 send/call 外部调用未检查返回值或忽略失败，且部分函数无访问控制可被任意调用提取合约余额。"
+ },
+ "latency_s": 64.18,
+ "usage": {
+  "in": 2289,
+  "out": 16102
+ },
+ "cost_cny": 0.133394,
+ "peak_mult": 1.0
+}

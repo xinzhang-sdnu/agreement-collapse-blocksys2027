@@ -1,0 +1,26 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/main/solidifi/overflow_underflow/buggy_21.sol",
+ "ts": "2026-12-13T17:19:58",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   274,
+   275
+  ],
+  "reason": "withdraw 在向 msg.sender 转账 ETH 后才扣减 userDetails，攻击者可通过回退函数重入重复提现。"
+ },
+ "latency_s": 27.41,
+ "usage": {
+  "in": 5486,
+  "out": 8929
+ },
+ "cost_cny": 0.041202,
+ "peak_mult": 1.0
+}

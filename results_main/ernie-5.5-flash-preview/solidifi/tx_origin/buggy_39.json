@@ -1,0 +1,35 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/main/solidifi/tx_origin/buggy_39.sol",
+ "ts": "2026-12-14T10:15:44",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "tx_origin",
+  "lines": [
+   9,
+   15,
+   20,
+   24,
+   31,
+   41,
+   53,
+   57,
+   63,
+   76,
+   94
+  ],
+  "reason": "使用 tx.origin 进行权限校验且 owner 参数由调用者传入，任意用户可绕过权限并转移合约资金。"
+ },
+ "latency_s": 10.37,
+ "usage": {
+  "in": 888,
+  "out": 2992
+ },
+ "cost_cny": 0.025712,
+ "peak_mult": 1.0
+}

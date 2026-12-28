@@ -1,0 +1,41 @@
+{
+ "model_key": "dashscope/qwen3.8-flash",
+ "file": "data/main/solidifi/unhandled_exceptions/buggy_15.sol",
+ "ts": "2026-12-14T09:23:42",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "unchecked_external_call",
+  "lines": [
+   15,
+   21,
+   31,
+   37,
+   43,
+   49,
+   59,
+   69,
+   75,
+   100,
+   125,
+   140,
+   159,
+   182,
+   206,
+   232,
+   253
+  ],
+  "reason": "合约中多处 send/call 的返回值未被检查或未被有效处理，可能导致转账失败被忽略、资金丢失或状态不一致。"
+ },
+ "latency_s": 99.84,
+ "usage": {
+  "in": 2527,
+  "out": 13468
+ },
+ "cost_cny": 0.038385,
+ "peak_mult": 1.0
+}

@@ -1,0 +1,28 @@
+{
+ "model_key": "zhipu/glm-5.3-flash",
+ "file": "data/main/solidifi_small/reentrancy__buggy_49.sol",
+ "ts": "2026-12-14T09:30:51",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   29,
+   78,
+   88,
+   115
+  ],
+  "reason": "多个函数（withdraw_balances_re_ent8、withdrawBalance_re_ent40、bug_re_ent13、withdrawBalance_re_ent33）通过 msg.sender.call.value() 在更新余额/状态之前进行外部调用，攻击者可在回退函数中重入并重复提取资金。"
+ },
+ "latency_s": 87.52,
+ "usage": {
+  "in": 1244,
+  "out": 7010
+ },
+ "cost_cny": 0.020623,
+ "peak_mult": 1.0
+}

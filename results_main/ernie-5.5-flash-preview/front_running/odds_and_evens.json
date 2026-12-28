@@ -1,0 +1,26 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/main/curated/front_running/odds_and_evens.sol",
+ "ts": "2026-12-12T10:50:20",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "front_running",
+  "lines": [
+   25,
+   28
+  ],
+  "reason": "第二位玩家可在看到第一位玩家的号码后选择使总和奇偶性有利于自己的号码，从而操纵游戏结果。"
+ },
+ "latency_s": 7.35,
+ "usage": {
+  "in": 434,
+  "out": 1683
+ },
+ "cost_cny": 0.014332,
+ "peak_mult": 1.0
+}

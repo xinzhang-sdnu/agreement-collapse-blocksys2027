@@ -1,0 +1,53 @@
+{
+ "model_key": "dashscope/qwen3.8-flash",
+ "file": "data/main/solidifi/unchecked_send/buggy_38.sol",
+ "ts": "2026-12-14T08:21:06",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "access_control",
+  "lines": [
+   54,
+   57,
+   60,
+   69,
+   75,
+   81,
+   87,
+   94,
+   97,
+   101,
+   104,
+   107,
+   110,
+   113,
+   120,
+   126,
+   132,
+   138,
+   146,
+   165,
+   173,
+   182,
+   205,
+   214,
+   223,
+   231,
+   237,
+   247,
+   255
+  ],
+  "reason": "多个公开 payable 函数无权限校验，任意调用者都能从合约提取 1 ETH，造成资金被盗。"
+ },
+ "latency_s": 81.37,
+ "usage": {
+  "in": 2569,
+  "out": 11382
+ },
+ "cost_cny": 0.032787,
+ "peak_mult": 1.0
+}

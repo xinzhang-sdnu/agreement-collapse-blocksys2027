@@ -1,0 +1,47 @@
+{
+ "model_key": "dashscope/qwen3.8-flash",
+ "file": "data/main/solidifi/overflow_underflow/buggy_41.sol",
+ "ts": "2026-12-13T21:02:07",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "integer_overflow_underflow",
+  "lines": [
+   19,
+   24,
+   30,
+   31,
+   32,
+   39,
+   46,
+   51,
+   58,
+   65,
+   73,
+   100,
+   101,
+   102,
+   129,
+   130,
+   131,
+   149,
+   169,
+   188,
+   211,
+   230,
+   253
+  ],
+  "reason": "合约在 Solidity 0.4/0.5 未使用 SafeMath，存在多处 uint8/uint 加减乘溢出或下溢，且 transfer_intou 的余额检查因下溢而无效。"
+ },
+ "latency_s": 43.03,
+ "usage": {
+  "in": 2807,
+  "out": 4972
+ },
+ "cost_cny": 0.01567,
+ "peak_mult": 1.0
+}

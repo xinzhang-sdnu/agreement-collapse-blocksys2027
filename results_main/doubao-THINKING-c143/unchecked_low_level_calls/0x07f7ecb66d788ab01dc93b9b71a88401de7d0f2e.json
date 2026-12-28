@@ -1,0 +1,26 @@
+{
+ "model_key": "ark/doubao-seed-2-1-lite-THINKING",
+ "file": "data/main/curated/unchecked_low_level_calls/0x07f7ecb66d788ab01dc93b9b71a88401de7d0f2e.sol",
+ "ts": "2026-12-17T14:18:19",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "unchecked_calls",
+  "lines": [
+   201,
+   213
+  ],
+  "reason": "合约中两处对whale地址的底层call调用未检查返回值，即使转账失败，合约仍会更新捐赠总额并触发对应事件，导致链上状态与实际资金流向不一致"
+ },
+ "latency_s": 76.11,
+ "usage": {
+  "in": 1943,
+  "out": 6896
+ },
+ "cost_cny": 0.020174,
+ "peak_mult": 1.0
+}

@@ -1,0 +1,45 @@
+{
+ "model_key": "dashscope/qwen3.8-flash",
+ "file": "data/main/solidifi/unchecked_send/buggy_3.sol",
+ "ts": "2026-12-14T07:48:02",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "unchecked_send",
+  "lines": [
+   9,
+   12,
+   15,
+   19,
+   22,
+   25,
+   28,
+   31,
+   35,
+   38,
+   43,
+   67,
+   90,
+   116,
+   126,
+   135,
+   141,
+   153,
+   161,
+   170,
+   177
+  ],
+  "reason": "多个 payable 函数在未检查合约余额的情况下直接向 msg.sender 发送 1 ether，余额不足会导致交易 revert，存在 unchecked send 与拒绝服务风险。"
+ },
+ "latency_s": 58.15,
+ "usage": {
+  "in": 1793,
+  "out": 7062
+ },
+ "cost_cny": 0.020502,
+ "peak_mult": 1.0
+}

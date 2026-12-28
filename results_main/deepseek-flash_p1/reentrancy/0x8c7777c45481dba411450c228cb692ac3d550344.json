@@ -1,0 +1,26 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/main/curated/reentrancy/0x8c7777c45481dba411450c228cb692ac3d550344.sol",
+ "ts": "2026-12-12T09:41:06",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   41,
+   43
+  ],
+  "reason": "CashOut 在执行外部调用 msg.sender.call.value(_am)() 后才扣减余额，攻击者可在 fallback 中重入并重复提款。"
+ },
+ "latency_s": 2.18,
+ "usage": {
+  "in": 503,
+  "out": 597
+ },
+ "cost_cny": 0.002891,
+ "peak_mult": 1.0
+}

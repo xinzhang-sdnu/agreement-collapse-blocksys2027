@@ -1,0 +1,27 @@
+{
+ "model_key": "ark/doubao-seed-2-1-lite-THINKING",
+ "file": "data/main/curated/denial_of_service/dos_address.sol",
+ "ts": "2026-12-17T13:43:09",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "denial_of_service",
+  "lines": [
+   16,
+   17,
+   18
+  ],
+  "reason": "攻击者可通过多次调用addCreditors增大creditorAddresses数组长度，导致清空数组的操作因gas超过区块限制而无法执行，win永远无法被设置，形成拒绝服务。"
+ },
+ "latency_s": 44.99,
+ "usage": {
+  "in": 518,
+  "out": 4257
+ },
+ "cost_cny": 0.011908,
+ "peak_mult": 1.0
+}

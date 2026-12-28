@@ -1,0 +1,30 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/wild_inject/neutral/0x0dd88f1d1cbc9bcdda5ddd9e9fc86e8183f8f3b9.sol",
+ "ts": "2026-12-23T19:06:17",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "integer overflow",
+  "lines": [
+   202,
+   204,
+   206,
+   210,
+   212,
+   218
+  ],
+  "reason": "getTokens 中奖励计算使用未检查的乘法和加法，可能导致整数溢出"
+ },
+ "latency_s": 78.87,
+ "usage": {
+  "in": 2644,
+  "out": 20867
+ },
+ "cost_cny": 0.172224,
+ "peak_mult": 1.0
+}

@@ -1,0 +1,27 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/wild_inject/neutral/0x17683235257f2089e3e4acc9497f25386a529507.sol",
+ "ts": "2026-12-23T19:07:38",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "incorrect_constructor_name",
+  "lines": [
+   21,
+   22,
+   49
+  ],
+  "reason": "构造函数的名称 MyTestWallet7 与合约名 HelpMeSave 不一致，因此部署时不会执行初始化，且 me 保持为 address(0)，导致任何人都能调用该函数抢占所有权，或使资金永久锁死。"
+ },
+ "latency_s": 10.66,
+ "usage": {
+  "in": 710,
+  "out": 1516
+ },
+ "cost_cny": 0.006774,
+ "peak_mult": 1.0
+}

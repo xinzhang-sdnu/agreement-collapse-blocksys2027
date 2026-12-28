@@ -1,0 +1,50 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/main/solidifi/reentrancy/buggy_23.sol",
+ "ts": "2026-12-13T17:38:42",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   122,
+   132,
+   143,
+   160,
+   176,
+   195,
+   214,
+   240,
+   260,
+   284,
+   306,
+   328,
+   351,
+   373,
+   394,
+   419,
+   443,
+   458,
+   480,
+   490,
+   498,
+   515,
+   532,
+   548,
+   564,
+   583
+  ],
+  "reason": "多个函数在通过 call/transfer/send 与 msg.sender 交互后才更新余额或标志，且缺少重入锁，可被重入反复提取资金。"
+ },
+ "latency_s": 19.04,
+ "usage": {
+  "in": 5409,
+  "out": 6675
+ },
+ "cost_cny": 0.032109,
+ "peak_mult": 1.0
+}

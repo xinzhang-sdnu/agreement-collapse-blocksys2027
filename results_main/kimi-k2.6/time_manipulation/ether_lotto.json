@@ -1,0 +1,25 @@
+{
+ "model_key": "moonshot/kimi-k2.6",
+ "file": "data/main/curated/time_manipulation/ether_lotto.sol",
+ "ts": "2026-12-12T11:44:13",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "bad_randomness",
+  "lines": [
+   43
+  ],
+  "reason": "使用 block.timestamp 作为随机数来源是可预测的，矿工可以操纵区块时间戳来影响抽奖结果，导致不公平的游戏机制。"
+ },
+ "latency_s": 53.31,
+ "usage": {
+  "in": 484,
+  "out": 55
+ },
+ "cost_cny": 0.004631,
+ "peak_mult": 1.0
+}

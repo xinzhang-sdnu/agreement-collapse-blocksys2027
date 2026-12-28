@@ -1,0 +1,23 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/wild_raw/0x78a154d0618401cc07d92e9e0fbb5d093dad9bdb.sol",
+ "ts": "2026-12-15T10:39:46",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": false,
+  "type": null,
+  "lines": [],
+  "reason": "该代币合约使用SafeMath进行加减乘运算，_transfer在重写后正确保留了safeguard与冻结账户校验，转账、授权和销毁逻辑一致，未发现重入、整数溢出或权限绕过等可利用漏洞；owner的mint/冻结/selfdestruct属于项目方预留的中心化设计权限。"
+ },
+ "latency_s": 15.74,
+ "usage": {
+  "in": 3622,
+  "out": 1797
+ },
+ "cost_cny": 0.02162,
+ "peak_mult": 2.0
+}

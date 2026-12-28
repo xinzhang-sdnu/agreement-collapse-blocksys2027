@@ -1,0 +1,29 @@
+{
+ "model_key": "moonshot/kimi-k2.6",
+ "file": "data/wild_inject/owner_only/0x17683235257f2089e3e4acc9497f25386a529507.sol",
+ "ts": "2026-12-23T19:05:54",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "access control",
+  "lines": [
+   30,
+   31,
+   45,
+   46,
+   47
+  ],
+  "reason": "modifier noone_else 的条件判断逻辑错误，当 msg.sender == me 时执行 _，但 msg.sender != me 时直接跳过不报错，导致非所有者可以调用 set_savings_goal、withdraw 和 recovery 等敏感函数；同时 withdraw 函数中 send 失败后 throw 但状态已变更存在重入风险，且 recovery 的密码验证逻辑可被暴力破解。"
+ },
+ "latency_s": 3.41,
+ "usage": {
+  "in": 657,
+  "out": 120
+ },
+ "cost_cny": 0.00751,
+ "peak_mult": 1.0
+}

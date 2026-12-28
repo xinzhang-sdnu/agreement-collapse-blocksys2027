@@ -1,0 +1,26 @@
+{
+ "model_key": "ark/doubao-seed-2-1-lite-260915",
+ "file": "data/main/curated/access_control/rubixi.sol",
+ "ts": "2026-12-12T10:56:20",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "access_control",
+  "lines": [
+   23,
+   24
+  ],
+  "reason": "该合约基于旧版Solidity开发，构造函数需与合约同名，开发者错误将构造函数命名为DynamicPyramid而非合约名Rubixi，导致该函数成为公开可调用的普通函数，任意地址均可调用它将自身设置为合约creator，进而滥用所有仅所有者可调用的特权函数。"
+ },
+ "latency_s": 46.65,
+ "usage": {
+  "in": 1752,
+  "out": 3754
+ },
+ "cost_cny": null,
+ "peak_mult": 1.0
+}

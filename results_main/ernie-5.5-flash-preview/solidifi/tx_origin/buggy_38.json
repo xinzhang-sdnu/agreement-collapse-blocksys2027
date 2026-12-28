@@ -1,0 +1,53 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/main/solidifi/tx_origin/buggy_38.sol",
+ "ts": "2026-12-14T10:15:29",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "tx_origin",
+  "lines": [
+   55,
+   60,
+   64,
+   75,
+   83,
+   91,
+   98,
+   106,
+   111,
+   117,
+   122,
+   127,
+   132,
+   137,
+   146,
+   154,
+   161,
+   169,
+   179,
+   200,
+   210,
+   220,
+   245,
+   255,
+   266,
+   275,
+   283,
+   295,
+   305
+  ],
+  "reason": "多处使用tx.origin作为权限校验，攻击者可诱导受害者交易或借助中间合约绕过校验并转走合约余额。"
+ },
+ "latency_s": 13.84,
+ "usage": {
+  "in": 2660,
+  "out": 4386
+ },
+ "cost_cny": 0.040408,
+ "peak_mult": 1.0
+}

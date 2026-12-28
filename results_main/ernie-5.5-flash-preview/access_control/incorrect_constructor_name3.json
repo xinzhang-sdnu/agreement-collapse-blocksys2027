@@ -1,0 +1,28 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/main/curated/access_control/incorrect_constructor_name3.sol",
+ "ts": "2026-12-12T10:45:09",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "incorrect constructor name",
+  "lines": [
+   17,
+   18,
+   19,
+   20
+  ],
+  "reason": "构造函数名拼写为 Constructor 而非合约名 Missing，该函数成为任何人都可调用的普通函数，攻击者可自行成为 owner 并清空合约余额。"
+ },
+ "latency_s": 1.49,
+ "usage": {
+  "in": 267,
+  "out": 281
+ },
+ "cost_cny": 0.002782,
+ "peak_mult": 1.0
+}

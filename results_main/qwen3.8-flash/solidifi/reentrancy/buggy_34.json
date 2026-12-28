@@ -1,0 +1,44 @@
+{
+ "model_key": "dashscope/qwen3.8-flash",
+ "file": "data/main/solidifi/reentrancy/buggy_34.sol",
+ "ts": "2026-12-13T22:56:10",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   50,
+   52,
+   194,
+   196,
+   221,
+   223,
+   281,
+   283,
+   318,
+   321,
+   377,
+   381,
+   411,
+   415,
+   583,
+   585,
+   706,
+   710,
+   727,
+   731
+  ],
+  "reason": "多个提现/领奖函数在通过 call.value 向外部转账后才更新余额或状态，攻击者可重入重复提取合约资金。"
+ },
+ "latency_s": 221.92,
+ "usage": {
+  "in": 7000,
+  "out": 13968
+ },
+ "cost_cny": 0.043314,
+ "peak_mult": 1.0
+}

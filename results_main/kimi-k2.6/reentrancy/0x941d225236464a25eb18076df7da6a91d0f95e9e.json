@@ -1,0 +1,25 @@
+{
+ "model_key": "moonshot/kimi-k2.6",
+ "file": "data/main/curated/reentrancy/0x941d225236464a25eb18076df7da6a91d0f95e9e.sol",
+ "ts": "2026-12-12T11:34:10",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   44
+  ],
+  "reason": "CashOut函数在减少用户余额之前先通过call.value()向msg.sender发送ETH，攻击者可在fallback函数中递归调用CashOut，重复提取资金。"
+ },
+ "latency_s": 53.64,
+ "usage": {
+  "in": 450,
+  "out": 62
+ },
+ "cost_cny": 0.004599,
+ "peak_mult": 1.0
+}

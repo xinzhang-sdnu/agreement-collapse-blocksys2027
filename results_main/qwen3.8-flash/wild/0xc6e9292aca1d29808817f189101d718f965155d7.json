@@ -1,0 +1,29 @@
+{
+ "model_key": "dashscope/qwen3.8-flash",
+ "file": "data/wild_raw/0xc6e9292aca1d29808817f189101d718f965155d7.sol",
+ "ts": "2026-12-15T14:37:28",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "infinite_loop",
+  "lines": [
+   80,
+   81,
+   82,
+   83,
+   84
+  ],
+  "reason": "当 ERC20 transfer 返回 false 时循环索引 i 不会递增，可能导致无限循环和拒绝服务。"
+ },
+ "latency_s": 13.24,
+ "usage": {
+  "in": 721,
+  "out": 1417
+ },
+ "cost_cny": 0.004403,
+ "peak_mult": 1.0
+}

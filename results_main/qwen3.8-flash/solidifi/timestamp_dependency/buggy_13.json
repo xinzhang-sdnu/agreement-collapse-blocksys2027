@@ -1,0 +1,36 @@
+{
+ "model_key": "dashscope/qwen3.8-flash",
+ "file": "data/main/solidifi/timestamp_dependency/buggy_13.sol",
+ "ts": "2026-12-14T00:26:02",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "timestamp",
+  "lines": [
+   33,
+   34,
+   35,
+   36,
+   51,
+   52,
+   53,
+   54,
+   115,
+   116,
+   117,
+   118
+  ],
+  "reason": "bug_tmstmp 函数使用无效的局部 pastBlockTime 并依赖可预测的 block.timestamp/now 判断赢家，导致任何人可在特定时间取走合约全部 ETH。"
+ },
+ "latency_s": 80.84,
+ "usage": {
+  "in": 2623,
+  "out": 10991
+ },
+ "cost_cny": 0.031774,
+ "peak_mult": 1.0
+}

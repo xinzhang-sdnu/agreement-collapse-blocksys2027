@@ -1,0 +1,29 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/wild_truth73/0x48f7e7c9814f4de7f01dd32174c0ec839a8d8d3e.sol",
+ "ts": "2026-12-23T15:07:00",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   135,
+   138,
+   144,
+   155,
+   161
+  ],
+  "reason": "sendReward 在将 voters[to] 的投票清零之前，先通过 to.transfer 和 forwarder.forward 向用户及推荐人外部转账，属于先外部调用后更新状态的检查-生效-交互违规，存在重入风险"
+ },
+ "latency_s": 45.92,
+ "usage": {
+  "in": 1904,
+  "out": 13271
+ },
+ "cost_cny": 0.109976,
+ "peak_mult": 1.0
+}

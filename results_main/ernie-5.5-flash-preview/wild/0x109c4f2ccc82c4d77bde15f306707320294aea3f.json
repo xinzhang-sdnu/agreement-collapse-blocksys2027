@@ -1,0 +1,27 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/wild_raw/0x109c4f2ccc82c4d77bde15f306707320294aea3f.sol",
+ "ts": "2026-12-15T11:54:44",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   27,
+   33,
+   39
+  ],
+  "reason": "fallback 函数使用 send 向任意地址转账，且在转账后才更新 treeBalance、treeDepth、myTree.length 等状态，恶意接收合约可重入套取资金。"
+ },
+ "latency_s": 4.17,
+ "usage": {
+  "in": 527,
+  "out": 991
+ },
+ "cost_cny": 0.008982,
+ "peak_mult": 1.0
+}

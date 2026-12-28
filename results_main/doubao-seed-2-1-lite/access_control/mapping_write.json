@@ -1,0 +1,25 @@
+{
+ "model_key": "ark/doubao-seed-2-1-lite-260915",
+ "file": "data/main/curated/access_control/mapping_write.sol",
+ "ts": "2026-12-12T11:01:46",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "access control",
+  "lines": [
+   11
+  ],
+  "reason": "owner 状态变量未在部署时初始化，默认为零地址，导致 withdraw 函数的权限校验永远无法通过，合约内的以太币无法被提取。"
+ },
+ "latency_s": 6.39,
+ "usage": {
+  "in": 511,
+  "out": 61
+ },
+ "cost_cny": null,
+ "peak_mult": 1.0
+}

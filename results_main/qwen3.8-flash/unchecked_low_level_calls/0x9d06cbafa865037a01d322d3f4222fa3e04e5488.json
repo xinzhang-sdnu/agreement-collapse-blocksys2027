@@ -1,0 +1,26 @@
+{
+ "model_key": "dashscope/qwen3.8-flash",
+ "file": "data/main/curated/unchecked_low_level_calls/0x9d06cbafa865037a01d322d3f4222fa3e04e5488.sol",
+ "ts": "2026-12-12T11:08:56",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "unchecked_ll_calls",
+  "lines": [
+   54,
+   65
+  ],
+  "reason": "owner2.send 和 owner.send 的返回值未检查，低层调用失败会被静默忽略。"
+ },
+ "latency_s": 48.12,
+ "usage": {
+  "in": 920,
+  "out": 4364
+ },
+ "cost_cny": 0.012519,
+ "peak_mult": 1.0
+}

@@ -1,0 +1,45 @@
+{
+ "model_key": "dashscope/qwen3.8-flash",
+ "file": "data/main/solidifi/tx_origin/buggy_3.sol",
+ "ts": "2026-12-14T06:01:07",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "tx_origin",
+  "lines": [
+   9,
+   14,
+   19,
+   25,
+   30,
+   35,
+   40,
+   45,
+   50,
+   54,
+   61,
+   86,
+   111,
+   139,
+   151,
+   162,
+   169,
+   183,
+   192,
+   203,
+   211
+  ],
+  "reason": "多个函数使用 tx.origin 与调用者可传入的 owner_txorigin 参数比较进行鉴权，攻击者传入自身 tx.origin 即可绕过并转账或提取 ETH。"
+ },
+ "latency_s": 84.35,
+ "usage": {
+  "in": 2173,
+  "out": 12362
+ },
+ "cost_cny": 0.035116,
+ "peak_mult": 1.0
+}

@@ -1,0 +1,35 @@
+{
+ "contract": "0xfc5ecc864a5f3ebbc0d63f4c4a968cab99a6c580",
+ "solc": "0.4.23",
+ "state": "ok",
+ "issues": [
+  {
+   "severity": "Low",
+   "title": "Dependence on predictable environment variable",
+   "swc-id": "116",
+   "function": "getState()",
+   "lineno": 1055
+  },
+  {
+   "severity": "Low",
+   "title": "External Call To User-Supplied Address",
+   "swc-id": "107",
+   "function": "getToken()",
+   "lineno": 906
+  },
+  {
+   "severity": "Medium",
+   "title": "Exception State",
+   "swc-id": "110",
+   "function": "investors(uint256)",
+   "lineno": 837
+  },
+  {
+   "severity": "Low",
+   "title": "External Call To User-Supplied Address",
+   "swc-id": "107",
+   "function": "setCrowdsale(address)",
+   "lineno": 1047
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "model_key": "zhipu/glm-5.4",
+ "file": "data/main/solidifi100_50/tod__buggy_1.sol",
+ "ts": "2026-12-14T10:27:01",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "tod",
+  "lines": [
+   25,
+   33,
+   74,
+   76
+  ],
+  "reason": "合约被注入大量TOD漏洞模式：play_TOD的密钥'hello'是公开硬编码的，任何人都能成为winner并通过getReward_TOD转走合约收到的以太币；claimReward_TOD的判断条件submission<10可被任意人轻易满足，从而未授权领取奖励资金。"
+ },
+ "latency_s": 64.57,
+ "usage": {
+  "in": 3019,
+  "out": 3027
+ },
+ "cost_cny": 0.108908,
+ "peak_mult": 1.0
+}

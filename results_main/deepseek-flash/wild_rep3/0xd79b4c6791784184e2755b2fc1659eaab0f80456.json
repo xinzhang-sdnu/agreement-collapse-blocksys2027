@@ -1,0 +1,27 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/wild_truth73/0xd79b4c6791784184e2755b2fc1659eaab0f80456.sol",
+ "ts": "2026-12-23T17:42:30",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "variable_shadowing",
+  "lines": [
+   139,
+   144,
+   149
+  ],
+  "reason": "lockBetsForWithdraw/unlockBets 中的局部变量 betsLocked 遮蔽了同名状态变量，状态变量永远为 0，导致下注锁机制失效，且 withdraw 因 betsLocked == 0 永远提前返回，庄家资金被永久锁定无法提取。"
+ },
+ "latency_s": 85.0,
+ "usage": {
+  "in": 1427,
+  "out": 11540
+ },
+ "cost_cny": 0.095174,
+ "peak_mult": 2.0
+}

@@ -1,0 +1,25 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/wild_truth73/0xdce089eb3d02ce734a13ff67e66b80c0c6395c65.sol",
+ "ts": "2026-12-23T16:38:56",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "access_control",
+  "lines": [
+   142
+  ],
+  "reason": "setNewBlock 函数缺少访问控制，任何人都可以修改代币元数据。"
+ },
+ "latency_s": 75.35,
+ "usage": {
+  "in": 2090,
+  "out": 21887
+ },
+ "cost_cny": 0.179276,
+ "peak_mult": 1.0
+}

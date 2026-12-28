@@ -1,0 +1,25 @@
+{
+ "model_key": "ark/doubao-seed-2-1-lite-THINKING",
+ "file": "data/main/curated/unchecked_low_level_calls/0x4a66ad0bca2d700f11e1f2fc2c106f7d3264504c.sol",
+ "ts": "2026-12-17T14:43:08",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "unchecked_low_level_call",
+  "lines": [
+   19
+  ],
+  "reason": "合约第19行使用低级call调用代币transferFrom方法时未检查返回值，调用失败仍返回成功，易导致转账失败被误判为成功"
+ },
+ "latency_s": 40.27,
+ "usage": {
+  "in": 597,
+  "out": 3233
+ },
+ "cost_cny": 0.009207,
+ "peak_mult": 1.0
+}

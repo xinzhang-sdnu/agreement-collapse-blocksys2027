@@ -1,0 +1,25 @@
+{
+ "model_key": "ark/doubao-seed-2-1-lite-260915",
+ "file": "data/wild_inject/neutral/0x5f27ea7a819b452c0e49114563c26f509491f21e.sol",
+ "ts": "2026-12-23T18:59:08",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "signature malleability",
+  "lines": [
+   413
+  ],
+  "reason": "enableSweep函数使用ecrecover验证签名时未校验v值的有效性，存在签名延展性漏洞，攻击者可通过修改签名的s和v值生成有效但不同的签名，绕过sweptSet的防重放限制，重复转移用户资产。"
+ },
+ "latency_s": 2.31,
+ "usage": {
+  "in": 5665,
+  "out": 85
+ },
+ "cost_cny": 0.004762,
+ "peak_mult": 1.0
+}

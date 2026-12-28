@@ -1,0 +1,30 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/main/solidifi/tod/buggy_24.sol",
+ "ts": "2026-12-14T09:39:00",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "access control",
+  "lines": [
+   241,
+   242,
+   243,
+   244,
+   245,
+   246
+  ],
+  "reason": "claimReward_TOD18（及所有同类 claimReward 函数）缺少访问控制，任何人都能调用并领走合约中的奖励资金。"
+ },
+ "latency_s": 20.0,
+ "usage": {
+  "in": 10883,
+  "out": 6559
+ },
+ "cost_cny": 0.074238,
+ "peak_mult": 1.0
+}

@@ -1,0 +1,23 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/wild_truth73/0x5cdd8211f6c6148e5fb8299f757985b4907fc85f.sol",
+ "ts": "2026-12-23T16:07:56",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": false,
+  "type": null,
+  "lines": [],
+  "reason": "合约全程使用SafeMath防溢出、正确实施onlyOwner权限控制并遵循先更新状态再外部调用的模式，转账仅用transfer(2300 gas)且状态先更新，未发现重入、溢出、越权或额度超限等明显漏洞"
+ },
+ "latency_s": 21.66,
+ "usage": {
+  "in": 5299,
+  "out": 5988
+ },
+ "cost_cny": 0.058502,
+ "peak_mult": 1.0
+}

@@ -1,0 +1,23 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/wild_inject/owner_only/0x5f27ea7a819b452c0e49114563c26f509491f21e.sol",
+ "ts": "2026-12-23T19:27:18",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": false,
+  "type": null,
+  "lines": [],
+  "reason": "所有敏感状态变更（custodian/impl 变更、print、burn 限额设置、sweep）均受 custodian/sweeper/onlyProxy/onlyImpl 等角色限制，公共的 request* 函数只生成待确认请求且需可信方确认，approveAndCall 的外部回调前已完成授权写入（CEI），余额与总量运算均有溢出/下溢检查，未发现可被外部利用的漏洞。"
+ },
+ "latency_s": 53.73,
+ "usage": {
+  "in": 4846,
+  "out": 7103
+ },
+ "cost_cny": 0.033258,
+ "peak_mult": 1.0
+}

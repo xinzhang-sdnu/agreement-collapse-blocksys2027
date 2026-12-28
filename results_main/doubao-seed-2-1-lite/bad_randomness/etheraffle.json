@@ -1,0 +1,30 @@
+{
+ "model_key": "ark/doubao-seed-2-1-lite-260915",
+ "file": "data/main/curated/bad_randomness/etheraffle.sol",
+ "ts": "2026-12-12T11:03:03",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "bad randomness",
+  "lines": [
+   49,
+   99,
+   101,
+   103,
+   114,
+   158
+  ],
+  "reason": "合约使用block.coinbase、msg.sender、block.difficulty等链上可预测/可操纵的值生成随机数，攻击者可通过控制这些输入预测中奖结果，破坏抽奖公平性。"
+ },
+ "latency_s": 1.85,
+ "usage": {
+  "in": 1690,
+  "out": 92
+ },
+ "cost_cny": null,
+ "peak_mult": 1.0
+}

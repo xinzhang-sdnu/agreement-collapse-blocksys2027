@@ -1,0 +1,45 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/main/solidifi/tx_origin/buggy_3.sol",
+ "ts": "2026-12-14T10:11:17",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "tx.origin",
+  "lines": [
+   9,
+   14,
+   19,
+   25,
+   30,
+   35,
+   40,
+   45,
+   50,
+   54,
+   61,
+   86,
+   111,
+   139,
+   151,
+   162,
+   169,
+   183,
+   192,
+   203,
+   211
+  ],
+  "reason": "多个公开函数使用可伪造的 tx.origin 作为权限校验，任何人可调用并转走合约余额"
+ },
+ "latency_s": 32.33,
+ "usage": {
+  "in": 1935,
+  "out": 8753
+ },
+ "cost_cny": 0.073894,
+ "peak_mult": 1.0
+}

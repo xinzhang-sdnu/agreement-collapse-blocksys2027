@@ -1,0 +1,25 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/wild_truth73/0xd2d111c0f3cf09777815b71dd3cac9d435bd760c.sol",
+ "ts": "2026-12-23T17:42:03",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "access_control",
+  "lines": [
+   39
+  ],
+  "reason": "onlyOwner 修饰器在非 owner 调用时只是静默跳过函数体而非 revert，访问控制失败无任何断言，容易被上层调用者误判为执行成功（且契约中止依赖 assert 而非 require）。"
+ },
+ "latency_s": 25.64,
+ "usage": {
+  "in": 774,
+  "out": 3294
+ },
+ "cost_cny": 0.0279,
+ "peak_mult": 2.0
+}

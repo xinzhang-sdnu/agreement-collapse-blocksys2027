@@ -1,0 +1,37 @@
+{
+ "model_key": "moonshot/kimi-k2.6",
+ "file": "data/main/solidifi/timestamp_dependency/buggy_8.sol",
+ "ts": "2026-12-13T22:16:58",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "integer_overflow",
+  "lines": [
+   113,
+   114,
+   115,
+   116,
+   117,
+   118,
+   119,
+   120,
+   121,
+   122,
+   123,
+   124,
+   125
+  ],
+  "reason": "TokenERC20的_transfer函数中require(balanceOf[_to] + _value > balanceOf[_to])存在整数溢出漏洞，当balanceOf[_to] + _value溢出时会回绕为小于原值的结果，导致条件判断通过但实际发生溢出；YFT合约的_transfer函数同样存在require(balanceOf[_to] + _value >= balanceOf[_to])的整数溢出问题，且两个合约的加减操作均未使用SafeMath库。"
+ },
+ "latency_s": 8.21,
+ "usage": {
+  "in": 3859,
+  "out": 157
+ },
+ "cost_cny": 0.029323,
+ "peak_mult": 1.0
+}

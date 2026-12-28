@@ -1,0 +1,25 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/main/curated/reentrancy/0x96edbe868531bd23a6c05e9d0c424ea64fb1b78b.sol",
+ "ts": "2026-12-12T10:52:30",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   63
+  ],
+  "reason": "Collect函数先向msg.sender发送资金后再扣减余额，可被重入多次提取。"
+ },
+ "latency_s": 3.87,
+ "usage": {
+  "in": 603,
+  "out": 903
+ },
+ "cost_cny": 0.00843,
+ "peak_mult": 1.0
+}

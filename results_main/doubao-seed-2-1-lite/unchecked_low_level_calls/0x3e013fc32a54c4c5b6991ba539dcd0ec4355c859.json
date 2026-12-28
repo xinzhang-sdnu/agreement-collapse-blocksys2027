@@ -1,0 +1,25 @@
+{
+ "model_key": "ark/doubao-seed-2-1-lite-260915",
+ "file": "data/main/curated/unchecked_low_level_calls/0x3e013fc32a54c4c5b6991ba539dcd0ec4355c859.sol",
+ "ts": "2026-12-12T11:05:45",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "unchecked low-level call",
+  "lines": [
+   29
+  ],
+  "reason": "Command函数中使用call.value(msg.value)(data)进行底层调用，未检查调用返回值，若调用失败会导致资金永久锁定在合约中。"
+ },
+ "latency_s": 1.89,
+ "usage": {
+  "in": 488,
+  "out": 61
+ },
+ "cost_cny": null,
+ "peak_mult": 1.0
+}

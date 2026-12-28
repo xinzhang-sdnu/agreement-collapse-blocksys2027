@@ -1,0 +1,29 @@
+{
+ "model_key": "moonshot/kimi-k2.6",
+ "file": "data/wild_inject/owner_only/0xc6e9292aca1d29808817f189101d718f965155d7.sol",
+ "ts": "2026-12-23T19:07:56",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "denial of service",
+  "lines": [
+   107,
+   108,
+   109,
+   110,
+   111
+  ],
+  "reason": "multisend函数中如果某个transfer失败会无限循环，因为i仅在transfer成功时才自增，导致gas耗尽交易回滚，无法完成后续转账；同时dests和values数组长度未校验可能越界访问。"
+ },
+ "latency_s": 2.87,
+ "usage": {
+  "in": 601,
+  "out": 89
+ },
+ "cost_cny": 0.00631,
+ "peak_mult": 1.0
+}

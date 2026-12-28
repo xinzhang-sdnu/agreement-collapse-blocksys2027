@@ -1,0 +1,25 @@
+{
+ "model_key": "ark/doubao-seed-2-1-lite-THINKING",
+ "file": "data/main/curated/denial_of_service/auction.sol",
+ "ts": "2026-12-17T13:42:53",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "denial_of_service",
+  "lines": [
+   23
+  ],
+  "reason": "合约在处理新出价时强制向原中标人推送退款，若原中标人为fallback函数始终拒绝接收ETH的合约，send调用返回false会触发交易回滚，导致后续所有出价操作均无法执行，造成拒绝服务。"
+ },
+ "latency_s": 14.51,
+ "usage": {
+  "in": 511,
+  "out": 1262
+ },
+ "cost_cny": 0.003816,
+ "peak_mult": 1.0
+}

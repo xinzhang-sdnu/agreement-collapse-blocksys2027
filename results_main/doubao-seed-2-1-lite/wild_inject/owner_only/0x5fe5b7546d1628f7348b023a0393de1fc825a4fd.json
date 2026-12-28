@@ -1,0 +1,27 @@
+{
+ "model_key": "ark/doubao-seed-2-1-lite-260915",
+ "file": "data/wild_inject/owner_only/0x5fe5b7546d1628f7348b023a0393de1fc825a4fd.sol",
+ "ts": "2026-12-23T19:18:51",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "weak randomness",
+  "lines": [
+   70,
+   108,
+   130
+  ],
+  "reason": "随机数生成依赖可预测的链上公开变量（区块号、难度、时间戳、gas限制），且种子privSeed初始值固定为1，攻击者可预测随机结果，操纵赌局输赢。"
+ },
+ "latency_s": 4.09,
+ "usage": {
+  "in": 1580,
+  "out": 82
+ },
+ "cost_cny": 0.001485,
+ "peak_mult": 1.0
+}

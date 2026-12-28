@@ -1,0 +1,53 @@
+{
+ "model_key": "dashscope/qwen3.8-flash",
+ "file": "data/main/solidifi/tx_origin/buggy_43.sol",
+ "ts": "2026-12-14T06:25:39",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "tx_origin",
+  "lines": [
+   11,
+   22,
+   32,
+   37,
+   42,
+   55,
+   65,
+   76,
+   86,
+   96,
+   106,
+   114,
+   122,
+   129,
+   170,
+   197,
+   235,
+   241,
+   253,
+   263,
+   274,
+   299,
+   307,
+   315,
+   328,
+   359,
+   373,
+   384,
+   396
+  ],
+  "reason": "合约多个公开资金转移函数仅使用可任意传入的 tx.origin 做鉴权，攻击者可直接调用并转移合约余额。"
+ },
+ "latency_s": 81.41,
+ "usage": {
+  "in": 3348,
+  "out": 12087
+ },
+ "cost_cny": 0.035313,
+ "peak_mult": 1.0
+}

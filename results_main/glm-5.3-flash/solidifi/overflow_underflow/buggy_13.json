@@ -1,0 +1,42 @@
+{
+ "model_key": "zhipu/glm-5.3-flash",
+ "file": "data/main/solidifi/overflow_underflow/buggy_13.sol",
+ "ts": "2026-12-13T21:20:07",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "integer overflow/underflow",
+  "lines": [
+   15,
+   26,
+   27,
+   42,
+   47,
+   54,
+   61,
+   69,
+   96,
+   97,
+   125,
+   126,
+   145,
+   165,
+   184,
+   207,
+   226,
+   249
+  ],
+  "reason": "合约存在多处整数溢出/下溢漏洞：transfer_intou38/14/30 在 require 中先做无符号减法再判断导致下溢恒成立、可超额转出代币，increaseLockTime 的 += 可溢出绕过时间锁提款，另有多个 uint8 加减溢出/下移的漏洞函数。"
+ },
+ "latency_s": 91.72,
+ "usage": {
+  "in": 2494,
+  "out": 8172
+ },
+ "cost_cny": 0.024877,
+ "peak_mult": 1.0
+}

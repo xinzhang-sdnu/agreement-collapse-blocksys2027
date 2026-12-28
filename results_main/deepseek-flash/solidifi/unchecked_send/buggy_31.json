@@ -1,0 +1,54 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/main/solidifi/unchecked_send/buggy_31.sol",
+ "ts": "2026-12-13T21:48:22",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "access_control",
+  "lines": [
+   95,
+   96,
+   99,
+   100,
+   110,
+   111,
+   119,
+   120,
+   136,
+   137,
+   146,
+   147,
+   157,
+   158,
+   175,
+   176,
+   184,
+   185,
+   204,
+   205,
+   207,
+   208,
+   211,
+   212,
+   219,
+   220,
+   241,
+   242,
+   249,
+   250
+  ],
+  "reason": "多个 public payable 的 bug_unchk_send* 函数没有权限控制，任何人都能调用并把合约中的 1 ether 转给自己。"
+ },
+ "latency_s": 19.13,
+ "usage": {
+  "in": 2409,
+  "out": 5866
+ },
+ "cost_cny": 0.025873,
+ "peak_mult": 1.0
+}

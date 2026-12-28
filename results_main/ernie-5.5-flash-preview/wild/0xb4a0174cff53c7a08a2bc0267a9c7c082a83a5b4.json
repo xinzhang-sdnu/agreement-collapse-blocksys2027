@@ -1,0 +1,23 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/wild_raw/0xb4a0174cff53c7a08a2bc0267a9c7c082a83a5b4.sol",
+ "ts": "2026-12-15T12:40:34",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": false,
+  "type": null,
+  "lines": [],
+  "reason": "该合约为广泛部署的 BokkyPooBah 标准 ERC20 模板，全程使用 SafeMath 防溢出、transfer/transferFrom 均先改状态无外部调用、approveAndCall 先设授权再回调且两步转移所有权，未发现可利用漏洞。"
+ },
+ "latency_s": 6.07,
+ "usage": {
+  "in": 1735,
+  "out": 1340
+ },
+ "cost_cny": 0.01419,
+ "peak_mult": 1.0
+}

@@ -1,0 +1,23 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/wild_inject/owner_only/0xc6e9292aca1d29808817f189101d718f965155d7.sol",
+ "ts": "2026-12-23T19:24:11",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": false,
+  "type": null,
+  "lines": [],
+  "reason": "唯一的状态变更函数 multisend 受 onlyOwner 保护，外部账户无法触发重入或越界/死循环等异常，合约不存在可利用漏洞。"
+ },
+ "latency_s": 3.74,
+ "usage": {
+  "in": 669,
+  "out": 343
+ },
+ "cost_cny": 0.002041,
+ "peak_mult": 1.0
+}

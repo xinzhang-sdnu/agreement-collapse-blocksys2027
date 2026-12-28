@@ -1,0 +1,28 @@
+{
+ "model_key": "ark/doubao-seed-2-1-lite-THINKING",
+ "file": "data/main/curated/unchecked_low_level_calls/0x70f9eddb3931491aab1aeafbc1e7f1ca2a012db4.sol",
+ "ts": "2026-12-17T14:49:40",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "unchecked_calls",
+  "lines": [
+   17,
+   18,
+   23,
+   29
+  ],
+  "reason": "合约存在多处安全漏洞，Command函数中未检查低级别call的返回值存在调用失败不回滚、重入风险，withdraw函数硬编码地址可直接篡夺Owner权限转走全部资金，GetHoneyFromJar函数逻辑错误导致用户转入资金被Owner侵占。"
+ },
+ "latency_s": 104.78,
+ "usage": {
+  "in": 585,
+  "out": 9402
+ },
+ "cost_cny": 0.025853,
+ "peak_mult": 1.0
+}

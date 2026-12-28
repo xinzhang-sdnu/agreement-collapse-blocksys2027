@@ -1,0 +1,25 @@
+{
+ "model_key": "zhipu/glm-5.3-flash",
+ "file": "data/main/curated/bad_randomness/old_blockhash.sol",
+ "ts": "2026-12-12T10:56:15",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "weak randomness",
+  "lines": [
+   35
+  ],
+  "reason": "使用 blockhash 作为随机来源，且超过256个区块后返回0，攻击者可等待256个区块后猜测0获取奖金。"
+ },
+ "latency_s": 9.54,
+ "usage": {
+  "in": 416,
+  "out": 685
+ },
+ "cost_cny": 0.002251,
+ "peak_mult": 1.0
+}

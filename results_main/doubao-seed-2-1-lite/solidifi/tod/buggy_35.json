@@ -1,0 +1,27 @@
+{
+ "model_key": "ark/doubao-seed-2-1-lite-260915",
+ "file": "data/main/solidifi/tod/buggy_35.sol",
+ "ts": "2026-12-14T04:56:53",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   439,
+   461,
+   540
+  ],
+  "reason": "withdraw、withdrawTradingFeeOwner等函数先更新余额再发起外部转账，未使用检查-生效-交互模式，存在重入攻击风险。"
+ },
+ "latency_s": 122.57,
+ "usage": {
+  "in": 8684,
+  "out": 72
+ },
+ "cost_cny": null,
+ "peak_mult": 1.0
+}

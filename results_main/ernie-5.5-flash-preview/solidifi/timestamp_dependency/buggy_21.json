@@ -1,0 +1,28 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/main/solidifi/timestamp_dependency/buggy_21.sol",
+ "ts": "2026-12-13T20:57:09",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   249,
+   250,
+   257,
+   258
+  ],
+  "reason": "withdraw函数在msg.sender.transfer和Token.transfer外部调用之后才更新userDetails余额，违反checks-effects-interactions模式，存在重入漏洞"
+ },
+ "latency_s": 13.73,
+ "usage": {
+  "in": 5049,
+  "out": 4622
+ },
+ "cost_cny": 0.047074,
+ "peak_mult": 1.0
+}

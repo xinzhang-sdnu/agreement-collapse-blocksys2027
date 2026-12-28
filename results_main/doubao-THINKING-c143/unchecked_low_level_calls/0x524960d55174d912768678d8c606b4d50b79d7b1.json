@@ -1,0 +1,25 @@
+{
+ "model_key": "ark/doubao-seed-2-1-lite-THINKING",
+ "file": "data/main/curated/unchecked_low_level_calls/0x524960d55174d912768678d8c606b4d50b79d7b1.sol",
+ "ts": "2026-12-17T14:44:18",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "unchecked_low_level_call",
+  "lines": [
+   21
+  ],
+  "reason": "合约第21行对目标合约的低级call调用未校验返回值，调用失败时不会中断执行流程，可能导致业务逻辑不符合预期"
+ },
+ "latency_s": 23.04,
+ "usage": {
+  "in": 532,
+  "out": 1934
+ },
+ "cost_cny": 0.005647,
+ "peak_mult": 1.0
+}

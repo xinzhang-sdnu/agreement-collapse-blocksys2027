@@ -1,0 +1,25 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/wild_truth73/0x30cc0e266cf33b8eac6a99cbd98e39b890cfd69b.sol",
+ "ts": "2026-12-23T15:04:48",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "race condition",
+  "lines": [
+   63
+  ],
+  "reason": "approve 函数直接覆盖授权额度而未先清零，存在 ERC20 授权竞态条件，攻击者可在额度下调前 frontrun 使被授权方重复花费超出预期的代币"
+ },
+ "latency_s": 32.37,
+ "usage": {
+  "in": 1773,
+  "out": 9103
+ },
+ "cost_cny": 0.07637,
+ "peak_mult": 1.0
+}

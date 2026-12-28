@@ -1,0 +1,56 @@
+{
+ "contract": "0xa1997e5476538e841cdf0a5d0990bf09a4932675",
+ "solc": "0.4.24",
+ "state": "ok",
+ "issues": [
+  {
+   "severity": "High",
+   "title": "Integer Arithmetic Bugs",
+   "swc-id": "101",
+   "function": "constructor",
+   "lineno": 50
+  },
+  {
+   "severity": "Medium",
+   "title": "Exception State",
+   "swc-id": "110",
+   "function": "validplayers(uint256)",
+   "lineno": 20
+  },
+  {
+   "severity": "Low",
+   "title": "Dependence on tx.origin",
+   "swc-id": "115",
+   "function": "changemem(uint256,bytes32)",
+   "lineno": 35
+  },
+  {
+   "severity": "Low",
+   "title": "Dependence on tx.origin",
+   "swc-id": "115",
+   "function": "changemem(uint256,bytes32)",
+   "lineno": 65
+  },
+  {
+   "severity": "Low",
+   "title": "Dependence on tx.origin",
+   "swc-id": "115",
+   "function": "buy(uint256,bytes32)",
+   "lineno": 35
+  },
+  {
+   "severity": "Low",
+   "title": "Dependence on predictable environment variable",
+   "swc-id": "116",
+   "function": "buy(uint256,bytes32)",
+   "lineno": 118
+  },
+  {
+   "severity": "Low",
+   "title": "Dependence on predictable environment variable",
+   "swc-id": "116",
+   "function": "buy(uint256,bytes32)",
+   "lineno": 128
+  }
+ ]
+}

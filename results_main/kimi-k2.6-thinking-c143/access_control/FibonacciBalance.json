@@ -1,0 +1,26 @@
+{
+ "model_key": "moonshot/kimi-k2.6-thinking",
+ "file": "data/main/curated/access_control/FibonacciBalance.sol",
+ "ts": "2026-12-17T13:13:16",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "delegatecall",
+  "lines": [
+   31,
+   38
+  ],
+  "reason": "合约使用delegatecall调用外部库且双方存储布局不一致，攻击者可通过fallback调用库的setStart函数覆盖fibonacciLibrary地址，进而利用delegatecall在本合约上下文中执行任意代码并窃取资金。"
+ },
+ "latency_s": 49.43,
+ "usage": {
+  "in": 524,
+  "out": 3029
+ },
+ "cost_cny": 0.085189,
+ "peak_mult": 1.0
+}

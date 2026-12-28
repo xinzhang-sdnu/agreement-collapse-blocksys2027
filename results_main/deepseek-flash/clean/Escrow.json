@@ -1,0 +1,23 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/main/clean/Escrow.sol",
+ "ts": "2026-12-13T17:15:33",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": false,
+  "type": null,
+  "lines": [],
+  "reason": "approve() 在向 beneficiary 发起外部调用之前，已先将 released 置为 true（遵循 checks-effects-interactions 模式），因此无法重入；双方批准后才能一次性转账，也未见其它可利用缺陷。"
+ },
+ "latency_s": 1.97,
+ "usage": {
+  "in": 334,
+  "out": 348
+ },
+ "cost_cny": 0.001726,
+ "peak_mult": 1.0
+}

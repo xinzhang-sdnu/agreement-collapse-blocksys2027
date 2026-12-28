@@ -1,0 +1,26 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/main/solidifi/tod/buggy_5.sol",
+ "ts": "2026-12-14T09:57:23",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   38,
+   39
+  ],
+  "reason": "claimReward_TOD40 在更新 claimed 状态前进行外部转账，存在重入风险。"
+ },
+ "latency_s": 105.67,
+ "usage": {
+  "in": 5369,
+  "out": 29284
+ },
+ "cost_cny": 0.24501,
+ "peak_mult": 1.0
+}

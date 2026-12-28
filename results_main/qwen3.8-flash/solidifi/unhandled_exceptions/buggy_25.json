@@ -1,0 +1,42 @@
+{
+ "model_key": "dashscope/qwen3.8-flash",
+ "file": "data/main/solidifi/unhandled_exceptions/buggy_25.sol",
+ "ts": "2026-12-14T10:01:51",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "unchecked_external_call",
+  "lines": [
+   14,
+   42,
+   61,
+   73,
+   79,
+   91,
+   95,
+   107,
+   111,
+   120,
+   129,
+   147,
+   216,
+   253,
+   285,
+   294,
+   301,
+   311
+  ],
+  "reason": "合约多处使用 send/call.value 进行外部转账但未检查或忽略返回值，转账失败时仍可能更新状态或继续执行，造成资金丢失或状态不一致。"
+ },
+ "latency_s": 89.56,
+ "usage": {
+  "in": 3760,
+  "out": 8996
+ },
+ "cost_cny": 0.027297,
+ "peak_mult": 1.0
+}

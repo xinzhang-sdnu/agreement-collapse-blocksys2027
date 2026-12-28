@@ -1,0 +1,30 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/main/solidifi/timestamp_dependency/buggy_19.sol",
+ "ts": "2026-12-13T20:55:04",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "timestamp dependence",
+  "lines": [
+   149,
+   168,
+   191,
+   243,
+   267,
+   291
+  ],
+  "reason": "使用区块时间戳取模决定奖金归属，时间戳可预测且可被矿工操纵，导致可被任意触发。"
+ },
+ "latency_s": 73.64,
+ "usage": {
+  "in": 3137,
+  "out": 21121
+ },
+ "cost_cny": 0.175242,
+ "peak_mult": 1.0
+}

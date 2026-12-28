@@ -1,0 +1,25 @@
+{
+ "model_key": "ark/doubao-seed-2-1-lite-THINKING",
+ "file": "data/main/curated/reentrancy/reentrance.sol",
+ "ts": "2026-12-17T14:09:28",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   24
+  ],
+  "reason": "withdraw函数先向调用者转账，之后才扣减用户账户余额，攻击者可通过恶意合约的fallback函数反复重入withdraw方法，窃取合约内的资金。"
+ },
+ "latency_s": 7.95,
+ "usage": {
+  "in": 516,
+  "out": 505
+ },
+ "cost_cny": 0.001776,
+ "peak_mult": 1.0
+}

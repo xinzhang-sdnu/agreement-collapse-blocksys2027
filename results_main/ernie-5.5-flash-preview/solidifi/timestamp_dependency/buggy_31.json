@@ -1,0 +1,39 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/main/solidifi/timestamp_dependency/buggy_31.sol",
+ "ts": "2026-12-13T21:04:18",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "timestamp",
+  "lines": [
+   125,
+   127,
+   128,
+   129,
+   130,
+   163,
+   165,
+   166,
+   167,
+   168,
+   240,
+   242,
+   243,
+   244,
+   245
+  ],
+  "reason": "多个 bug_tmstmp 函数将 pastBlockTime 声明为局部变量导致每块限制失效，且在 block.timestamp 可预测或可操纵时任何人都能调用并转走合约全部余额。"
+ },
+ "latency_s": 56.91,
+ "usage": {
+  "in": 2792,
+  "out": 14199
+ },
+ "cost_cny": 0.119176,
+ "peak_mult": 1.0
+}

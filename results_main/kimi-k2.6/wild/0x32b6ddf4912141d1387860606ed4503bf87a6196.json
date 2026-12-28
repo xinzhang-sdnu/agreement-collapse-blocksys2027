@@ -1,0 +1,28 @@
+{
+ "model_key": "moonshot/kimi-k2.6",
+ "file": "data/wild_raw/0x32b6ddf4912141d1387860606ed4503bf87a6196.sol",
+ "ts": "2026-12-15T11:56:32",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "approve race condition / front-running",
+  "lines": [
+   115,
+   116,
+   117,
+   118
+  ],
+  "reason": "approve函数未先清零再设置新值，存在经典的ERC20 approve双花攻击漏洞：用户A授权用户B额度为N，后改为M时，B可在交易被打包前抢先消费N额度再消费M额度，导致实际消费N+M"
+ },
+ "latency_s": 3.22,
+ "usage": {
+  "in": 1240,
+  "out": 91
+ },
+ "cost_cny": 0.010517,
+ "peak_mult": 1.0
+}

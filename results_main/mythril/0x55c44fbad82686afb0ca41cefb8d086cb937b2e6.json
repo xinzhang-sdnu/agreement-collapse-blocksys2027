@@ -1,0 +1,133 @@
+{
+ "contract": "0x55c44fbad82686afb0ca41cefb8d086cb937b2e6",
+ "solc": "0.4.11",
+ "state": "ok",
+ "issues": [
+  {
+   "severity": "Medium",
+   "title": "Exception State",
+   "swc-id": "110",
+   "function": "constructor",
+   "lineno": 12
+  },
+  {
+   "severity": "Medium",
+   "title": "Exception State",
+   "swc-id": "110",
+   "function": "constructor",
+   "lineno": 53
+  },
+  {
+   "severity": "Medium",
+   "title": "Exception State",
+   "swc-id": "110",
+   "function": "acceptOwnership()",
+   "lineno": 27
+  },
+  {
+   "severity": "Medium",
+   "title": "Exception State",
+   "swc-id": "110",
+   "function": "claimTokens(address,address)",
+   "lineno": 37
+  },
+  {
+   "severity": "Low",
+   "title": "Dependence on predictable environment variable",
+   "swc-id": "116",
+   "function": "fallback",
+   "lineno": 65
+  },
+  {
+   "severity": "Low",
+   "title": "Dependence on predictable environment variable",
+   "swc-id": "116",
+   "function": "fallback",
+   "lineno": 65
+  },
+  {
+   "severity": "High",
+   "title": "Integer Arithmetic Bugs",
+   "swc-id": "101",
+   "function": "fallback",
+   "lineno": 68
+  },
+  {
+   "severity": "Medium",
+   "title": "Exception State",
+   "swc-id": "110",
+   "function": "deadline()",
+   "lineno": 49
+  },
+  {
+   "severity": "Medium",
+   "title": "Exception State",
+   "swc-id": "110",
+   "function": "claimTokens(address,address)",
+   "lineno": 37
+  },
+  {
+   "severity": "Low",
+   "title": "External Call To User-Supplied Address",
+   "swc-id": "107",
+   "function": "claimTokens(address,address)",
+   "lineno": 39
+  },
+  {
+   "severity": "Low",
+   "title": "External Call To User-Supplied Address",
+   "swc-id": "107",
+   "function": "claimTokens(address,address)",
+   "lineno": 40
+  },
+  {
+   "severity": "Low",
+   "title": "Multiple Calls in a Single Transaction",
+   "swc-id": "113",
+   "function": "claimTokens(address,address)",
+   "lineno": 40
+  },
+  {
+   "severity": "Low",
+   "title": "Dependence on predictable environment variable",
+   "swc-id": "116",
+   "function": "withdraw()",
+   "lineno": 73
+  },
+  {
+   "severity": "Medium",
+   "title": "Exception State",
+   "swc-id": "110",
+   "function": "claimTokens(address,address)",
+   "lineno": 37
+  },
+  {
+   "severity": "Low",
+   "title": "External Call To User-Supplied Address",
+   "swc-id": "107",
+   "function": "claimTokens(address,address)",
+   "lineno": 39
+  },
+  {
+   "severity": "Low",
+   "title": "External Call To User-Supplied Address",
+   "swc-id": "107",
+   "function": "claimTokens(address,address)",
+   "lineno": 40
+  },
+  {
+   "severity": "Low",
+   "title": "Multiple Calls in a Single Transaction",
+   "swc-id": "113",
+   "function": "claimTokens(address,address)",
+   "lineno": 40
+  },
+  {
+   "severity": "Low",
+   "title": "Dependence on predictable environment variable",
+   "swc-id": "116",
+   "function": "setStartTime(uint256,uint256)",
+   "lineno": 81
+  }
+ ]
+}

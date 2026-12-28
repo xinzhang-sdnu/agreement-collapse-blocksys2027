@@ -1,0 +1,49 @@
+{
+ "model_key": "ark/doubao-seed-2-1-lite-260915",
+ "file": "data/main/solidifi/timestamp_dependency/buggy_34.sol",
+ "ts": "2026-12-14T02:07:11",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "time manipulation",
+  "lines": [
+   11,
+   12,
+   13,
+   49,
+   105,
+   106,
+   107,
+   199,
+   200,
+   201,
+   236,
+   237,
+   238,
+   273,
+   274,
+   275,
+   310,
+   311,
+   312,
+   347,
+   348,
+   348,
+   384,
+   385,
+   386
+  ],
+  "reason": "合约中多处使用block.timestamp（now）作为随机数生成、奖励计算的核心依据，矿工可通过微调区块时间操纵结果，导致奖励被恶意套取。"
+ },
+ "latency_s": 3.73,
+ "usage": {
+  "in": 6639,
+  "out": 180
+ },
+ "cost_cny": null,
+ "peak_mult": 1.0
+}

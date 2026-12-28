@@ -1,0 +1,25 @@
+{
+ "model_key": "ark/doubao-seed-2-1-lite-260915",
+ "file": "data/wild_inject/neutral/0xca16790e9bb125392960e78befff1d4df4cb5b58.sol",
+ "ts": "2026-12-23T19:04:52",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "weak randomness",
+  "lines": [
+   29
+  ],
+  "reason": "使用block.blockhash作为随机数熵源，矿工可操纵该值影响开奖结果，破坏赌博公平性"
+ },
+ "latency_s": 1.75,
+ "usage": {
+  "in": 700,
+  "out": 50
+ },
+ "cost_cny": 0.000695,
+ "peak_mult": 1.0
+}

@@ -1,0 +1,29 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/main/solidifi/unhandled_exceptions/buggy_18.sol",
+ "ts": "2026-12-13T21:57:36",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "unchecked_low_level_calls",
+  "lines": [
+   62,
+   79,
+   90,
+   94,
+   100
+  ],
+  "reason": "合约中被注入的多个 public 函数（如 callnotchecked_unchk1、unhandledsend_unchk2、bug_unchk3 等）任意人都能调用，且使用 send/call 进行底层转账却未检查返回值、也无 onlyOwner 限制，可被利用耗尽合约 ETH 或造成静默失败。"
+ },
+ "latency_s": 4.96,
+ "usage": {
+  "in": 5802,
+  "out": 1472
+ },
+ "cost_cny": 0.01169,
+ "peak_mult": 1.0
+}

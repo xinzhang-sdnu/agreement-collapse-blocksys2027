@@ -1,0 +1,38 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/main/solidifi/reentrancy/buggy_50.sol",
+ "ts": "2026-12-13T20:46:18",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   24,
+   26,
+   43,
+   45,
+   88,
+   91,
+   119,
+   123,
+   242,
+   244,
+   310,
+   314,
+   338,
+   342
+  ],
+  "reason": "多处 withdrawFunds、withdrawBalance 等函数先用 call.value 向 msg.sender 转账，之后才扣减或清零余额，攻击合约可在 fallback 中重复进入以反复提款。"
+ },
+ "latency_s": 22.84,
+ "usage": {
+  "in": 3018,
+  "out": 6735
+ },
+ "cost_cny": 0.059916,
+ "peak_mult": 1.0
+}

@@ -1,0 +1,23 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/main/clean/PiggyBank.sol",
+ "ts": "2026-12-13T17:17:40",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": false,
+  "type": null,
+  "lines": [],
+  "reason": "withdrawAll 仅允许 owner 调用，且在外部调用前已按余额取值并受 require(sent) 检查，重入时合约余额已为 0，不存在可利用的重入或权限漏洞。"
+ },
+ "latency_s": 1.91,
+ "usage": {
+  "in": 253,
+  "out": 281
+ },
+ "cost_cny": 0.001377,
+ "peak_mult": 1.0
+}

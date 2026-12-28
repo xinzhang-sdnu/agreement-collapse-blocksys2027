@@ -1,0 +1,25 @@
+{
+ "model_key": "ark/doubao-seed-2-1-lite-260915",
+ "file": "data/wild_raw/0x5f27ea7a819b452c0e49114563c26f509491f21e.sol",
+ "ts": "2026-12-15T12:12:21",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "signature malleability",
+  "lines": [
+   453
+  ],
+  "reason": "enableSweep函数中ecrecover未校验v值的合法性，存在签名延展性漏洞，攻击者可构造同一签名的不同变体重复执行sweep操作"
+ },
+ "latency_s": 243.88,
+ "usage": {
+  "in": 5644,
+  "out": 62
+ },
+ "cost_cny": null,
+ "peak_mult": 1.0
+}

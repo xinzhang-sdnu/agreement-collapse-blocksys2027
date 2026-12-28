@@ -1,0 +1,23 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/wild_raw/0xa88146aed78cba4a98eb7f6c25158587a9e49544.sol",
+ "ts": "2026-12-15T12:36:17",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": false,
+  "type": null,
+  "lines": [],
+  "reason": "合约关键函数均有 onlyOwner 或 onlyOraclize 限制，转账前检查余额和返回值，未发现明显可利用漏洞。"
+ },
+ "latency_s": 76.78,
+ "usage": {
+  "in": 3687,
+  "out": 15782
+ },
+ "cost_cny": 0.13363,
+ "peak_mult": 1.0
+}

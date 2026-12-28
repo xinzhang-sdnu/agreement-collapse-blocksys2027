@@ -1,0 +1,25 @@
+{
+ "model_key": "moonshot/kimi-k2.6",
+ "file": "data/main/solidifi/timestamp_dependency/buggy_29.sol",
+ "ts": "2026-12-13T21:55:11",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   297
+  ],
+  "reason": "buyRaffle函数中先执行listing.seller.transfer(amountToPay)外部转账，再执行raffleContract.transferFrom代币转移，且使用存储指针修改listing状态，存在重入攻击风险；同时合约中多个函数使用now/block.timestamp依赖和可预测的随机数模式存在额外漏洞。"
+ },
+ "latency_s": 2.93,
+ "usage": {
+  "in": 3522,
+  "out": 91
+ },
+ "cost_cny": 0.02535,
+ "peak_mult": 1.0
+}

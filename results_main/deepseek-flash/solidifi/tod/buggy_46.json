@@ -1,0 +1,26 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/main/solidifi/tod/buggy_46.sol",
+ "ts": "2026-12-13T21:20:31",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "access_control",
+  "lines": [
+   45,
+   58
+  ],
+  "reason": "SetFileExistenceProof 未校验调用者，任何人可伪造任意地址的文件存在证明"
+ },
+ "latency_s": 87.41,
+ "usage": {
+  "in": 1896,
+  "out": 23010
+ },
+ "cost_cny": 0.093936,
+ "peak_mult": 1.0
+}

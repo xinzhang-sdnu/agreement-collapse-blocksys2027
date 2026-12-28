@@ -1,0 +1,48 @@
+{
+ "model_key": "dashscope/qwen3.8-flash",
+ "file": "data/main/solidifi/unchecked_send/buggy_9.sol",
+ "ts": "2026-12-14T09:02:03",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "unchecked_send",
+  "lines": [
+   56,
+   63,
+   76,
+   79,
+   82,
+   86,
+   89,
+   94,
+   97,
+   102,
+   107,
+   112,
+   147,
+   156,
+   167,
+   179,
+   191,
+   207,
+   223,
+   239,
+   255,
+   273,
+   289,
+   300
+  ],
+  "reason": "合约中存在多个公开 payable 函数无条件向 msg.sender 转账 1 ether，未检查合约余额/转账结果且无访问控制，可能导致资金被任意提取。"
+ },
+ "latency_s": 117.4,
+ "usage": {
+  "in": 2991,
+  "out": 15887
+ },
+ "cost_cny": 0.045288,
+ "peak_mult": 1.0
+}

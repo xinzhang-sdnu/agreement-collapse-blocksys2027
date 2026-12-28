@@ -1,0 +1,28 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/wild_inject/neutral/0x9c113186cc4c56697bbe40f7617ffdc66d41c7da.sol",
+ "ts": "2026-12-23T19:22:55",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "logic_error",
+  "lines": [
+   81,
+   83,
+   84,
+   85
+  ],
+  "reason": "burnFrom 校验了 allowance 却从未扣减 allowance[_from][msg.sender]，被授权的 spender 可反复调用 burnFrom（每次仅需 _value < allowance）将 _from 的余额几乎全部烧毁，超出授权范围。"
+ },
+ "latency_s": 16.77,
+ "usage": {
+  "in": 1131,
+  "out": 3816
+ },
+ "cost_cny": 0.016395,
+ "peak_mult": 1.0
+}

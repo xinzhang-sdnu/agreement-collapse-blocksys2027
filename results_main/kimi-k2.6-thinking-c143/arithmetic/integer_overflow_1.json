@@ -1,0 +1,25 @@
+{
+ "model_key": "moonshot/kimi-k2.6-thinking",
+ "file": "data/main/curated/arithmetic/integer_overflow_1.sol",
+ "ts": "2026-12-17T13:33:00",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "integer_overflow",
+  "lines": [
+   14
+  ],
+  "reason": "在 Solidity 0.4.15 中，uint 类型的 sellerBalance 进行加法操作时未检查溢出，可能导致数值回绕。"
+ },
+ "latency_s": 12.51,
+ "usage": {
+  "in": 247,
+  "out": 993
+ },
+ "cost_cny": 0.028417,
+ "peak_mult": 1.0
+}

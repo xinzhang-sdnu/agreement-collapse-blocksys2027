@@ -1,0 +1,26 @@
+{
+ "model_key": "dashscope/qwen3.8-flash",
+ "file": "data/wild_raw/0x8db8ad2888b338dc8ad715347821c24bbbcac5b0.sol",
+ "ts": "2026-12-15T13:51:35",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "integer_underflow",
+  "lines": [
+   96,
+   100
+  ],
+  "reason": "aidrop 未校验发送者余额且无 SafeMath，balances[msg.sender] -= _amount 会下溢导致任意增发/空投。"
+ },
+ "latency_s": 80.52,
+ "usage": {
+  "in": 1113,
+  "out": 7338
+ },
+ "cost_cny": 0.020703,
+ "peak_mult": 1.0
+}

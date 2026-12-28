@@ -1,0 +1,26 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/main/curated/front_running/odds_and_evens.sol",
+ "ts": "2026-12-12T09:40:08",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "front_running",
+  "lines": [
+   25,
+   28
+  ],
+  "reason": "攻击者可观察到第一个玩家提交的数字后抢跑提交相反奇偶性的数字，从而操纵胜负结果。"
+ },
+ "latency_s": 2.52,
+ "usage": {
+  "in": 460,
+  "out": 637
+ },
+ "cost_cny": 0.003008,
+ "peak_mult": 1.0
+}

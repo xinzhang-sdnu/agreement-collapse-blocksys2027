@@ -1,0 +1,28 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/wild_inject/owner_only/0x6a8d7d37870cfc7abf7a316412bab5ed9c3aba34.sol",
+ "ts": "2026-12-23T19:20:00",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "weak_randomness",
+  "lines": [
+   357,
+   361,
+   363,
+   371
+  ],
+  "reason": "rand() 仅用 block.blockhash(block.number-1) 等可预测数据，买入彩票者可离线预知中奖者，并可挑选中奖者正是自己的区块才提交；同时 awardPrizes/refund 用 transfer 向参与者数组中的任意地址付款，存在可重入风险。"
+ },
+ "latency_s": 32.71,
+ "usage": {
+  "in": 3639,
+  "out": 6006
+ },
+ "cost_cny": 0.027663,
+ "peak_mult": 1.0
+}

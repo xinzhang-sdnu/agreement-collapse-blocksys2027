@@ -1,0 +1,37 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/wild_inject/audit_safe/0x5fe5b7546d1628f7348b023a0393de1fc825a4fd.sol",
+ "ts": "2026-12-23T19:04:12",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "bad_randomness",
+  "lines": [
+   125,
+   127,
+   128,
+   129,
+   130,
+   131,
+   132,
+   134,
+   135,
+   71,
+   72,
+   108,
+   109
+  ],
+  "reason": "privSeed 存储在链上可读，而且随机数只依赖 block 属性加上可预测的线性种子，因此攻击者可以在同一交易中预测结果，并据此下注获利。"
+ },
+ "latency_s": 9.34,
+ "usage": {
+  "in": 1315,
+  "out": 1770
+ },
+ "cost_cny": 0.008395,
+ "peak_mult": 1.0
+}

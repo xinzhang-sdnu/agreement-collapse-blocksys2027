@@ -1,0 +1,49 @@
+{
+ "model_key": "ark/doubao-seed-2-1-lite-260915",
+ "file": "data/main/solidifi/overflow_underflow/buggy_41.sol",
+ "ts": "2026-12-13T20:58:43",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "integer overflow/underflow",
+  "lines": [
+   16,
+   22,
+   31,
+   32,
+   33,
+   40,
+   46,
+   52,
+   58,
+   64,
+   76,
+   77,
+   107,
+   108,
+   109,
+   130,
+   131,
+   132,
+   151,
+   164,
+   177,
+   190,
+   203,
+   226,
+   227
+  ],
+  "reason": "合约中存在多处未使用SafeMath库的整数运算，包括uint8类型的加减操作、转账时的余额校验与更新、锁时间增加操作，均可能发生整数溢出或下溢，导致逻辑错误或资产损失。"
+ },
+ "latency_s": 3.56,
+ "usage": {
+  "in": 2991,
+  "out": 188
+ },
+ "cost_cny": null,
+ "peak_mult": 1.0
+}

@@ -1,0 +1,23 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/wild_truth73/0x805843239516234361992e2c9898df5bae48f43c.sol",
+ "ts": "2026-12-23T15:54:22",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": false,
+  "type": null,
+  "lines": [],
+  "reason": "函数先校验 LEAD 转入成功再按等量转出 GOLD，无状态可被重入篡改，且地址在构造函数固定，未见可利用漏洞。"
+ },
+ "latency_s": 12.3,
+ "usage": {
+  "in": 477,
+  "out": 950
+ },
+ "cost_cny": 0.008554,
+ "peak_mult": 2.0
+}

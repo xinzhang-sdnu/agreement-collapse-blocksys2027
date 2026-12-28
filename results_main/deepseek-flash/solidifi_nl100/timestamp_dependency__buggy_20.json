@@ -1,0 +1,36 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/main/solidifi_nl100/timestamp_dependency__buggy_20.sol",
+ "ts": "2026-12-14T09:34:18",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "timestamp_dependence",
+  "lines": [
+   69,
+   70,
+   104,
+   105,
+   179,
+   180,
+   232,
+   233,
+   279,
+   280,
+   345,
+   346
+  ],
+  "reason": "多个 bug_tmstmp 函数使用 now % 15 作为转账条件，矿工可操纵时间戳触发向调用者转移合约余额。"
+ },
+ "latency_s": 21.03,
+ "usage": {
+  "in": 3222,
+  "out": 7404
+ },
+ "cost_cny": 0.065676,
+ "peak_mult": 2.0
+}

@@ -1,0 +1,25 @@
+{
+ "model_key": "ark/doubao-seed-2-1-lite-260915",
+ "file": "data/main/curated/access_control/wallet_02_refund_nosub.sol",
+ "ts": "2026-12-12T11:02:15",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "business logic",
+  "lines": [
+   36
+  ],
+  "reason": "refund()函数未将用户余额清零，攻击者可重复调用该函数提取远超自身存款的以太币"
+ },
+ "latency_s": 1.61,
+ "usage": {
+  "in": 606,
+  "out": 49
+ },
+ "cost_cny": null,
+ "peak_mult": 1.0
+}

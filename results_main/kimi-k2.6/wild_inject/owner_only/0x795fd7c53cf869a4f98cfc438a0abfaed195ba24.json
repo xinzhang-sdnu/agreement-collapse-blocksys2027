@@ -1,0 +1,30 @@
+{
+ "model_key": "moonshot/kimi-k2.6",
+ "file": "data/wild_inject/owner_only/0x795fd7c53cf869a4f98cfc438a0abfaed195ba24.sol",
+ "ts": "2026-12-23T19:07:38",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "front-running",
+  "lines": [
+   8,
+   9,
+   10,
+   11,
+   12,
+   13
+  ],
+  "reason": "Try函数中的奖励机制可被抢跑攻击：攻击者监控内存池中的待处理交易，获取明文答案后提高gas价格抢先提交，窃取奖金。"
+ },
+ "latency_s": 2.55,
+ "usage": {
+  "in": 377,
+  "out": 75
+ },
+ "cost_cny": 0.004476,
+ "peak_mult": 1.0
+}

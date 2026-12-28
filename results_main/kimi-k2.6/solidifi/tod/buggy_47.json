@@ -1,0 +1,25 @@
+{
+ "model_key": "moonshot/kimi-k2.6",
+ "file": "data/main/solidifi/tod/buggy_47.sol",
+ "ts": "2026-12-13T22:48:21",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "access control",
+  "lines": [
+   1
+  ],
+  "reason": "合约中包含大量TOD（Transaction Order Dependence）相关函数，如play_TODx/getReward_TODx和setReward_TODx/claimReward_TODx，这些函数存在严重的访问控制漏洞：owner_TODx变量未初始化导致任何人可通过setReward成为owner并转移资金，且claimReward中硬编码的guess条件可被轻易满足，导致资金被盗；此外transferFrom函数中allowed[from][to]的用法错误（应为allowed[from][msg.sender]），且invest函数中deposit.transfer存在重入风险，burn函数未检查调用者权限。"
+ },
+ "latency_s": 3.9,
+ "usage": {
+  "in": 5535,
+  "out": 148
+ },
+ "cost_cny": 0.039974,
+ "peak_mult": 1.0
+}

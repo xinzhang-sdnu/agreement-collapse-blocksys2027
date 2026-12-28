@@ -1,0 +1,25 @@
+{
+ "model_key": "zhipu/glm-5.3-flash",
+ "file": "data/main/curated/unchecked_low_level_calls/0xec329ffc97d75fe03428ae155fc7793431487f63.sol",
+ "ts": "2026-12-13T20:47:16",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "unchecked_low_level_calls",
+  "lines": [
+   30
+  ],
+  "reason": "execute函数中_dst.call.value(_value)(_data)的低级调用返回值未做检查，调用失败不会抛出异常，导致转账或外部操作静默失败且无法感知。"
+ },
+ "latency_s": 14.51,
+ "usage": {
+  "in": 1035,
+  "out": 1014
+ },
+ "cost_cny": 0.003667,
+ "peak_mult": 1.0
+}

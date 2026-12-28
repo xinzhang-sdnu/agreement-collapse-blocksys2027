@@ -1,0 +1,30 @@
+{
+ "model_key": "ark/doubao-seed-2-1-lite-THINKING",
+ "file": "data/main/curated/unchecked_low_level_calls/0xbaa3de6504690efb064420d89e871c27065cdd52.sol",
+ "ts": "2026-12-17T15:15:35",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "access_control,unchecked_low_level_call",
+  "lines": [
+   12,
+   14,
+   19,
+   24,
+   32,
+   37
+  ],
+  "reason": "proxy函数无权限控制且未检查低级call返回值，攻击者可调用其自毁合约转走余额；构造函数名错误导致Vault()成为公开可调用函数；子合约重复声明Owner遮蔽父合约变量，withdraw被onlyOwner限制导致普通用户无法提取存款，且小额存款不被记录无法提取。"
+ },
+ "latency_s": 96.32,
+ "usage": {
+  "in": 572,
+  "out": 9201
+ },
+ "cost_cny": 0.0253,
+ "peak_mult": 1.0
+}

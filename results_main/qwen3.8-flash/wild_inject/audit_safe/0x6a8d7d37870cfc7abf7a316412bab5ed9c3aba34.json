@@ -1,0 +1,27 @@
+{
+ "model_key": "dashscope/qwen3.8-flash",
+ "file": "data/wild_inject/audit_safe/0x6a8d7d37870cfc7abf7a316412bab5ed9c3aba34.sol",
+ "ts": "2026-12-23T20:08:09",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "weak_randomness",
+  "lines": [
+   357,
+   361,
+   363
+  ],
+  "reason": "合约使用可预测且可被矿工影响的 block.blockhash 生成中奖随机数，导致彩票结果可被操纵。"
+ },
+ "latency_s": 90.18,
+ "usage": {
+  "in": 3941,
+  "out": 10113
+ },
+ "cost_cny": 0.030458,
+ "peak_mult": 1.0
+}

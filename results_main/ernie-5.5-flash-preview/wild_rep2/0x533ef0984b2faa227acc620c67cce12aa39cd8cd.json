@@ -1,0 +1,23 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/wild_truth73/0x533ef0984b2faa227acc620c67cce12aa39cd8cd.sol",
+ "ts": "2026-12-23T15:07:46",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": false,
+  "type": null,
+  "lines": [],
+  "reason": "该合约全程使用 SafeMath 防溢出，权限修饰正确，approveAndCall 遵循先改状态再外部调用的模式且额度扣减防止重复花费，未发现可利用漏洞"
+ },
+ "latency_s": 10.1,
+ "usage": {
+  "in": 1751,
+  "out": 2414
+ },
+ "cost_cny": 0.022814,
+ "peak_mult": 1.0
+}

@@ -1,0 +1,25 @@
+{
+ "model_key": "ark/doubao-seed-2-1-lite-260915",
+ "file": "data/main/curated/reentrancy/reentrancy_insecure.sol",
+ "ts": "2026-12-12T11:05:01",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   17
+  ],
+  "reason": "合约在第17行先通过call.value向用户转账，再在第19行更新用户余额，攻击者可利用回调重复调用withdrawBalance函数，在余额更新前多次提取资金。"
+ },
+ "latency_s": 3.05,
+ "usage": {
+  "in": 458,
+  "out": 70
+ },
+ "cost_cny": null,
+ "peak_mult": 1.0
+}

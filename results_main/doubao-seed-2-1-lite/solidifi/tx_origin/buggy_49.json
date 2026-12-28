@@ -1,0 +1,33 @@
+{
+ "model_key": "ark/doubao-seed-2-1-lite-260915",
+ "file": "data/main/solidifi/tx_origin/buggy_49.sol",
+ "ts": "2026-12-14T06:49:53",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "tx.origin authentication",
+  "lines": [
+   9,
+   15,
+   22,
+   28,
+   40,
+   46,
+   60,
+   72,
+   86
+  ],
+  "reason": "合约多处使用tx.origin进行身份验证，若用户通过恶意合约发起交易，恶意合约可冒充用户身份调用这些函数，导致资金被盗。"
+ },
+ "latency_s": 2.65,
+ "usage": {
+  "in": 1206,
+  "out": 89
+ },
+ "cost_cny": null,
+ "peak_mult": 1.0
+}

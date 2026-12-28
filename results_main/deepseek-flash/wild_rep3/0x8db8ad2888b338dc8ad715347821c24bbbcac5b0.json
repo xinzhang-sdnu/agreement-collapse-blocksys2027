@@ -1,0 +1,28 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/wild_truth73/0x8db8ad2888b338dc8ad715347821c24bbbcac5b0.sol",
+ "ts": "2026-12-23T17:32:03",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "missing_access_control",
+  "lines": [
+   94,
+   98,
+   99,
+   100
+  ],
+  "reason": "aidrop 函数没有 onlyOwner 访问控制且未校验余额，任何人都可调用，首次迭代时 balances[msg.sender] -= _amount 会发生整数下溢变成极大值，从而可任意增发代币。"
+ },
+ "latency_s": 10.83,
+ "usage": {
+  "in": 1035,
+  "out": 1475
+ },
+ "cost_cny": 0.01387,
+ "peak_mult": 2.0
+}

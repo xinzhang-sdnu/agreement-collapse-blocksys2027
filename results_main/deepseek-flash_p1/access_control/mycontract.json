@@ -1,0 +1,25 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/main/curated/access_control/mycontract.sol",
+ "ts": "2026-12-12T09:37:42",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "access_control",
+  "lines": [
+   20
+  ],
+  "reason": "使用 tx.origin 进行授权可被钓鱼合约绕过，使攻击者能以 owner 身份调用并转走资金。"
+ },
+ "latency_s": 1.47,
+ "usage": {
+  "in": 281,
+  "out": 321
+ },
+ "cost_cny": 0.001565,
+ "peak_mult": 1.0
+}

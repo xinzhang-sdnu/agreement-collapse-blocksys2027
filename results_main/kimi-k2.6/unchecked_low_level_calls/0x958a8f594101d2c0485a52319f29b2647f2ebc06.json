@@ -1,0 +1,25 @@
+{
+ "model_key": "moonshot/kimi-k2.6",
+ "file": "data/main/curated/unchecked_low_level_calls/0x958a8f594101d2c0485a52319f29b2647f2ebc06.sol",
+ "ts": "2026-12-13T15:20:06",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "unchecked_low_level_calls",
+  "lines": [
+   55
+  ],
+  "reason": "execute函数使用低级别call但未检查返回值，且该函数允许owner向任意地址发送任意数据和ETH，结合owner可被转移，存在严重安全风险"
+ },
+ "latency_s": 2.33,
+ "usage": {
+  "in": 1054,
+  "out": 60
+ },
+ "cost_cny": 0.008471,
+ "peak_mult": 1.0
+}

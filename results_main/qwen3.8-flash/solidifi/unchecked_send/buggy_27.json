@@ -1,0 +1,56 @@
+{
+ "model_key": "dashscope/qwen3.8-flash",
+ "file": "data/main/solidifi/unchecked_send/buggy_27.sol",
+ "ts": "2026-12-14T07:35:33",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "unchecked_send",
+  "lines": [
+   55,
+   63,
+   78,
+   95,
+   101,
+   107,
+   113,
+   130,
+   133,
+   136,
+   139,
+   150,
+   156,
+   162,
+   168,
+   176,
+   183,
+   242,
+   250,
+   259,
+   317,
+   326,
+   335,
+   343,
+   349,
+   359,
+   367,
+   375,
+   382,
+   389,
+   396,
+   403
+  ],
+  "reason": "合约中存在多个无权限保护的 payable 函数直接向 msg.sender 发送 1 ether，若合约持有 ETH 可被任意用户提取。"
+ },
+ "latency_s": 99.08,
+ "usage": {
+  "in": 3688,
+  "out": 14122
+ },
+ "cost_cny": 0.04108,
+ "peak_mult": 1.0
+}

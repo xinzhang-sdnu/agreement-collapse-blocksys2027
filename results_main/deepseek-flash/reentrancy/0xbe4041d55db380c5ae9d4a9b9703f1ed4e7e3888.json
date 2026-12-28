@@ -1,0 +1,26 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/main/curated/reentrancy/0xbe4041d55db380c5ae9d4a9b9703f1ed4e7e3888.sol",
+ "ts": "2026-12-12T09:41:30",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   63,
+   65
+  ],
+  "reason": "Collect 中先通过 msg.sender.call.value(_am)() 向外部调用，随后才扣减 acc.balance，攻击者可重入重复提款。"
+ },
+ "latency_s": 2.92,
+ "usage": {
+  "in": 635,
+  "out": 917
+ },
+ "cost_cny": 0.004303,
+ "peak_mult": 1.0
+}

@@ -1,0 +1,29 @@
+{
+ "model_key": "ark/doubao-seed-2-1-lite-260915",
+ "file": "data/main/curated/denial_of_service/dos_number.sol",
+ "ts": "2026-12-12T11:03:27",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "denial of service (gas limit)",
+  "lines": [
+   18,
+   19,
+   20,
+   21,
+   22
+  ],
+  "reason": "insertNnumbers函数的循环次数由用户传入的numbers参数控制，当numbers过大时会超出区块gas限制，导致交易执行失败，存在拒绝服务漏洞。"
+ },
+ "latency_s": 2.18,
+ "usage": {
+  "in": 600,
+  "out": 82
+ },
+ "cost_cny": null,
+ "peak_mult": 1.0
+}

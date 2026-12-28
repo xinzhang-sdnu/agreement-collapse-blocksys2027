@@ -1,0 +1,30 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/main/solidifi_nl100/timestamp_dependency__buggy_3.sol",
+ "ts": "2026-12-14T09:35:31",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "timestamp_dependency",
+  "lines": [
+   17,
+   24,
+   32,
+   67,
+   124,
+   170
+  ],
+  "reason": "合约多处使用 now/block.timestamp 作为条件判断和随机性来源（如 now % 15 == 0），存在时间戳依赖漏洞。"
+ },
+ "latency_s": 28.03,
+ "usage": {
+  "in": 2145,
+  "out": 8804
+ },
+ "cost_cny": 0.074722,
+ "peak_mult": 2.0
+}

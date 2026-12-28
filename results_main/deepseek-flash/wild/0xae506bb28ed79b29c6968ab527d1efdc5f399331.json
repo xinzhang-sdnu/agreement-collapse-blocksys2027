@@ -1,0 +1,23 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/wild_raw/0xae506bb28ed79b29c6968ab527d1efdc5f399331.sol",
+ "ts": "2026-12-15T10:49:43",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": false,
+  "type": null,
+  "lines": [],
+  "reason": "合约仅由 owner 写入销售记录，无以太币转账、外部调用或状态回写，fallback 直接 throw，不存在可利用的重入、越权或算术漏洞（仅未授权调用时静默返回，属代码风格问题）。"
+ },
+ "latency_s": 2.0,
+ "usage": {
+  "in": 454,
+  "out": 194
+ },
+ "cost_cny": 0.00246,
+ "peak_mult": 2.0
+}

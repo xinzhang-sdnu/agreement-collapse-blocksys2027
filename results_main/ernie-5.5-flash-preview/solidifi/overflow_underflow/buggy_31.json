@@ -1,0 +1,45 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/main/solidifi/overflow_underflow/buggy_31.sol",
+ "ts": "2026-12-13T17:24:36",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "integer_overflow",
+  "lines": [
+   98,
+   99,
+   100,
+   107,
+   121,
+   122,
+   123,
+   136,
+   137,
+   138,
+   158,
+   170,
+   183,
+   203,
+   214,
+   236,
+   241,
+   248,
+   263,
+   288,
+   303
+  ],
+  "reason": "合约在多处使用 Solidity 0.5 的无检查整数运算，导致余额转账和锁定期计数可发生下溢或上溢并被利用。"
+ },
+ "latency_s": 55.99,
+ "usage": {
+  "in": 2868,
+  "out": 16989
+ },
+ "cost_cny": 0.141648,
+ "peak_mult": 1.0
+}

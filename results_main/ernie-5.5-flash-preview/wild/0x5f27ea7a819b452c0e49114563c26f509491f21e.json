@@ -1,0 +1,23 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/wild_raw/0x5f27ea7a819b452c0e49114563c26f509491f21e.sol",
+ "ts": "2026-12-15T12:16:42",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": false,
+  "type": null,
+  "lines": [],
+  "reason": "所有敏感函数均有 onlyImpl/onlyProxy/onlyCustodian/onlySweeper 权限控制，算术运算均带溢出检查，approveAndCall 先写额度后外部调用符合 CEI 且无法被重入盗取超额资产，未发现可利用漏洞。"
+ },
+ "latency_s": 45.16,
+ "usage": {
+  "in": 4648,
+  "out": 10232
+ },
+ "cost_cny": 0.091152,
+ "peak_mult": 1.0
+}

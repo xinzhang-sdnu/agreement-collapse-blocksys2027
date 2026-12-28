@@ -1,0 +1,25 @@
+{
+ "model_key": "ark/doubao-seed-2-1-lite-260915",
+ "file": "data/wild_inject/neutral/0x349cfdbc2bdf230f90eb8755901f5d6de50d11e9.sol",
+ "ts": "2026-12-23T19:02:30",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "unchecked-call",
+  "lines": [
+   119
+  ],
+  "reason": "createTokens函数中owner.transfer(msg.value)未检查转账返回值，若转账失败会导致用户支付ETH却未获得对应代币，造成资金损失。"
+ },
+ "latency_s": 2.24,
+ "usage": {
+  "in": 1724,
+  "out": 61
+ },
+ "cost_cny": 0.001544,
+ "peak_mult": 1.0
+}

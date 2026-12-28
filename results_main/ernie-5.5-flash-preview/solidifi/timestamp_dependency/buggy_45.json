@@ -1,0 +1,36 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/main/solidifi/timestamp_dependency/buggy_45.sol",
+ "ts": "2026-12-13T21:13:54",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "timestamp dependence",
+  "lines": [
+   89,
+   90,
+   99,
+   100,
+   115,
+   116,
+   205,
+   206,
+   252,
+   253,
+   277,
+   278
+  ],
+  "reason": "多个公开 payable 函数使用 block.timestamp 取模决定中奖并转出全部余额，攻击者可在满足条件时抽干合约资金。"
+ },
+ "latency_s": 28.69,
+ "usage": {
+  "in": 2521,
+  "out": 7815
+ },
+ "cost_cny": 0.067562,
+ "peak_mult": 1.0
+}

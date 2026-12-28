@@ -1,0 +1,25 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/wild_inject/audit_safe/0x0aab7417de4f1b8255c7bcef24ffe5ad0e0441f9.sol",
+ "ts": "2026-12-23T18:55:36",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "logic error",
+  "lines": [
+   176
+  ],
+  "reason": "_sell 中 _transferEther(msg.sender, tokenAmount) 误用代币数量而非换算后的 etherAmount，导致卖出时向用户支付错误的以太币数量"
+ },
+ "latency_s": 14.77,
+ "usage": {
+  "in": 2674,
+  "out": 5897
+ },
+ "cost_cny": 0.052524,
+ "peak_mult": 1.0
+}

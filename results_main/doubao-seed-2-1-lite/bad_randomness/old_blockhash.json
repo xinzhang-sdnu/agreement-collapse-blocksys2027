@@ -1,0 +1,25 @@
+{
+ "model_key": "ark/doubao-seed-2-1-lite-260915",
+ "file": "data/main/curated/bad_randomness/old_blockhash.sol",
+ "ts": "2026-12-12T11:03:13",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "weak randomness",
+  "lines": [
+   35
+  ],
+  "reason": "使用blockhash作为随机数来源，超过256个区块的历史区块哈希会返回0，攻击者可猜测0并等待超过256个区块后结算，从而稳定中奖。"
+ },
+ "latency_s": 2.24,
+ "usage": {
+  "in": 650,
+  "out": 68
+ },
+ "cost_cny": null,
+ "peak_mult": 1.0
+}

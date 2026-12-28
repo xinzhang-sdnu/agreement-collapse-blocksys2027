@@ -1,0 +1,23 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/wild_truth73/0x0dd88f1d1cbc9bcdda5ddd9e9fc86e8183f8f3b9.sol",
+ "ts": "2026-12-23T15:02:26",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": false,
+  "type": null,
+  "lines": [],
+  "reason": "合约权限控制（onlyOwner/onlyPayloadSize）完善，代币分发与转账均使用 SafeMath 且遵循先扣后退状态顺序，无外部调用导致的 reentrancy，未发现可利用的重入、溢出或越权漏洞（仅存在 progress0drop <= target0drop 的 off-by-one 及 reDistribution 因 canDistr 修饰符而失效等逻辑瑕疵，非安全漏洞）。"
+ },
+ "latency_s": 60.95,
+ "usage": {
+  "in": 2726,
+  "out": 9687
+ },
+ "cost_cny": 0.082948,
+ "peak_mult": 2.0
+}

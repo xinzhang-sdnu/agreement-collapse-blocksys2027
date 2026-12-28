@@ -1,0 +1,25 @@
+{
+ "model_key": "zhipu/glm-5.3-flash",
+ "file": "data/main/curated/unchecked_low_level_calls/0xe894d54dca59cb53fe9cbc5155093605c7068220.sol",
+ "ts": "2026-12-13T20:47:09",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "unchecked_low_level_calls",
+  "lines": [
+   17
+  ],
+  "reason": "第17行使用低级call调用transferFrom但未检查返回值，转账失败会被静默忽略，函数仍返回true。"
+ },
+ "latency_s": 6.42,
+ "usage": {
+  "in": 259,
+  "out": 443
+ },
+ "cost_cny": 0.001448,
+ "peak_mult": 1.0
+}

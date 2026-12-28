@@ -1,0 +1,25 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/main/curated/reentrancy/0x4320e6f8c05b27ab4707cd1f6d5ce6f3e4b3a5a1.sol",
+ "ts": "2026-12-12T10:51:38",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   55
+  ],
+  "reason": "Collect 函数在第 55 行使用 msg.sender.call.value() 向外部地址转账后才在第 57 行扣减余额，攻击者可通过 fallback 函数递归调用 Collect 反复取走资金。"
+ },
+ "latency_s": 2.58,
+ "usage": {
+  "in": 583,
+  "out": 635
+ },
+ "cost_cny": 0.006246,
+ "peak_mult": 1.0
+}

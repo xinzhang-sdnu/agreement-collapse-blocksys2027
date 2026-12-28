@@ -1,0 +1,60 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/main/solidifi/tx_origin/buggy_36.sol",
+ "ts": "2026-12-14T10:14:52",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "tx_origin",
+  "lines": [
+   10,
+   18,
+   31,
+   39,
+   44,
+   54,
+   62,
+   71,
+   76,
+   81,
+   86,
+   91,
+   96,
+   101,
+   178,
+   183,
+   188,
+   192,
+   197,
+   202,
+   207,
+   213,
+   218,
+   223,
+   227,
+   232,
+   237,
+   242,
+   287,
+   306,
+   335,
+   375,
+   401,
+   431,
+   462,
+   520
+  ],
+  "reason": "多处授权依赖调用者可控制的 tx.origin，导致任意地址可传入自身地址并通过校验，转走合约资产或执行敏感操作。"
+ },
+ "latency_s": 29.63,
+ "usage": {
+  "in": 4295,
+  "out": 8663
+ },
+ "cost_cny": 0.077894,
+ "peak_mult": 1.0
+}

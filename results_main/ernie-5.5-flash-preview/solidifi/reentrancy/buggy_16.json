@@ -1,0 +1,27 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/main/solidifi/reentrancy/buggy_16.sol",
+ "ts": "2026-12-13T17:43:17",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   63,
+   66,
+   67
+  ],
+  "reason": "withdrawFunds_re_ent10 在更新余额之前就调用 msg.sender.send 向外部地址转账，攻击者可通过重入重复提取资金"
+ },
+ "latency_s": 4.65,
+ "usage": {
+  "in": 5460,
+  "out": 1600
+ },
+ "cost_cny": 0.02372,
+ "peak_mult": 1.0
+}

@@ -1,0 +1,25 @@
+{
+ "model_key": "ark/doubao-seed-2-1-lite-THINKING",
+ "file": "data/main/curated/reentrancy/reentrancy_insecure.sol",
+ "ts": "2026-12-17T14:10:53",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   17
+  ],
+  "reason": "合约未遵循检查-生效-交互的安全模式，在对调用方发起外部转账后才将用户余额置0，攻击者可通过恶意合约的回调重入withdrawBalance函数，重复提取账户内的资金。"
+ },
+ "latency_s": 15.99,
+ "usage": {
+  "in": 459,
+  "out": 1249
+ },
+ "cost_cny": 0.00374,
+ "peak_mult": 1.0
+}

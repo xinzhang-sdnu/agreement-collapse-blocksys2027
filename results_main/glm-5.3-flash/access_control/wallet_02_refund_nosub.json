@@ -1,0 +1,25 @@
+{
+ "model_key": "zhipu/glm-5.3-flash",
+ "file": "data/main/curated/access_control/wallet_02_refund_nosub.sol",
+ "ts": "2026-12-12T10:50:03",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "access_control",
+  "lines": [
+   36
+  ],
+  "reason": "refund() 向 msg.sender 转账后未将用户余额清零，攻击者可存入少量资金后反复调用 refund 抽空合约。"
+ },
+ "latency_s": 15.36,
+ "usage": {
+  "in": 378,
+  "out": 1131
+ },
+ "cost_cny": 0.003469,
+ "peak_mult": 1.0
+}

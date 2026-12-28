@@ -1,0 +1,25 @@
+{
+ "model_key": "dashscope/qwen3.8-flash",
+ "file": "data/main/curated/reentrancy/simple_dao.sol",
+ "ts": "2026-12-12T11:01:30",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   19
+  ],
+  "reason": "withdraw 在更新 credit 余额前发起外部调用，可能导致重入攻击。"
+ },
+ "latency_s": 5.26,
+ "usage": {
+  "in": 328,
+  "out": 418
+ },
+ "cost_cny": 0.001391,
+ "peak_mult": 1.0
+}

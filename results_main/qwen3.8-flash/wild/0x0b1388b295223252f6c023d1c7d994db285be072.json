@@ -1,0 +1,23 @@
+{
+ "model_key": "dashscope/qwen3.8-flash",
+ "file": "data/wild_raw/0x0b1388b295223252f6c023d1c7d994db285be072.sol",
+ "ts": "2026-12-15T11:55:04",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": false,
+  "type": null,
+  "lines": [],
+  "reason": "合约主要操作均受 onlyOwner 保护，未发现可被外部利用的资金或权限漏洞。"
+ },
+ "latency_s": 140.19,
+ "usage": {
+  "in": 1056,
+  "out": 1441
+ },
+ "cost_cny": 0.004736,
+ "peak_mult": 1.0
+}

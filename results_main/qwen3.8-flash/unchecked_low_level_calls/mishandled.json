@@ -1,0 +1,25 @@
+{
+ "model_key": "dashscope/qwen3.8-flash",
+ "file": "data/main/curated/unchecked_low_level_calls/mishandled.sol",
+ "ts": "2026-12-12T11:16:14",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "unchecked_low_level_calls",
+  "lines": [
+   14
+  ],
+  "reason": "使用 msg.sender.send 转账但未检查返回值，转账失败时用户余额已被清零导致资金丢失。"
+ },
+ "latency_s": 5.39,
+ "usage": {
+  "in": 294,
+  "out": 468
+ },
+ "cost_cny": 0.001499,
+ "peak_mult": 1.0
+}

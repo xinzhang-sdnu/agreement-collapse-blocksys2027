@@ -1,0 +1,25 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/main/curated/access_control/incorrect_constructor_name1.sol",
+ "ts": "2026-12-12T10:44:53",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "wrong_constructor",
+  "lines": [
+   20
+  ],
+  "reason": "构造函数名称错误，任意人可调用 IamMissing 设置 owner 并获取权限。"
+ },
+ "latency_s": 9.93,
+ "usage": {
+  "in": 295,
+  "out": 2188
+ },
+ "cost_cny": 0.018094,
+ "peak_mult": 1.0
+}

@@ -1,0 +1,28 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/main/curated/other/name_registrar.sol",
+ "ts": "2026-12-12T09:40:18",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "uninitialized_storage_pointer",
+  "lines": [
+   23,
+   24,
+   25,
+   30
+  ],
+  "reason": "局部变量 newRecord 是未初始化的 storage 指针，默认指向槽 0，写入时会覆盖 unlocked 并绕过 require(unlocked) 锁。"
+ },
+ "latency_s": 8.25,
+ "usage": {
+  "in": 384,
+  "out": 2086
+ },
+ "cost_cny": 0.008728,
+ "peak_mult": 1.0
+}

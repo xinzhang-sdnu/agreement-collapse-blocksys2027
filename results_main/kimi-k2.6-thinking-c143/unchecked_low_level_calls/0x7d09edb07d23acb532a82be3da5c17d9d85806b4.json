@@ -1,0 +1,26 @@
+{
+ "model_key": "moonshot/kimi-k2.6-thinking",
+ "file": "data/main/curated/unchecked_low_level_calls/0x7d09edb07d23acb532a82be3da5c17d9d85806b4.sol",
+ "ts": "2026-12-17T15:55:28",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "unchecked low-level calls",
+  "lines": [
+   198,
+   210
+  ],
+  "reason": "合约使用 call 向外部地址转账时未检查返回值，若调用失败不会回滚，仍会继续更新状态，可能导致资金记录不一致或损失。"
+ },
+ "latency_s": 53.99,
+ "usage": {
+  "in": 1468,
+  "out": 2240
+ },
+ "cost_cny": 0.070022,
+ "peak_mult": 1.0
+}

@@ -1,0 +1,26 @@
+{
+ "model_key": "ark/doubao-seed-2-1-lite-260915",
+ "file": "data/main/solidifi/tod/buggy_44.sol",
+ "ts": "2026-12-14T05:32:02",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "integer overflow",
+  "lines": [
+   1000,
+   1001
+  ],
+  "reason": "合约使用Solidity ^0.5.0版本，未开启默认整数溢出检查，MultiHashWrapper._splitMultiHash函数中执行uint8 hashFunction = uint8(source[0])、uint8 digestSize = uint8(source[1])时，若source[0]或source[1]的值超过uint8类型最大值255，会发生整数溢出，导致hashFunction或digestSize被截断为错误值，破坏多哈希数据的正确性。"
+ },
+ "latency_s": 2.37,
+ "usage": {
+  "in": 6214,
+  "out": 133
+ },
+ "cost_cny": null,
+ "peak_mult": 1.0
+}

@@ -1,0 +1,27 @@
+{
+ "model_key": "dashscope/qwen3.8-flash",
+ "file": "data/wild_raw/0x109c4f2ccc82c4d77bde15f306707320294aea3f.sol",
+ "ts": "2026-12-15T12:04:18",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "unchecked_send",
+  "lines": [
+   27,
+   33,
+   39
+  ],
+  "reason": "合约多处使用 send 转账但未检查返回值，转账失败时仍更新 treeBalance，可能导致资金损失和状态不一致。"
+ },
+ "latency_s": 216.19,
+ "usage": {
+  "in": 662,
+  "out": 8670
+ },
+ "cost_cny": 0.023939,
+ "peak_mult": 1.0
+}

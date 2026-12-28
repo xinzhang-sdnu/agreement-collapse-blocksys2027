@@ -1,0 +1,25 @@
+{
+ "model_key": "zhipu/glm-5.3-flash",
+ "file": "data/main/curated/reentrancy/0x941d225236464a25eb18076df7da6a91d0f95e9e.sol",
+ "ts": "2026-12-12T11:04:27",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   44
+  ],
+  "reason": "CashOut函数在扣减余额之前通过msg.sender.call.value(_am)进行外部调用，攻击合约可在fallback中重入提取资金，属于经典重入漏洞。"
+ },
+ "latency_s": 9.17,
+ "usage": {
+  "in": 456,
+  "out": 698
+ },
+ "cost_cny": 0.002319,
+ "peak_mult": 1.0
+}

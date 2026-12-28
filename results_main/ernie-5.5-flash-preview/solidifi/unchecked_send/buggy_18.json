@@ -1,0 +1,56 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/main/solidifi/unchecked_send/buggy_18.sol",
+ "ts": "2026-12-14T10:26:57",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "unchecked_send",
+  "lines": [
+   64,
+   67,
+   70,
+   73,
+   76,
+   78,
+   81,
+   96,
+   110,
+   117,
+   128,
+   137,
+   180,
+   209,
+   236,
+   259,
+   293,
+   300,
+   307,
+   313,
+   323,
+   331,
+   340,
+   350,
+   360,
+   384,
+   401,
+   419,
+   430,
+   445,
+   455,
+   465
+  ],
+  "reason": "存在多个公开 payable 函数未校验余额或权限即向 msg.sender 发送 1 ether，可被任意用户调用提取合约中的 ETH。"
+ },
+ "latency_s": 47.88,
+ "usage": {
+  "in": 4202,
+  "out": 13596
+ },
+ "cost_cny": 0.117172,
+ "peak_mult": 1.0
+}

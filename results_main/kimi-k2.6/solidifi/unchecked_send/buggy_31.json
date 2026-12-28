@@ -1,0 +1,26 @@
+{
+ "model_key": "moonshot/kimi-k2.6",
+ "file": "data/main/solidifi/unchecked_send/buggy_31.sol",
+ "ts": "2026-12-14T11:17:01",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   226,
+   227
+  ],
+  "reason": "execute函数中先执行token.transferFrom转账给用户，再执行转账给relayer，虽然使用了nonReentrant修饰符，但token.transferFrom调用外部ERC20合约可能触发回调，且该函数检查的是tx.origin而非msg.sender，存在潜在的重入风险；更严重的是合约中存在多个未命名的bug_unchk_send函数可直接提取ETH，且execute函数中的ECDSA签名验证未使用EIP-191或EIP-712标准，存在签名重放风险。"
+ },
+ "latency_s": 5.15,
+ "usage": {
+  "in": 2235,
+  "out": 131
+ },
+ "cost_cny": 0.018065,
+ "peak_mult": 1.0
+}

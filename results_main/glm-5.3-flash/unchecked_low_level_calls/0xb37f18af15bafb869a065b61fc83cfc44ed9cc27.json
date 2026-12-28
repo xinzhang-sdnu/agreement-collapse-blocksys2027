@@ -1,0 +1,25 @@
+{
+ "model_key": "zhipu/glm-5.3-flash",
+ "file": "data/main/curated/unchecked_low_level_calls/0xb37f18af15bafb869a065b61fc83cfc44ed9cc27.sol",
+ "ts": "2026-12-12T11:39:25",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "unchecked_low_level_calls",
+  "lines": [
+   33
+  ],
+  "reason": "sendMoney 使用低级 call 发送以太币但未检查其返回值，调用失败时不会回滚，可能导致资金异常或状态不一致。"
+ },
+ "latency_s": 10.58,
+ "usage": {
+  "in": 267,
+  "out": 778
+ },
+ "cost_cny": 0.002392,
+ "peak_mult": 1.0
+}

@@ -1,0 +1,26 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/wild_raw/0x8db8ad2888b338dc8ad715347821c24bbbcac5b0.sol",
+ "ts": "2026-12-15T12:33:00",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "integer_underflow",
+  "lines": [
+   97,
+   101
+  ],
+  "reason": "aidrop 未检查调用者余额且 Solidity 0.4.8 无 SafeMath，余额相减可下溢并向任意地址铸造代币。"
+ },
+ "latency_s": 52.74,
+ "usage": {
+  "in": 1003,
+  "out": 13129
+ },
+ "cost_cny": 0.107038,
+ "peak_mult": 1.0
+}

@@ -1,0 +1,26 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/wild_truth73/0x1bcbc935b377432224b9050211edaaf67f184f0d.sol",
+ "ts": "2026-12-23T16:46:40",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   91,
+   92
+  ],
+  "reason": "subBuy 在更新状态前向外部地址转账，攻击者可通过重入再次购买或操纵状态。"
+ },
+ "latency_s": 82.5,
+ "usage": {
+  "in": 870,
+  "out": 20518
+ },
+ "cost_cny": 0.165884,
+ "peak_mult": 1.0
+}

@@ -1,0 +1,26 @@
+{
+ "model_key": "ark/doubao-seed-2-1-lite-260915",
+ "file": "data/main/curated/access_control/FibonacciBalance.sol",
+ "ts": "2026-12-12T10:44:19",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "access_control",
+  "lines": [
+   31,
+   38
+  ],
+  "reason": "合约未对delegatecall的调用权限与可调用函数范围做限制，任意用户可通过fallback函数调用库合约的setStart等公开函数修改本合约存储状态，操纵可提取的fibonacci数值，恶意盗取合约资金"
+ },
+ "latency_s": 28.32,
+ "usage": {
+  "in": 769,
+  "out": 2614
+ },
+ "cost_cny": null,
+ "peak_mult": 1.0
+}

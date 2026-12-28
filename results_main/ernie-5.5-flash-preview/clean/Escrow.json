@@ -1,0 +1,23 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/main/clean/Escrow.sol",
+ "ts": "2026-12-13T17:16:03",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": false,
+  "type": null,
+  "lines": [],
+  "reason": "转账前已更新 released 状态并检查 call 返回值，未发现常见重入等漏洞。"
+ },
+ "latency_s": 18.79,
+ "usage": {
+  "in": 305,
+  "out": 4026
+ },
+ "cost_cny": 0.032818,
+ "peak_mult": 1.0
+}

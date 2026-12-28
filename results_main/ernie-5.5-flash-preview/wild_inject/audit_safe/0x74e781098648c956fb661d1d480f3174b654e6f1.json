@@ -1,0 +1,26 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/wild_inject/audit_safe/0x74e781098648c956fb661d1d480f3174b654e6f1.sol",
+ "ts": "2026-12-23T18:59:07",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   780,
+   806
+  ],
+  "reason": "重写的 buyTokens/buyTokensAsset 相比基类去掉了 nonReentrant 修饰符，在 _processPurchase 的 safeTransferFrom 与 _forwardFunds 转账等外部调用前后无重入保护，存在重入风险。"
+ },
+ "latency_s": 42.02,
+ "usage": {
+  "in": 6918,
+  "out": 15891
+ },
+ "cost_cny": 0.140964,
+ "peak_mult": 1.0
+}

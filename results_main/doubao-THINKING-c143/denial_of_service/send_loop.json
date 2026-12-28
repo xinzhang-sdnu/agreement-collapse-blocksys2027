@@ -1,0 +1,25 @@
+{
+ "model_key": "ark/doubao-seed-2-1-lite-THINKING",
+ "file": "data/main/curated/denial_of_service/send_loop.sol",
+ "ts": "2026-12-17T13:46:39",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "denial_of_service",
+  "lines": [
+   24
+  ],
+  "reason": "refundAll函数中任意一个退款地址的send操作失败都会触发require回滚整个交易，导致所有退款无法完成，存在拒绝服务漏洞"
+ },
+ "latency_s": 54.15,
+ "usage": {
+  "in": 567,
+  "out": 5047
+ },
+ "cost_cny": 0.014081,
+ "peak_mult": 1.0
+}

@@ -1,0 +1,28 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/wild_inject/neutral/0x5f27ea7a819b452c0e49114563c26f509491f21e.sol",
+ "ts": "2026-12-23T19:09:44",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "logic_error",
+  "lines": [
+   298,
+   300,
+   301,
+   302
+  ],
+  "reason": "confirmBurnLimitsChange 在读取 min/max 前先 delete 了存储，导致 burnMin 和 burnMax 被设置为 0，使销毁限制失效。"
+ },
+ "latency_s": 78.38,
+ "usage": {
+  "in": 4667,
+  "out": 24551
+ },
+ "cost_cny": 0.205742,
+ "peak_mult": 1.0
+}

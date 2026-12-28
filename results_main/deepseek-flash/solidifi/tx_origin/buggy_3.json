@@ -1,0 +1,56 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/main/solidifi/tx_origin/buggy_3.sol",
+ "ts": "2026-12-13T21:34:44",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "access_control",
+  "lines": [
+   9,
+   10,
+   14,
+   15,
+   19,
+   20,
+   25,
+   26,
+   30,
+   31,
+   35,
+   36,
+   40,
+   41,
+   54,
+   55,
+   86,
+   87,
+   111,
+   112,
+   123,
+   129,
+   139,
+   140,
+   151,
+   152,
+   169,
+   170,
+   192,
+   193,
+   211,
+   212
+  ],
+  "reason": "任何调用者可将 owner_txorigin* 参数设为自身地址以通过 tx.origin 校验并任意转走合约 ETH，且 transferFrom 检查 balances[msg.sender] 而非 _from 可导致余额下溢。"
+ },
+ "latency_s": 9.68,
+ "usage": {
+  "in": 2116,
+  "out": 3355
+ },
+ "cost_cny": 0.015536,
+ "peak_mult": 1.0
+}

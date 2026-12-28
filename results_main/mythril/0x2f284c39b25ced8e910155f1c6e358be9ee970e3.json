@@ -1,0 +1,14 @@
+{
+ "contract": "0x2f284c39b25ced8e910155f1c6e358be9ee970e3",
+ "solc": "0.4.23",
+ "state": "ok",
+ "issues": [
+  {
+   "severity": "Low",
+   "title": "External Call To User-Supplied Address",
+   "swc-id": "107",
+   "function": "approveAndCall(address,uint256,bytes)",
+   "lineno": 158
+  }
+ ]
+}

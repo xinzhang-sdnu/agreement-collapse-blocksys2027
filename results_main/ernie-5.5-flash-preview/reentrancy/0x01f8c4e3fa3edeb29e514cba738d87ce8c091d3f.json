@@ -1,0 +1,25 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/main/curated/reentrancy/0x01f8c4e3fa3edeb29e514cba738d87ce8c091d3f.sol",
+ "ts": "2026-12-12T10:51:28",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   54
+  ],
+  "reason": "Collect 在外部调用之后才扣减余额，可被重入多次提取。"
+ },
+ "latency_s": 4.96,
+ "usage": {
+  "in": 581,
+  "out": 1274
+ },
+ "cost_cny": 0.011354,
+ "peak_mult": 1.0
+}

@@ -1,0 +1,25 @@
+{
+ "model_key": "dashscope/qwen3.8-flash",
+ "file": "data/main/curated/reentrancy/etherbank.sol",
+ "ts": "2026-12-12T11:00:29",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   21
+  ],
+  "reason": "外部转账在余额清零前执行，攻击者可重入重复提现。"
+ },
+ "latency_s": 4.15,
+ "usage": {
+  "in": 343,
+  "out": 400
+ },
+ "cost_cny": 0.001354,
+ "peak_mult": 1.0
+}

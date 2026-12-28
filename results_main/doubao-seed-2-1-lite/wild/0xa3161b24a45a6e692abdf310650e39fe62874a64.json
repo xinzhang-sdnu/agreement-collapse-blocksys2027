@@ -1,0 +1,25 @@
+{
+ "model_key": "ark/doubao-seed-2-1-lite-260915",
+ "file": "data/wild_raw/0xa3161b24a45a6e692abdf310650e39fe62874a64.sol",
+ "ts": "2026-12-15T12:29:52",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "integer overflow",
+  "lines": [
+   439
+  ],
+  "reason": "合约构造函数中计算总供应量时，2000000000 * 10 ** 18 存在整数溢出风险，可能导致总供应量计算错误。"
+ },
+ "latency_s": 1.89,
+ "usage": {
+  "in": 3635,
+  "out": 67
+ },
+ "cost_cny": null,
+ "peak_mult": 1.0
+}

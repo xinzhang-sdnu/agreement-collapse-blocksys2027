@@ -1,0 +1,28 @@
+{
+ "model_key": "moonshot/kimi-k2.6",
+ "file": "data/wild_truth73/0x5f27ea7a819b452c0e49114563c26f509491f21e.sol",
+ "ts": "2026-12-23T15:02:43",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   398,
+   399,
+   400,
+   401
+  ],
+  "reason": "approveAndCallWithSender函数在调用spender.receiveApproval外部回调之前已完成授权状态变更，但外部回调可能重入其他函数；更严重的是batchTransfer函数在循环中多次调用erc20Proxy.emitTransfer并更新状态，且整个函数未遵循checks-effects-interactions模式，存在跨函数重入风险"
+ },
+ "latency_s": 2.1,
+ "usage": {
+  "in": 4479,
+  "out": 101
+ },
+ "cost_cny": 0.031841,
+ "peak_mult": 1.0
+}

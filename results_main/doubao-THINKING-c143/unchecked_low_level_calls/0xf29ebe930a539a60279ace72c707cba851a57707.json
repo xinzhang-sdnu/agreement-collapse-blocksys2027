@@ -1,0 +1,25 @@
+{
+ "model_key": "ark/doubao-seed-2-1-lite-THINKING",
+ "file": "data/main/curated/unchecked_low_level_calls/0xf29ebe930a539a60279ace72c707cba851a57707.sol",
+ "ts": "2026-12-17T15:31:46",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "unchecked_low_level_call",
+  "lines": [
+   16
+  ],
+  "reason": "第16行未检查低级call的返回值，若调用失败合约仍会执行后续将全部余额转给owner的操作，导致用户资金被侵占。"
+ },
+ "latency_s": 65.58,
+ "usage": {
+  "in": 435,
+  "out": 5553
+ },
+ "cost_cny": 0.015341,
+ "peak_mult": 1.0
+}

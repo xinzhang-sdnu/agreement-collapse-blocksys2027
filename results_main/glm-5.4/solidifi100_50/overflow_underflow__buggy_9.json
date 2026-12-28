@@ -1,0 +1,36 @@
+{
+ "model_key": "zhipu/glm-5.4",
+ "file": "data/main/solidifi100_50/overflow_underflow__buggy_9.sol",
+ "ts": "2026-12-14T10:57:35",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "integer underflow",
+  "lines": [
+   134,
+   135,
+   136,
+   207,
+   208,
+   209,
+   263,
+   264,
+   265,
+   285,
+   286,
+   287
+  ],
+  "reason": "多个transfer_intou函数中require(balances-_value>=0)对无符号整数恒成立，检查失效后直接扣减导致余额下溢，攻击者可凭空获得巨额代币；此外还存在多处uint8加减溢出和lockTime溢出问题。"
+ },
+ "latency_s": 62.51,
+ "usage": {
+  "in": 3646,
+  "out": 6352
+ },
+ "cost_cny": 0.207024,
+ "peak_mult": 1.0
+}

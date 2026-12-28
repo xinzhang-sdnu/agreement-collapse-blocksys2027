@@ -1,0 +1,28 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/wild_inject/audit_safe/0x5f27ea7a819b452c0e49114563c26f509491f21e.sol",
+ "ts": "2026-12-23T20:01:33",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "logic_error",
+  "lines": [
+   298,
+   300,
+   301,
+   302
+  ],
+  "reason": "confirmBurnLimitsChange 在 delete 清空该映射后，才读取 limits.min 和 limits.max；因此 burnMin 和 burnMax 总会被写成 0，使 burnWithNote 中的燃烧上限和下限检查永久失效。"
+ },
+ "latency_s": 71.94,
+ "usage": {
+  "in": 4843,
+  "out": 9876
+ },
+ "cost_cny": 0.044347,
+ "peak_mult": 1.0
+}

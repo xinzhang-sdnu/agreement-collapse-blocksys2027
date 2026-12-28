@@ -1,0 +1,39 @@
+{
+ "model_key": "dashscope/qwen3.8-flash",
+ "file": "data/main/solidifi/tod/buggy_19.sol",
+ "ts": "2026-12-14T15:05:20",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "transaction-order-dependence",
+  "lines": [
+   69,
+   73,
+   74,
+   85,
+   87,
+   89,
+   95,
+   114,
+   116,
+   118,
+   124,
+   142,
+   143,
+   146,
+   147
+  ],
+  "reason": "合约存在交易顺序依赖与逻辑错误，公开 guess 可被抢跑成为 winner 截获 getReward 的 ETH，且 claimReward_TOD2 误用 claimed_TOD12。"
+ },
+ "latency_s": 215.41,
+ "usage": {
+  "in": 5160,
+  "out": 12608
+ },
+ "cost_cny": 0.03817,
+ "peak_mult": 1.0
+}

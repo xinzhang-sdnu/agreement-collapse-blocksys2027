@@ -1,0 +1,26 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/main/curated/access_control/FibonacciBalance.sol",
+ "ts": "2026-12-12T10:44:19",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "access_control",
+  "lines": [
+   31,
+   38
+  ],
+  "reason": "fallback 函数允许对任意地址发起 delegatecall，导致任意代码执行和状态被篡改。"
+ },
+ "latency_s": 5.84,
+ "usage": {
+  "in": 556,
+  "out": 1178
+ },
+ "cost_cny": 0.010536,
+ "peak_mult": 1.0
+}

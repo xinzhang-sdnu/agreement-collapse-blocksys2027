@@ -1,0 +1,25 @@
+{
+ "model_key": "moonshot/kimi-k2.6",
+ "file": "data/wild_inject/neutral/0x19397c7fde68a3b33503d491cac89011a5d9a61f.sol",
+ "ts": "2026-12-23T19:01:23",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   260
+  ],
+  "reason": "executeProposal函数在设置p.executed = true之后使用call.value发送ETH，但call操作可能触发重入攻击，虽然executed标志已设置但proposalPassed未设置，且call.value(p.amount)(transactionBytecode)可被恶意合约利用重入其他函数。"
+ },
+ "latency_s": 3.86,
+ "usage": {
+  "in": 2326,
+  "out": 84
+ },
+ "cost_cny": 0.017387,
+ "peak_mult": 1.0
+}

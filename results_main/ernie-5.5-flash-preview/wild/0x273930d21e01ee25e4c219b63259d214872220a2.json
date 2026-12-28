@@ -1,0 +1,26 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/wild_raw/0x273930d21e01ee25e4c219b63259d214872220a2.sol",
+ "ts": "2026-12-15T12:05:57",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   349,
+   366
+  ],
+  "reason": "execute 与 confirm 在通过 _to.call.value()() 转账时会在删除/更新转账状态之前发起外部调用，恶意收款合约可重入 confirm 在 m_txs 尚未清除时重复转出资金（当 m_required 为 1 时可双花）。"
+ },
+ "latency_s": 25.17,
+ "usage": {
+  "in": 3547,
+  "out": 7623
+ },
+ "cost_cny": 0.068078,
+ "peak_mult": 1.0
+}

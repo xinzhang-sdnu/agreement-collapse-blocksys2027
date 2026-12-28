@@ -1,0 +1,29 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/main/solidifi_nl100/tod__buggy_16.sol",
+ "ts": "2026-12-14T09:40:29",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "access_control",
+  "lines": [
+   76,
+   78,
+   80,
+   84,
+   86
+  ],
+  "reason": "play_TOD 函数使用硬编码字符串 'hello' 且无访问控制，任何人均可设置 winner，随后 getReward_TOD 会将调用者发送的 ETH 转给该 winner，导致用户资金被窃取。"
+ },
+ "latency_s": 97.86,
+ "usage": {
+  "in": 6063,
+  "out": 31229
+ },
+ "cost_cny": 0.261958,
+ "peak_mult": 2.0
+}

@@ -1,0 +1,25 @@
+{
+ "model_key": "ark/doubao-seed-2-1-lite-260915",
+ "file": "data/main/curated/unchecked_low_level_calls/0xe09b1ab8111c2729a76f16de96bc86a7af837928.sol",
+ "ts": "2026-12-12T11:07:12",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "unchecked low-level call",
+  "lines": [
+   150
+  ],
+  "reason": "wager函数中调用whale.call.value(donate_amount)(bytes4(keccak256(\"donate()\")))未检查返回值，若调用失败会导致捐赠金额未实际转出但合约仍记录totalAmountToWhale增加，造成账目不一致。"
+ },
+ "latency_s": 2.18,
+ "usage": {
+  "in": 3625,
+  "out": 88
+ },
+ "cost_cny": null,
+ "peak_mult": 1.0
+}

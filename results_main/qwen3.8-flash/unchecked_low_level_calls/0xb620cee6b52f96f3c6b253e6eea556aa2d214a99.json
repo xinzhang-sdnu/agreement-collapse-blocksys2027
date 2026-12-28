@@ -1,0 +1,27 @@
+{
+ "model_key": "dashscope/qwen3.8-flash",
+ "file": "data/main/curated/unchecked_low_level_calls/0xb620cee6b52f96f3c6b253e6eea556aa2d214a99.sol",
+ "ts": "2026-12-12T11:10:45",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "unchecked_ll_calls",
+  "lines": [
+   100,
+   106,
+   133
+  ],
+  "reason": "合约在多处使用未检查返回值的底层call发送ETH，可能导致转账静默失败或被利用。"
+ },
+ "latency_s": 17.42,
+ "usage": {
+  "in": 1117,
+  "out": 1929
+ },
+ "cost_cny": 0.006102,
+ "peak_mult": 1.0
+}

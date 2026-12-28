@@ -1,0 +1,26 @@
+{
+ "model_key": "moonshot/kimi-k2.6",
+ "file": "data/main/solidifi/unchecked_send/buggy_20.sol",
+ "ts": "2026-12-14T10:58:05",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   261,
+   273
+  ],
+  "reason": "withdrawFunds和sendFundsToSwap函数使用transfer发送ETH，虽然transfer有2300gas限制但仍可能配合恶意合约重入；更严重的漏洞是多个函数(bug_unchk_send系列)存在未检查调用的底层转账，且changeOwner函数缺少零地址检查可能导致所有权丢失，但最核心的是合约中散布的多个bug_unchk_send函数直接调用msg.sender.transfer(1 ether)没有使用checks-effects-interactions模式且没有重入锁保护"
+ },
+ "latency_s": 4.43,
+ "usage": {
+  "in": 2900,
+  "out": 130
+ },
+ "cost_cny": 0.02236,
+ "peak_mult": 1.0
+}

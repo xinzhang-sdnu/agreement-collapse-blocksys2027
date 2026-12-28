@@ -1,0 +1,26 @@
+{
+ "model_key": "ark/doubao-seed-2-1-lite-260915",
+ "file": "data/main/curated/denial_of_service/dos_simple.sol",
+ "ts": "2026-12-12T11:03:30",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "denial of service",
+  "lines": [
+   17,
+   18
+  ],
+  "reason": "循环向数组写入大量地址，可能超出区块 gas 限制导致交易失败，引发拒绝服务"
+ },
+ "latency_s": 1.51,
+ "usage": {
+  "in": 453,
+  "out": 52
+ },
+ "cost_cny": null,
+ "peak_mult": 1.0
+}

@@ -1,0 +1,33 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/main/solidifi/unhandled_exceptions/buggy_9.sol",
+ "ts": "2026-12-14T11:21:33",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "unchecked external call",
+  "lines": [
+   87,
+   97,
+   107,
+   117,
+   124,
+   129,
+   153,
+   201,
+   213
+  ],
+  "reason": "多处使用 send/call 等低层转账调用却未检查其返回值（且 sendToWinner 先转账后改状态），构成未检查外部调用/潜在重入漏洞。"
+ },
+ "latency_s": 11.61,
+ "usage": {
+  "in": 3210,
+  "out": 3400
+ },
+ "cost_cny": 0.03362,
+ "peak_mult": 1.0
+}

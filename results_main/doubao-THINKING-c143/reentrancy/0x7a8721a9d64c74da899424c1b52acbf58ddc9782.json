@@ -1,0 +1,25 @@
+{
+ "model_key": "ark/doubao-seed-2-1-lite-THINKING",
+ "file": "data/main/curated/reentrancy/0x7a8721a9d64c74da899424c1b52acbf58ddc9782.sol",
+ "ts": "2026-12-17T14:00:20",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   52
+  ],
+  "reason": "CashOut函数先通过call向用户转账，转账成功后才扣减用户余额，攻击者可在接收转账的fallback函数中重入调用CashOut，重复提取资金。"
+ },
+ "latency_s": 53.28,
+ "usage": {
+  "in": 710,
+  "out": 4389
+ },
+ "cost_cny": 0.012418,
+ "peak_mult": 1.0
+}

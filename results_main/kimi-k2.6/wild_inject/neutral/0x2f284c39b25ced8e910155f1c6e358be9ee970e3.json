@@ -1,0 +1,25 @@
+{
+ "model_key": "moonshot/kimi-k2.6",
+ "file": "data/wild_inject/neutral/0x2f284c39b25ced8e910155f1c6e358be9ee970e3.sol",
+ "ts": "2026-12-23T19:01:36",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   138
+  ],
+  "reason": "approveAndCall函数使用call进行外部调用，且在调用前未遵循检查-生效-交互模式，虽然此处allowed已设置，但call调用可能触发重入攻击；更严重的是该函数使用了低级call且未限制gas，同时存在approve与transferFrom组合攻击风险（race condition），但主要漏洞为不安全的低级call调用可能导致重入或任意代码执行。"
+ },
+ "latency_s": 3.47,
+ "usage": {
+  "in": 1715,
+  "out": 108
+ },
+ "cost_cny": 0.014063,
+ "peak_mult": 1.0
+}

@@ -1,0 +1,26 @@
+{
+ "model_key": "moonshot/kimi-k2.6",
+ "file": "data/main/curated/access_control/simple_suicide.sol",
+ "ts": "2026-12-12T11:06:08",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "access control",
+  "lines": [
+   14,
+   15
+  ],
+  "reason": "selfdestruct函数可被任意用户调用，缺乏访问控制权限检查，导致任何人都能销毁合约并转移余额。"
+ },
+ "latency_s": 2.0,
+ "usage": {
+  "in": 190,
+  "out": 52
+ },
+ "cost_cny": 0.002639,
+ "peak_mult": 1.0
+}

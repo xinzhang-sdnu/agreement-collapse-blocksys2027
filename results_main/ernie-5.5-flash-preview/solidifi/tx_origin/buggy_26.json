@@ -1,0 +1,58 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/main/solidifi/tx_origin/buggy_26.sol",
+ "ts": "2026-12-14T10:10:17",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "tx.origin",
+  "lines": [
+   63,
+   64,
+   68,
+   69,
+   73,
+   74,
+   78,
+   79,
+   83,
+   84,
+   88,
+   89,
+   103,
+   104,
+   109,
+   110,
+   125,
+   126,
+   139,
+   140,
+   147,
+   148,
+   156,
+   157,
+   164,
+   165,
+   182,
+   183,
+   199,
+   200,
+   222,
+   223,
+   229,
+   230
+  ],
+  "reason": "大量函数用tx.origin做权限校验，攻击者可部署恶意合约诱导合约持有者调用并转走合约全部余额（钓鱼攻击），其中transferTo_txoriginN系列还使用可重入的低层call转移ETH。"
+ },
+ "latency_s": 15.38,
+ "usage": {
+  "in": 2178,
+  "out": 5617
+ },
+ "cost_cny": 0.049292,
+ "peak_mult": 1.0
+}

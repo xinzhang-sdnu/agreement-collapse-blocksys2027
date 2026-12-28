@@ -1,0 +1,91 @@
+{
+ "contract": "0x0dd88f1d1cbc9bcdda5ddd9e9fc86e8183f8f3b9",
+ "solc": "0.4.24",
+ "state": "ok",
+ "issues": [
+  {
+   "severity": "High",
+   "title": "Integer Arithmetic Bugs",
+   "swc-id": "101",
+   "function": "constructor",
+   "lineno": 80
+  },
+  {
+   "severity": "High",
+   "title": "Integer Arithmetic Bugs",
+   "swc-id": "101",
+   "function": "constructor",
+   "lineno": 81
+  },
+  {
+   "severity": "High",
+   "title": "Integer Arithmetic Bugs",
+   "swc-id": "101",
+   "function": "constructor",
+   "lineno": 82
+  },
+  {
+   "severity": "Low",
+   "title": "Dependence on predictable environment variable",
+   "swc-id": "116",
+   "function": "fallback",
+   "lineno": 198
+  },
+  {
+   "severity": "Low",
+   "title": "Dependence on predictable environment variable",
+   "swc-id": "116",
+   "function": "fallback",
+   "lineno": 198
+  },
+  {
+   "severity": "Low",
+   "title": "Dependence on predictable environment variable",
+   "swc-id": "116",
+   "function": "fallback",
+   "lineno": 198
+  },
+  {
+   "severity": "Low",
+   "title": "Dependence on predictable environment variable",
+   "swc-id": "116",
+   "function": "fallback",
+   "lineno": 206
+  },
+  {
+   "severity": "Low",
+   "title": "Dependence on predictable environment variable",
+   "swc-id": "116",
+   "function": "fallback",
+   "lineno": 206
+  },
+  {
+   "severity": "Low",
+   "title": "Dependence on predictable environment variable",
+   "swc-id": "116",
+   "function": "fallback",
+   "lineno": 206
+  },
+  {
+   "severity": "Medium",
+   "title": "Exception State",
+   "swc-id": "110",
+   "function": "transferFrom(address,address,uint256)",
+   "lineno": 266
+  },
+  {
+   "severity": "Medium",
+   "title": "Exception State",
+   "swc-id": "110",
+   "function": "transfer(address,uint256)",
+   "lineno": 255
+  },
+  {
+   "severity": "Medium",
+   "title": "Exception State",
+   "swc-id": "110",
+   "function": "add(uint256)",
+   "lineno": 317
+  }
+ ]
+}

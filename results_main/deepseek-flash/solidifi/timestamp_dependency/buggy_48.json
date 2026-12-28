@@ -1,0 +1,38 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/main/solidifi/timestamp_dependency/buggy_48.sol",
+ "ts": "2026-12-13T20:47:46",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "timestamp_dependence",
+  "lines": [
+   54,
+   55,
+   59,
+   60,
+   63,
+   67,
+   68,
+   69,
+   73,
+   77,
+   78,
+   79,
+   84,
+   85
+  ],
+  "reason": "合约被注入的 play_tmstmp/bug_tmstmp 函数直接依赖可被矿工操纵的 block.timestamp（如 startTime+5days==block.timestamp、now % 15 == 0），攻击者可精确构造参数或时机触发并把合约余额转给自己，属于时间戳依赖漏洞。"
+ },
+ "latency_s": 7.17,
+ "usage": {
+  "in": 4126,
+  "out": 2057
+ },
+ "cost_cny": 0.012354,
+ "peak_mult": 1.0
+}

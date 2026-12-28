@@ -1,0 +1,27 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/wild_raw/0xfd2407d2a34a5cc0f8ea2962def3c9a520b66840.sol",
+ "ts": "2026-12-15T12:10:03",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   165,
+   166,
+   170
+  ],
+  "reason": "claimDividendShare 中先通过 msg.sender.send 向调用者发送以太再清零 claimableFeesOf 存在外部调用先于状态更新的重入风险；并且 token 分支错误清零了 claimableFeesOf[msg.sender][0] 而非 [tokenNo]，使代币分红可被重复领取。"
+ },
+ "latency_s": 24.43,
+ "usage": {
+  "in": 3956,
+  "out": 8617
+ },
+ "cost_cny": 0.038424,
+ "peak_mult": 1.0
+}

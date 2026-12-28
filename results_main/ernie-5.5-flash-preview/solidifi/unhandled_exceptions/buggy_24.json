@@ -1,0 +1,35 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/main/solidifi/unhandled_exceptions/buggy_24.sol",
+ "ts": "2026-12-14T11:25:24",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "unchecked external call",
+  "lines": [
+   263,
+   277,
+   290,
+   300,
+   313,
+   331,
+   515,
+   564,
+   697,
+   731,
+   745
+  ],
+  "reason": "多个公共函数调用 send/call 后不检查返回值，失败也不回滚，可能造成资金损失或状态不一致。"
+ },
+ "latency_s": 53.39,
+ "usage": {
+  "in": 8842,
+  "out": 14928
+ },
+ "cost_cny": 0.137108,
+ "peak_mult": 1.0
+}

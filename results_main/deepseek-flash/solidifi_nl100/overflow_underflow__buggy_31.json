@@ -1,0 +1,33 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/main/solidifi_nl100/overflow_underflow__buggy_31.sol",
+ "ts": "2026-12-14T09:22:40",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "replay_attack",
+  "lines": [
+   211,
+   212,
+   213,
+   214,
+   215,
+   216,
+   218,
+   219,
+   220
+  ],
+  "reason": "签名哈希未包含 nonce、链 ID 或合约地址，同一签名可被重放并重复转移代币。"
+ },
+ "latency_s": 52.67,
+ "usage": {
+  "in": 1836,
+  "out": 13590
+ },
+ "cost_cny": 0.112392,
+ "peak_mult": 2.0
+}

@@ -1,0 +1,25 @@
+{
+ "model_key": "ark/doubao-seed-2-1-lite-260915",
+ "file": "data/wild_raw/0x5cdd8211f6c6148e5fb8299f757985b4907fc85f.sol",
+ "ts": "2026-12-15T12:10:16",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "integer overflow",
+  "lines": [
+   705
+  ],
+  "reason": "PreSaleExtended 合约的 setExtendedTokenCap 函数未使用 SafeMath 库对 extendedTokenCap 赋值操作进行溢出检查，攻击者可通过调用该函数将 extendedTokenCap 设置为极小值，导致 tokensRemaining() 函数返回负数（因 uint256 下溢），使预售提前结束，影响正常代币销售。"
+ },
+ "latency_s": 123.96,
+ "usage": {
+  "in": 6331,
+  "out": 100
+ },
+ "cost_cny": null,
+ "peak_mult": 1.0
+}

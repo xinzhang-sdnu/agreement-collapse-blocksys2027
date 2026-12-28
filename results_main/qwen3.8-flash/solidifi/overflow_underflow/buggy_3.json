@@ -1,0 +1,55 @@
+{
+ "model_key": "dashscope/qwen3.8-flash",
+ "file": "data/main/solidifi/overflow_underflow/buggy_3.sol",
+ "ts": "2026-12-13T20:34:15",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "integer_overflow",
+  "lines": [
+   10,
+   15,
+   21,
+   33,
+   44,
+   54,
+   60,
+   61,
+   62,
+   68,
+   74,
+   80,
+   81,
+   82,
+   90,
+   116,
+   141,
+   152,
+   158,
+   170,
+   171,
+   172,
+   186,
+   187,
+   188,
+   200,
+   208,
+   222,
+   232,
+   243,
+   253
+  ],
+  "reason": "合约多处未检查的 uint8/uint256 加减运算存在溢出或下溢，且 transferFrom 校验了错误账户余额导致可绕过余额检查。"
+ },
+ "latency_s": 35.48,
+ "usage": {
+  "in": 2779,
+  "out": 4991
+ },
+ "cost_cny": 0.015699,
+ "peak_mult": 1.0
+}

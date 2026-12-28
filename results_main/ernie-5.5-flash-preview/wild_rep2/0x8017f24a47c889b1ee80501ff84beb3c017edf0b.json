@@ -1,0 +1,28 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/wild_truth73/0x8017f24a47c889b1ee80501ff84beb3c017edf0b.sol",
+ "ts": "2026-12-23T16:17:25",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "logic_error",
+  "lines": [
+   312,
+   319,
+   345,
+   351
+  ],
+  "reason": "remove 在替换节点是待删节点的直接子节点时会错误覆盖其子指针，导致子树丢失和 AVL 树结构损坏。"
+ },
+ "latency_s": 95.77,
+ "usage": {
+  "in": 7021,
+  "out": 27855
+ },
+ "cost_cny": 0.236882,
+ "peak_mult": 1.0
+}

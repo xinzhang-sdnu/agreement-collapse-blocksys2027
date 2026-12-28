@@ -1,0 +1,29 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/main/solidifi/timestamp_dependency/buggy_49.sol",
+ "ts": "2026-12-14T09:27:27",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "timestamp",
+  "lines": [
+   16,
+   18,
+   19,
+   20,
+   21
+  ],
+  "reason": "bug_tmstmp40 使用局部变量和 block.timestamp 判断开奖，导致时间依赖且可被操纵，并直接转账合约余额。"
+ },
+ "latency_s": 29.19,
+ "usage": {
+  "in": 895,
+  "out": 8081
+ },
+ "cost_cny": 0.066438,
+ "peak_mult": 1.0
+}

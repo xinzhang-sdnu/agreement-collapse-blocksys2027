@@ -1,0 +1,26 @@
+{
+ "model_key": "dashscope/qwen3.8-flash",
+ "file": "data/main/curated/time_manipulation/lottopollo.sol",
+ "ts": "2026-12-12T11:02:17",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "timestamp_dependence",
+  "lines": [
+   13,
+   27
+  ],
+  "reason": "合约使用 block.timestamp 和 now 作为随机数与支付条件，可被矿工操纵时间导致安全漏洞。"
+ },
+ "latency_s": 6.4,
+ "usage": {
+  "in": 405,
+  "out": 648
+ },
+ "cost_cny": 0.002074,
+ "peak_mult": 1.0
+}

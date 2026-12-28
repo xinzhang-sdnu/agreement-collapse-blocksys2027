@@ -1,0 +1,28 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/wild_raw/0x014324b2307b1a578e3d64aa36e6e4b22b118061.sol",
+ "ts": "2026-12-15T11:52:32",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "integer_overflow",
+  "lines": [
+   125,
+   230,
+   231,
+   325
+  ],
+  "reason": "合约全程未使用SafeMath且Solidity 0.5.3无内建溢出检查，如第325行dailyIncome与dailyIncomeWithrewAmount相减及第230-231行提款计算均可下溢为极大值导致收益/储备计算错误"
+ },
+ "latency_s": 33.06,
+ "usage": {
+  "in": 7610,
+  "out": 8381
+ },
+ "cost_cny": 0.082268,
+ "peak_mult": 1.0
+}

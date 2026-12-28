@@ -1,0 +1,40 @@
+{
+ "model_key": "moonshot/kimi-k2.6",
+ "file": "data/main/solidifi/unhandled_exceptions/buggy_1.sol",
+ "ts": "2026-12-14T15:06:48",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "unchecked_send",
+  "lines": [
+   12,
+   19,
+   34,
+   42,
+   57,
+   73,
+   80,
+   93,
+   100,
+   107,
+   114,
+   121,
+   128,
+   135,
+   142,
+   149
+  ],
+  "reason": "合约中存在大量未检查send/call返回值的函数，如callee.send(5 ether)、addr_unchk30.send(42 ether)、winner_unchk8.send(winAmount_unchk8)等，这些外部调用失败时不会回滚交易，可能导致资金丢失或状态不一致；同时存在重入风险（如callnotchecked_unchk13使用call.value未检查返回值），以及逻辑错误（如bug_unchk7和bug_unchk31中1==1永远为真导致revert，或send失败时状态仍被更新如sendToWinner_unchk8中payedOut_unchk8在send失败后仍设为true）。"
+ },
+ "latency_s": 7.48,
+ "usage": {
+  "in": 1921,
+  "out": 199
+ },
+ "cost_cny": 0.01786,
+ "peak_mult": 1.0
+}

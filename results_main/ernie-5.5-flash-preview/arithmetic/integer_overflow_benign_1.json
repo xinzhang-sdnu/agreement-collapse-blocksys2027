@@ -1,0 +1,23 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/main/curated/arithmetic/integer_overflow_benign_1.sol",
+ "ts": "2026-12-12T10:47:45",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": false,
+  "type": null,
+  "lines": [],
+  "reason": "减法下溢只发生在未使用的局部变量中，不会改变合约状态或产生可利用影响"
+ },
+ "latency_s": 8.25,
+ "usage": {
+  "in": 257,
+  "out": 1684
+ },
+ "cost_cny": 0.013986,
+ "peak_mult": 1.0
+}

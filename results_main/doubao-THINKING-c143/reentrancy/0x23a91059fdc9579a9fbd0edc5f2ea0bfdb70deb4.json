@@ -1,0 +1,26 @@
+{
+ "model_key": "ark/doubao-seed-2-1-lite-THINKING",
+ "file": "data/main/curated/reentrancy/0x23a91059fdc9579a9fbd0edc5f2ea0bfdb70deb4.sol",
+ "ts": "2026-12-17T13:54:46",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   38,
+   40
+  ],
+  "reason": "CashOut函数未遵循检查-生效-交互模式，先通过call发起外部转账再扣减用户余额，攻击者可通过fallback函数重入CashOut反复套取合约资金"
+ },
+ "latency_s": 24.8,
+ "usage": {
+  "in": 651,
+  "out": 2123
+ },
+ "cost_cny": 0.006253,
+ "peak_mult": 1.0
+}

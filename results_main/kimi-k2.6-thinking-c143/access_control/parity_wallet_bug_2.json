@@ -1,0 +1,26 @@
+{
+ "model_key": "moonshot/kimi-k2.6-thinking",
+ "file": "data/main/curated/access_control/parity_wallet_bug_2.sol",
+ "ts": "2026-12-17T13:19:28",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "access_control",
+  "lines": [
+   226,
+   233
+  ],
+  "reason": "initWallet函数缺少访问控制，允许任意用户在合约未初始化时调用并设置自己为owner，进而可调用kill函数自毁合约并转移资金"
+ },
+ "latency_s": 41.85,
+ "usage": {
+  "in": 3741,
+  "out": 2426
+ },
+ "cost_cny": 0.089818,
+ "peak_mult": 1.0
+}

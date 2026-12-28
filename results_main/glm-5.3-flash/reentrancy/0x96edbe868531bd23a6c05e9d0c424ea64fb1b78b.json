@@ -1,0 +1,25 @@
+{
+ "model_key": "zhipu/glm-5.3-flash",
+ "file": "data/main/curated/reentrancy/0x96edbe868531bd23a6c05e9d0c424ea64fb1b78b.sol",
+ "ts": "2026-12-12T11:04:37",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   63
+  ],
+  "reason": "Collect 函数在第63行先通过 msg.sender.call.value() 向外部发送以太币，之后才在第65行扣减余额，攻击者可在回退函数中重入 Collect 重复提取资金，耗尽合约余额。"
+ },
+ "latency_s": 11.9,
+ "usage": {
+  "in": 565,
+  "out": 887
+ },
+ "cost_cny": 0.002936,
+ "peak_mult": 1.0
+}

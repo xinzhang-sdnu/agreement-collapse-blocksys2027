@@ -1,0 +1,25 @@
+{
+ "model_key": "moonshot/kimi-k2.6",
+ "file": "data/main/solidifi/unchecked_send/buggy_48.sol",
+ "ts": "2026-12-14T11:41:11",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "access control",
+  "lines": [
+   1
+  ],
+  "reason": "合约中存在大量未命名函数如bug_unchk_send21等，这些函数都是payable且public，任何人都可以调用这些函数直接提取合约中的ETH，属于严重的访问控制漏洞和后门。"
+ },
+ "latency_s": 244.28,
+ "usage": {
+  "in": 2601,
+  "out": 69
+ },
+ "cost_cny": 0.01877,
+ "peak_mult": 1.0
+}

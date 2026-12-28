@@ -1,0 +1,28 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/wild_raw/0x0dd88f1d1cbc9bcdda5ddd9e9fc86e8183f8f3b9.sol",
+ "ts": "2026-12-15T10:15:00",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "logic_error",
+  "lines": [
+   218,
+   220,
+   221,
+   223
+  ],
+  "reason": "getTokens() 在 msg.value 为 0 时 tokens 为 0，会直接进入零值空投分支，因此任何人无需支付即可免费领取 10e18 代币；progress0drop <= target0drop 还存在 off-by-one，最多可领 1001 次且不校验总供应上限。"
+ },
+ "latency_s": 65.48,
+ "usage": {
+  "in": 2726,
+  "out": 16274
+ },
+ "cost_cny": 0.135644,
+ "peak_mult": 2.0
+}

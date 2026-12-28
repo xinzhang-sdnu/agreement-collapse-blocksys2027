@@ -1,0 +1,42 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/main/solidifi/tod/buggy_24.sol",
+ "ts": "2026-12-13T21:01:02",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "backdoor",
+  "lines": [
+   230,
+   231,
+   232,
+   233,
+   234,
+   235,
+   236,
+   237,
+   238,
+   239,
+   240,
+   241,
+   242,
+   243,
+   244,
+   245,
+   246,
+   247
+  ],
+  "reason": "合约中插入了多个可疑的 TOD 后门函数，允许任意用户调用 claimReward 等函数，可能导致资金被盗或状态被操纵。"
+ },
+ "latency_s": 43.62,
+ "usage": {
+  "in": 11304,
+  "out": 13375
+ },
+ "cost_cny": 0.064804,
+ "peak_mult": 1.0
+}

@@ -1,0 +1,26 @@
+{
+ "model_key": "dashscope/qwen3.8-flash",
+ "file": "data/main/curated/front_running/ERC20.sol",
+ "ts": "2026-12-12T10:55:46",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "front_running",
+  "lines": [
+   110,
+   113
+  ],
+  "reason": "approve 直接覆盖 allowance，存在交易顺序依赖/竞态条件，可被前端运行利用。"
+ },
+ "latency_s": 16.12,
+ "usage": {
+  "in": 1240,
+  "out": 1689
+ },
+ "cost_cny": 0.005552,
+ "peak_mult": 1.0
+}

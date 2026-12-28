@@ -1,0 +1,29 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/wild_inject/audit_safe/0xdd007278b667f6bef52fd0a4c23604aa1f96039a.sol",
+ "ts": "2026-12-23T19:13:57",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "price_manipulation",
+  "lines": [
+   151,
+   156,
+   157,
+   164,
+   168
+  ],
+  "reason": "buy()/sell() 直接按 owner 设置的固定价格用合约自身余额和以太兑换代币，且 setPrices 不校验 sellPrice 与 buyPrice 关系，攻击者可在 sellPrice 高于 buyPrice 时低买高卖反复套利，将被冻结在合约中的 ETH 抽干。"
+ },
+ "latency_s": 15.26,
+ "usage": {
+  "in": 1881,
+  "out": 2649
+ },
+ "cost_cny": 0.012477,
+ "peak_mult": 1.0
+}

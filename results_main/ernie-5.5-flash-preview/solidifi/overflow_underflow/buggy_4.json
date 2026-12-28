@@ -1,0 +1,50 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/main/solidifi/overflow_underflow/buggy_4.sol",
+ "ts": "2026-12-13T17:29:48",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "integer_overflow",
+  "lines": [
+   32,
+   33,
+   34,
+   40,
+   45,
+   52,
+   53,
+   54,
+   60,
+   65,
+   71,
+   77,
+   78,
+   79,
+   87,
+   88,
+   89,
+   95,
+   100,
+   105,
+   137,
+   145,
+   154,
+   187,
+   201,
+   214
+  ],
+  "reason": "合约存在整数溢出/下溢，无符号减法检查失效且多处加减可绕过或溢出，导致余额可被异常增发或锁定逻辑被绕过。"
+ },
+ "latency_s": 35.82,
+ "usage": {
+  "in": 2145,
+  "out": 10153
+ },
+ "cost_cny": 0.085514,
+ "peak_mult": 1.0
+}

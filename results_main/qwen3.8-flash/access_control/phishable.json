@@ -1,0 +1,25 @@
+{
+ "model_key": "dashscope/qwen3.8-flash",
+ "file": "data/main/curated/access_control/phishable.sol",
+ "ts": "2026-12-12T10:48:47",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "access_control",
+  "lines": [
+   20
+  ],
+  "reason": "使用 tx.origin 进行权限校验可被钓鱼合约绕过，导致非直接调用者也能提取资金。"
+ },
+ "latency_s": 7.99,
+ "usage": {
+  "in": 287,
+  "out": 741
+ },
+ "cost_cny": 0.00223,
+ "peak_mult": 1.0
+}

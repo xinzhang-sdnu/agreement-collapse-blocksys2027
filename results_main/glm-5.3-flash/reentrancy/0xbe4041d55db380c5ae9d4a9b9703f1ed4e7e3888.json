@@ -1,0 +1,25 @@
+{
+ "model_key": "zhipu/glm-5.3-flash",
+ "file": "data/main/curated/reentrancy/0xbe4041d55db380c5ae9d4a9b9703f1ed4e7e3888.sol",
+ "ts": "2026-12-12T11:05:27",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   63
+  ],
+  "reason": "Collect 函数在扣减余额之前使用 msg.sender.call.value() 进行外部调用，攻击者可在回退函数中重入 Collect 反复提取资金。"
+ },
+ "latency_s": 10.8,
+ "usage": {
+  "in": 562,
+  "out": 876
+ },
+ "cost_cny": 0.002902,
+ "peak_mult": 1.0
+}

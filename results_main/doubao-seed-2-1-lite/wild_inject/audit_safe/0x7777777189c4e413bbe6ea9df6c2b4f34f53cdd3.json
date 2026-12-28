@@ -1,0 +1,25 @@
+{
+ "model_key": "ark/doubao-seed-2-1-lite-260915",
+ "file": "data/wild_inject/audit_safe/0x7777777189c4e413bbe6ea9df6c2b4f34f53cdd3.sol",
+ "ts": "2026-12-23T18:58:10",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "denial of service",
+  "lines": [
+   470
+  ],
+  "reason": "distribute函数的循环中未使用SafeMath处理distributedCount + count，当两者相加溢出时会导致代币分发流程永久中断，无法完成全部参与者的代币分配。"
+ },
+ "latency_s": 3.24,
+ "usage": {
+  "in": 4241,
+  "out": 67
+ },
+ "cost_cny": 0.003574,
+ "peak_mult": 1.0
+}

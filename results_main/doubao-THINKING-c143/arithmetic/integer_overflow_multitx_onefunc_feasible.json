@@ -1,0 +1,25 @@
+{
+ "model_key": "ark/doubao-seed-2-1-lite-THINKING",
+ "file": "data/main/curated/arithmetic/integer_overflow_multitx_onefunc_feasible.sol",
+ "ts": "2026-12-17T13:35:01",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "integer_overflow",
+  "lines": [
+   22
+  ],
+  "reason": "合约基于无内置整数溢出检查的Solidity 0.4.23版本，用户完成首次初始化调用后，可传入大于当前count值的input参数触发uint256类型的整数下溢漏洞"
+ },
+ "latency_s": 37.8,
+ "usage": {
+  "in": 446,
+  "out": 3576
+ },
+ "cost_cny": 0.010012,
+ "peak_mult": 1.0
+}

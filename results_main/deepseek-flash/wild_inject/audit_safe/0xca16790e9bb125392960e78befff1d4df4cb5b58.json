@@ -1,0 +1,26 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/wild_inject/audit_safe/0xca16790e9bb125392960e78befff1d4df4cb5b58.sol",
+ "ts": "2026-12-23T19:06:02",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "weak_randomness",
+  "lines": [
+   35,
+   40
+  ],
+  "reason": "用 block.blockhash 作随机数种子易被矿工预测或操纵，玩家还可批量注册地址抬高获胜概率，且 send 失败时被静默忽略。"
+ },
+ "latency_s": 5.1,
+ "usage": {
+  "in": 560,
+  "out": 795
+ },
+ "cost_cny": 0.00374,
+ "peak_mult": 1.0
+}

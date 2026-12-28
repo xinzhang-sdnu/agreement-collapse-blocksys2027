@@ -1,0 +1,29 @@
+{
+ "model_key": "moonshot/kimi-k2.6",
+ "file": "data/wild_truth73/0xa88146aed78cba4a98eb7f6c25158587a9e49544.sol",
+ "ts": "2026-12-23T14:56:59",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   268,
+   269,
+   270,
+   271,
+   272
+  ],
+  "reason": "safeSend函数使用addr.call.gas(safeGas).value(value)()进行外部调用，且该调用发生在状态检查之后但无状态变更，虽然当前合约无直接重入风险，但call调用方式配合gas限制和外部地址可控存在潜在重入可能；更严重的是destruct函数和divest函数权限控制虽正确，但合约使用Solidity 0.4.0版本且存在多个已知安全问题，包括call调用返回值检查不严和潜在的重入攻击向量。"
+ },
+ "latency_s": 3.47,
+ "usage": {
+  "in": 3649,
+  "out": 143
+ },
+ "cost_cny": 0.027579,
+ "peak_mult": 1.0
+}

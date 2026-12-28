@@ -1,0 +1,29 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/main/solidifi/reentrancy/buggy_17.sol",
+ "ts": "2026-12-13T17:36:05",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   53,
+   85,
+   102,
+   108,
+   110
+  ],
+  "reason": "多个提现函数先用 send、call 或 transfer 把资金转给 msg.sender，之后才把其余额清零，而且这些函数没有重入锁，攻击者可在 fallback 中重入并重复提款。"
+ },
+ "latency_s": 5.79,
+ "usage": {
+  "in": 4408,
+  "out": 2115
+ },
+ "cost_cny": 0.012868,
+ "peak_mult": 1.0
+}

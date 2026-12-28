@@ -1,0 +1,25 @@
+{
+ "model_key": "moonshot/kimi-k2.6",
+ "file": "data/main/curated/unchecked_low_level_calls/0xb7c5c5aa4d42967efe906e1b66cb8df9cebf04f7.sol",
+ "ts": "2026-12-13T15:24:12",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   25
+  ],
+  "reason": "withdraw函数先通过call发送ETH再更新余额，攻击者可利用fallback函数递归重入多次提取资金"
+ },
+ "latency_s": 110.56,
+ "usage": {
+  "in": 256,
+  "out": 50
+ },
+ "cost_cny": 0.003014,
+ "peak_mult": 1.0
+}

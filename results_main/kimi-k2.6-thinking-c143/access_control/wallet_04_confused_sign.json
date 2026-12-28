@@ -1,0 +1,25 @@
+{
+ "model_key": "moonshot/kimi-k2.6-thinking",
+ "file": "data/main/curated/access_control/wallet_04_confused_sign.sol",
+ "ts": "2026-12-17T13:26:08",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "access_control",
+  "lines": [
+   30
+  ],
+  "reason": "withdraw函数中错误使用了>=比较符，导致任意用户都能提取超过自身余额的以太币"
+ },
+ "latency_s": 21.53,
+ "usage": {
+  "in": 342,
+  "out": 1389
+ },
+ "cost_cny": 0.039726,
+ "peak_mult": 1.0
+}

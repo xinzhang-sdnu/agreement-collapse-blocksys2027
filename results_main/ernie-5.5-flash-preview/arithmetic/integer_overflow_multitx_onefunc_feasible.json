@@ -1,0 +1,25 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/main/curated/arithmetic/integer_overflow_multitx_onefunc_feasible.sol",
+ "ts": "2026-12-12T10:48:09",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "integer_overflow",
+  "lines": [
+   22
+  ],
+  "reason": "count -= input 在 Solidity 0.4.23 中缺少 SafeMath 检查，第二次调用传入超大 input 可使 count 下溢为极大值。"
+ },
+ "latency_s": 1.68,
+ "usage": {
+  "in": 275,
+  "out": 309
+ },
+ "cost_cny": 0.003022,
+ "peak_mult": 1.0
+}

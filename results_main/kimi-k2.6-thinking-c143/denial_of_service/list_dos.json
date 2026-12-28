@@ -1,0 +1,26 @@
+{
+ "model_key": "moonshot/kimi-k2.6-thinking",
+ "file": "data/main/curated/denial_of_service/list_dos.sol",
+ "ts": "2026-12-17T13:44:04",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "denial_of_service",
+  "lines": [
+   46,
+   48
+  ],
+  "reason": "无界动态数组 creditorAddresses 与 creditorAmounts 可被无限追加，当其规模过大时，重置操作将因gas消耗超出区块上限而无法执行，导致系统崩溃后无法正常恢复"
+ },
+ "latency_s": 216.03,
+ "usage": {
+  "in": 1179,
+  "out": 5736
+ },
+ "cost_cny": 0.162535,
+ "peak_mult": 1.0
+}

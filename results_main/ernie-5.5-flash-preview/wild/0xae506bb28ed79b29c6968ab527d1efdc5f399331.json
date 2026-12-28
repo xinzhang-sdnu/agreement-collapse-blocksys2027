@@ -1,0 +1,23 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/wild_raw/0xae506bb28ed79b29c6968ab527d1efdc5f399331.sol",
+ "ts": "2026-12-15T12:37:35",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": false,
+  "type": null,
+  "lines": [],
+  "reason": "合约仅允许所有者修改销售记录，无外部调用和资金转移，未发现可利用漏洞。"
+ },
+ "latency_s": 44.33,
+ "usage": {
+  "in": 438,
+  "out": 10419
+ },
+ "cost_cny": 0.084228,
+ "peak_mult": 1.0
+}

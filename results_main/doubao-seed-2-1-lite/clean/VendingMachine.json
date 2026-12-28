@@ -1,0 +1,23 @@
+{
+ "model_key": "ark/doubao-seed-2-1-lite-260915",
+ "file": "data/main/clean/VendingMachine.sol",
+ "ts": "2026-12-13T17:15:46",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": false,
+  "type": null,
+  "lines": [],
+  "reason": "该合约不存在已知的安全漏洞，所有状态变更均在外部调用前完成，权限控制正确，使用了安全的Solidity版本处理溢出，支付校验严格。"
+ },
+ "latency_s": 2.36,
+ "usage": {
+  "in": 541,
+  "out": 57
+ },
+ "cost_cny": null,
+ "peak_mult": 1.0
+}

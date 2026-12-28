@@ -1,0 +1,32 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/main/solidifi/timestamp_dependency/buggy_9.sol",
+ "ts": "2026-12-14T09:29:40",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "timestamp dependence",
+  "lines": [
+   55,
+   65,
+   80,
+   92,
+   96,
+   97,
+   101,
+   102
+  ],
+  "reason": "多处用 block.timestamp/now 决定赢家与派奖且 bug_tmstmp 函数把 pastBlockTime 声明为局部变量使“每区块一次”限制完全失效，矿工可操纵时间戳反复调用取走合约全部余额。"
+ },
+ "latency_s": 9.67,
+ "usage": {
+  "in": 3562,
+  "out": 2784
+ },
+ "cost_cny": 0.029396,
+ "peak_mult": 1.0
+}

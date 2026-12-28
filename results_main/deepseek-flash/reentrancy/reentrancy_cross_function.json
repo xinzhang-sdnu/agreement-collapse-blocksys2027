@@ -1,0 +1,26 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/main/curated/reentrancy/reentrancy_cross_function.sol",
+ "ts": "2026-12-12T09:41:57",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   24,
+   26
+  ],
+  "reason": "withdrawBalance 在通过 call 向 msg.sender 发送以太币后才清零余额，攻击者可在回调中重入 withdrawBalance 或 transfer 重复转移资金。"
+ },
+ "latency_s": 3.34,
+ "usage": {
+  "in": 371,
+  "out": 714
+ },
+ "cost_cny": 0.003227,
+ "peak_mult": 1.0
+}

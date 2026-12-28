@@ -1,0 +1,25 @@
+{
+ "model_key": "moonshot/kimi-k2.6",
+ "file": "data/wild_truth73/0x97683a370239817cf33ec2c2ad3b3a1884571f69.sol",
+ "ts": "2026-12-23T14:56:36",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "access control",
+  "lines": [
+   305
+  ],
+  "reason": "OwnedResolver的isAuthorised函数使用owner()进行权限控制，但多个Resolver合约继承后各profile的权限检查都依赖此函数，而owner()返回单一地址，这意味着只有合约所有者能修改任何ENS节点的记录，而非各节点的实际拥有者，违反了ENS设计原则且造成权限过度集中；更严重的是，InterfaceResolver继承AddrResolver和ResolverBase时存在菱形继承问题，但Solidity 0.5.x的线性化会正确处理，主要漏洞仍是权限控制错误——任何ENS节点的记录都只能由OwnedResolver的单一owner修改，而非ENS registry中该节点的拥有者，这实际上破坏了ENS的核心权限模型。"
+ },
+ "latency_s": 4.38,
+ "usage": {
+  "in": 3217,
+  "out": 160
+ },
+ "cost_cny": 0.02523,
+ "peak_mult": 1.0
+}

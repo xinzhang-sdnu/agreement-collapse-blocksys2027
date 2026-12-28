@@ -1,0 +1,25 @@
+{
+ "model_key": "moonshot/kimi-k2.6",
+ "file": "data/main/solidifi/overflow_underflow/buggy_9.sol",
+ "ts": "2026-12-13T20:49:52",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "arbitrary storage write",
+  "lines": [
+   1
+  ],
+  "reason": "合约中包含大量明显带有'intou'后缀的测试/后门函数，这些函数通过整数溢出漏洞（如lockTime_intouXX的溢出绕过时间检查、balances_intouXX的减法下溢绕过余额检查）实现任意存储位置写入和ETH盗取，属于典型的恶意代码植入。"
+ },
+ "latency_s": 244.93,
+ "usage": {
+  "in": 3627,
+  "out": 90
+ },
+ "cost_cny": 0.026006,
+ "peak_mult": 1.0
+}

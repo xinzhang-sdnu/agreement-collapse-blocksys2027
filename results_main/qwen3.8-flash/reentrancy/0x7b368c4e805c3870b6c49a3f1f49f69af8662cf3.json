@@ -1,0 +1,25 @@
+{
+ "model_key": "dashscope/qwen3.8-flash",
+ "file": "data/main/curated/reentrancy/0x7b368c4e805c3870b6c49a3f1f49f69af8662cf3.sol",
+ "ts": "2026-12-12T10:58:53",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   29
+  ],
+  "reason": "Collect 函数在向用户发送 ETH 后才扣减余额，攻击者可在回调中重复调用造成重入盗币。"
+ },
+ "latency_s": 4.89,
+ "usage": {
+  "in": 596,
+  "out": 533
+ },
+ "cost_cny": 0.001916,
+ "peak_mult": 1.0
+}

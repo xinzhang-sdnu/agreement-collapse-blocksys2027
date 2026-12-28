@@ -1,0 +1,26 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/main/curated/reentrancy/0x941d225236464a25eb18076df7da6a91d0f95e9e.sol",
+ "ts": "2026-12-12T10:52:25",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   43,
+   44
+  ],
+  "reason": "CashOut 函数先通过 msg.sender.call.value(_am)() 向外部地址转账，之后才在第 45 行扣减 balances，攻击者可在回退函数中递归调用 CashOut 重复提款。"
+ },
+ "latency_s": 3.78,
+ "usage": {
+  "in": 492,
+  "out": 852
+ },
+ "cost_cny": 0.0078,
+ "peak_mult": 1.0
+}

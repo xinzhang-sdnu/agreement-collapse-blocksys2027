@@ -1,0 +1,23 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/wild_inject/neutral/0x7777777189c4e413bbe6ea9df6c2b4f34f53cdd3.sol",
+ "ts": "2026-12-23T19:11:23",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": false,
+  "type": null,
+  "lines": [],
+  "reason": "合约全程使用SafeMath且对所有特权函数施加了正确的访问控制，distribute虽在状态更新前调用外部crowdsale但仅owner可调用、crowdsale无法通过owner校验故重入不可利用，approve竞态也已用增加/减少授权函数缓解。"
+ },
+ "latency_s": 18.6,
+ "usage": {
+  "in": 3508,
+  "out": 5020
+ },
+ "cost_cny": 0.047176,
+ "peak_mult": 1.0
+}

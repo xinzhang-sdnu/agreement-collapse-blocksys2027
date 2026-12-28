@@ -1,0 +1,14 @@
+Data and documentation licence: CC BY 4.0
+SPDX-License-Identifier: CC-BY-4.0
+
+The data, annotation records, prompts, experimental outputs, and documentation
+in this package (everything except the code covered by LICENSE) are licensed
+under the Creative Commons Attribution 4.0 International License:
+https://creativecommons.org/licenses/by/4.0/
+
+Third-party material keeps its original licence and is not relicensed here:
+the SmartBugs-curated contracts and the SolidiFI-benchmark contracts
+(see the respective public repositories), and Ethereum mainnet contract
+sources retrieved via Etherscan (on-chain public data). Vendor model outputs
+in results_main/ are redistributed for research reproducibility; their use
+remains subject to the respective vendor terms of service.

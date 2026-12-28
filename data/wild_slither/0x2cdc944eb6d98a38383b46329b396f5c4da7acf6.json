@@ -1,0 +1,2581 @@
+{
+  "success": true,
+  "error": null,
+  "results": {
+    "detectors": [
+      {
+        "elements": [
+          {
+            "type": "node",
+            "name": "",
+            "source_mapping": {
+              "start": 4813,
+              "length": 5,
+              "filename_relative": "data/wild_raw/0x2cdc944eb6d98a38383b46329b396f5c4da7acf6.sol",
+              "filename_absolute": "data/wild_raw/0x2cdc944eb6d98a38383b46329b396f5c4da7acf6.sol",
+              "filename_short": "data/wild_raw/0x2cdc944eb6d98a38383b46329b396f5c4da7acf6.sol",
+              "is_dependency": false,
+              "lines": [
+                117
+              ],
+              "starting_column": 141,
+              "ending_column": 146
+            },
+            "type_specific_fields": {
+              "parent": {
+                "type": "function",
+                "name": "approveAndCall",
+                "source_mapping": {
+                  "start": 4471,
+                  "length": 379,
+                  "filename_relative": "data/wild_raw/0x2cdc944eb6d98a38383b46329b396f5c4da7acf6.sol",
+                  "filename_absolute": "data/wild_raw/0x2cdc944eb6d98a38383b46329b396f5c4da7acf6.sol",
+                  "filename_short": "data/wild_raw/0x2cdc944eb6d98a38383b46329b396f5c4da7acf6.sol",
+                  "is_dependency": false,
+                  "lines": [
+                    113,
+                    114,
+                    115,
+                    116,
+                    117,
+                    118,
+                    119
+                  ],
+                  "starting_column": 5,
+                  "ending_column": 6
+                },
+                "type_specific_fields": {
+                  "parent": {
+                    "type": "contract",
+                    "name": "CTGFCToken",
+                    "source_mapping": {
+                      "start": 3455,
+                      "length": 1398,
+                      "filename_relative": "data/wild_raw/0x2cdc944eb6d98a38383b46329b396f5c4da7acf6.sol",
+                      "filename_absolute": "data/wild_raw/0x2cdc944eb6d98a38383b46329b396f5c4da7acf6.sol",
+                      "filename_short": "data/wild_raw/0x2cdc944eb6d98a38383b46329b396f5c4da7acf6.sol",
+                      "is_dependency": false,
+                      "lines": [
+                        88,
+                        89,
+                        90,
+                        91,
+                        92,
+                        93,
+                        94,
+                        95,
+                        96,
+                        97,
+                        98,
+                        99,
+                        100,
+                        101,
+                        102,
+                        103,
+                        104,
+                        105,
+                        106,
+                        107,
+                        108,
+                        109,
+                        110,
+                        111,
+                        112,
+                        113,
+                        114,
+                        115,
+                        116,
+                        117,
+                        118,
+                        119,
+                        120,
+                        121
+                      ],
+                      "starting_column": 1,
+                      "ending_column": 0
+                    }
+                  },
+                  "signature": "approveAndCall(address,uint256,bytes)"
+                }
+              }
+            }
+          }
+        ],
+        "description": "Deprecated standard detected THROW (data/wild_raw/0x2cdc944eb6d98a38383b46329b396f5c4da7acf6.sol#117):\n\t- Usage of \"throw\" should be replaced with \"revert()\"\n",
+        "markdown": "Deprecated standard detected [THROW](data/wild_raw/0x2cdc944eb6d98a38383b46329b396f5c4da7acf6.sol#L117):\n\t- Usage of \"throw\" should be replaced with \"revert()\"\n",
+        "first_markdown_element": "data/wild_raw/0x2cdc944eb6d98a38383b46329b396f5c4da7acf6.sol#L117",
+        "id": "11524930e7b32ca7476a73c0f91e5e968290950728539f9a0a167b2ed29c5b7a",
+        "check": "deprecated-standards",
+        "impact": "Informational",
+        "confidence": "High",
+        "reference": "https://github.com/crytic/slither/wiki/Detector-Documentation#deprecated-standards"
+      },
+      {
+        "elements": [
+          {
+            "type": "node",
+            "name": "",
+            "source_mapping": {
+              "start": 3583,
+              "length": 5,
+              "filename_relative": "data/wild_raw/0x2cdc944eb6d98a38383b46329b396f5c4da7acf6.sol",
+              "filename_absolute": "data/wild_raw/0x2cdc944eb6d98a38383b46329b396f5c4da7acf6.sol",
+              "filename_short": "data/wild_raw/0x2cdc944eb6d98a38383b46329b396f5c4da7acf6.sol",
+              "is_dependency": false,
+              "lines": [
+                92
+              ],
+              "starting_column": 9,
+              "ending_column": 14
+            },
+            "type_specific_fields": {
+              "parent": {
+                "type": "function",
+                "name": "fallback",
+                "source_mapping": {
+                  "start": 3501,
+                  "length": 95,
+                  "filename_relative": "data/wild_raw/0x2cdc944eb6d98a38383b46329b396f5c4da7acf6.sol",
+                  "filename_absolute": "data/wild_raw/0x2cdc944eb6d98a38383b46329b396f5c4da7acf6.sol",
+                  "filename_short": "data/wild_raw/0x2cdc944eb6d98a38383b46329b396f5c4da7acf6.sol",
+                  "is_dependency": false,
+                  "lines": [
+                    90,
+                    91,
+                    92,
+                    93
+                  ],
+                  "starting_column": 5,
+                  "ending_column": 6
+                },
+                "type_specific_fields": {
+                  "parent": {
+                    "type": "contract",
+                    "name": "CTGFCToken",
+                    "source_mapping": {
+                      "start": 3455,
+                      "length": 1398,
+                      "filename_relative": "data/wild_raw/0x2cdc944eb6d98a38383b46329b396f5c4da7acf6.sol",
+                      "filename_absolute": "data/wild_raw/0x2cdc944eb6d98a38383b46329b396f5c4da7acf6.sol",
+                      "filename_short": "data/wild_raw/0x2cdc944eb6d98a38383b46329b396f5c4da7acf6.sol",
+                      "is_dependency": false,
+                      "lines": [
+                        88,
+                        89,
+                        90,
+                        91,
+                        92,
+                        93,
+                        94,
+                        95,
+                        96,
+                        97,
+                        98,
+                        99,
+                        100,
+                        101,
+                        102,
+                        103,
+                        104,
+                        105,
+                        106,
+                        107,
+                        108,
+                        109,
+                        110,
+                        111,
+                        112,
+                        113,
+                        114,
+                        115,
+                        116,
+                        117,
+                        118,
+                        119,
+                        120,
+                        121
+                      ],
+                      "starting_column": 1,
+                      "ending_column": 0
+                    }
+                  },
+                  "signature": "fallback()"
+                }
+              }
+            }
+          }
+        ],
+        "description": "Deprecated standard detected THROW (data/wild_raw/0x2cdc944eb6d98a38383b46329b396f5c4da7acf6.sol#92):\n\t- Usage of \"throw\" should be replaced with \"revert()\"\n",
+        "markdown": "Deprecated standard detected [THROW](data/wild_raw/0x2cdc944eb6d98a38383b46329b396f5c4da7acf6.sol#L92):\n\t- Usage of \"throw\" should be replaced with \"revert()\"\n",
+        "first_markdown_element": "data/wild_raw/0x2cdc944eb6d98a38383b46329b396f5c4da7acf6.sol#L92",
+        "id": "77bb781f4659e18a9e5e6fc291ae946b5be547544e67d9335380738f49abc99f",
+        "check": "deprecated-standards",
+        "impact": "Informational",
+        "confidence": "High",
+        "reference": "https://github.com/crytic/slither/wiki/Detector-Documentation#deprecated-standards"
+      },
+      {
+        "elements": [
+          {
+            "type": "node",
+            "name": "! _spender.call(bytes4(bytes32(sha3()(receiveApproval(address,uint256,address,bytes)))),msg.sender,_value,this,_extraData)",
+            "source_mapping": {
+              "start": 4684,
+              "length": 125,
+              "filename_relative": "data/wild_raw/0x2cdc944eb6d98a38383b46329b396f5c4da7acf6.sol",
+              "filename_absolute": "data/wild_raw/0x2cdc944eb6d98a38383b46329b396f5c4da7acf6.sol",
+              "filename_short": "data/wild_raw/0x2cdc944eb6d98a38383b46329b396f5c4da7acf6.sol",
+              "is_dependency": false,
+              "lines": [
+                117
+              ],
+              "starting_column": 12,
+              "ending_column": 137
+            },
+            "type_specific_fields": {
+              "parent": {
+                "type": "function",
+                "name": "approveAndCall",
+                "source_mapping": {
+                  "start": 4471,
+                  "length": 379,
+                  "filename_relative": "data/wild_raw/0x2cdc944eb6d98a38383b46329b396f5c4da7acf6.sol",
+                  "filename_absolute": "data/wild_raw/0x2cdc944eb6d98a38383b46329b396f5c4da7acf6.sol",
+                  "filename_short": "data/wild_raw/0x2cdc944eb6d98a38383b46329b396f5c4da7acf6.sol",
+                  "is_dependency": false,
+                  "lines": [
+                    113,
+                    114,
+                    115,
+                    116,
+                    117,
+                    118,
+                    119
+                  ],
+                  "starting_column": 5,
+                  "ending_column": 6
+                },
+                "type_specific_fields": {
+                  "parent": {
+                    "type": "contract",
+                    "name": "CTGFCToken",
+                    "source_mapping": {
+                      "start": 3455,
+                      "length": 1398,
+                      "filename_relative": "data/wild_raw/0x2cdc944eb6d98a38383b46329b396f5c4da7acf6.sol",
+                      "filename_absolute": "data/wild_raw/0x2cdc944eb6d98a38383b46329b396f5c4da7acf6.sol",
+                      "filename_short": "data/wild_raw/0x2cdc944eb6d98a38383b46329b396f5c4da7acf6.sol",
+                      "is_dependency": false,
+                      "lines": [
+                        88,
+                        89,
+                        90,
+                        91,
+                        92,
+                        93,
+                        94,
+                        95,
+                        96,
+                        97,
+                        98,
+                        99,
+                        100,
+                        101,
+                        102,
+                        103,
+                        104,
+                        105,
+                        106,
+                        107,
+                        108,
+                        109,
+                        110,
+                        111,
+                        112,
+                        113,
+                        114,
+                        115,
+                        116,
+                        117,
+                        118,
+                        119,
+                        120,
+                        121
+                      ],
+                      "starting_column": 1,
+                      "ending_column": 0
+                    }
+                  },
+                  "signature": "approveAndCall(address,uint256,bytes)"
+                }
+              }
+            }
+          }
+        ],
+        "description": "Deprecated standard detected ! _spender.call(bytes4(bytes32(sha3()(receiveApproval(address,uint256,address,bytes)))),msg.sender,_value,this,_extraData) (data/wild_raw/0x2cdc944eb6d98a38383b46329b396f5c4da7acf6.sol#117):\n\t- Usage of \"sha3()\" should be replaced with \"keccak256()\"\n",
+        "markdown": "Deprecated standard detected [! _spender.call(bytes4(bytes32(sha3()(receiveApproval(address,uint256,address,bytes)))),msg.sender,_value,this,_extraData)](data/wild_raw/0x2cdc944eb6d98a38383b46329b396f5c4da7acf6.sol#L117):\n\t- Usage of \"sha3()\" should be replaced with \"keccak256()\"\n",
+        "first_markdown_element": "data/wild_raw/0x2cdc944eb6d98a38383b46329b396f5c4da7acf6.sol#L117",
+        "id": "c20a1999c83595eb40dd37cf1a7ca7e40e5ee0181e13bbed3b8893cb8638d7de",
+        "check": "deprecated-standards",
+        "impact": "Informational",
+        "confidence": "High",
+        "reference": "https://github.com/crytic/slither/wiki/Detector-Documentation#deprecated-standards"
+      },
+      {
+        "elements": [
+          {
+            "type": "pragma",
+            "name": "^0.4.16",
+            "source_mapping": {
+              "start": 0,
+              "length": 24,
+              "filename_relative": "data/wild_raw/0x2cdc944eb6d98a38383b46329b396f5c4da7acf6.sol",
+              "filename_absolute": "data/wild_raw/0x2cdc944eb6d98a38383b46329b396f5c4da7acf6.sol",
+              "filename_short": "data/wild_raw/0x2cdc944eb6d98a38383b46329b396f5c4da7acf6.sol",
+              "is_dependency": false,
+              "lines": [
+                1
+              ],
+              "starting_column": 1,
+              "ending_column": 25
+            },
+            "type_specific_fields": {
+              "directive": [
+                "solidity",
+                "^",
+                "0.4",
+                ".16"
+              ]
+            }
+          }
+        ],
+        "description": "Version constraint ^0.4.16 contains known severe issues (https://solidity.readthedocs.io/en/latest/bugs.html)\n\t- DirtyBytesArrayToStorage\n\t- ABIDecodeTwoDimensionalArrayMemory\n\t- KeccakCaching\n\t- EmptyByteArrayCopy\n\t- DynamicArrayCleanup\n\t- ImplicitConstructorCallvalueCheck\n\t- TupleAssignmentMultiStackSlotComponents\n\t- MemoryArrayCreationOverflow\n\t- privateCanBeOverridden\n\t- SignedArrayStorageCopy\n\t- ABIEncoderV2StorageArrayWithMultiSlotElement\n\t- DynamicConstructorArgumentsClippedABIV2\n\t- UninitializedFunctionPointerInConstructor_0.4.x\n\t- IncorrectEventSignatureInLibraries_0.4.x\n\t- ExpExponentCleanup\n\t- NestedArrayFunctionCallDecoder\n\t- ZeroFunctionSelector.\nIt is used by:\n\t- ^0.4.16 (data/wild_raw/0x2cdc944eb6d98a38383b46329b396f5c4da7acf6.sol#1)\n",
+        "markdown": "Version constraint ^0.4.16 contains known severe issues (https://solidity.readthedocs.io/en/latest/bugs.html)\n\t- DirtyBytesArrayToStorage\n\t- ABIDecodeTwoDimensionalArrayMemory\n\t- KeccakCaching\n\t- EmptyByteArrayCopy\n\t- DynamicArrayCleanup\n\t- ImplicitConstructorCallvalueCheck\n\t- TupleAssignmentMultiStackSlotComponents\n\t- MemoryArrayCreationOverflow\n\t- privateCanBeOverridden\n\t- SignedArrayStorageCopy\n\t- ABIEncoderV2StorageArrayWithMultiSlotElement\n\t- DynamicConstructorArgumentsClippedABIV2\n\t- UninitializedFunctionPointerInConstructor_0.4.x\n\t- IncorrectEventSignatureInLibraries_0.4.x\n\t- ExpExponentCleanup\n\t- NestedArrayFunctionCallDecoder\n\t- ZeroFunctionSelector.\nIt is used by:\n\t- [^0.4.16](data/wild_raw/0x2cdc944eb6d98a38383b46329b396f5c4da7acf6.sol#L1)\n",
+        "first_markdown_element": "data/wild_raw/0x2cdc944eb6d98a38383b46329b396f5c4da7acf6.sol#L1",
+        "id": "0b7e705ddbb2dbf294ca88d8f770f8e7ddc04a011e41b90e713cdf7474da8abf",
+        "check": "solc-version",
+        "impact": "Informational",
+        "confidence": "High",
+        "reference": "https://github.com/crytic/slither/wiki/Detector-Documentation#incorrect-versions-of-solidity"
+      },
+      {
+        "elements": [],
+        "description": "solc-0.4.26 is an outdated solc version. Use a more recent version (at least 0.8.0), if possible.\n",
+        "markdown": "solc-0.4.26 is an outdated solc version. Use a more recent version (at least 0.8.0), if possible.\n",
+        "first_markdown_element": "",
+        "id": "c7d638b1e771d6abd47c965e1dc1d602dca6481f45f5718f0f579b9cf306ec28",
+        "check": "solc-version",
+        "impact": "Informational",
+        "confidence": "High",
+        "reference": "https://github.com/crytic/slither/wiki/Detector-Documentation#incorrect-versions-of-solidity"
+      },
+      {
+        "elements": [
+          {
+            "type": "function",
+            "name": "approveAndCall",
+            "source_mapping": {
+              "start": 4471,
+              "length": 379,
+              "filename_relative": "data/wild_raw/0x2cdc944eb6d98a38383b46329b396f5c4da7acf6.sol",
+              "filename_absolute": "data/wild_raw/0x2cdc944eb6d98a38383b46329b396f5c4da7acf6.sol",
+              "filename_short": "data/wild_raw/0x2cdc944eb6d98a38383b46329b396f5c4da7acf6.sol",
+              "is_dependency": false,
+              "lines": [
+                113,
+                114,
+                115,
+                116,
+                117,
+                118,
+                119
+              ],
+              "starting_column": 5,
+              "ending_column": 6
+            },
+            "type_specific_fields": {
+              "parent": {
+                "type": "contract",
+                "name": "CTGFCToken",
+                "source_mapping": {
+                  "start": 3455,
+                  "length": 1398,
+                  "filename_relative": "data/wild_raw/0x2cdc944eb6d98a38383b46329b396f5c4da7acf6.sol",
+                  "filename_absolute": "data/wild_raw/0x2cdc944eb6d98a38383b46329b396f5c4da7acf6.sol",
+                  "filename_short": "data/wild_raw/0x2cdc944eb6d98a38383b46329b396f5c4da7acf6.sol",
+                  "is_dependency": false,
+                  "lines": [
+                    88,
+                    89,
+                    90,
+                    91,
+                    92,
+                    93,
+                    94,
+                    95,
+                    96,
+                    97,
+                    98,
+                    99,
+                    100,
+                    101,
+                    102,
+                    103,
+                    104,
+                    105,
+                    106,
+                    107,
+                    108,
+                    109,
+                    110,
+                    111,
+                    112,
+                    113,
+                    114,
+                    115,
+                    116,
+                    117,
+                    118,
+                    119,
+                    120,
+                    121
+                  ],
+                  "starting_column": 1,
+                  "ending_column": 0
+                }
+              },
+              "signature": "approveAndCall(address,uint256,bytes)"
+            }
+          },
+          {
+            "type": "node",
+            "name": "! _spender.call(bytes4(bytes32(sha3()(receiveApproval(address,uint256,address,bytes)))),msg.sender,_value,this,_extraData)",
+            "source_mapping": {
+              "start": 4684,
+              "length": 125,
+              "filename_relative": "data/wild_raw/0x2cdc944eb6d98a38383b46329b396f5c4da7acf6.sol",
+              "filename_absolute": "data/wild_raw/0x2cdc944eb6d98a38383b46329b396f5c4da7acf6.sol",
+              "filename_short": "data/wild_raw/0x2cdc944eb6d98a38383b46329b396f5c4da7acf6.sol",
+              "is_dependency": false,
+              "lines": [
+                117
+              ],
+              "starting_column": 12,
+              "ending_column": 137
+            },
+            "type_specific_fields": {
+              "parent": {
+                "type": "function",
+                "name": "approveAndCall",
+                "source_mapping": {
+                  "start": 4471,
+                  "length": 379,
+                  "filename_relative": "data/wild_raw/0x2cdc944eb6d98a38383b46329b396f5c4da7acf6.sol",
+                  "filename_absolute": "data/wild_raw/0x2cdc944eb6d98a38383b46329b396f5c4da7acf6.sol",
+                  "filename_short": "data/wild_raw/0x2cdc944eb6d98a38383b46329b396f5c4da7acf6.sol",
+                  "is_dependency": false,
+                  "lines": [
+                    113,
+                    114,
+                    115,
+                    116,
+                    117,
+                    118,
+                    119
+                  ],
+                  "starting_column": 5,
+                  "ending_column": 6
+                },
+                "type_specific_fields": {
+                  "parent": {
+                    "type": "contract",
+                    "name": "CTGFCToken",
+                    "source_mapping": {
+                      "start": 3455,
+                      "length": 1398,
+                      "filename_relative": "data/wild_raw/0x2cdc944eb6d98a38383b46329b396f5c4da7acf6.sol",
+                      "filename_absolute": "data/wild_raw/0x2cdc944eb6d98a38383b46329b396f5c4da7acf6.sol",
+                      "filename_short": "data/wild_raw/0x2cdc944eb6d98a38383b46329b396f5c4da7acf6.sol",
+                      "is_dependency": false,
+                      "lines": [
+                        88,
+                        89,
+                        90,
+                        91,
+                        92,
+                        93,
+                        94,
+                        95,
+                        96,
+                        97,
+                        98,
+                        99,
+                        100,
+                        101,
+                        102,
+                        103,
+                        104,
+                        105,
+                        106,
+                        107,
+                        108,
+                        109,
+                        110,
+                        111,
+                        112,
+                        113,
+                        114,
+                        115,
+                        116,
+                        117,
+                        118,
+                        119,
+                        120,
+                        121
+                      ],
+                      "starting_column": 1,
+                      "ending_column": 0
+                    }
+                  },
+                  "signature": "approveAndCall(address,uint256,bytes)"
+                }
+              }
+            }
+          }
+        ],
+        "description": "Low level call in CTGFCToken.approveAndCall(address,uint256,bytes) (data/wild_raw/0x2cdc944eb6d98a38383b46329b396f5c4da7acf6.sol#113-119):\n\t- ! _spender.call(bytes4(bytes32(sha3()(receiveApproval(address,uint256,address,bytes)))),msg.sender,_value,this,_extraData) (data/wild_raw/0x2cdc944eb6d98a38383b46329b396f5c4da7acf6.sol#117)\n",
+        "markdown": "Low level call in [CTGFCToken.approveAndCall(address,uint256,bytes)](data/wild_raw/0x2cdc944eb6d98a38383b46329b396f5c4da7acf6.sol#L113-L119):\n\t- [! _spender.call(bytes4(bytes32(sha3()(receiveApproval(address,uint256,address,bytes)))),msg.sender,_value,this,_extraData)](data/wild_raw/0x2cdc944eb6d98a38383b46329b396f5c4da7acf6.sol#L117)\n",
+        "first_markdown_element": "data/wild_raw/0x2cdc944eb6d98a38383b46329b396f5c4da7acf6.sol#L113-L119",
+        "id": "2ed9663b9e96423e8ecc32921c3c4686d49754efbcff31ed84986c6f3b6a9358",
+        "check": "low-level-calls",
+        "impact": "Informational",
+        "confidence": "High",
+        "reference": "https://github.com/crytic/slither/wiki/Detector-Documentation#low-level-calls"
+      },
+      {
+        "elements": [
+          {
+            "type": "variable",
+            "name": "_spender",
+            "source_mapping": {
+              "start": 3199,
+              "length": 16,
+              "filename_relative": "data/wild_raw/0x2cdc944eb6d98a38383b46329b396f5c4da7acf6.sol",
+              "filename_absolute": "data/wild_raw/0x2cdc944eb6d98a38383b46329b396f5c4da7acf6.sol",
+              "filename_short": "data/wild_raw/0x2cdc944eb6d98a38383b46329b396f5c4da7acf6.sol",
+              "is_dependency": false,
+              "lines": [
+                78
+              ],
+              "starting_column": 40,
+              "ending_column": 56
+            },
+            "type_specific_fields": {
+              "parent": {
+                "type": "function",
+                "name": "allowance",
+                "source_mapping": {
+                  "start": 3164,
+                  "length": 139,
+                  "filename_relative": "data/wild_raw/0x2cdc944eb6d98a38383b46329b396f5c4da7acf6.sol",
+                  "filename_absolute": "data/wild_raw/0x2cdc944eb6d98a38383b46329b396f5c4da7acf6.sol",
+                  "filename_short": "data/wild_raw/0x2cdc944eb6d98a38383b46329b396f5c4da7acf6.sol",
+                  "is_dependency": false,
+                  "lines": [
+                    78,
+                    79,
+                    80
+                  ],
+                  "starting_column": 5,
+                  "ending_column": 6
+                },
+                "type_specific_fields": {
+                  "parent": {
+                    "type": "contract",
+                    "name": "StandardToken",
+                    "source_mapping": {
+                      "start": 2022,
+                      "length": 1427,
+                      "filename_relative": "data/wild_raw/0x2cdc944eb6d98a38383b46329b396f5c4da7acf6.sol",
+                      "filename_absolute": "data/wild_raw/0x2cdc944eb6d98a38383b46329b396f5c4da7acf6.sol",
+                      "filename_short": "data/wild_raw/0x2cdc944eb6d98a38383b46329b396f5c4da7acf6.sol",
+                      "is_dependency": false,
+                      "lines": [
+                        47,
+                        48,
+                        49,
+                        50,
+                        51,
+                        52,
+                        53,
+                        54,
+                        55,
+                        56,
+                        57,
+                        58,
+                        59,
+                        60,
+                        61,
+                        62,
+                        63,
+                        64,
+                        65,
+                        66,
+                        67,
+                        68,
+                        69,
+                        70,
+                        71,
+                        72,
+                        73,
+                        74,
+                        75,
+                        76,
+                        77,
+                        78,
+                        79,
+                        80,
+                        81,
+                        82,
+                        83,
+                        84,
+                        85
+                      ],
+                      "starting_column": 1,
+                      "ending_column": 2
+                    }
+                  },
+                  "signature": "allowance(address,address)"
+                }
+              }
+            },
+            "additional_fields": {
+              "target": "parameter",
+              "convention": "mixedCase"
+            }
+          }
+        ],
+        "description": "Parameter StandardToken.allowance(address,address)._spender (data/wild_raw/0x2cdc944eb6d98a38383b46329b396f5c4da7acf6.sol#78) is not in mixedCase\n",
+        "markdown": "Parameter [StandardToken.allowance(address,address)._spender](data/wild_raw/0x2cdc944eb6d98a38383b46329b396f5c4da7acf6.sol#L78) is not in mixedCase\n",
+        "first_markdown_element": "data/wild_raw/0x2cdc944eb6d98a38383b46329b396f5c4da7acf6.sol#L78",
+        "id": "1dfe198c2dca57c55bebb6453f93f0f0fc9b1e67fc091a4bcfa314300d9a90a6",
+        "check": "naming-convention",
+        "impact": "Informational",
+        "confidence": "High",
+        "reference": "https://github.com/crytic/slither/wiki/Detector-Documentation#conformance-to-solidity-naming-conventions"
+      },
+      {
+        "elements": [
+          {
+            "type": "variable",
+            "name": "_value",
+            "source_mapping": {
+              "start": 2989,
+              "length": 14,
+              "filename_relative": "data/wild_raw/0x2cdc944eb6d98a38383b46329b396f5c4da7acf6.sol",
+              "filename_absolute": "data/wild_raw/0x2cdc944eb6d98a38383b46329b396f5c4da7acf6.sol",
+              "filename_short": "data/wild_raw/0x2cdc944eb6d98a38383b46329b396f5c4da7acf6.sol",
+              "is_dependency": false,
+              "lines": [
+                72
+              ],
+              "starting_column": 40,
+              "ending_column": 54
+            },
+            "type_specific_fields": {
+              "parent": {
+                "type": "function",
+                "name": "approve",
+                "source_mapping": {
+                  "start": 2954,
+                  "length": 202,
+                  "filename_relative": "data/wild_raw/0x2cdc944eb6d98a38383b46329b396f5c4da7acf6.sol",
+                  "filename_absolute": "data/wild_raw/0x2cdc944eb6d98a38383b46329b396f5c4da7acf6.sol",
+                  "filename_short": "data/wild_raw/0x2cdc944eb6d98a38383b46329b396f5c4da7acf6.sol",
+                  "is_dependency": false,
+                  "lines": [
+                    72,
+                    73,
+                    74,
+                    75,
+                    76
+                  ],
+                  "starting_column": 5,
+                  "ending_column": 6
+                },
+                "type_specific_fields": {
+                  "parent": {
+                    "type": "contract",
+                    "name": "StandardToken",
+                    "source_mapping": {
+                      "start": 2022,
+                      "length": 1427,
+                      "filename_relative": "data/wild_raw/0x2cdc944eb6d98a38383b46329b396f5c4da7acf6.sol",
+                      "filename_absolute": "data/wild_raw/0x2cdc944eb6d98a38383b46329b396f5c4da7acf6.sol",
+                      "filename_short": "data/wild_raw/0x2cdc944eb6d98a38383b46329b396f5c4da7acf6.sol",
+                      "is_dependency": false,
+                      "lines": [
+                        47,
+                        48,
+                        49,
+                        50,
+                        51,
+                        52,
+                        53,
+                        54,
+                        55,
+                        56,
+                        57,
+                        58,
+                        59,
+                        60,
+                        61,
+                        62,
+                        63,
+                        64,
+                        65,
+                        66,
+                        67,
+                        68,
+                        69,
+                        70,
+                        71,
+                        72,
+                        73,
+                        74,
+                        75,
+                        76,
+                        77,
+                        78,
+                        79,
+                        80,
+                        81,
+                        82,
+                        83,
+                        84,
+                        85
+                      ],
+                      "starting_column": 1,
+                      "ending_column": 2
+                    }
+                  },
+                  "signature": "approve(address,uint256)"
+                }
+              }
+            },
+            "additional_fields": {
+              "target": "parameter",
+              "convention": "mixedCase"
+            }
+          }
+        ],
+        "description": "Parameter StandardToken.approve(address,uint256)._value (data/wild_raw/0x2cdc944eb6d98a38383b46329b396f5c4da7acf6.sol#72) is not in mixedCase\n",
+        "markdown": "Parameter [StandardToken.approve(address,uint256)._value](data/wild_raw/0x2cdc944eb6d98a38383b46329b396f5c4da7acf6.sol#L72) is not in mixedCase\n",
+        "first_markdown_element": "data/wild_raw/0x2cdc944eb6d98a38383b46329b396f5c4da7acf6.sol#L72",
+        "id": "1fa3f5bb048f68171399fc7d36b8e34d891cac5b9e22c65b41391d16050e7922",
+        "check": "naming-convention",
+        "impact": "Informational",
+        "confidence": "High",
+        "reference": "https://github.com/crytic/slither/wiki/Detector-Documentation#conformance-to-solidity-naming-conventions"
+      },
+      {
+        "elements": [
+          {
+            "type": "variable",
+            "name": "_owner",
+            "source_mapping": {
+              "start": 3183,
+              "length": 14,
+              "filename_relative": "data/wild_raw/0x2cdc944eb6d98a38383b46329b396f5c4da7acf6.sol",
+              "filename_absolute": "data/wild_raw/0x2cdc944eb6d98a38383b46329b396f5c4da7acf6.sol",
+              "filename_short": "data/wild_raw/0x2cdc944eb6d98a38383b46329b396f5c4da7acf6.sol",
+              "is_dependency": false,
+              "lines": [
+                78
+              ],
+              "starting_column": 24,
+              "ending_column": 38
+            },
+            "type_specific_fields": {
+              "parent": {
+                "type": "function",
+                "name": "allowance",
+                "source_mapping": {
+                  "start": 3164,
+                  "length": 139,
+                  "filename_relative": "data/wild_raw/0x2cdc944eb6d98a38383b46329b396f5c4da7acf6.sol",
+                  "filename_absolute": "data/wild_raw/0x2cdc944eb6d98a38383b46329b396f5c4da7acf6.sol",
+                  "filename_short": "data/wild_raw/0x2cdc944eb6d98a38383b46329b396f5c4da7acf6.sol",
+                  "is_dependency": false,
+                  "lines": [
+                    78,
+                    79,
+                    80
+                  ],
+                  "starting_column": 5,
+                  "ending_column": 6
+                },
+                "type_specific_fields": {
+                  "parent": {
+                    "type": "contract",
+                    "name": "StandardToken",
+                    "source_mapping": {
+                      "start": 2022,
+                      "length": 1427,
+                      "filename_relative": "data/wild_raw/0x2cdc944eb6d98a38383b46329b396f5c4da7acf6.sol",
+                      "filename_absolute": "data/wild_raw/0x2cdc944eb6d98a38383b46329b396f5c4da7acf6.sol",
+                      "filename_short": "data/wild_raw/0x2cdc944eb6d98a38383b46329b396f5c4da7acf6.sol",
+                      "is_dependency": false,
+                      "lines": [
+                        47,
+                        48,
+                        49,
+                        50,
+                        51,
+                        52,
+                        53,
+                        54,
+                        55,
+                        56,
+                        57,
+                        58,
+                        59,
+                        60,
+                        61,
+                        62,
+                        63,
+                        64,
+                        65,
+                        66,
+                        67,
+                        68,
+                        69,
+                        70,
+                        71,
+                        72,
+                        73,
+                        74,
+                        75,
+                        76,
+                        77,
+                        78,
+                        79,
+                        80,
+                        81,
+                        82,
+                        83,
+                        84,
+                        85
+                      ],
+                      "starting_column": 1,
+                      "ending_column": 2
+                    }
+                  },
+                  "signature": "allowance(address,address)"
+                }
+              }
+            },
+            "additional_fields": {
+              "target": "parameter",
+              "convention": "mixedCase"
+            }
+          }
+        ],
+        "description": "Parameter StandardToken.allowance(address,address)._owner (data/wild_raw/0x2cdc944eb6d98a38383b46329b396f5c4da7acf6.sol#78) is not in mixedCase\n",
+        "markdown": "Parameter [StandardToken.allowance(address,address)._owner](data/wild_raw/0x2cdc944eb6d98a38383b46329b396f5c4da7acf6.sol#L78) is not in mixedCase\n",
+        "first_markdown_element": "data/wild_raw/0x2cdc944eb6d98a38383b46329b396f5c4da7acf6.sol#L78",
+        "id": "317c0e860cb8a5338f5dfaf51d2249bbf1eb4e87ed588c7a888b367544a25740",
+        "check": "naming-convention",
+        "impact": "Informational",
+        "confidence": "High",
+        "reference": "https://github.com/crytic/slither/wiki/Detector-Documentation#conformance-to-solidity-naming-conventions"
+      },
+      {
+        "elements": [
+          {
+            "type": "variable",
+            "name": "_value",
+            "source_mapping": {
+              "start": 2094,
+              "length": 14,
+              "filename_relative": "data/wild_raw/0x2cdc944eb6d98a38383b46329b396f5c4da7acf6.sol",
+              "filename_absolute": "data/wild_raw/0x2cdc944eb6d98a38383b46329b396f5c4da7acf6.sol",
+              "filename_short": "data/wild_raw/0x2cdc944eb6d98a38383b46329b396f5c4da7acf6.sol",
+              "is_dependency": false,
+              "lines": [
+                49
+              ],
+              "starting_column": 36,
+              "ending_column": 50
+            },
+            "type_specific_fields": {
+              "parent": {
+                "type": "function",
+                "name": "transfer",
+                "source_mapping": {
+                  "start": 2063,
+                  "length": 330,
+                  "filename_relative": "data/wild_raw/0x2cdc944eb6d98a38383b46329b396f5c4da7acf6.sol",
+                  "filename_absolute": "data/wild_raw/0x2cdc944eb6d98a38383b46329b396f5c4da7acf6.sol",
+                  "filename_short": "data/wild_raw/0x2cdc944eb6d98a38383b46329b396f5c4da7acf6.sol",
+                  "is_dependency": false,
+                  "lines": [
+                    49,
+                    50,
+                    51,
+                    52,
+                    53,
+                    54,
+                    55,
+                    56
+                  ],
+                  "starting_column": 5,
+                  "ending_column": 6
+                },
+                "type_specific_fields": {
+                  "parent": {
+                    "type": "contract",
+                    "name": "StandardToken",
+                    "source_mapping": {
+                      "start": 2022,
+                      "length": 1427,
+                      "filename_relative": "data/wild_raw/0x2cdc944eb6d98a38383b46329b396f5c4da7acf6.sol",
+                      "filename_absolute": "data/wild_raw/0x2cdc944eb6d98a38383b46329b396f5c4da7acf6.sol",
+                      "filename_short": "data/wild_raw/0x2cdc944eb6d98a38383b46329b396f5c4da7acf6.sol",
+                      "is_dependency": false,
+                      "lines": [
+                        47,
+                        48,
+                        49,
+                        50,
+                        51,
+                        52,
+                        53,
+                        54,
+                        55,
+                        56,
+                        57,
+                        58,
+                        59,
+                        60,
+                        61,
+                        62,
+                        63,
+                        64,
+                        65,
+                        66,
+                        67,
+                        68,
+                        69,
+                        70,
+                        71,
+                        72,
+                        73,
+                        74,
+                        75,
+                        76,
+                        77,
+                        78,
+                        79,
+                        80,
+                        81,
+                        82,
+                        83,
+                        84,
+                        85
+                      ],
+                      "starting_column": 1,
+                      "ending_column": 2
+                    }
+                  },
+                  "signature": "transfer(address,uint256)"
+                }
+              }
+            },
+            "additional_fields": {
+              "target": "parameter",
+              "convention": "mixedCase"
+            }
+          }
+        ],
+        "description": "Parameter StandardToken.transfer(address,uint256)._value (data/wild_raw/0x2cdc944eb6d98a38383b46329b396f5c4da7acf6.sol#49) is not in mixedCase\n",
+        "markdown": "Parameter [StandardToken.transfer(address,uint256)._value](data/wild_raw/0x2cdc944eb6d98a38383b46329b396f5c4da7acf6.sol#L49) is not in mixedCase\n",
+        "first_markdown_element": "data/wild_raw/0x2cdc944eb6d98a38383b46329b396f5c4da7acf6.sol#L49",
+        "id": "31af0fe2efb3149a68bb2fd105d1476f896dc61d738c336bdf7e41a57feb1479",
+        "check": "naming-convention",
+        "impact": "Informational",
+        "confidence": "High",
+        "reference": "https://github.com/crytic/slither/wiki/Detector-Documentation#conformance-to-solidity-naming-conventions"
+      },
+      {
+        "elements": [
+          {
+            "type": "variable",
+            "name": "_to",
+            "source_mapping": {
+              "start": 2081,
+              "length": 11,
+              "filename_relative": "data/wild_raw/0x2cdc944eb6d98a38383b46329b396f5c4da7acf6.sol",
+              "filename_absolute": "data/wild_raw/0x2cdc944eb6d98a38383b46329b396f5c4da7acf6.sol",
+              "filename_short": "data/wild_raw/0x2cdc944eb6d98a38383b46329b396f5c4da7acf6.sol",
+              "is_dependency": false,
+              "lines": [
+                49
+              ],
+              "starting_column": 23,
+              "ending_column": 34
+            },
+            "type_specific_fields": {
+              "parent": {
+                "type": "function",
+                "name": "transfer",
+                "source_mapping": {
+                  "start": 2063,
+                  "length": 330,
+                  "filename_relative": "data/wild_raw/0x2cdc944eb6d98a38383b46329b396f5c4da7acf6.sol",
+                  "filename_absolute": "data/wild_raw/0x2cdc944eb6d98a38383b46329b396f5c4da7acf6.sol",
+                  "filename_short": "data/wild_raw/0x2cdc944eb6d98a38383b46329b396f5c4da7acf6.sol",
+                  "is_dependency": false,
+                  "lines": [
+                    49,
+                    50,
+                    51,
+                    52,
+                    53,
+                    54,
+                    55,
+                    56
+                  ],
+                  "starting_column": 5,
+                  "ending_column": 6
+                },
+                "type_specific_fields": {
+                  "parent": {
+                    "type": "contract",
+                    "name": "StandardToken",
+                    "source_mapping": {
+                      "start": 2022,
+                      "length": 1427,
+                      "filename_relative": "data/wild_raw/0x2cdc944eb6d98a38383b46329b396f5c4da7acf6.sol",
+                      "filename_absolute": "data/wild_raw/0x2cdc944eb6d98a38383b46329b396f5c4da7acf6.sol",
+                      "filename_short": "data/wild_raw/0x2cdc944eb6d98a38383b46329b396f5c4da7acf6.sol",
+                      "is_dependency": false,
+                      "lines": [
+                        47,
+                        48,
+                        49,
+                        50,
+                        51,
+                        52,
+                        53,
+                        54,
+                        55,
+                        56,
+                        57,
+                        58,
+                        59,
+                        60,
+                        61,
+                        62,
+                        63,
+                        64,
+                        65,
+                        66,
+                        67,
+                        68,
+                        69,
+                        70,
+                        71,
+                        72,
+                        73,
+                        74,
+                        75,
+                        76,
+                        77,
+                        78,
+                        79,
+                        80,
+                        81,
+                        82,
+                        83,
+                        84,
+                        85
+                      ],
+                      "starting_column": 1,
+                      "ending_column": 2
+                    }
+                  },
+                  "signature": "transfer(address,uint256)"
+                }
+              }
+            },
+            "additional_fields": {
+              "target": "parameter",
+              "convention": "mixedCase"
+            }
+          }
+        ],
+        "description": "Parameter StandardToken.transfer(address,uint256)._to (data/wild_raw/0x2cdc944eb6d98a38383b46329b396f5c4da7acf6.sol#49) is not in mixedCase\n",
+        "markdown": "Parameter [StandardToken.transfer(address,uint256)._to](data/wild_raw/0x2cdc944eb6d98a38383b46329b396f5c4da7acf6.sol#L49) is not in mixedCase\n",
+        "first_markdown_element": "data/wild_raw/0x2cdc944eb6d98a38383b46329b396f5c4da7acf6.sol#L49",
+        "id": "3c14db6b6c1ab6ca2562962944c2cf0cfbb75024bfc8414a346a102288fb8c42",
+        "check": "naming-convention",
+        "impact": "Informational",
+        "confidence": "High",
+        "reference": "https://github.com/crytic/slither/wiki/Detector-Documentation#conformance-to-solidity-naming-conventions"
+      },
+      {
+        "elements": [
+          {
+            "type": "variable",
+            "name": "_extraData",
+            "source_mapping": {
+              "start": 4529,
+              "length": 16,
+              "filename_relative": "data/wild_raw/0x2cdc944eb6d98a38383b46329b396f5c4da7acf6.sol",
+              "filename_absolute": "data/wild_raw/0x2cdc944eb6d98a38383b46329b396f5c4da7acf6.sol",
+              "filename_short": "data/wild_raw/0x2cdc944eb6d98a38383b46329b396f5c4da7acf6.sol",
+              "is_dependency": false,
+              "lines": [
+                113
+              ],
+              "starting_column": 63,
+              "ending_column": 79
+            },
+            "type_specific_fields": {
+              "parent": {
+                "type": "function",
+                "name": "approveAndCall",
+                "source_mapping": {
+                  "start": 4471,
+                  "length": 379,
+                  "filename_relative": "data/wild_raw/0x2cdc944eb6d98a38383b46329b396f5c4da7acf6.sol",
+                  "filename_absolute": "data/wild_raw/0x2cdc944eb6d98a38383b46329b396f5c4da7acf6.sol",
+                  "filename_short": "data/wild_raw/0x2cdc944eb6d98a38383b46329b396f5c4da7acf6.sol",
+                  "is_dependency": false,
+                  "lines": [
+                    113,
+                    114,
+                    115,
+                    116,
+                    117,
+                    118,
+                    119
+                  ],
+                  "starting_column": 5,
+                  "ending_column": 6
+                },
+                "type_specific_fields": {
+                  "parent": {
+                    "type": "contract",
+                    "name": "CTGFCToken",
+                    "source_mapping": {
+                      "start": 3455,
+                      "length": 1398,
+                      "filename_relative": "data/wild_raw/0x2cdc944eb6d98a38383b46329b396f5c4da7acf6.sol",
+                      "filename_absolute": "data/wild_raw/0x2cdc944eb6d98a38383b46329b396f5c4da7acf6.sol",
+                      "filename_short": "data/wild_raw/0x2cdc944eb6d98a38383b46329b396f5c4da7acf6.sol",
+                      "is_dependency": false,
+                      "lines": [
+                        88,
+                        89,
+                        90,
+                        91,
+                        92,
+                        93,
+                        94,
+                        95,
+                        96,
+                        97,
+                        98,
+                        99,
+                        100,
+                        101,
+                        102,
+                        103,
+                        104,
+                        105,
+                        106,
+                        107,
+                        108,
+                        109,
+                        110,
+                        111,
+                        112,
+                        113,
+                        114,
+                        115,
+                        116,
+                        117,
+                        118,
+                        119,
+                        120,
+                        121
+                      ],
+                      "starting_column": 1,
+                      "ending_column": 0
+                    }
+                  },
+                  "signature": "approveAndCall(address,uint256,bytes)"
+                }
+              }
+            },
+            "additional_fields": {
+              "target": "parameter",
+              "convention": "mixedCase"
+            }
+          }
+        ],
+        "description": "Parameter CTGFCToken.approveAndCall(address,uint256,bytes)._extraData (data/wild_raw/0x2cdc944eb6d98a38383b46329b396f5c4da7acf6.sol#113) is not in mixedCase\n",
+        "markdown": "Parameter [CTGFCToken.approveAndCall(address,uint256,bytes)._extraData](data/wild_raw/0x2cdc944eb6d98a38383b46329b396f5c4da7acf6.sol#L113) is not in mixedCase\n",
+        "first_markdown_element": "data/wild_raw/0x2cdc944eb6d98a38383b46329b396f5c4da7acf6.sol#L113",
+        "id": "3f191069374bb59d8197118278d121bb92ff91fa717fefcf5d8e3e64b6752185",
+        "check": "naming-convention",
+        "impact": "Informational",
+        "confidence": "High",
+        "reference": "https://github.com/crytic/slither/wiki/Detector-Documentation#conformance-to-solidity-naming-conventions"
+      },
+      {
+        "elements": [
+          {
+            "type": "variable",
+            "name": "_from",
+            "source_mapping": {
+              "start": 2423,
+              "length": 13,
+              "filename_relative": "data/wild_raw/0x2cdc944eb6d98a38383b46329b396f5c4da7acf6.sol",
+              "filename_absolute": "data/wild_raw/0x2cdc944eb6d98a38383b46329b396f5c4da7acf6.sol",
+              "filename_short": "data/wild_raw/0x2cdc944eb6d98a38383b46329b396f5c4da7acf6.sol",
+              "is_dependency": false,
+              "lines": [
+                58
+              ],
+              "starting_column": 27,
+              "ending_column": 40
+            },
+            "type_specific_fields": {
+              "parent": {
+                "type": "function",
+                "name": "transferFrom",
+                "source_mapping": {
+                  "start": 2401,
+                  "length": 425,
+                  "filename_relative": "data/wild_raw/0x2cdc944eb6d98a38383b46329b396f5c4da7acf6.sol",
+                  "filename_absolute": "data/wild_raw/0x2cdc944eb6d98a38383b46329b396f5c4da7acf6.sol",
+                  "filename_short": "data/wild_raw/0x2cdc944eb6d98a38383b46329b396f5c4da7acf6.sol",
+                  "is_dependency": false,
+                  "lines": [
+                    58,
+                    59,
+                    60,
+                    61,
+                    62,
+                    63,
+                    64,
+                    65,
+                    66
+                  ],
+                  "starting_column": 5,
+                  "ending_column": 6
+                },
+                "type_specific_fields": {
+                  "parent": {
+                    "type": "contract",
+                    "name": "StandardToken",
+                    "source_mapping": {
+                      "start": 2022,
+                      "length": 1427,
+                      "filename_relative": "data/wild_raw/0x2cdc944eb6d98a38383b46329b396f5c4da7acf6.sol",
+                      "filename_absolute": "data/wild_raw/0x2cdc944eb6d98a38383b46329b396f5c4da7acf6.sol",
+                      "filename_short": "data/wild_raw/0x2cdc944eb6d98a38383b46329b396f5c4da7acf6.sol",
+                      "is_dependency": false,
+                      "lines": [
+                        47,
+                        48,
+                        49,
+                        50,
+                        51,
+                        52,
+                        53,
+                        54,
+                        55,
+                        56,
+                        57,
+                        58,
+                        59,
+                        60,
+                        61,
+                        62,
+                        63,
+                        64,
+                        65,
+                        66,
+                        67,
+                        68,
+                        69,
+                        70,
+                        71,
+                        72,
+                        73,
+                        74,
+                        75,
+                        76,
+                        77,
+                        78,
+                        79,
+                        80,
+                        81,
+                        82,
+                        83,
+                        84,
+                        85
+                      ],
+                      "starting_column": 1,
+                      "ending_column": 2
+                    }
+                  },
+                  "signature": "transferFrom(address,address,uint256)"
+                }
+              }
+            },
+            "additional_fields": {
+              "target": "parameter",
+              "convention": "mixedCase"
+            }
+          }
+        ],
+        "description": "Parameter StandardToken.transferFrom(address,address,uint256)._from (data/wild_raw/0x2cdc944eb6d98a38383b46329b396f5c4da7acf6.sol#58) is not in mixedCase\n",
+        "markdown": "Parameter [StandardToken.transferFrom(address,address,uint256)._from](data/wild_raw/0x2cdc944eb6d98a38383b46329b396f5c4da7acf6.sol#L58) is not in mixedCase\n",
+        "first_markdown_element": "data/wild_raw/0x2cdc944eb6d98a38383b46329b396f5c4da7acf6.sol#L58",
+        "id": "4dd3d547c81f2913d544b98793a5c021fe472f59b45114f773a817330cf34bfc",
+        "check": "naming-convention",
+        "impact": "Informational",
+        "confidence": "High",
+        "reference": "https://github.com/crytic/slither/wiki/Detector-Documentation#conformance-to-solidity-naming-conventions"
+      },
+      {
+        "elements": [
+          {
+            "type": "variable",
+            "name": "_to",
+            "source_mapping": {
+              "start": 2438,
+              "length": 11,
+              "filename_relative": "data/wild_raw/0x2cdc944eb6d98a38383b46329b396f5c4da7acf6.sol",
+              "filename_absolute": "data/wild_raw/0x2cdc944eb6d98a38383b46329b396f5c4da7acf6.sol",
+              "filename_short": "data/wild_raw/0x2cdc944eb6d98a38383b46329b396f5c4da7acf6.sol",
+              "is_dependency": false,
+              "lines": [
+                58
+              ],
+              "starting_column": 42,
+              "ending_column": 53
+            },
+            "type_specific_fields": {
+              "parent": {
+                "type": "function",
+                "name": "transferFrom",
+                "source_mapping": {
+                  "start": 2401,
+                  "length": 425,
+                  "filename_relative": "data/wild_raw/0x2cdc944eb6d98a38383b46329b396f5c4da7acf6.sol",
+                  "filename_absolute": "data/wild_raw/0x2cdc944eb6d98a38383b46329b396f5c4da7acf6.sol",
+                  "filename_short": "data/wild_raw/0x2cdc944eb6d98a38383b46329b396f5c4da7acf6.sol",
+                  "is_dependency": false,
+                  "lines": [
+                    58,
+                    59,
+                    60,
+                    61,
+                    62,
+                    63,
+                    64,
+                    65,
+                    66
+                  ],
+                  "starting_column": 5,
+                  "ending_column": 6
+                },
+                "type_specific_fields": {
+                  "parent": {
+                    "type": "contract",
+                    "name": "StandardToken",
+                    "source_mapping": {
+                      "start": 2022,
+                      "length": 1427,
+                      "filename_relative": "data/wild_raw/0x2cdc944eb6d98a38383b46329b396f5c4da7acf6.sol",
+                      "filename_absolute": "data/wild_raw/0x2cdc944eb6d98a38383b46329b396f5c4da7acf6.sol",
+                      "filename_short": "data/wild_raw/0x2cdc944eb6d98a38383b46329b396f5c4da7acf6.sol",
+                      "is_dependency": false,
+                      "lines": [
+                        47,
+                        48,
+                        49,
+                        50,
+                        51,
+                        52,
+                        53,
+                        54,
+                        55,
+                        56,
+                        57,
+                        58,
+                        59,
+                        60,
+                        61,
+                        62,
+                        63,
+                        64,
+                        65,
+                        66,
+                        67,
+                        68,
+                        69,
+                        70,
+                        71,
+                        72,
+                        73,
+                        74,
+                        75,
+                        76,
+                        77,
+                        78,
+                        79,
+                        80,
+                        81,
+                        82,
+                        83,
+                        84,
+                        85
+                      ],
+                      "starting_column": 1,
+                      "ending_column": 2
+                    }
+                  },
+                  "signature": "transferFrom(address,address,uint256)"
+                }
+              }
+            },
+            "additional_fields": {
+              "target": "parameter",
+              "convention": "mixedCase"
+            }
+          }
+        ],
+        "description": "Parameter StandardToken.transferFrom(address,address,uint256)._to (data/wild_raw/0x2cdc944eb6d98a38383b46329b396f5c4da7acf6.sol#58) is not in mixedCase\n",
+        "markdown": "Parameter [StandardToken.transferFrom(address,address,uint256)._to](data/wild_raw/0x2cdc944eb6d98a38383b46329b396f5c4da7acf6.sol#L58) is not in mixedCase\n",
+        "first_markdown_element": "data/wild_raw/0x2cdc944eb6d98a38383b46329b396f5c4da7acf6.sol#L58",
+        "id": "6150a62fc365f4a97437d70d15bfe1ca02b48e7695b0f9d432eb82ac34404d51",
+        "check": "naming-convention",
+        "impact": "Informational",
+        "confidence": "High",
+        "reference": "https://github.com/crytic/slither/wiki/Detector-Documentation#conformance-to-solidity-naming-conventions"
+      },
+      {
+        "elements": [
+          {
+            "type": "variable",
+            "name": "_spender",
+            "source_mapping": {
+              "start": 2971,
+              "length": 16,
+              "filename_relative": "data/wild_raw/0x2cdc944eb6d98a38383b46329b396f5c4da7acf6.sol",
+              "filename_absolute": "data/wild_raw/0x2cdc944eb6d98a38383b46329b396f5c4da7acf6.sol",
+              "filename_short": "data/wild_raw/0x2cdc944eb6d98a38383b46329b396f5c4da7acf6.sol",
+              "is_dependency": false,
+              "lines": [
+                72
+              ],
+              "starting_column": 22,
+              "ending_column": 38
+            },
+            "type_specific_fields": {
+              "parent": {
+                "type": "function",
+                "name": "approve",
+                "source_mapping": {
+                  "start": 2954,
+                  "length": 202,
+                  "filename_relative": "data/wild_raw/0x2cdc944eb6d98a38383b46329b396f5c4da7acf6.sol",
+                  "filename_absolute": "data/wild_raw/0x2cdc944eb6d98a38383b46329b396f5c4da7acf6.sol",
+                  "filename_short": "data/wild_raw/0x2cdc944eb6d98a38383b46329b396f5c4da7acf6.sol",
+                  "is_dependency": false,
+                  "lines": [
+                    72,
+                    73,
+                    74,
+                    75,
+                    76
+                  ],
+                  "starting_column": 5,
+                  "ending_column": 6
+                },
+                "type_specific_fields": {
+                  "parent": {
+                    "type": "contract",
+                    "name": "StandardToken",
+                    "source_mapping": {
+                      "start": 2022,
+                      "length": 1427,
+                      "filename_relative": "data/wild_raw/0x2cdc944eb6d98a38383b46329b396f5c4da7acf6.sol",
+                      "filename_absolute": "data/wild_raw/0x2cdc944eb6d98a38383b46329b396f5c4da7acf6.sol",
+                      "filename_short": "data/wild_raw/0x2cdc944eb6d98a38383b46329b396f5c4da7acf6.sol",
+                      "is_dependency": false,
+                      "lines": [
+                        47,
+                        48,
+                        49,
+                        50,
+                        51,
+                        52,
+                        53,
+                        54,
+                        55,
+                        56,
+                        57,
+                        58,
+                        59,
+                        60,
+                        61,
+                        62,
+                        63,
+                        64,
+                        65,
+                        66,
+                        67,
+                        68,
+                        69,
+                        70,
+                        71,
+                        72,
+                        73,
+                        74,
+                        75,
+                        76,
+                        77,
+                        78,
+                        79,
+                        80,
+                        81,
+                        82,
+                        83,
+                        84,
+                        85
+                      ],
+                      "starting_column": 1,
+                      "ending_column": 2
+                    }
+                  },
+                  "signature": "approve(address,uint256)"
+                }
+              }
+            },
+            "additional_fields": {
+              "target": "parameter",
+              "convention": "mixedCase"
+            }
+          }
+        ],
+        "description": "Parameter StandardToken.approve(address,uint256)._spender (data/wild_raw/0x2cdc944eb6d98a38383b46329b396f5c4da7acf6.sol#72) is not in mixedCase\n",
+        "markdown": "Parameter [StandardToken.approve(address,uint256)._spender](data/wild_raw/0x2cdc944eb6d98a38383b46329b396f5c4da7acf6.sol#L72) is not in mixedCase\n",
+        "first_markdown_element": "data/wild_raw/0x2cdc944eb6d98a38383b46329b396f5c4da7acf6.sol#L72",
+        "id": "70a9b4c8c2d4dca0d12170ecce3b3b3e56f16721a930795c44e5e7b45a10a5c1",
+        "check": "naming-convention",
+        "impact": "Informational",
+        "confidence": "High",
+        "reference": "https://github.com/crytic/slither/wiki/Detector-Documentation#conformance-to-solidity-naming-conventions"
+      },
+      {
+        "elements": [
+          {
+            "type": "variable",
+            "name": "_spender",
+            "source_mapping": {
+              "start": 4495,
+              "length": 16,
+              "filename_relative": "data/wild_raw/0x2cdc944eb6d98a38383b46329b396f5c4da7acf6.sol",
+              "filename_absolute": "data/wild_raw/0x2cdc944eb6d98a38383b46329b396f5c4da7acf6.sol",
+              "filename_short": "data/wild_raw/0x2cdc944eb6d98a38383b46329b396f5c4da7acf6.sol",
+              "is_dependency": false,
+              "lines": [
+                113
+              ],
+              "starting_column": 29,
+              "ending_column": 45
+            },
+            "type_specific_fields": {
+              "parent": {
+                "type": "function",
+                "name": "approveAndCall",
+                "source_mapping": {
+                  "start": 4471,
+                  "length": 379,
+                  "filename_relative": "data/wild_raw/0x2cdc944eb6d98a38383b46329b396f5c4da7acf6.sol",
+                  "filename_absolute": "data/wild_raw/0x2cdc944eb6d98a38383b46329b396f5c4da7acf6.sol",
+                  "filename_short": "data/wild_raw/0x2cdc944eb6d98a38383b46329b396f5c4da7acf6.sol",
+                  "is_dependency": false,
+                  "lines": [
+                    113,
+                    114,
+                    115,
+                    116,
+                    117,
+                    118,
+                    119
+                  ],
+                  "starting_column": 5,
+                  "ending_column": 6
+                },
+                "type_specific_fields": {
+                  "parent": {
+                    "type": "contract",
+                    "name": "CTGFCToken",
+                    "source_mapping": {
+                      "start": 3455,
+                      "length": 1398,
+                      "filename_relative": "data/wild_raw/0x2cdc944eb6d98a38383b46329b396f5c4da7acf6.sol",
+                      "filename_absolute": "data/wild_raw/0x2cdc944eb6d98a38383b46329b396f5c4da7acf6.sol",
+                      "filename_short": "data/wild_raw/0x2cdc944eb6d98a38383b46329b396f5c4da7acf6.sol",
+                      "is_dependency": false,
+                      "lines": [
+                        88,
+                        89,
+                        90,
+                        91,
+                        92,
+                        93,
+                        94,
+                        95,
+                        96,
+                        97,
+                        98,
+                        99,
+                        100,
+                        101,
+                        102,
+                        103,
+                        104,
+                        105,
+                        106,
+                        107,
+                        108,
+                        109,
+                        110,
+                        111,
+                        112,
+                        113,
+                        114,
+                        115,
+                        116,
+                        117,
+                        118,
+                        119,
+                        120,
+                        121
+                      ],
+                      "starting_column": 1,
+                      "ending_column": 0
+                    }
+                  },
+                  "signature": "approveAndCall(address,uint256,bytes)"
+                }
+              }
+            },
+            "additional_fields": {
+              "target": "parameter",
+              "convention": "mixedCase"
+            }
+          }
+        ],
+        "description": "Parameter CTGFCToken.approveAndCall(address,uint256,bytes)._spender (data/wild_raw/0x2cdc944eb6d98a38383b46329b396f5c4da7acf6.sol#113) is not in mixedCase\n",
+        "markdown": "Parameter [CTGFCToken.approveAndCall(address,uint256,bytes)._spender](data/wild_raw/0x2cdc944eb6d98a38383b46329b396f5c4da7acf6.sol#L113) is not in mixedCase\n",
+        "first_markdown_element": "data/wild_raw/0x2cdc944eb6d98a38383b46329b396f5c4da7acf6.sol#L113",
+        "id": "7d7d1807e627bcb5ce17bd24c01af2363ac8e18d2d7fba7fc517ef857e7ec5d1",
+        "check": "naming-convention",
+        "impact": "Informational",
+        "confidence": "High",
+        "reference": "https://github.com/crytic/slither/wiki/Detector-Documentation#conformance-to-solidity-naming-conventions"
+      },
+      {
+        "elements": [
+          {
+            "type": "variable",
+            "name": "_value",
+            "source_mapping": {
+              "start": 4513,
+              "length": 14,
+              "filename_relative": "data/wild_raw/0x2cdc944eb6d98a38383b46329b396f5c4da7acf6.sol",
+              "filename_absolute": "data/wild_raw/0x2cdc944eb6d98a38383b46329b396f5c4da7acf6.sol",
+              "filename_short": "data/wild_raw/0x2cdc944eb6d98a38383b46329b396f5c4da7acf6.sol",
+              "is_dependency": false,
+              "lines": [
+                113
+              ],
+              "starting_column": 47,
+              "ending_column": 61
+            },
+            "type_specific_fields": {
+              "parent": {
+                "type": "function",
+                "name": "approveAndCall",
+                "source_mapping": {
+                  "start": 4471,
+                  "length": 379,
+                  "filename_relative": "data/wild_raw/0x2cdc944eb6d98a38383b46329b396f5c4da7acf6.sol",
+                  "filename_absolute": "data/wild_raw/0x2cdc944eb6d98a38383b46329b396f5c4da7acf6.sol",
+                  "filename_short": "data/wild_raw/0x2cdc944eb6d98a38383b46329b396f5c4da7acf6.sol",
+                  "is_dependency": false,
+                  "lines": [
+                    113,
+                    114,
+                    115,
+                    116,
+                    117,
+                    118,
+                    119
+                  ],
+                  "starting_column": 5,
+                  "ending_column": 6
+                },
+                "type_specific_fields": {
+                  "parent": {
+                    "type": "contract",
+                    "name": "CTGFCToken",
+                    "source_mapping": {
+                      "start": 3455,
+                      "length": 1398,
+                      "filename_relative": "data/wild_raw/0x2cdc944eb6d98a38383b46329b396f5c4da7acf6.sol",
+                      "filename_absolute": "data/wild_raw/0x2cdc944eb6d98a38383b46329b396f5c4da7acf6.sol",
+                      "filename_short": "data/wild_raw/0x2cdc944eb6d98a38383b46329b396f5c4da7acf6.sol",
+                      "is_dependency": false,
+                      "lines": [
+                        88,
+                        89,
+                        90,
+                        91,
+                        92,
+                        93,
+                        94,
+                        95,
+                        96,
+                        97,
+                        98,
+                        99,
+                        100,
+                        101,
+                        102,
+                        103,
+                        104,
+                        105,
+                        106,
+                        107,
+                        108,
+                        109,
+                        110,
+                        111,
+                        112,
+                        113,
+                        114,
+                        115,
+                        116,
+                        117,
+                        118,
+                        119,
+                        120,
+                        121
+                      ],
+                      "starting_column": 1,
+                      "ending_column": 0
+                    }
+                  },
+                  "signature": "approveAndCall(address,uint256,bytes)"
+                }
+              }
+            },
+            "additional_fields": {
+              "target": "parameter",
+              "convention": "mixedCase"
+            }
+          }
+        ],
+        "description": "Parameter CTGFCToken.approveAndCall(address,uint256,bytes)._value (data/wild_raw/0x2cdc944eb6d98a38383b46329b396f5c4da7acf6.sol#113) is not in mixedCase\n",
+        "markdown": "Parameter [CTGFCToken.approveAndCall(address,uint256,bytes)._value](data/wild_raw/0x2cdc944eb6d98a38383b46329b396f5c4da7acf6.sol#L113) is not in mixedCase\n",
+        "first_markdown_element": "data/wild_raw/0x2cdc944eb6d98a38383b46329b396f5c4da7acf6.sol#L113",
+        "id": "a5356bfcbeb4ed2591972d88d933d518cd7aae1b1497ebd0081d4051e727dcf6",
+        "check": "naming-convention",
+        "impact": "Informational",
+        "confidence": "High",
+        "reference": "https://github.com/crytic/slither/wiki/Detector-Documentation#conformance-to-solidity-naming-conventions"
+      },
+      {
+        "elements": [
+          {
+            "type": "variable",
+            "name": "_value",
+            "source_mapping": {
+              "start": 2451,
+              "length": 14,
+              "filename_relative": "data/wild_raw/0x2cdc944eb6d98a38383b46329b396f5c4da7acf6.sol",
+              "filename_absolute": "data/wild_raw/0x2cdc944eb6d98a38383b46329b396f5c4da7acf6.sol",
+              "filename_short": "data/wild_raw/0x2cdc944eb6d98a38383b46329b396f5c4da7acf6.sol",
+              "is_dependency": false,
+              "lines": [
+                58
+              ],
+              "starting_column": 55,
+              "ending_column": 69
+            },
+            "type_specific_fields": {
+              "parent": {
+                "type": "function",
+                "name": "transferFrom",
+                "source_mapping": {
+                  "start": 2401,
+                  "length": 425,
+                  "filename_relative": "data/wild_raw/0x2cdc944eb6d98a38383b46329b396f5c4da7acf6.sol",
+                  "filename_absolute": "data/wild_raw/0x2cdc944eb6d98a38383b46329b396f5c4da7acf6.sol",
+                  "filename_short": "data/wild_raw/0x2cdc944eb6d98a38383b46329b396f5c4da7acf6.sol",
+                  "is_dependency": false,
+                  "lines": [
+                    58,
+                    59,
+                    60,
+                    61,
+                    62,
+                    63,
+                    64,
+                    65,
+                    66
+                  ],
+                  "starting_column": 5,
+                  "ending_column": 6
+                },
+                "type_specific_fields": {
+                  "parent": {
+                    "type": "contract",
+                    "name": "StandardToken",
+                    "source_mapping": {
+                      "start": 2022,
+                      "length": 1427,
+                      "filename_relative": "data/wild_raw/0x2cdc944eb6d98a38383b46329b396f5c4da7acf6.sol",
+                      "filename_absolute": "data/wild_raw/0x2cdc944eb6d98a38383b46329b396f5c4da7acf6.sol",
+                      "filename_short": "data/wild_raw/0x2cdc944eb6d98a38383b46329b396f5c4da7acf6.sol",
+                      "is_dependency": false,
+                      "lines": [
+                        47,
+                        48,
+                        49,
+                        50,
+                        51,
+                        52,
+                        53,
+                        54,
+                        55,
+                        56,
+                        57,
+                        58,
+                        59,
+                        60,
+                        61,
+                        62,
+                        63,
+                        64,
+                        65,
+                        66,
+                        67,
+                        68,
+                        69,
+                        70,
+                        71,
+                        72,
+                        73,
+                        74,
+                        75,
+                        76,
+                        77,
+                        78,
+                        79,
+                        80,
+                        81,
+                        82,
+                        83,
+                        84,
+                        85
+                      ],
+                      "starting_column": 1,
+                      "ending_column": 2
+                    }
+                  },
+                  "signature": "transferFrom(address,address,uint256)"
+                }
+              }
+            },
+            "additional_fields": {
+              "target": "parameter",
+              "convention": "mixedCase"
+            }
+          }
+        ],
+        "description": "Parameter StandardToken.transferFrom(address,address,uint256)._value (data/wild_raw/0x2cdc944eb6d98a38383b46329b396f5c4da7acf6.sol#58) is not in mixedCase\n",
+        "markdown": "Parameter [StandardToken.transferFrom(address,address,uint256)._value](data/wild_raw/0x2cdc944eb6d98a38383b46329b396f5c4da7acf6.sol#L58) is not in mixedCase\n",
+        "first_markdown_element": "data/wild_raw/0x2cdc944eb6d98a38383b46329b396f5c4da7acf6.sol#L58",
+        "id": "e001d55ad5c9886aa799c28ded83887106a3cdbd6a17edfcc0db2c6ef55090d3",
+        "check": "naming-convention",
+        "impact": "Informational",
+        "confidence": "High",
+        "reference": "https://github.com/crytic/slither/wiki/Detector-Documentation#conformance-to-solidity-naming-conventions"
+      },
+      {
+        "elements": [
+          {
+            "type": "variable",
+            "name": "_owner",
+            "source_mapping": {
+              "start": 2853,
+              "length": 14,
+              "filename_relative": "data/wild_raw/0x2cdc944eb6d98a38383b46329b396f5c4da7acf6.sol",
+              "filename_absolute": "data/wild_raw/0x2cdc944eb6d98a38383b46329b396f5c4da7acf6.sol",
+              "filename_short": "data/wild_raw/0x2cdc944eb6d98a38383b46329b396f5c4da7acf6.sol",
+              "is_dependency": false,
+              "lines": [
+                68
+              ],
+              "starting_column": 24,
+              "ending_column": 38
+            },
+            "type_specific_fields": {
+              "parent": {
+                "type": "function",
+                "name": "balanceOf",
+                "source_mapping": {
+                  "start": 2834,
+                  "length": 112,
+                  "filename_relative": "data/wild_raw/0x2cdc944eb6d98a38383b46329b396f5c4da7acf6.sol",
+                  "filename_absolute": "data/wild_raw/0x2cdc944eb6d98a38383b46329b396f5c4da7acf6.sol",
+                  "filename_short": "data/wild_raw/0x2cdc944eb6d98a38383b46329b396f5c4da7acf6.sol",
+                  "is_dependency": false,
+                  "lines": [
+                    68,
+                    69,
+                    70
+                  ],
+                  "starting_column": 5,
+                  "ending_column": 6
+                },
+                "type_specific_fields": {
+                  "parent": {
+                    "type": "contract",
+                    "name": "StandardToken",
+                    "source_mapping": {
+                      "start": 2022,
+                      "length": 1427,
+                      "filename_relative": "data/wild_raw/0x2cdc944eb6d98a38383b46329b396f5c4da7acf6.sol",
+                      "filename_absolute": "data/wild_raw/0x2cdc944eb6d98a38383b46329b396f5c4da7acf6.sol",
+                      "filename_short": "data/wild_raw/0x2cdc944eb6d98a38383b46329b396f5c4da7acf6.sol",
+                      "is_dependency": false,
+                      "lines": [
+                        47,
+                        48,
+                        49,
+                        50,
+                        51,
+                        52,
+                        53,
+                        54,
+                        55,
+                        56,
+                        57,
+                        58,
+                        59,
+                        60,
+                        61,
+                        62,
+                        63,
+                        64,
+                        65,
+                        66,
+                        67,
+                        68,
+                        69,
+                        70,
+                        71,
+                        72,
+                        73,
+                        74,
+                        75,
+                        76,
+                        77,
+                        78,
+                        79,
+                        80,
+                        81,
+                        82,
+                        83,
+                        84,
+                        85
+                      ],
+                      "starting_column": 1,
+                      "ending_column": 2
+                    }
+                  },
+                  "signature": "balanceOf(address)"
+                }
+              }
+            },
+            "additional_fields": {
+              "target": "parameter",
+              "convention": "mixedCase"
+            }
+          }
+        ],
+        "description": "Parameter StandardToken.balanceOf(address)._owner (data/wild_raw/0x2cdc944eb6d98a38383b46329b396f5c4da7acf6.sol#68) is not in mixedCase\n",
+        "markdown": "Parameter [StandardToken.balanceOf(address)._owner](data/wild_raw/0x2cdc944eb6d98a38383b46329b396f5c4da7acf6.sol#L68) is not in mixedCase\n",
+        "first_markdown_element": "data/wild_raw/0x2cdc944eb6d98a38383b46329b396f5c4da7acf6.sol#L68",
+        "id": "e2c602baa3f6215dc1bf4b8f0abe23563363fc889add3f48a208eb560cfca631",
+        "check": "naming-convention",
+        "impact": "Informational",
+        "confidence": "High",
+        "reference": "https://github.com/crytic/slither/wiki/Detector-Documentation#conformance-to-solidity-naming-conventions"
+      },
+      {
+        "elements": [
+          {
+            "type": "function",
+            "name": "CTGFCToken",
+            "source_mapping": {
+              "start": 3826,
+              "length": 579,
+              "filename_relative": "data/wild_raw/0x2cdc944eb6d98a38383b46329b396f5c4da7acf6.sol",
+              "filename_absolute": "data/wild_raw/0x2cdc944eb6d98a38383b46329b396f5c4da7acf6.sol",
+              "filename_short": "data/wild_raw/0x2cdc944eb6d98a38383b46329b396f5c4da7acf6.sol",
+              "is_dependency": false,
+              "lines": [
+                103,
+                104,
+                105,
+                106,
+                107,
+                108,
+                109,
+                110
+              ],
+              "starting_column": 5,
+              "ending_column": 6
+            },
+            "type_specific_fields": {
+              "parent": {
+                "type": "contract",
+                "name": "CTGFCToken",
+                "source_mapping": {
+                  "start": 3455,
+                  "length": 1398,
+                  "filename_relative": "data/wild_raw/0x2cdc944eb6d98a38383b46329b396f5c4da7acf6.sol",
+                  "filename_absolute": "data/wild_raw/0x2cdc944eb6d98a38383b46329b396f5c4da7acf6.sol",
+                  "filename_short": "data/wild_raw/0x2cdc944eb6d98a38383b46329b396f5c4da7acf6.sol",
+                  "is_dependency": false,
+                  "lines": [
+                    88,
+                    89,
+                    90,
+                    91,
+                    92,
+                    93,
+                    94,
+                    95,
+                    96,
+                    97,
+                    98,
+                    99,
+                    100,
+                    101,
+                    102,
+                    103,
+                    104,
+                    105,
+                    106,
+                    107,
+                    108,
+                    109,
+                    110,
+                    111,
+                    112,
+                    113,
+                    114,
+                    115,
+                    116,
+                    117,
+                    118,
+                    119,
+                    120,
+                    121
+                  ],
+                  "starting_column": 1,
+                  "ending_column": 0
+                }
+              },
+              "signature": "CTGFCToken()"
+            }
+          },
+          {
+            "type": "node",
+            "name": "totalSupply = 4000000000 * 1000000000000000000",
+            "source_mapping": {
+              "start": 4000,
+              "length": 46,
+              "filename_relative": "data/wild_raw/0x2cdc944eb6d98a38383b46329b396f5c4da7acf6.sol",
+              "filename_absolute": "data/wild_raw/0x2cdc944eb6d98a38383b46329b396f5c4da7acf6.sol",
+              "filename_short": "data/wild_raw/0x2cdc944eb6d98a38383b46329b396f5c4da7acf6.sol",
+              "is_dependency": false,
+              "lines": [
+                106
+              ],
+              "starting_column": 9,
+              "ending_column": 55
+            },
+            "type_specific_fields": {
+              "parent": {
+                "type": "function",
+                "name": "CTGFCToken",
+                "source_mapping": {
+                  "start": 3826,
+                  "length": 579,
+                  "filename_relative": "data/wild_raw/0x2cdc944eb6d98a38383b46329b396f5c4da7acf6.sol",
+                  "filename_absolute": "data/wild_raw/0x2cdc944eb6d98a38383b46329b396f5c4da7acf6.sol",
+                  "filename_short": "data/wild_raw/0x2cdc944eb6d98a38383b46329b396f5c4da7acf6.sol",
+                  "is_dependency": false,
+                  "lines": [
+                    103,
+                    104,
+                    105,
+                    106,
+                    107,
+                    108,
+                    109,
+                    110
+                  ],
+                  "starting_column": 5,
+                  "ending_column": 6
+                },
+                "type_specific_fields": {
+                  "parent": {
+                    "type": "contract",
+                    "name": "CTGFCToken",
+                    "source_mapping": {
+                      "start": 3455,
+                      "length": 1398,
+                      "filename_relative": "data/wild_raw/0x2cdc944eb6d98a38383b46329b396f5c4da7acf6.sol",
+                      "filename_absolute": "data/wild_raw/0x2cdc944eb6d98a38383b46329b396f5c4da7acf6.sol",
+                      "filename_short": "data/wild_raw/0x2cdc944eb6d98a38383b46329b396f5c4da7acf6.sol",
+                      "is_dependency": false,
+                      "lines": [
+                        88,
+                        89,
+                        90,
+                        91,
+                        92,
+                        93,
+                        94,
+                        95,
+                        96,
+                        97,
+                        98,
+                        99,
+                        100,
+                        101,
+                        102,
+                        103,
+                        104,
+                        105,
+                        106,
+                        107,
+                        108,
+                        109,
+                        110,
+                        111,
+                        112,
+                        113,
+                        114,
+                        115,
+                        116,
+                        117,
+                        118,
+                        119,
+                        120,
+                        121
+                      ],
+                      "starting_column": 1,
+                      "ending_column": 0
+                    }
+                  },
+                  "signature": "CTGFCToken()"
+                }
+              }
+            }
+          }
+        ],
+        "description": "CTGFCToken.CTGFCToken() (data/wild_raw/0x2cdc944eb6d98a38383b46329b396f5c4da7acf6.sol#103-110) uses literals with too many digits:\n\t- totalSupply = 4000000000 * 1000000000000000000 (data/wild_raw/0x2cdc944eb6d98a38383b46329b396f5c4da7acf6.sol#106)\n",
+        "markdown": "[CTGFCToken.CTGFCToken()](data/wild_raw/0x2cdc944eb6d98a38383b46329b396f5c4da7acf6.sol#L103-L110) uses literals with too many digits:\n\t- [totalSupply = 4000000000 * 1000000000000000000](data/wild_raw/0x2cdc944eb6d98a38383b46329b396f5c4da7acf6.sol#L106)\n",
+        "first_markdown_element": "data/wild_raw/0x2cdc944eb6d98a38383b46329b396f5c4da7acf6.sol#L103-L110",
+        "id": "0a09ee69bea196e6c4b28a13d12138cd30d999f33d2da1223cf81d06dd9d61c3",
+        "check": "too-many-digits",
+        "impact": "Informational",
+        "confidence": "Medium",
+        "reference": "https://github.com/crytic/slither/wiki/Detector-Documentation#too-many-digits"
+      },
+      {
+        "elements": [
+          {
+            "type": "function",
+            "name": "CTGFCToken",
+            "source_mapping": {
+              "start": 3826,
+              "length": 579,
+              "filename_relative": "data/wild_raw/0x2cdc944eb6d98a38383b46329b396f5c4da7acf6.sol",
+              "filename_absolute": "data/wild_raw/0x2cdc944eb6d98a38383b46329b396f5c4da7acf6.sol",
+              "filename_short": "data/wild_raw/0x2cdc944eb6d98a38383b46329b396f5c4da7acf6.sol",
+              "is_dependency": false,
+              "lines": [
+                103,
+                104,
+                105,
+                106,
+                107,
+                108,
+                109,
+                110
+              ],
+              "starting_column": 5,
+              "ending_column": 6
+            },
+            "type_specific_fields": {
+              "parent": {
+                "type": "contract",
+                "name": "CTGFCToken",
+                "source_mapping": {
+                  "start": 3455,
+                  "length": 1398,
+                  "filename_relative": "data/wild_raw/0x2cdc944eb6d98a38383b46329b396f5c4da7acf6.sol",
+                  "filename_absolute": "data/wild_raw/0x2cdc944eb6d98a38383b46329b396f5c4da7acf6.sol",
+                  "filename_short": "data/wild_raw/0x2cdc944eb6d98a38383b46329b396f5c4da7acf6.sol",
+                  "is_dependency": false,
+                  "lines": [
+                    88,
+                    89,
+                    90,
+                    91,
+                    92,
+                    93,
+                    94,
+                    95,
+                    96,
+                    97,
+                    98,
+                    99,
+                    100,
+                    101,
+                    102,
+                    103,
+                    104,
+                    105,
+                    106,
+                    107,
+                    108,
+                    109,
+                    110,
+                    111,
+                    112,
+                    113,
+                    114,
+                    115,
+                    116,
+                    117,
+                    118,
+                    119,
+                    120,
+                    121
+                  ],
+                  "starting_column": 1,
+                  "ending_column": 0
+                }
+              },
+              "signature": "CTGFCToken()"
+            }
+          },
+          {
+            "type": "node",
+            "name": "balances[msg.sender] = 4000000000 * 1000000000000000000",
+            "source_mapping": {
+              "start": 3869,
+              "length": 55,
+              "filename_relative": "data/wild_raw/0x2cdc944eb6d98a38383b46329b396f5c4da7acf6.sol",
+              "filename_absolute": "data/wild_raw/0x2cdc944eb6d98a38383b46329b396f5c4da7acf6.sol",
+              "filename_short": "data/wild_raw/0x2cdc944eb6d98a38383b46329b396f5c4da7acf6.sol",
+              "is_dependency": false,
+              "lines": [
+                105
+              ],
+              "starting_column": 9,
+              "ending_column": 64
+            },
+            "type_specific_fields": {
+              "parent": {
+                "type": "function",
+                "name": "CTGFCToken",
+                "source_mapping": {
+                  "start": 3826,
+                  "length": 579,
+                  "filename_relative": "data/wild_raw/0x2cdc944eb6d98a38383b46329b396f5c4da7acf6.sol",
+                  "filename_absolute": "data/wild_raw/0x2cdc944eb6d98a38383b46329b396f5c4da7acf6.sol",
+                  "filename_short": "data/wild_raw/0x2cdc944eb6d98a38383b46329b396f5c4da7acf6.sol",
+                  "is_dependency": false,
+                  "lines": [
+                    103,
+                    104,
+                    105,
+                    106,
+                    107,
+                    108,
+                    109,
+                    110
+                  ],
+                  "starting_column": 5,
+                  "ending_column": 6
+                },
+                "type_specific_fields": {
+                  "parent": {
+                    "type": "contract",
+                    "name": "CTGFCToken",
+                    "source_mapping": {
+                      "start": 3455,
+                      "length": 1398,
+                      "filename_relative": "data/wild_raw/0x2cdc944eb6d98a38383b46329b396f5c4da7acf6.sol",
+                      "filename_absolute": "data/wild_raw/0x2cdc944eb6d98a38383b46329b396f5c4da7acf6.sol",
+                      "filename_short": "data/wild_raw/0x2cdc944eb6d98a38383b46329b396f5c4da7acf6.sol",
+                      "is_dependency": false,
+                      "lines": [
+                        88,
+                        89,
+                        90,
+                        91,
+                        92,
+                        93,
+                        94,
+                        95,
+                        96,
+                        97,
+                        98,
+                        99,
+                        100,
+                        101,
+                        102,
+                        103,
+                        104,
+                        105,
+                        106,
+                        107,
+                        108,
+                        109,
+                        110,
+                        111,
+                        112,
+                        113,
+                        114,
+                        115,
+                        116,
+                        117,
+                        118,
+                        119,
+                        120,
+                        121
+                      ],
+                      "starting_column": 1,
+                      "ending_column": 0
+                    }
+                  },
+                  "signature": "CTGFCToken()"
+                }
+              }
+            }
+          }
+        ],
+        "description": "CTGFCToken.CTGFCToken() (data/wild_raw/0x2cdc944eb6d98a38383b46329b396f5c4da7acf6.sol#103-110) uses literals with too many digits:\n\t- balances[msg.sender] = 4000000000 * 1000000000000000000 (data/wild_raw/0x2cdc944eb6d98a38383b46329b396f5c4da7acf6.sol#105)\n",
+        "markdown": "[CTGFCToken.CTGFCToken()](data/wild_raw/0x2cdc944eb6d98a38383b46329b396f5c4da7acf6.sol#L103-L110) uses literals with too many digits:\n\t- [balances[msg.sender] = 4000000000 * 1000000000000000000](data/wild_raw/0x2cdc944eb6d98a38383b46329b396f5c4da7acf6.sol#L105)\n",
+        "first_markdown_element": "data/wild_raw/0x2cdc944eb6d98a38383b46329b396f5c4da7acf6.sol#L103-L110",
+        "id": "45e96030970cc7259f7cd75c21cc8f9cac4d1a4d2cf43112cab80036d0b9be85",
+        "check": "too-many-digits",
+        "impact": "Informational",
+        "confidence": "Medium",
+        "reference": "https://github.com/crytic/slither/wiki/Detector-Documentation#too-many-digits"
+      },
+      {
+        "elements": [
+          {
+            "type": "variable",
+            "name": "version",
+            "source_mapping": {
+              "start": 3783,
+              "length": 30,
+              "filename_relative": "data/wild_raw/0x2cdc944eb6d98a38383b46329b396f5c4da7acf6.sol",
+              "filename_absolute": "data/wild_raw/0x2cdc944eb6d98a38383b46329b396f5c4da7acf6.sol",
+              "filename_short": "data/wild_raw/0x2cdc944eb6d98a38383b46329b396f5c4da7acf6.sol",
+              "is_dependency": false,
+              "lines": [
+                100
+              ],
+              "starting_column": 5,
+              "ending_column": 35
+            },
+            "type_specific_fields": {
+              "parent": {
+                "type": "contract",
+                "name": "CTGFCToken",
+                "source_mapping": {
+                  "start": 3455,
+                  "length": 1398,
+                  "filename_relative": "data/wild_raw/0x2cdc944eb6d98a38383b46329b396f5c4da7acf6.sol",
+                  "filename_absolute": "data/wild_raw/0x2cdc944eb6d98a38383b46329b396f5c4da7acf6.sol",
+                  "filename_short": "data/wild_raw/0x2cdc944eb6d98a38383b46329b396f5c4da7acf6.sol",
+                  "is_dependency": false,
+                  "lines": [
+                    88,
+                    89,
+                    90,
+                    91,
+                    92,
+                    93,
+                    94,
+                    95,
+                    96,
+                    97,
+                    98,
+                    99,
+                    100,
+                    101,
+                    102,
+                    103,
+                    104,
+                    105,
+                    106,
+                    107,
+                    108,
+                    109,
+                    110,
+                    111,
+                    112,
+                    113,
+                    114,
+                    115,
+                    116,
+                    117,
+                    118,
+                    119,
+                    120,
+                    121
+                  ],
+                  "starting_column": 1,
+                  "ending_column": 0
+                }
+              }
+            }
+          }
+        ],
+        "description": "CTGFCToken.version (data/wild_raw/0x2cdc944eb6d98a38383b46329b396f5c4da7acf6.sol#100) should be constant \n",
+        "markdown": "[CTGFCToken.version](data/wild_raw/0x2cdc944eb6d98a38383b46329b396f5c4da7acf6.sol#L100) should be constant \n",
+        "first_markdown_element": "data/wild_raw/0x2cdc944eb6d98a38383b46329b396f5c4da7acf6.sol#L100",
+        "id": "36fe33f66da618f3df390fd4190bc52c925346ee4ac87ede6dc1583ec9741b94",
+        "check": "constable-states",
+        "impact": "Optimization",
+        "confidence": "High",
+        "reference": "https://github.com/crytic/slither/wiki/Detector-Documentation#state-variables-that-could-be-declared-constant"
+      },
+      {
+        "elements": [
+          {
+            "type": "function",
+            "name": "approveAndCall",
+            "source_mapping": {
+              "start": 4471,
+              "length": 379,
+              "filename_relative": "data/wild_raw/0x2cdc944eb6d98a38383b46329b396f5c4da7acf6.sol",
+              "filename_absolute": "data/wild_raw/0x2cdc944eb6d98a38383b46329b396f5c4da7acf6.sol",
+              "filename_short": "data/wild_raw/0x2cdc944eb6d98a38383b46329b396f5c4da7acf6.sol",
+              "is_dependency": false,
+              "lines": [
+                113,
+                114,
+                115,
+                116,
+                117,
+                118,
+                119
+              ],
+              "starting_column": 5,
+              "ending_column": 6
+            },
+            "type_specific_fields": {
+              "parent": {
+                "type": "contract",
+                "name": "CTGFCToken",
+                "source_mapping": {
+                  "start": 3455,
+                  "length": 1398,
+                  "filename_relative": "data/wild_raw/0x2cdc944eb6d98a38383b46329b396f5c4da7acf6.sol",
+                  "filename_absolute": "data/wild_raw/0x2cdc944eb6d98a38383b46329b396f5c4da7acf6.sol",
+                  "filename_short": "data/wild_raw/0x2cdc944eb6d98a38383b46329b396f5c4da7acf6.sol",
+                  "is_dependency": false,
+                  "lines": [
+                    88,
+                    89,
+                    90,
+                    91,
+                    92,
+                    93,
+                    94,
+                    95,
+                    96,
+                    97,
+                    98,
+                    99,
+                    100,
+                    101,
+                    102,
+                    103,
+                    104,
+                    105,
+                    106,
+                    107,
+                    108,
+                    109,
+                    110,
+                    111,
+                    112,
+                    113,
+                    114,
+                    115,
+                    116,
+                    117,
+                    118,
+                    119,
+                    120,
+                    121
+                  ],
+                  "starting_column": 1,
+                  "ending_column": 0
+                }
+              },
+              "signature": "approveAndCall(address,uint256,bytes)"
+            }
+          }
+        ],
+        "description": "approveAndCall(address,uint256,bytes) should be declared external:\n\t- CTGFCToken.approveAndCall(address,uint256,bytes) (data/wild_raw/0x2cdc944eb6d98a38383b46329b396f5c4da7acf6.sol#113-119)\n",
+        "markdown": "approveAndCall(address,uint256,bytes) should be declared external:\n\t- [CTGFCToken.approveAndCall(address,uint256,bytes)](data/wild_raw/0x2cdc944eb6d98a38383b46329b396f5c4da7acf6.sol#L113-L119)\n",
+        "first_markdown_element": "data/wild_raw/0x2cdc944eb6d98a38383b46329b396f5c4da7acf6.sol#L113-L119",
+        "id": "27816fa2fa6dcb798a2e9de5041c146367ff4c2fd3c1f28ea4208db5ed0db9ab",
+        "check": "external-function",
+        "impact": "Optimization",
+        "confidence": "High",
+        "reference": "https://github.com/crytic/slither/wiki/Detector-Documentation#public-function-that-could-be-declared-external"
+      }
+    ]
+  }
+}

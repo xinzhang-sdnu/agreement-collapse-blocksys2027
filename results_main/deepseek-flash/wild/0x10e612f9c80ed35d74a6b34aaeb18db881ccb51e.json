@@ -1,0 +1,31 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/wild_raw/0x10e612f9c80ed35d74a6b34aaeb18db881ccb51e.sol",
+ "ts": "2026-12-15T10:17:22",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "logic_error",
+  "lines": [
+   495,
+   499,
+   500,
+   381,
+   382,
+   383,
+   384
+  ],
+  "reason": "isScoreBetter 第二个分差判断误用 `<`（应为 `>`）导致排序/并列判定错误，且 scoreAndSortEntry 解码 scoreA/scoreB 的位置与 submitEntry 编码相反使分差计算错误，从而可让不应获奖的条目进入 topThree 领走奖金。"
+ },
+ "latency_s": 51.52,
+ "usage": {
+  "in": 5394,
+  "out": 14452
+ },
+ "cost_cny": 0.126404,
+ "peak_mult": 2.0
+}

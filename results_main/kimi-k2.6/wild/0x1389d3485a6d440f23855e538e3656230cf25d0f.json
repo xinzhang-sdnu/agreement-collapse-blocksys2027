@@ -1,0 +1,25 @@
+{
+ "model_key": "moonshot/kimi-k2.6",
+ "file": "data/wild_raw/0x1389d3485a6d440f23855e538e3656230cf25d0f.sol",
+ "ts": "2026-12-15T11:54:07",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "integer overflow",
+  "lines": [
+   339
+  ],
+  "reason": "getRate函数中rate.sub(rate.div(10))存在整数溢出风险，当rate较小时（如100）rate.div(10)=10，sub操作可能下溢；更严重的是now和start等时间变量基于block.timestamp可被操控，且gracePeriodStart的更新条件与软帽检查存在逻辑问题，可能导致异常rate计算。"
+ },
+ "latency_s": 4.25,
+ "usage": {
+  "in": 3328,
+  "out": 98
+ },
+ "cost_cny": 0.024278,
+ "peak_mult": 1.0
+}

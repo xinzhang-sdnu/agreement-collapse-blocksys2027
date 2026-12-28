@@ -1,0 +1,25 @@
+{
+ "model_key": "moonshot/kimi-k2.6",
+ "file": "data/wild_raw/0x611ce695290729805e138c9c14dbddf132e76de3.sol",
+ "ts": "2026-12-15T11:59:07",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "access control",
+  "lines": [
+   22
+  ],
+  "reason": "transferOwnership函数缺少访问控制修饰符，虽然定义了onlyOwner修饰符但忘记使用，导致任何人都能转移合约所有权。"
+ },
+ "latency_s": 2.0,
+ "usage": {
+  "in": 458,
+  "out": 54
+ },
+ "cost_cny": 0.004435,
+ "peak_mult": 1.0
+}

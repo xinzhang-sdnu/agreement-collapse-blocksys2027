@@ -1,0 +1,25 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/main/curated/unchecked_low_level_calls/unchecked_return_value.sol",
+ "ts": "2026-12-12T11:01:30",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "unchecked_low_level_call",
+  "lines": [
+   17
+  ],
+  "reason": "callee.call() 的返回值未检查，调用失败时合约仍可能继续执行。}“}</ernie:think>{"
+ },
+ "latency_s": 1.85,
+ "usage": {
+  "in": 240,
+  "out": 325
+ },
+ "cost_cny": 0.00308,
+ "peak_mult": 1.0
+}

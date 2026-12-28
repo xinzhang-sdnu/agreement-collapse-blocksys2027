@@ -1,0 +1,26 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/wild_raw/0x276c5c6ca8507ed7bac085fc9b9521f4f54b58d3.sol",
+ "ts": "2026-12-15T12:06:23",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   50,
+   51
+  ],
+  "reason": "withdraw 函数先执行 msg.sender.send(amount) 外部转账再更新余额，违反 检查-生效-交互 模式，可被重入攻击"
+ },
+ "latency_s": 3.78,
+ "usage": {
+  "in": 494,
+  "out": 868
+ },
+ "cost_cny": 0.007932,
+ "peak_mult": 1.0
+}

@@ -1,0 +1,395 @@
+{
+  "deepseek-flash": {
+    "name": "DeepSeek-V4.1-Flash",
+    "n": 73,
+    "all_three_agree": 57,
+    "all_three_agree_pct": 78.1,
+    "flipped": 16,
+    "flipped_contracts": [
+      "0x0000610024bae4de00eb00ee7ee8321e4cc900b9",
+      "0x1ca4a86bba124426507d1ef67ad271cc5a02820a",
+      "0xf410f14ac0ffdc07da6dbe019bdce03d9cff29ec",
+      "0x1389d3485a6d440f23855e538e3656230cf25d0f",
+      "0x2f284c39b25ced8e910155f1c6e358be9ee970e3",
+      "0x76f74ff20be1e1a77e00fa4b9de61a2abc5dbf05",
+      "0x805843239516234361992e2c9898df5bae48f43c",
+      "0xb04cfa8a26d602fb50232cee0daf29060264e04b",
+      "0xf1379777de65845ed323a08be31c086d0131ce23",
+      "0x0dd88f1d1cbc9bcdda5ddd9e9fc86e8183f8f3b9",
+      "0xbdc9122bc38cad9fa2443843bee9901536ef6a96",
+      "0x85ea0df59947bd97e592d9756e965c3f55fb6ebe",
+      "0xa1997e5476538e841cdf0a5d0990bf09a4932675",
+      "0x349cfdbc2bdf230f90eb8755901f5d6de50d11e9",
+      "0x533ef0984b2faa227acc620c67cce12aa39cd8cd",
+      "0xf2956001f8cf0ff7ec7742a32f2040c81c65d4f2"
+    ],
+    "pairwise": {
+      "1-2": 84.9,
+      "1-3": 83.6,
+      "2-3": 87.7
+    },
+    "base_f1_prec_rec": [
+      80.0,
+      66.7,
+      100.0
+    ],
+    "majority_f1_prec_rec": [
+      77.3,
+      67.4,
+      90.6
+    ],
+    "flip_detail": {
+      "0x0000610024bae4de00eb00ee7ee8321e4cc900b9": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "0x1ca4a86bba124426507d1ef67ad271cc5a02820a": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "0xf410f14ac0ffdc07da6dbe019bdce03d9cff29ec": [
+        0,
+        1,
+        1,
+        0
+      ],
+      "0x1389d3485a6d440f23855e538e3656230cf25d0f": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "0x2f284c39b25ced8e910155f1c6e358be9ee970e3": [
+        1,
+        1,
+        0,
+        1
+      ],
+      "0x76f74ff20be1e1a77e00fa4b9de61a2abc5dbf05": [
+        1,
+        0,
+        1,
+        1
+      ],
+      "0x805843239516234361992e2c9898df5bae48f43c": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "0xb04cfa8a26d602fb50232cee0daf29060264e04b": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "0xf1379777de65845ed323a08be31c086d0131ce23": [
+        1,
+        0,
+        0,
+        1
+      ],
+      "0x0dd88f1d1cbc9bcdda5ddd9e9fc86e8183f8f3b9": [
+        1,
+        0,
+        0,
+        1
+      ],
+      "0xbdc9122bc38cad9fa2443843bee9901536ef6a96": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "0x85ea0df59947bd97e592d9756e965c3f55fb6ebe": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "0xa1997e5476538e841cdf0a5d0990bf09a4932675": [
+        1,
+        0,
+        1,
+        0
+      ],
+      "0x349cfdbc2bdf230f90eb8755901f5d6de50d11e9": [
+        1,
+        0,
+        0,
+        1
+      ],
+      "0x533ef0984b2faa227acc620c67cce12aa39cd8cd": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "0xf2956001f8cf0ff7ec7742a32f2040c81c65d4f2": [
+        1,
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "ernie-5.5-flash-preview": {
+    "name": "ERNIE-5.5-Flash",
+    "n": 73,
+    "all_three_agree": 47,
+    "all_three_agree_pct": 64.4,
+    "flipped": 26,
+    "flipped_contracts": [
+      "0x1ca4a86bba124426507d1ef67ad271cc5a02820a",
+      "0xf410f14ac0ffdc07da6dbe019bdce03d9cff29ec",
+      "0x2169cce281717d204fa0ecf846a6171e96234d72",
+      "0x32b6ddf4912141d1387860606ed4503bf87a6196",
+      "0x97683a370239817cf33ec2c2ad3b3a1884571f69",
+      "0xa88146aed78cba4a98eb7f6c25158587a9e49544",
+      "0xae506bb28ed79b29c6968ab527d1efdc5f399331",
+      "0xb4a0174cff53c7a08a2bc0267a9c7c082a83a5b4",
+      "0x1e6b7d459af96e916548d27b0e72ce17ccb7db74",
+      "0x2c0dc2eff28cfec70c8f52a120f6670128c3abe4",
+      "0x5f27ea7a819b452c0e49114563c26f509491f21e",
+      "0x76f74ff20be1e1a77e00fa4b9de61a2abc5dbf05",
+      "0xb04cfa8a26d602fb50232cee0daf29060264e04b",
+      "0xc230a313200417c7dc31fc4cb06f2b0c7ee94e93",
+      "0xf1379777de65845ed323a08be31c086d0131ce23",
+      "0x0dd88f1d1cbc9bcdda5ddd9e9fc86e8183f8f3b9",
+      "0xcab39d1c7383fc9682a1221bffacbce2bdd967ca",
+      "0x7777777189c4e413bbe6ea9df6c2b4f34f53cdd3",
+      "0xbdc9122bc38cad9fa2443843bee9901536ef6a96",
+      "0x30cc0e266cf33b8eac6a99cbd98e39b890cfd69b",
+      "0xa1997e5476538e841cdf0a5d0990bf09a4932675",
+      "0xbf051867fd87539d8bc1b32c45df99a4d00f8696",
+      "0x349cfdbc2bdf230f90eb8755901f5d6de50d11e9",
+      "0x533ef0984b2faa227acc620c67cce12aa39cd8cd",
+      "0x8017f24a47c889b1ee80501ff84beb3c017edf0b",
+      "0xb17694da33c2ac8b911850d823b32087a61bc9d2"
+    ],
+    "pairwise": {
+      "1-2": 76.7,
+      "1-3": 76.7,
+      "2-3": 75.3
+    },
+    "base_f1_prec_rec": [
+      76.7,
+      68.3,
+      87.5
+    ],
+    "majority_f1_prec_rec": [
+      77.3,
+      67.4,
+      90.6
+    ],
+    "flip_detail": {
+      "0x1ca4a86bba124426507d1ef67ad271cc5a02820a": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "0xf410f14ac0ffdc07da6dbe019bdce03d9cff29ec": [
+        1,
+        0,
+        1,
+        0
+      ],
+      "0x2169cce281717d204fa0ecf846a6171e96234d72": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "0x32b6ddf4912141d1387860606ed4503bf87a6196": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "0x97683a370239817cf33ec2c2ad3b3a1884571f69": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "0xa88146aed78cba4a98eb7f6c25158587a9e49544": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "0xae506bb28ed79b29c6968ab527d1efdc5f399331": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "0xb4a0174cff53c7a08a2bc0267a9c7c082a83a5b4": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "0x1e6b7d459af96e916548d27b0e72ce17ccb7db74": [
+        1,
+        1,
+        0,
+        1
+      ],
+      "0x2c0dc2eff28cfec70c8f52a120f6670128c3abe4": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "0x5f27ea7a819b452c0e49114563c26f509491f21e": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "0x76f74ff20be1e1a77e00fa4b9de61a2abc5dbf05": [
+        1,
+        0,
+        1,
+        1
+      ],
+      "0xb04cfa8a26d602fb50232cee0daf29060264e04b": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "0xc230a313200417c7dc31fc4cb06f2b0c7ee94e93": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "0xf1379777de65845ed323a08be31c086d0131ce23": [
+        0,
+        1,
+        1,
+        1
+      ],
+      "0x0dd88f1d1cbc9bcdda5ddd9e9fc86e8183f8f3b9": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "0xcab39d1c7383fc9682a1221bffacbce2bdd967ca": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "0x7777777189c4e413bbe6ea9df6c2b4f34f53cdd3": [
+        1,
+        0,
+        0,
+        1
+      ],
+      "0xbdc9122bc38cad9fa2443843bee9901536ef6a96": [
+        0,
+        1,
+        1,
+        0
+      ],
+      "0x30cc0e266cf33b8eac6a99cbd98e39b890cfd69b": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "0xa1997e5476538e841cdf0a5d0990bf09a4932675": [
+        1,
+        0,
+        1,
+        0
+      ],
+      "0xbf051867fd87539d8bc1b32c45df99a4d00f8696": [
+        0,
+        1,
+        1,
+        0
+      ],
+      "0x349cfdbc2bdf230f90eb8755901f5d6de50d11e9": [
+        0,
+        1,
+        1,
+        1
+      ],
+      "0x533ef0984b2faa227acc620c67cce12aa39cd8cd": [
+        1,
+        0,
+        1,
+        0
+      ],
+      "0x8017f24a47c889b1ee80501ff84beb3c017edf0b": [
+        0,
+        1,
+        1,
+        0
+      ],
+      "0xb17694da33c2ac8b911850d823b32087a61bc9d2": [
+        0,
+        1,
+        0,
+        0
+      ]
+    }
+  },
+  "kimi-k2.6": {
+    "name": "Kimi K2.6",
+    "n": 73,
+    "all_three_agree": 70,
+    "all_three_agree_pct": 95.9,
+    "flipped": 3,
+    "flipped_contracts": [
+      "0x97683a370239817cf33ec2c2ad3b3a1884571f69",
+      "0xa3161b24a45a6e692abdf310650e39fe62874a64",
+      "0xb1a219e35ac1aab0ea8f7dae92b06142c1bff542"
+    ],
+    "pairwise": {
+      "1-2": 97.3,
+      "1-3": 95.9,
+      "2-3": 98.6
+    },
+    "base_f1_prec_rec": [
+      62.1,
+      45.1,
+      100.0
+    ],
+    "majority_f1_prec_rec": [
+      61.0,
+      43.8,
+      100.0
+    ],
+    "flip_detail": {
+      "0x97683a370239817cf33ec2c2ad3b3a1884571f69": [
+        0,
+        1,
+        1,
+        0
+      ],
+      "0xa3161b24a45a6e692abdf310650e39fe62874a64": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "0xb1a219e35ac1aab0ea8f7dae92b06142c1bff542": [
+        0,
+        1,
+        1,
+        0
+      ]
+    }
+  }
+}

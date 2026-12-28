@@ -1,0 +1,27 @@
+{
+ "model_key": "ark/doubao-seed-2-1-lite-260915",
+ "file": "data/main/solidifi/tod/buggy_33.sol",
+ "ts": "2026-12-14T04:52:46",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "uninitialized storage pointer",
+  "lines": [
+   320,
+   321,
+   322
+  ],
+  "reason": "startStaking函数中staker[msg.sender]的time、tokens字段未初始化，直接赋值会覆盖原有存储数据，导致状态异常。"
+ },
+ "latency_s": 122.96,
+ "usage": {
+  "in": 4623,
+  "out": 70
+ },
+ "cost_cny": null,
+ "peak_mult": 1.0
+}

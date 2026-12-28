@@ -1,0 +1,26 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/wild_raw/0x055438c9a40324921b21665ae24f7efad4c56a6e.sol",
+ "ts": "2026-12-15T11:53:34",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "access control",
+  "lines": [
+   15,
+   16
+  ],
+  "reason": "SimpleERC20Token 未与合约名一致，不是构造函数，任何人都能调用并把自己的余额设为 totalSupply，导致无限增发。"
+ },
+ "latency_s": 18.19,
+ "usage": {
+  "in": 7487,
+  "out": 4147
+ },
+ "cost_cny": 0.04815,
+ "peak_mult": 1.0
+}

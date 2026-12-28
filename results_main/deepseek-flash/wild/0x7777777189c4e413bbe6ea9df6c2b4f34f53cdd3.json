@@ -1,0 +1,26 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/wild_raw/0x7777777189c4e413bbe6ea9df6c2b4f34f53cdd3.sol",
+ "ts": "2026-12-15T10:38:56",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "logic_error",
+  "lines": [
+   450,
+   454
+  ],
+  "reason": "distribute() 用 participant.balance（地址实时 ETH 余额）而非实际投资额计算代币数量，余额可被外部转账/提走随意操纵，导致配发数量错误且可被套利。"
+ },
+ "latency_s": 49.32,
+ "usage": {
+  "in": 3619,
+  "out": 17310
+ },
+ "cost_cny": 0.145718,
+ "peak_mult": 2.0
+}

@@ -1,0 +1,25 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/main/curated/arithmetic/insecure_transfer.sol",
+ "ts": "2026-12-12T09:38:28",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "integer_overflow",
+  "lines": [
+   18
+  ],
+  "reason": "第18行向收款地址余额加法未使用SafeMath，可能发生uint256溢出。"
+ },
+ "latency_s": 1.84,
+ "usage": {
+  "in": 307,
+  "out": 382
+ },
+ "cost_cny": 0.001835,
+ "peak_mult": 1.0
+}

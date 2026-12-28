@@ -1,0 +1,36 @@
+{
+ "model_key": "dashscope/qwen3.8-flash",
+ "file": "data/main/solidifi/tod/buggy_10.sol",
+ "ts": "2026-12-14T02:04:33",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "transaction-ordering-dependence",
+  "lines": [
+   13,
+   19,
+   52,
+   58,
+   66,
+   72,
+   88,
+   94,
+   132,
+   138,
+   149,
+   155
+  ],
+  "reason": "play_TODxx 可在 getReward_TODxx 前被抢跑修改 winner，使奖励转账结果依赖交易顺序。"
+ },
+ "latency_s": 94.48,
+ "usage": {
+  "in": 1439,
+  "out": 12216
+ },
+ "cost_cny": 0.034134,
+ "peak_mult": 1.0
+}

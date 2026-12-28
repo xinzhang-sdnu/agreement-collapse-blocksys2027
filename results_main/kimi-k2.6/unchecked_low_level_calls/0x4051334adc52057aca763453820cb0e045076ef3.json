@@ -1,0 +1,25 @@
+{
+ "model_key": "moonshot/kimi-k2.6",
+ "file": "data/main/curated/unchecked_low_level_calls/0x4051334adc52057aca763453820cb0e045076ef3.sol",
+ "ts": "2026-12-13T15:12:10",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "unchecked call return value",
+  "lines": [
+   16
+  ],
+  "reason": "caddress.call() 的返回值未被检查，若调用失败（如目标合约不存在、gas不足或revert）不会回滚交易，导致虚假的成功状态；同时call调用存在重入风险且未限制gas。"
+ },
+ "latency_s": 2.47,
+ "usage": {
+  "in": 235,
+  "out": 76
+ },
+ "cost_cny": 0.00358,
+ "peak_mult": 1.0
+}

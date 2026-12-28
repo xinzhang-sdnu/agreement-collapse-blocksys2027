@@ -1,0 +1,25 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/main/curated/unchecked_low_level_calls/0x4b71ad9c1a84b9b643aa54fdd66e2dec96e8b152.sol",
+ "ts": "2026-12-12T10:56:07",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "unchecked_low_level_calls",
+  "lines": [
+   17
+  ],
+  "reason": "第17行的 caddress.call 低层调用未检查返回值和失败情况，转账可能静默失败但函数仍返回 true。"
+ },
+ "latency_s": 1.58,
+ "usage": {
+  "in": 274,
+  "out": 296
+ },
+ "cost_cny": 0.002916,
+ "peak_mult": 1.0
+}

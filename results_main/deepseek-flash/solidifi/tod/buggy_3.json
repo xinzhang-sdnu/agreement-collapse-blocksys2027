@@ -1,0 +1,26 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/main/solidifi/tod/buggy_3.sol",
+ "ts": "2026-12-13T21:07:08",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "integer_underflow",
+  "lines": [
+   268,
+   274
+  ],
+  "reason": "transferFrom 用 msg.sender 的余额做检查却从 _from 扣款，_from 余额不足时 balances[_from] -= _value 可下溢。"
+ },
+ "latency_s": 19.28,
+ "usage": {
+  "in": 3452,
+  "out": 6250
+ },
+ "cost_cny": 0.028452,
+ "peak_mult": 1.0
+}

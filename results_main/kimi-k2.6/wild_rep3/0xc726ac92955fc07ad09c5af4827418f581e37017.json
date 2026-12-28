@@ -1,0 +1,26 @@
+{
+ "model_key": "moonshot/kimi-k2.6",
+ "file": "data/wild_truth73/0xc726ac92955fc07ad09c5af4827418f581e37017.sol",
+ "ts": "2026-12-23T15:04:51",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "weak randomness",
+  "lines": [
+   50,
+   82
+  ],
+  "reason": "使用block.timestamp生成leaderHash作为游戏核心随机源，矿工可操纵区块时间预测或控制结果；同时overthrow函数中challengeHash ^ leaderHash的比较逻辑存在可预测性，攻击者可预先计算碰撞。"
+ },
+ "latency_s": 1.89,
+ "usage": {
+  "in": 1236,
+  "out": 76
+ },
+ "cost_cny": 0.010086,
+ "peak_mult": 1.0
+}

@@ -1,0 +1,31 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/main/solidifi/unhandled_exceptions/buggy_46.sol",
+ "ts": "2026-12-13T22:11:37",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "unchecked_external_call",
+  "lines": [
+   25,
+   54,
+   87,
+   103,
+   116,
+   143,
+   165
+  ],
+  "reason": "多处 send/call 的返回值未检查，且任意地址可触发转账或外部调用，可能导致资金损失。"
+ },
+ "latency_s": 10.62,
+ "usage": {
+  "in": 1536,
+  "out": 3111
+ },
+ "cost_cny": 0.01398,
+ "peak_mult": 1.0
+}

@@ -1,0 +1,11 @@
+{
+ "model_key": "zhipu/glm-5.4",
+ "file": "data/main/solidifi100/unhandled_exceptions__buggy_23.sol",
+ "ts": "2026-12-14T09:51:16",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "api_error",
+ "error": "RateLimitError: Error code: 429 - 余额不足或无可用资源包,请充值。"
+}

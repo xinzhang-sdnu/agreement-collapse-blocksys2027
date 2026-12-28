@@ -1,0 +1,25 @@
+{
+ "model_key": "zhipu/glm-5.3-flash",
+ "file": "data/main/curated/reentrancy/etherstore.sol",
+ "ts": "2026-12-12T11:06:06",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   27
+  ],
+  "reason": "在扣减余额之前通过 msg.sender.call.value() 进行外部调用，攻击者可在回退函数中递归调用 withdrawFunds 反复提取资金，构成重入漏洞。"
+ },
+ "latency_s": 8.02,
+ "usage": {
+  "in": 331,
+  "out": 657
+ },
+ "cost_cny": 0.002104,
+ "peak_mult": 1.0
+}

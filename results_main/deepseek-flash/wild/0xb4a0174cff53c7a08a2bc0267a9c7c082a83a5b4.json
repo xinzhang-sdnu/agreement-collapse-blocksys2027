@@ -1,0 +1,23 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/wild_raw/0xb4a0174cff53c7a08a2bc0267a9c7c082a83a5b4.sol",
+ "ts": "2026-12-15T10:50:25",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": false,
+  "type": null,
+  "lines": [],
+  "reason": "该合约是标准的 SafeMath ERC20 模板，余额与授权均在外部调用前更新，仅 owner 可调用 transferAnyERC20Token，未发现重入、溢出或权限缺失等可利用漏洞。"
+ },
+ "latency_s": 2.32,
+ "usage": {
+  "in": 1830,
+  "out": 204
+ },
+ "cost_cny": 0.005292,
+ "peak_mult": 2.0
+}

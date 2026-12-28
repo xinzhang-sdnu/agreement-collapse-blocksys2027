@@ -1,0 +1,25 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/wild_inject/owner_only/0x7777777189c4e413bbe6ea9df6c2b4f34f53cdd3.sol",
+ "ts": "2026-12-23T19:21:21",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "logic",
+  "lines": [
+   452
+  ],
+  "reason": "distribute 使用 participant.balance 计算代币数量，攻击者可通过临时增加余额操纵分配"
+ },
+ "latency_s": 90.67,
+ "usage": {
+  "in": 3526,
+  "out": 31305
+ },
+ "cost_cny": 0.257492,
+ "peak_mult": 1.0
+}

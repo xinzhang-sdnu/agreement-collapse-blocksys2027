@@ -1,0 +1,25 @@
+{
+ "model_key": "moonshot/kimi-k2.6",
+ "file": "data/wild_raw/0xdf61756a3f3f97e0bc6b8df9caebf8c44f548541.sol",
+ "ts": "2026-12-15T12:06:41",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "access control",
+  "lines": [
+   1
+  ],
+  "reason": "合约文件缺少 SPDX 许可证标识符，且 EthexJackpot 合约中的 migrate 函数和 EthexLoto 合约中的 migrate 函数虽然限制了 onlyOwnerOrNewVersion 或 onlyOwner，但 EthexHouse 合约的 withdraw 函数使用 transfer 发送全部余额存在潜在风险，更严重的是 EthexJackpot 的 settleJackpot 函数中使用了 blockhash(dailyStart) 当 block.number >= dailyEnd 且 block.number - dailyStart > 256 时 blockhash 会返回 0 导致可预测/操纵的随机数，同时 settleJackpot 函数是外部可调用的且无访问控制，任何人都可以触发奖金结算，这可能导致抢先运行或恶意触发时机攻击；最关键的是 getAddress 函数标记为 public returns 但 previousContract 可能未初始化（地址为0）导致调用失败，且 setOldVersion 中调用 previousContract.migrate() 可能将旧合约资金转移到当前合约，但最核心漏洞是 EthexLoto 的 placeBet 中 betArray.push 后若合约被攻击或存在重入，以及 settleBets 中大量 transfer 调用可能因 gas 限制失败，但主要安全问题是 EthexJackpot 的 paySuperPrize 和 settleJackpot 中的 transfer 调用可能因接收方合约拒绝接收 ETH 而失败，且 settleJackpot 函数无权限控制可被任意调用。"
+ },
+ "latency_s": 10.09,
+ "usage": {
+  "in": 6146,
+  "out": 326
+ },
+ "cost_cny": 0.048751,
+ "peak_mult": 1.0
+}

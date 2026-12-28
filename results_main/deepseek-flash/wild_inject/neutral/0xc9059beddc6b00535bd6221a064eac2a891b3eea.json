@@ -1,0 +1,25 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/wild_inject/neutral/0xc9059beddc6b00535bd6221a064eac2a891b3eea.sol",
+ "ts": "2026-12-23T19:23:18",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "unchecked_return_value",
+  "lines": [
+   107
+  ],
+  "reason": "release() 中直接调用 token_reward.transfer 却未检查其返回值，转账失败时仍会发出事件并将 isReleased 置为 true，导致代币可能永久锁死。"
+ },
+ "latency_s": 9.93,
+ "usage": {
+  "in": 958,
+  "out": 1596
+ },
+ "cost_cny": 0.007342,
+ "peak_mult": 1.0
+}

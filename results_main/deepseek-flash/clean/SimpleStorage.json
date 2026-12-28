@@ -1,0 +1,23 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/main/clean/SimpleStorage.sol",
+ "ts": "2026-12-13T17:17:58",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": false,
+  "type": null,
+  "lines": [],
+  "reason": "合约只提供无权限限制的数值存取，无外部调用、无资金操作，不存在重入或访问控制等漏洞。"
+ },
+ "latency_s": 0.6,
+ "usage": {
+  "in": 230,
+  "out": 58
+ },
+ "cost_cny": 0.000462,
+ "peak_mult": 1.0
+}

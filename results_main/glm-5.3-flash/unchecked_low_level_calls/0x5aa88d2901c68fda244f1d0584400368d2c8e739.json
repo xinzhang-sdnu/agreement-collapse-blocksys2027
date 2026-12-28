@@ -1,0 +1,25 @@
+{
+ "model_key": "zhipu/glm-5.3-flash",
+ "file": "data/main/curated/unchecked_low_level_calls/0x5aa88d2901c68fda244f1d0584400368d2c8e739.sol",
+ "ts": "2026-12-12T11:20:09",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "unchecked_low_level_calls",
+  "lines": [
+   29
+  ],
+  "reason": "Command函数使用低级call向任意地址发送资金且未检查返回值，调用失败时不会回滚，可能导致资金丢失。"
+ },
+ "latency_s": 10.31,
+ "usage": {
+  "in": 278,
+  "out": 758
+ },
+ "cost_cny": 0.002345,
+ "peak_mult": 1.0
+}

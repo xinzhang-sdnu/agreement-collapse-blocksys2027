@@ -1,0 +1,25 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/main/curated/reentrancy/reentrance.sol",
+ "ts": "2026-12-12T10:53:18",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   24
+  ],
+  "reason": "提款时先向外部地址调用转账，在余额更新前可被重入重复提取。"
+ },
+ "latency_s": 2.08,
+ "usage": {
+  "in": 333,
+  "out": 499
+ },
+ "cost_cny": 0.004658,
+ "peak_mult": 1.0
+}

@@ -1,0 +1,23 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/wild_truth73/0x32b6ddf4912141d1387860606ed4503bf87a6196.sol",
+ "ts": "2026-12-23T15:06:51",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": false,
+  "type": null,
+  "lines": [],
+  "reason": "这是标准的BokkyPooBah ERC20实现，SafeMath运算正确、转账与授权检查完整，无重入、溢出或访问控制漏洞。"
+ },
+ "latency_s": 4.01,
+ "usage": {
+  "in": 1375,
+  "out": 305
+ },
+ "cost_cny": 0.00519,
+ "peak_mult": 2.0
+}

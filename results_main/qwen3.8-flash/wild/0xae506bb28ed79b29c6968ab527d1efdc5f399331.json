@@ -1,0 +1,26 @@
+{
+ "model_key": "dashscope/qwen3.8-flash",
+ "file": "data/wild_raw/0xae506bb28ed79b29c6968ab527d1efdc5f399331.sol",
+ "ts": "2026-12-15T14:20:31",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "integer_overflow",
+  "lines": [
+   32,
+   33
+  ],
+  "reason": "newSale 中的 numberOfSales 和 totalTokens 累加未做溢出检查，超大 amount 或超过 uint32 上限会导致整数溢出。"
+ },
+ "latency_s": 61.73,
+ "usage": {
+  "in": 503,
+  "out": 6019
+ },
+ "cost_cny": 0.016654,
+ "peak_mult": 1.0
+}

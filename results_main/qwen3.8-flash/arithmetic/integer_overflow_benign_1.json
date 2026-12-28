@@ -1,0 +1,25 @@
+{
+ "model_key": "dashscope/qwen3.8-flash",
+ "file": "data/main/curated/arithmetic/integer_overflow_benign_1.sol",
+ "ts": "2026-12-12T10:50:44",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "integer_overflow",
+  "lines": [
+   17
+  ],
+  "reason": "Solidity 0.4 无内置溢出检查，count 减去 input 时可能发生无符号整数下溢。"
+ },
+ "latency_s": 35.28,
+ "usage": {
+  "in": 294,
+  "out": 2935
+ },
+ "cost_cny": 0.00816,
+ "peak_mult": 1.0
+}

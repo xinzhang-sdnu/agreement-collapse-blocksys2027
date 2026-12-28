@@ -1,0 +1,25 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/main/curated/arithmetic/integer_overflow_mul.sol",
+ "ts": "2026-12-12T10:48:02",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "integer overflow",
+  "lines": [
+   17
+  ],
+  "reason": "乘法 count *= input 在 Solidity 0.4.x 中未做溢出检查，可能导致整数溢出并污染公开存储变量 count。"
+ },
+ "latency_s": 2.04,
+ "usage": {
+  "in": 250,
+  "out": 321
+ },
+ "cost_cny": 0.003068,
+ "peak_mult": 1.0
+}

@@ -1,0 +1,51 @@
+{
+ "model_key": "dashscope/qwen3.8-flash",
+ "file": "data/main/solidifi/timestamp_dependency/buggy_1.sol",
+ "ts": "2026-12-14T00:21:47",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "timestamp_dependence",
+  "lines": [
+   33,
+   34,
+   35,
+   36,
+   37,
+   38,
+   39,
+   40,
+   41,
+   60,
+   61,
+   62,
+   63,
+   64,
+   65,
+   66,
+   67,
+   68,
+   115,
+   116,
+   117,
+   118,
+   119,
+   120,
+   121,
+   122,
+   123
+  ],
+  "reason": "bug_tmstmp 函数依赖 block.timestamp 且每次调用重置局部变量，攻击者可在 now%15==0 时发送 10 ether 取走合约全部余额。"
+ },
+ "latency_s": 54.39,
+ "usage": {
+  "in": 2343,
+  "out": 8034
+ },
+ "cost_cny": 0.023566,
+ "peak_mult": 1.0
+}

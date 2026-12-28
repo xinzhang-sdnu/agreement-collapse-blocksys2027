@@ -1,0 +1,41 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/main/solidifi/reentrancy/buggy_41.sol",
+ "ts": "2026-12-14T09:17:32",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   20,
+   31,
+   39,
+   49,
+   58,
+   67,
+   78,
+   90,
+   99,
+   125,
+   154,
+   174,
+   199,
+   219,
+   244,
+   268,
+   296
+  ],
+  "reason": "多个函数在更新余额或状态变量前通过 send、transfer 或 call 向用户地址转账，攻击者可重入并重复提取资金。"
+ },
+ "latency_s": 11.04,
+ "usage": {
+  "in": 3062,
+  "out": 3879
+ },
+ "cost_cny": 0.037156,
+ "peak_mult": 2.0
+}

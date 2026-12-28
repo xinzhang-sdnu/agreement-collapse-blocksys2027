@@ -1,0 +1,25 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/main/curated/reentrancy/0x7541b76cb60f4c60af330c208b0623b7f54bf615.sol",
+ "ts": "2026-12-12T10:52:03",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   29
+  ],
+  "reason": "Collect 在更新余额前执行外部调用，攻击者可通过回调重入重复提款。"
+ },
+ "latency_s": 1.93,
+ "usage": {
+  "in": 515,
+  "out": 447
+ },
+ "cost_cny": 0.004606,
+ "peak_mult": 1.0
+}

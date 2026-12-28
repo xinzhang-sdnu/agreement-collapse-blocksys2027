@@ -1,0 +1,27 @@
+{
+ "model_key": "ark/doubao-seed-2-1-lite-260915",
+ "file": "data/main/curated/denial_of_service/dos_address.sol",
+ "ts": "2026-12-12T11:03:24",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "denial of service (out of gas)",
+  "lines": [
+   16,
+   17,
+   18
+  ],
+  "reason": "creditorAddresses数组长度超过1500时，执行清空数组的操作会消耗大量gas，可能超出区块gas限制导致交易失败，造成拒绝服务。"
+ },
+ "latency_s": 2.19,
+ "usage": {
+  "in": 517,
+  "out": 75
+ },
+ "cost_cny": null,
+ "peak_mult": 1.0
+}

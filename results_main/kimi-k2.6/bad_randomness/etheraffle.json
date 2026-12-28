@@ -1,0 +1,30 @@
+{
+ "model_key": "moonshot/kimi-k2.6",
+ "file": "data/main/curated/bad_randomness/etheraffle.sol",
+ "ts": "2026-12-12T11:18:11",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "bad_randomness",
+  "lines": [
+   49,
+   99,
+   101,
+   103,
+   114,
+   158
+  ],
+  "reason": "合约使用block.coinbase、msg.sender、block.difficulty等可预测/可操控的链上参数生成伪随机数，矿工或攻击者可以操纵这些参数来影响抽奖结果，导致随机数不安全。"
+ },
+ "latency_s": 2.98,
+ "usage": {
+  "in": 1300,
+  "out": 84
+ },
+ "cost_cny": 0.010718,
+ "peak_mult": 1.0
+}

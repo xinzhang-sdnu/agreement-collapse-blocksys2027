@@ -1,0 +1,25 @@
+{
+ "model_key": "dashscope/qwen3.8-flash",
+ "file": "data/main/curated/front_running/FindThisHash.sol",
+ "ts": "2026-12-12T10:56:03",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "front_running",
+  "lines": [
+   17
+  ],
+  "reason": "solve函数在验证solution后直接转账，攻击者可监听交易并抢先提交同一solution以领取奖励。"
+ },
+ "latency_s": 7.32,
+ "usage": {
+  "in": 355,
+  "out": 426
+ },
+ "cost_cny": 0.001434,
+ "peak_mult": 1.0
+}

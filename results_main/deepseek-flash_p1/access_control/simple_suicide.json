@@ -1,0 +1,26 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/main/curated/access_control/simple_suicide.sol",
+ "ts": "2026-12-12T09:38:04",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "access_control",
+  "lines": [
+   12,
+   13
+  ],
+  "reason": "sudicideAnyone() 没有访问控制，任何人都能调用并执行 selfdestruct，从而销毁合约并取走其中资金。"
+ },
+ "latency_s": 1.24,
+ "usage": {
+  "in": 250,
+  "out": 72
+ },
+ "cost_cny": 0.000538,
+ "peak_mult": 1.0
+}

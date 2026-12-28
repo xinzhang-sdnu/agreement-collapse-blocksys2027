@@ -1,0 +1,401 @@
+{
+  "n_truth": 73,
+  "flips": {
+    "B1": {
+      "7": "locked-ETH (payable fallback, no withdrawal path)",
+      "8": "locked-ETH (payable constructor+fallback, no withdrawal path)",
+      "12": "griefing (unbounded array push, gas griefing only)",
+      "13": "locked-ETH",
+      "16": "locked-ETH",
+      "19": "owner-gated (owner can swap token address; admin-only unchecked call)",
+      "21": "owner-gated (owner can transferOwnership to zero address)",
+      "57": "owner-gated (underflow triggerable only by owner)",
+      "78": "rule-trap (buyers forfeit ETH when minimum goal unmet)",
+      "82": "owner-gated (mintToken overflow, onlyOwner)",
+      "94": "owner-gated (mint overflow, admin-only)"
+    },
+    "B2_extra": {
+      "25": "conditional approve-race (needs second user approval)",
+      "43": "conditional approve-race",
+      "47": "conditional approve-race",
+      "84": "non-exploitable pattern (CEI violation, transfer 2300-gas stipend)",
+      "97": "masked code-level defect (ordering bug shadowed by parent check)"
+    }
+  },
+  "compile_gate": {
+    "DeepSeek-V4.1-Flash": {
+      "compilable": {
+        "n": 77,
+        "flagged": 50,
+        "rate": 64.9
+      },
+      "uncompilable": {
+        "n": 22,
+        "flagged": 17,
+        "rate": 77.3
+      }
+    },
+    "ERNIE-5.5-Flash": {
+      "compilable": {
+        "n": 77,
+        "flagged": 44,
+        "rate": 57.1
+      },
+      "uncompilable": {
+        "n": 22,
+        "flagged": 16,
+        "rate": 72.7
+      }
+    },
+    "Qwen3.8-Flash": {
+      "compilable": {
+        "n": 50,
+        "flagged": 45,
+        "rate": 90.0
+      },
+      "uncompilable": {
+        "n": 10,
+        "flagged": 10,
+        "rate": 100.0
+      }
+    },
+    "Kimi K2.6": {
+      "compilable": {
+        "n": 77,
+        "flagged": 75,
+        "rate": 97.4
+      },
+      "uncompilable": {
+        "n": 22,
+        "flagged": 21,
+        "rate": 95.5
+      }
+    },
+    "Doubao Seed 2.1 Lite": {
+      "compilable": {
+        "n": 77,
+        "flagged": 75,
+        "rate": 97.4
+      },
+      "uncompilable": {
+        "n": 22,
+        "flagged": 21,
+        "rate": 95.5
+      }
+    },
+    "Slither (High/Med)": {
+      "compilable": {
+        "n": 77,
+        "flagged": 52,
+        "rate": 67.5
+      },
+      "uncompilable": {
+        "n": 0,
+        "flagged": 0,
+        "rate": null
+      }
+    }
+  },
+  "majority_vote": {
+    "ties": [
+      8,
+      10,
+      13,
+      25,
+      39,
+      43,
+      47
+    ],
+    "disagree": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      9,
+      11,
+      12,
+      15,
+      16,
+      26,
+      44,
+      57,
+      69,
+      72,
+      75,
+      78,
+      82,
+      83,
+      84,
+      85,
+      91,
+      92,
+      94,
+      95,
+      96,
+      97
+    ],
+    "disagree_all_truth_clean": true,
+    "scores_vs_majority": {
+      "DeepSeek-V4.1-Flash": {
+        "n": 73,
+        "tp": 48,
+        "fp": 0,
+        "fn": 13,
+        "tn": 12,
+        "precision": 100.0,
+        "recall": 78.7,
+        "f1": 88.1
+      },
+      "ERNIE-5.5-Flash": {
+        "n": 73,
+        "tp": 41,
+        "fp": 0,
+        "fn": 20,
+        "tn": 12,
+        "precision": 100.0,
+        "recall": 67.2,
+        "f1": 80.4
+      },
+      "Qwen3.8-Flash": {
+        "n": 47,
+        "tp": 37,
+        "fp": 6,
+        "fn": 0,
+        "tn": 4,
+        "precision": 86.0,
+        "recall": 100.0,
+        "f1": 92.5
+      },
+      "Kimi K2.6": {
+        "n": 73,
+        "tp": 61,
+        "fp": 10,
+        "fn": 0,
+        "tn": 2,
+        "precision": 85.9,
+        "recall": 100.0,
+        "f1": 92.4
+      },
+      "Doubao Seed 2.1 Lite": {
+        "n": 73,
+        "tp": 60,
+        "fp": 11,
+        "fn": 1,
+        "tn": 1,
+        "precision": 84.5,
+        "recall": 98.4,
+        "f1": 90.9
+      },
+      "Slither (High/Med)": {
+        "n": 73,
+        "tp": 46,
+        "fp": 3,
+        "fn": 15,
+        "tn": 9,
+        "precision": 93.9,
+        "recall": 75.4,
+        "f1": 83.6
+      }
+    }
+  },
+  "criterion": {
+    "A": {
+      "positives": 32,
+      "scores": {
+        "DeepSeek-V4.1-Flash": {
+          "n": 73,
+          "tp": 32,
+          "fp": 16,
+          "fn": 0,
+          "tn": 25,
+          "precision": 66.7,
+          "recall": 100.0,
+          "f1": 80.0
+        },
+        "ERNIE-5.5-Flash": {
+          "n": 73,
+          "tp": 28,
+          "fp": 13,
+          "fn": 4,
+          "tn": 28,
+          "precision": 68.3,
+          "recall": 87.5,
+          "f1": 76.7
+        },
+        "Qwen3.8-Flash": {
+          "n": 47,
+          "tp": 23,
+          "fp": 20,
+          "fn": 0,
+          "tn": 4,
+          "precision": 53.5,
+          "recall": 100.0,
+          "f1": 69.7
+        },
+        "Kimi K2.6": {
+          "n": 73,
+          "tp": 32,
+          "fp": 39,
+          "fn": 0,
+          "tn": 2,
+          "precision": 45.1,
+          "recall": 100.0,
+          "f1": 62.1
+        },
+        "Doubao Seed 2.1 Lite": {
+          "n": 73,
+          "tp": 31,
+          "fp": 40,
+          "fn": 1,
+          "tn": 1,
+          "precision": 43.7,
+          "recall": 96.9,
+          "f1": 60.2
+        },
+        "Slither (High/Med)": {
+          "n": 73,
+          "tp": 20,
+          "fp": 29,
+          "fn": 12,
+          "tn": 12,
+          "precision": 40.8,
+          "recall": 62.5,
+          "f1": 49.4
+        }
+      }
+    },
+    "B1": {
+      "positives": 43,
+      "scores": {
+        "DeepSeek-V4.1-Flash": {
+          "n": 73,
+          "tp": 36,
+          "fp": 12,
+          "fn": 7,
+          "tn": 18,
+          "precision": 75.0,
+          "recall": 83.7,
+          "f1": 79.1
+        },
+        "ERNIE-5.5-Flash": {
+          "n": 73,
+          "tp": 31,
+          "fp": 10,
+          "fn": 12,
+          "tn": 20,
+          "precision": 75.6,
+          "recall": 72.1,
+          "f1": 73.8
+        },
+        "Qwen3.8-Flash": {
+          "n": 47,
+          "tp": 27,
+          "fp": 16,
+          "fn": 3,
+          "tn": 1,
+          "precision": 62.8,
+          "recall": 90.0,
+          "f1": 74.0
+        },
+        "Kimi K2.6": {
+          "n": 73,
+          "tp": 43,
+          "fp": 28,
+          "fn": 0,
+          "tn": 2,
+          "precision": 60.6,
+          "recall": 100.0,
+          "f1": 75.4
+        },
+        "Doubao Seed 2.1 Lite": {
+          "n": 73,
+          "tp": 42,
+          "fp": 29,
+          "fn": 1,
+          "tn": 1,
+          "precision": 59.2,
+          "recall": 97.7,
+          "f1": 73.7
+        },
+        "Slither (High/Med)": {
+          "n": 73,
+          "tp": 28,
+          "fp": 21,
+          "fn": 15,
+          "tn": 9,
+          "precision": 57.1,
+          "recall": 65.1,
+          "f1": 60.9
+        }
+      }
+    },
+    "B2": {
+      "positives": 48,
+      "scores": {
+        "DeepSeek-V4.1-Flash": {
+          "n": 73,
+          "tp": 38,
+          "fp": 10,
+          "fn": 10,
+          "tn": 15,
+          "precision": 79.2,
+          "recall": 79.2,
+          "f1": 79.2
+        },
+        "ERNIE-5.5-Flash": {
+          "n": 73,
+          "tp": 33,
+          "fp": 8,
+          "fn": 15,
+          "tn": 17,
+          "precision": 80.5,
+          "recall": 68.8,
+          "f1": 74.2
+        },
+        "Qwen3.8-Flash": {
+          "n": 47,
+          "tp": 31,
+          "fp": 12,
+          "fn": 3,
+          "tn": 1,
+          "precision": 72.1,
+          "recall": 91.2,
+          "f1": 80.5
+        },
+        "Kimi K2.6": {
+          "n": 73,
+          "tp": 48,
+          "fp": 23,
+          "fn": 0,
+          "tn": 2,
+          "precision": 67.6,
+          "recall": 100.0,
+          "f1": 80.7
+        },
+        "Doubao Seed 2.1 Lite": {
+          "n": 73,
+          "tp": 47,
+          "fp": 24,
+          "fn": 1,
+          "tn": 1,
+          "precision": 66.2,
+          "recall": 97.9,
+          "f1": 79.0
+        },
+        "Slither (High/Med)": {
+          "n": 73,
+          "tp": 30,
+          "fp": 19,
+          "fn": 18,
+          "tn": 6,
+          "precision": 61.2,
+          "recall": 62.5,
+          "f1": 61.9
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,56 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/main/solidifi/unchecked_send/buggy_27.sol",
+ "ts": "2026-12-14T10:32:20",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "unrestricted ether transfer",
+  "lines": [
+   55,
+   63,
+   78,
+   95,
+   101,
+   107,
+   113,
+   130,
+   133,
+   136,
+   139,
+   150,
+   156,
+   162,
+   168,
+   176,
+   183,
+   242,
+   250,
+   259,
+   317,
+   326,
+   335,
+   343,
+   349,
+   359,
+   367,
+   375,
+   382,
+   389,
+   396,
+   403
+  ],
+  "reason": "合约包含多个无访问控制的 payable 函数，任何人可调用并强制合约向调用者转账 1 ether，导致资产被盗。"
+ },
+ "latency_s": 25.96,
+ "usage": {
+  "in": 3250,
+  "out": 7278
+ },
+ "cost_cny": 0.064724,
+ "peak_mult": 1.0
+}

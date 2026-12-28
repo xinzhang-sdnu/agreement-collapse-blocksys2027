@@ -1,0 +1,49 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/main/solidifi/unchecked_send/buggy_40.sol",
+ "ts": "2026-12-14T10:40:28",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "unchecked_send",
+  "lines": [
+   130,
+   134,
+   138,
+   152,
+   166,
+   178,
+   188,
+   198,
+   212,
+   226,
+   242,
+   258,
+   275,
+   292,
+   307,
+   323,
+   337,
+   351,
+   359,
+   367,
+   379,
+   391,
+   401,
+   415,
+   421
+  ],
+  "reason": "合约中大量 payable 函数无访问控制且直接以 msg.sender.transfer(1 ether) 向调用者转账，任何人可反复调用套取 1 ether 属未校验的转账漏洞"
+ },
+ "latency_s": 5.94,
+ "usage": {
+  "in": 4329,
+  "out": 1483
+ },
+ "cost_cny": 0.020522,
+ "peak_mult": 1.0
+}

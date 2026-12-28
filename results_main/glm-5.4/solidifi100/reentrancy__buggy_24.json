@@ -1,0 +1,37 @@
+{
+ "model_key": "zhipu/glm-5.4",
+ "file": "data/main/solidifi100/reentrancy__buggy_24.sol",
+ "ts": "2026-12-14T09:32:19",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   233,
+   265,
+   317,
+   323,
+   349,
+   444,
+   477,
+   512,
+   594,
+   832,
+   929,
+   990,
+   1069
+  ],
+  "reason": "合约中大量提款函数（如 withdraw_balances_re_ent21、withdrawFunds_re_ent17、withdraw_balances_re_ent8 等）先执行 msg.sender.call.value/send/transfer 外部转账，之后才将余额清零或更新状态，攻击者可通过恶意合约回调递归调用重复提取资金，属于典型的重入漏洞"
+ },
+ "latency_s": 117.95,
+ "usage": {
+  "in": 9829,
+  "out": 15604
+ },
+ "cost_cny": 0.515544,
+ "peak_mult": 1.0
+}

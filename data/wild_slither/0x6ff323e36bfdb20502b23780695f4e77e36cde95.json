@@ -1,0 +1,2671 @@
+{
+  "success": true,
+  "error": null,
+  "results": {
+    "detectors": [
+      {
+        "elements": [
+          {
+            "type": "function",
+            "name": "distribute",
+            "source_mapping": {
+              "start": 1805,
+              "length": 253,
+              "filename_relative": "data/wild_raw/0x6ff323e36bfdb20502b23780695f4e77e36cde95.sol",
+              "filename_absolute": "data/wild_raw/0x6ff323e36bfdb20502b23780695f4e77e36cde95.sol",
+              "filename_short": "data/wild_raw/0x6ff323e36bfdb20502b23780695f4e77e36cde95.sol",
+              "is_dependency": false,
+              "lines": [
+                47,
+                48,
+                49,
+                50,
+                51,
+                52,
+                53,
+                54,
+                55
+              ],
+              "starting_column": 3,
+              "ending_column": 4
+            },
+            "type_specific_fields": {
+              "parent": {
+                "type": "contract",
+                "name": "TriWallet",
+                "source_mapping": {
+                  "start": 744,
+                  "length": 1317,
+                  "filename_relative": "data/wild_raw/0x6ff323e36bfdb20502b23780695f4e77e36cde95.sol",
+                  "filename_absolute": "data/wild_raw/0x6ff323e36bfdb20502b23780695f4e77e36cde95.sol",
+                  "filename_short": "data/wild_raw/0x6ff323e36bfdb20502b23780695f4e77e36cde95.sol",
+                  "is_dependency": false,
+                  "lines": [
+                    12,
+                    13,
+                    14,
+                    15,
+                    16,
+                    17,
+                    18,
+                    19,
+                    20,
+                    21,
+                    22,
+                    23,
+                    24,
+                    25,
+                    26,
+                    27,
+                    28,
+                    29,
+                    30,
+                    31,
+                    32,
+                    33,
+                    34,
+                    35,
+                    36,
+                    37,
+                    38,
+                    39,
+                    40,
+                    41,
+                    42,
+                    43,
+                    44,
+                    45,
+                    46,
+                    47,
+                    48,
+                    49,
+                    50,
+                    51,
+                    52,
+                    53,
+                    54,
+                    55,
+                    56
+                  ],
+                  "starting_column": 1,
+                  "ending_column": 2
+                }
+              },
+              "signature": "distribute()"
+            }
+          },
+          {
+            "type": "node",
+            "name": "! ethWallet.send(this.balance)",
+            "source_mapping": {
+              "start": 1904,
+              "length": 30,
+              "filename_relative": "data/wild_raw/0x6ff323e36bfdb20502b23780695f4e77e36cde95.sol",
+              "filename_absolute": "data/wild_raw/0x6ff323e36bfdb20502b23780695f4e77e36cde95.sol",
+              "filename_short": "data/wild_raw/0x6ff323e36bfdb20502b23780695f4e77e36cde95.sol",
+              "is_dependency": false,
+              "lines": [
+                50
+              ],
+              "starting_column": 11,
+              "ending_column": 41
+            },
+            "type_specific_fields": {
+              "parent": {
+                "type": "function",
+                "name": "distribute",
+                "source_mapping": {
+                  "start": 1805,
+                  "length": 253,
+                  "filename_relative": "data/wild_raw/0x6ff323e36bfdb20502b23780695f4e77e36cde95.sol",
+                  "filename_absolute": "data/wild_raw/0x6ff323e36bfdb20502b23780695f4e77e36cde95.sol",
+                  "filename_short": "data/wild_raw/0x6ff323e36bfdb20502b23780695f4e77e36cde95.sol",
+                  "is_dependency": false,
+                  "lines": [
+                    47,
+                    48,
+                    49,
+                    50,
+                    51,
+                    52,
+                    53,
+                    54,
+                    55
+                  ],
+                  "starting_column": 3,
+                  "ending_column": 4
+                },
+                "type_specific_fields": {
+                  "parent": {
+                    "type": "contract",
+                    "name": "TriWallet",
+                    "source_mapping": {
+                      "start": 744,
+                      "length": 1317,
+                      "filename_relative": "data/wild_raw/0x6ff323e36bfdb20502b23780695f4e77e36cde95.sol",
+                      "filename_absolute": "data/wild_raw/0x6ff323e36bfdb20502b23780695f4e77e36cde95.sol",
+                      "filename_short": "data/wild_raw/0x6ff323e36bfdb20502b23780695f4e77e36cde95.sol",
+                      "is_dependency": false,
+                      "lines": [
+                        12,
+                        13,
+                        14,
+                        15,
+                        16,
+                        17,
+                        18,
+                        19,
+                        20,
+                        21,
+                        22,
+                        23,
+                        24,
+                        25,
+                        26,
+                        27,
+                        28,
+                        29,
+                        30,
+                        31,
+                        32,
+                        33,
+                        34,
+                        35,
+                        36,
+                        37,
+                        38,
+                        39,
+                        40,
+                        41,
+                        42,
+                        43,
+                        44,
+                        45,
+                        46,
+                        47,
+                        48,
+                        49,
+                        50,
+                        51,
+                        52,
+                        53,
+                        54,
+                        55,
+                        56
+                      ],
+                      "starting_column": 1,
+                      "ending_column": 2
+                    }
+                  },
+                  "signature": "distribute()"
+                }
+              }
+            }
+          },
+          {
+            "type": "node",
+            "name": "! etcWallet.send(this.balance)",
+            "source_mapping": {
+              "start": 2008,
+              "length": 30,
+              "filename_relative": "data/wild_raw/0x6ff323e36bfdb20502b23780695f4e77e36cde95.sol",
+              "filename_absolute": "data/wild_raw/0x6ff323e36bfdb20502b23780695f4e77e36cde95.sol",
+              "filename_short": "data/wild_raw/0x6ff323e36bfdb20502b23780695f4e77e36cde95.sol",
+              "is_dependency": false,
+              "lines": [
+                53
+              ],
+              "starting_column": 11,
+              "ending_column": 41
+            },
+            "type_specific_fields": {
+              "parent": {
+                "type": "function",
+                "name": "distribute",
+                "source_mapping": {
+                  "start": 1805,
+                  "length": 253,
+                  "filename_relative": "data/wild_raw/0x6ff323e36bfdb20502b23780695f4e77e36cde95.sol",
+                  "filename_absolute": "data/wild_raw/0x6ff323e36bfdb20502b23780695f4e77e36cde95.sol",
+                  "filename_short": "data/wild_raw/0x6ff323e36bfdb20502b23780695f4e77e36cde95.sol",
+                  "is_dependency": false,
+                  "lines": [
+                    47,
+                    48,
+                    49,
+                    50,
+                    51,
+                    52,
+                    53,
+                    54,
+                    55
+                  ],
+                  "starting_column": 3,
+                  "ending_column": 4
+                },
+                "type_specific_fields": {
+                  "parent": {
+                    "type": "contract",
+                    "name": "TriWallet",
+                    "source_mapping": {
+                      "start": 744,
+                      "length": 1317,
+                      "filename_relative": "data/wild_raw/0x6ff323e36bfdb20502b23780695f4e77e36cde95.sol",
+                      "filename_absolute": "data/wild_raw/0x6ff323e36bfdb20502b23780695f4e77e36cde95.sol",
+                      "filename_short": "data/wild_raw/0x6ff323e36bfdb20502b23780695f4e77e36cde95.sol",
+                      "is_dependency": false,
+                      "lines": [
+                        12,
+                        13,
+                        14,
+                        15,
+                        16,
+                        17,
+                        18,
+                        19,
+                        20,
+                        21,
+                        22,
+                        23,
+                        24,
+                        25,
+                        26,
+                        27,
+                        28,
+                        29,
+                        30,
+                        31,
+                        32,
+                        33,
+                        34,
+                        35,
+                        36,
+                        37,
+                        38,
+                        39,
+                        40,
+                        41,
+                        42,
+                        43,
+                        44,
+                        45,
+                        46,
+                        47,
+                        48,
+                        49,
+                        50,
+                        51,
+                        52,
+                        53,
+                        54,
+                        55,
+                        56
+                      ],
+                      "starting_column": 1,
+                      "ending_column": 2
+                    }
+                  },
+                  "signature": "distribute()"
+                }
+              }
+            }
+          }
+        ],
+        "description": "TriWallet.distribute() (data/wild_raw/0x6ff323e36bfdb20502b23780695f4e77e36cde95.sol#47-55) sends eth to arbitrary user\n\tDangerous calls:\n\t- ! ethWallet.send(this.balance) (data/wild_raw/0x6ff323e36bfdb20502b23780695f4e77e36cde95.sol#50)\n\t- ! etcWallet.send(this.balance) (data/wild_raw/0x6ff323e36bfdb20502b23780695f4e77e36cde95.sol#53)\n",
+        "markdown": "[TriWallet.distribute()](data/wild_raw/0x6ff323e36bfdb20502b23780695f4e77e36cde95.sol#L47-L55) sends eth to arbitrary user\n\tDangerous calls:\n\t- [! ethWallet.send(this.balance)](data/wild_raw/0x6ff323e36bfdb20502b23780695f4e77e36cde95.sol#L50)\n\t- [! etcWallet.send(this.balance)](data/wild_raw/0x6ff323e36bfdb20502b23780695f4e77e36cde95.sol#L53)\n",
+        "first_markdown_element": "data/wild_raw/0x6ff323e36bfdb20502b23780695f4e77e36cde95.sol#L47-L55",
+        "id": "762e7da3645c28d745aff2c456ac6c90e76ad612337a5b2749094dc581717254",
+        "check": "arbitrary-send-eth",
+        "impact": "High",
+        "confidence": "Medium",
+        "reference": "https://github.com/crytic/slither/wiki/Detector-Documentation#functions-that-send-ether-to-arbitrary-destinations"
+      },
+      {
+        "elements": [
+          {
+            "type": "variable",
+            "name": "_owner",
+            "source_mapping": {
+              "start": 2554,
+              "length": 14,
+              "filename_relative": "data/wild_raw/0x6ff323e36bfdb20502b23780695f4e77e36cde95.sol",
+              "filename_absolute": "data/wild_raw/0x6ff323e36bfdb20502b23780695f4e77e36cde95.sol",
+              "filename_short": "data/wild_raw/0x6ff323e36bfdb20502b23780695f4e77e36cde95.sol",
+              "is_dependency": false,
+              "lines": [
+                71
+              ],
+              "starting_column": 26,
+              "ending_column": 40
+            },
+            "type_specific_fields": {
+              "parent": {
+                "type": "function",
+                "name": "BranchWallet",
+                "source_mapping": {
+                  "start": 2531,
+                  "length": 124,
+                  "filename_relative": "data/wild_raw/0x6ff323e36bfdb20502b23780695f4e77e36cde95.sol",
+                  "filename_absolute": "data/wild_raw/0x6ff323e36bfdb20502b23780695f4e77e36cde95.sol",
+                  "filename_short": "data/wild_raw/0x6ff323e36bfdb20502b23780695f4e77e36cde95.sol",
+                  "is_dependency": false,
+                  "lines": [
+                    71,
+                    72,
+                    73,
+                    74
+                  ],
+                  "starting_column": 3,
+                  "ending_column": 4
+                },
+                "type_specific_fields": {
+                  "parent": {
+                    "type": "contract",
+                    "name": "BranchWallet",
+                    "source_mapping": {
+                      "start": 2123,
+                      "length": 1331,
+                      "filename_relative": "data/wild_raw/0x6ff323e36bfdb20502b23780695f4e77e36cde95.sol",
+                      "filename_absolute": "data/wild_raw/0x6ff323e36bfdb20502b23780695f4e77e36cde95.sol",
+                      "filename_short": "data/wild_raw/0x6ff323e36bfdb20502b23780695f4e77e36cde95.sol",
+                      "is_dependency": false,
+                      "lines": [
+                        59,
+                        60,
+                        61,
+                        62,
+                        63,
+                        64,
+                        65,
+                        66,
+                        67,
+                        68,
+                        69,
+                        70,
+                        71,
+                        72,
+                        73,
+                        74,
+                        75,
+                        76,
+                        77,
+                        78,
+                        79,
+                        80,
+                        81,
+                        82,
+                        83,
+                        84,
+                        85,
+                        86,
+                        87,
+                        88,
+                        89,
+                        90,
+                        91,
+                        92,
+                        93,
+                        94,
+                        95,
+                        96,
+                        97,
+                        98,
+                        99,
+                        100,
+                        101,
+                        102
+                      ],
+                      "starting_column": 1,
+                      "ending_column": 2
+                    }
+                  },
+                  "signature": "BranchWallet(address,bool)"
+                }
+              }
+            }
+          },
+          {
+            "type": "node",
+            "name": "owner = _owner",
+            "source_mapping": {
+              "start": 2598,
+              "length": 14,
+              "filename_relative": "data/wild_raw/0x6ff323e36bfdb20502b23780695f4e77e36cde95.sol",
+              "filename_absolute": "data/wild_raw/0x6ff323e36bfdb20502b23780695f4e77e36cde95.sol",
+              "filename_short": "data/wild_raw/0x6ff323e36bfdb20502b23780695f4e77e36cde95.sol",
+              "is_dependency": false,
+              "lines": [
+                72
+              ],
+              "starting_column": 5,
+              "ending_column": 19
+            },
+            "type_specific_fields": {
+              "parent": {
+                "type": "function",
+                "name": "BranchWallet",
+                "source_mapping": {
+                  "start": 2531,
+                  "length": 124,
+                  "filename_relative": "data/wild_raw/0x6ff323e36bfdb20502b23780695f4e77e36cde95.sol",
+                  "filename_absolute": "data/wild_raw/0x6ff323e36bfdb20502b23780695f4e77e36cde95.sol",
+                  "filename_short": "data/wild_raw/0x6ff323e36bfdb20502b23780695f4e77e36cde95.sol",
+                  "is_dependency": false,
+                  "lines": [
+                    71,
+                    72,
+                    73,
+                    74
+                  ],
+                  "starting_column": 3,
+                  "ending_column": 4
+                },
+                "type_specific_fields": {
+                  "parent": {
+                    "type": "contract",
+                    "name": "BranchWallet",
+                    "source_mapping": {
+                      "start": 2123,
+                      "length": 1331,
+                      "filename_relative": "data/wild_raw/0x6ff323e36bfdb20502b23780695f4e77e36cde95.sol",
+                      "filename_absolute": "data/wild_raw/0x6ff323e36bfdb20502b23780695f4e77e36cde95.sol",
+                      "filename_short": "data/wild_raw/0x6ff323e36bfdb20502b23780695f4e77e36cde95.sol",
+                      "is_dependency": false,
+                      "lines": [
+                        59,
+                        60,
+                        61,
+                        62,
+                        63,
+                        64,
+                        65,
+                        66,
+                        67,
+                        68,
+                        69,
+                        70,
+                        71,
+                        72,
+                        73,
+                        74,
+                        75,
+                        76,
+                        77,
+                        78,
+                        79,
+                        80,
+                        81,
+                        82,
+                        83,
+                        84,
+                        85,
+                        86,
+                        87,
+                        88,
+                        89,
+                        90,
+                        91,
+                        92,
+                        93,
+                        94,
+                        95,
+                        96,
+                        97,
+                        98,
+                        99,
+                        100,
+                        101,
+                        102
+                      ],
+                      "starting_column": 1,
+                      "ending_column": 2
+                    }
+                  },
+                  "signature": "BranchWallet(address,bool)"
+                }
+              }
+            }
+          }
+        ],
+        "description": "BranchWallet.BranchWallet(address,bool)._owner (data/wild_raw/0x6ff323e36bfdb20502b23780695f4e77e36cde95.sol#71) lacks a zero-check on :\n\t\t- owner = _owner (data/wild_raw/0x6ff323e36bfdb20502b23780695f4e77e36cde95.sol#72)\n",
+        "markdown": "[BranchWallet.BranchWallet(address,bool)._owner](data/wild_raw/0x6ff323e36bfdb20502b23780695f4e77e36cde95.sol#L71) lacks a zero-check on :\n\t\t- [owner = _owner](data/wild_raw/0x6ff323e36bfdb20502b23780695f4e77e36cde95.sol#L72)\n",
+        "first_markdown_element": "data/wild_raw/0x6ff323e36bfdb20502b23780695f4e77e36cde95.sol#L71",
+        "id": "c94ff768ddfe955af448860a020732954728cba1f422e025d31471bd7d12f796",
+        "check": "missing-zero-check",
+        "impact": "Low",
+        "confidence": "Medium",
+        "reference": "https://github.com/crytic/slither/wiki/Detector-Documentation#missing-zero-address-validation"
+      },
+      {
+        "elements": [
+          {
+            "type": "node",
+            "name": "",
+            "source_mapping": {
+              "start": 3077,
+              "length": 5,
+              "filename_relative": "data/wild_raw/0x6ff323e36bfdb20502b23780695f4e77e36cde95.sol",
+              "filename_absolute": "data/wild_raw/0x6ff323e36bfdb20502b23780695f4e77e36cde95.sol",
+              "filename_short": "data/wild_raw/0x6ff323e36bfdb20502b23780695f4e77e36cde95.sol",
+              "is_dependency": false,
+              "lines": [
+                89
+              ],
+              "starting_column": 29,
+              "ending_column": 34
+            },
+            "type_specific_fields": {
+              "parent": {
+                "type": "function",
+                "name": "send",
+                "source_mapping": {
+                  "start": 2936,
+                  "length": 152,
+                  "filename_relative": "data/wild_raw/0x6ff323e36bfdb20502b23780695f4e77e36cde95.sol",
+                  "filename_absolute": "data/wild_raw/0x6ff323e36bfdb20502b23780695f4e77e36cde95.sol",
+                  "filename_short": "data/wild_raw/0x6ff323e36bfdb20502b23780695f4e77e36cde95.sol",
+                  "is_dependency": false,
+                  "lines": [
+                    86,
+                    87,
+                    88,
+                    89,
+                    90
+                  ],
+                  "starting_column": 3,
+                  "ending_column": 4
+                },
+                "type_specific_fields": {
+                  "parent": {
+                    "type": "contract",
+                    "name": "BranchWallet",
+                    "source_mapping": {
+                      "start": 2123,
+                      "length": 1331,
+                      "filename_relative": "data/wild_raw/0x6ff323e36bfdb20502b23780695f4e77e36cde95.sol",
+                      "filename_absolute": "data/wild_raw/0x6ff323e36bfdb20502b23780695f4e77e36cde95.sol",
+                      "filename_short": "data/wild_raw/0x6ff323e36bfdb20502b23780695f4e77e36cde95.sol",
+                      "is_dependency": false,
+                      "lines": [
+                        59,
+                        60,
+                        61,
+                        62,
+                        63,
+                        64,
+                        65,
+                        66,
+                        67,
+                        68,
+                        69,
+                        70,
+                        71,
+                        72,
+                        73,
+                        74,
+                        75,
+                        76,
+                        77,
+                        78,
+                        79,
+                        80,
+                        81,
+                        82,
+                        83,
+                        84,
+                        85,
+                        86,
+                        87,
+                        88,
+                        89,
+                        90,
+                        91,
+                        92,
+                        93,
+                        94,
+                        95,
+                        96,
+                        97,
+                        98,
+                        99,
+                        100,
+                        101,
+                        102
+                      ],
+                      "starting_column": 1,
+                      "ending_column": 2
+                    }
+                  },
+                  "signature": "send(address,uint256)"
+                }
+              }
+            }
+          }
+        ],
+        "description": "Deprecated standard detected THROW (data/wild_raw/0x6ff323e36bfdb20502b23780695f4e77e36cde95.sol#89):\n\t- Usage of \"throw\" should be replaced with \"revert()\"\n",
+        "markdown": "Deprecated standard detected [THROW](data/wild_raw/0x6ff323e36bfdb20502b23780695f4e77e36cde95.sol#L89):\n\t- Usage of \"throw\" should be replaced with \"revert()\"\n",
+        "first_markdown_element": "data/wild_raw/0x6ff323e36bfdb20502b23780695f4e77e36cde95.sol#L89",
+        "id": "12f04eb29116acf252358e2cac029e9f30fc239eb17aabf514dc1588409d2d31",
+        "check": "deprecated-standards",
+        "impact": "Informational",
+        "confidence": "High",
+        "reference": "https://github.com/crytic/slither/wiki/Detector-Documentation#deprecated-standards"
+      },
+      {
+        "elements": [
+          {
+            "type": "node",
+            "name": "",
+            "source_mapping": {
+              "start": 3440,
+              "length": 5,
+              "filename_relative": "data/wild_raw/0x6ff323e36bfdb20502b23780695f4e77e36cde95.sol",
+              "filename_absolute": "data/wild_raw/0x6ff323e36bfdb20502b23780695f4e77e36cde95.sol",
+              "filename_short": "data/wild_raw/0x6ff323e36bfdb20502b23780695f4e77e36cde95.sol",
+              "is_dependency": false,
+              "lines": [
+                100
+              ],
+              "starting_column": 42,
+              "ending_column": 47
+            },
+            "type_specific_fields": {
+              "parent": {
+                "type": "function",
+                "name": "execute",
+                "source_mapping": {
+                  "start": 3270,
+                  "length": 181,
+                  "filename_relative": "data/wild_raw/0x6ff323e36bfdb20502b23780695f4e77e36cde95.sol",
+                  "filename_absolute": "data/wild_raw/0x6ff323e36bfdb20502b23780695f4e77e36cde95.sol",
+                  "filename_short": "data/wild_raw/0x6ff323e36bfdb20502b23780695f4e77e36cde95.sol",
+                  "is_dependency": false,
+                  "lines": [
+                    97,
+                    98,
+                    99,
+                    100,
+                    101
+                  ],
+                  "starting_column": 3,
+                  "ending_column": 4
+                },
+                "type_specific_fields": {
+                  "parent": {
+                    "type": "contract",
+                    "name": "BranchWallet",
+                    "source_mapping": {
+                      "start": 2123,
+                      "length": 1331,
+                      "filename_relative": "data/wild_raw/0x6ff323e36bfdb20502b23780695f4e77e36cde95.sol",
+                      "filename_absolute": "data/wild_raw/0x6ff323e36bfdb20502b23780695f4e77e36cde95.sol",
+                      "filename_short": "data/wild_raw/0x6ff323e36bfdb20502b23780695f4e77e36cde95.sol",
+                      "is_dependency": false,
+                      "lines": [
+                        59,
+                        60,
+                        61,
+                        62,
+                        63,
+                        64,
+                        65,
+                        66,
+                        67,
+                        68,
+                        69,
+                        70,
+                        71,
+                        72,
+                        73,
+                        74,
+                        75,
+                        76,
+                        77,
+                        78,
+                        79,
+                        80,
+                        81,
+                        82,
+                        83,
+                        84,
+                        85,
+                        86,
+                        87,
+                        88,
+                        89,
+                        90,
+                        91,
+                        92,
+                        93,
+                        94,
+                        95,
+                        96,
+                        97,
+                        98,
+                        99,
+                        100,
+                        101,
+                        102
+                      ],
+                      "starting_column": 1,
+                      "ending_column": 2
+                    }
+                  },
+                  "signature": "execute(address,uint256,bytes)"
+                }
+              }
+            }
+          }
+        ],
+        "description": "Deprecated standard detected THROW (data/wild_raw/0x6ff323e36bfdb20502b23780695f4e77e36cde95.sol#100):\n\t- Usage of \"throw\" should be replaced with \"revert()\"\n",
+        "markdown": "Deprecated standard detected [THROW](data/wild_raw/0x6ff323e36bfdb20502b23780695f4e77e36cde95.sol#L100):\n\t- Usage of \"throw\" should be replaced with \"revert()\"\n",
+        "first_markdown_element": "data/wild_raw/0x6ff323e36bfdb20502b23780695f4e77e36cde95.sol#L100",
+        "id": "235fa3f9ad79e55cb4c8c82adb43ce791b34266c381783a0478323c029c834e1",
+        "check": "deprecated-standards",
+        "impact": "Informational",
+        "confidence": "High",
+        "reference": "https://github.com/crytic/slither/wiki/Detector-Documentation#deprecated-standards"
+      },
+      {
+        "elements": [
+          {
+            "type": "node",
+            "name": "",
+            "source_mapping": {
+              "start": 2040,
+              "length": 5,
+              "filename_relative": "data/wild_raw/0x6ff323e36bfdb20502b23780695f4e77e36cde95.sol",
+              "filename_absolute": "data/wild_raw/0x6ff323e36bfdb20502b23780695f4e77e36cde95.sol",
+              "filename_short": "data/wild_raw/0x6ff323e36bfdb20502b23780695f4e77e36cde95.sol",
+              "is_dependency": false,
+              "lines": [
+                53
+              ],
+              "starting_column": 43,
+              "ending_column": 48
+            },
+            "type_specific_fields": {
+              "parent": {
+                "type": "function",
+                "name": "distribute",
+                "source_mapping": {
+                  "start": 1805,
+                  "length": 253,
+                  "filename_relative": "data/wild_raw/0x6ff323e36bfdb20502b23780695f4e77e36cde95.sol",
+                  "filename_absolute": "data/wild_raw/0x6ff323e36bfdb20502b23780695f4e77e36cde95.sol",
+                  "filename_short": "data/wild_raw/0x6ff323e36bfdb20502b23780695f4e77e36cde95.sol",
+                  "is_dependency": false,
+                  "lines": [
+                    47,
+                    48,
+                    49,
+                    50,
+                    51,
+                    52,
+                    53,
+                    54,
+                    55
+                  ],
+                  "starting_column": 3,
+                  "ending_column": 4
+                },
+                "type_specific_fields": {
+                  "parent": {
+                    "type": "contract",
+                    "name": "TriWallet",
+                    "source_mapping": {
+                      "start": 744,
+                      "length": 1317,
+                      "filename_relative": "data/wild_raw/0x6ff323e36bfdb20502b23780695f4e77e36cde95.sol",
+                      "filename_absolute": "data/wild_raw/0x6ff323e36bfdb20502b23780695f4e77e36cde95.sol",
+                      "filename_short": "data/wild_raw/0x6ff323e36bfdb20502b23780695f4e77e36cde95.sol",
+                      "is_dependency": false,
+                      "lines": [
+                        12,
+                        13,
+                        14,
+                        15,
+                        16,
+                        17,
+                        18,
+                        19,
+                        20,
+                        21,
+                        22,
+                        23,
+                        24,
+                        25,
+                        26,
+                        27,
+                        28,
+                        29,
+                        30,
+                        31,
+                        32,
+                        33,
+                        34,
+                        35,
+                        36,
+                        37,
+                        38,
+                        39,
+                        40,
+                        41,
+                        42,
+                        43,
+                        44,
+                        45,
+                        46,
+                        47,
+                        48,
+                        49,
+                        50,
+                        51,
+                        52,
+                        53,
+                        54,
+                        55,
+                        56
+                      ],
+                      "starting_column": 1,
+                      "ending_column": 2
+                    }
+                  },
+                  "signature": "distribute()"
+                }
+              }
+            }
+          }
+        ],
+        "description": "Deprecated standard detected THROW (data/wild_raw/0x6ff323e36bfdb20502b23780695f4e77e36cde95.sol#53):\n\t- Usage of \"throw\" should be replaced with \"revert()\"\n",
+        "markdown": "Deprecated standard detected [THROW](data/wild_raw/0x6ff323e36bfdb20502b23780695f4e77e36cde95.sol#L53):\n\t- Usage of \"throw\" should be replaced with \"revert()\"\n",
+        "first_markdown_element": "data/wild_raw/0x6ff323e36bfdb20502b23780695f4e77e36cde95.sol#L53",
+        "id": "365420864b9a8c1bc925be381ee89fad7e0c241bd05277b243694127a3e631fe",
+        "check": "deprecated-standards",
+        "impact": "Informational",
+        "confidence": "High",
+        "reference": "https://github.com/crytic/slither/wiki/Detector-Documentation#deprecated-standards"
+      },
+      {
+        "elements": [
+          {
+            "type": "node",
+            "name": "",
+            "source_mapping": {
+              "start": 1936,
+              "length": 5,
+              "filename_relative": "data/wild_raw/0x6ff323e36bfdb20502b23780695f4e77e36cde95.sol",
+              "filename_absolute": "data/wild_raw/0x6ff323e36bfdb20502b23780695f4e77e36cde95.sol",
+              "filename_short": "data/wild_raw/0x6ff323e36bfdb20502b23780695f4e77e36cde95.sol",
+              "is_dependency": false,
+              "lines": [
+                50
+              ],
+              "starting_column": 43,
+              "ending_column": 48
+            },
+            "type_specific_fields": {
+              "parent": {
+                "type": "function",
+                "name": "distribute",
+                "source_mapping": {
+                  "start": 1805,
+                  "length": 253,
+                  "filename_relative": "data/wild_raw/0x6ff323e36bfdb20502b23780695f4e77e36cde95.sol",
+                  "filename_absolute": "data/wild_raw/0x6ff323e36bfdb20502b23780695f4e77e36cde95.sol",
+                  "filename_short": "data/wild_raw/0x6ff323e36bfdb20502b23780695f4e77e36cde95.sol",
+                  "is_dependency": false,
+                  "lines": [
+                    47,
+                    48,
+                    49,
+                    50,
+                    51,
+                    52,
+                    53,
+                    54,
+                    55
+                  ],
+                  "starting_column": 3,
+                  "ending_column": 4
+                },
+                "type_specific_fields": {
+                  "parent": {
+                    "type": "contract",
+                    "name": "TriWallet",
+                    "source_mapping": {
+                      "start": 744,
+                      "length": 1317,
+                      "filename_relative": "data/wild_raw/0x6ff323e36bfdb20502b23780695f4e77e36cde95.sol",
+                      "filename_absolute": "data/wild_raw/0x6ff323e36bfdb20502b23780695f4e77e36cde95.sol",
+                      "filename_short": "data/wild_raw/0x6ff323e36bfdb20502b23780695f4e77e36cde95.sol",
+                      "is_dependency": false,
+                      "lines": [
+                        12,
+                        13,
+                        14,
+                        15,
+                        16,
+                        17,
+                        18,
+                        19,
+                        20,
+                        21,
+                        22,
+                        23,
+                        24,
+                        25,
+                        26,
+                        27,
+                        28,
+                        29,
+                        30,
+                        31,
+                        32,
+                        33,
+                        34,
+                        35,
+                        36,
+                        37,
+                        38,
+                        39,
+                        40,
+                        41,
+                        42,
+                        43,
+                        44,
+                        45,
+                        46,
+                        47,
+                        48,
+                        49,
+                        50,
+                        51,
+                        52,
+                        53,
+                        54,
+                        55,
+                        56
+                      ],
+                      "starting_column": 1,
+                      "ending_column": 2
+                    }
+                  },
+                  "signature": "distribute()"
+                }
+              }
+            }
+          }
+        ],
+        "description": "Deprecated standard detected THROW (data/wild_raw/0x6ff323e36bfdb20502b23780695f4e77e36cde95.sol#50):\n\t- Usage of \"throw\" should be replaced with \"revert()\"\n",
+        "markdown": "Deprecated standard detected [THROW](data/wild_raw/0x6ff323e36bfdb20502b23780695f4e77e36cde95.sol#L50):\n\t- Usage of \"throw\" should be replaced with \"revert()\"\n",
+        "first_markdown_element": "data/wild_raw/0x6ff323e36bfdb20502b23780695f4e77e36cde95.sol#L50",
+        "id": "5975b2dd39a3cfc8a3cd23c0eae83ecb7bf53a03d3aafa5bf574a4d0d2f2b62d",
+        "check": "deprecated-standards",
+        "impact": "Informational",
+        "confidence": "High",
+        "reference": "https://github.com/crytic/slither/wiki/Detector-Documentation#deprecated-standards"
+      },
+      {
+        "elements": [
+          {
+            "type": "node",
+            "name": "",
+            "source_mapping": {
+              "start": 3354,
+              "length": 5,
+              "filename_relative": "data/wild_raw/0x6ff323e36bfdb20502b23780695f4e77e36cde95.sol",
+              "filename_absolute": "data/wild_raw/0x6ff323e36bfdb20502b23780695f4e77e36cde95.sol",
+              "filename_short": "data/wild_raw/0x6ff323e36bfdb20502b23780695f4e77e36cde95.sol",
+              "is_dependency": false,
+              "lines": [
+                98
+              ],
+              "starting_column": 25,
+              "ending_column": 30
+            },
+            "type_specific_fields": {
+              "parent": {
+                "type": "function",
+                "name": "execute",
+                "source_mapping": {
+                  "start": 3270,
+                  "length": 181,
+                  "filename_relative": "data/wild_raw/0x6ff323e36bfdb20502b23780695f4e77e36cde95.sol",
+                  "filename_absolute": "data/wild_raw/0x6ff323e36bfdb20502b23780695f4e77e36cde95.sol",
+                  "filename_short": "data/wild_raw/0x6ff323e36bfdb20502b23780695f4e77e36cde95.sol",
+                  "is_dependency": false,
+                  "lines": [
+                    97,
+                    98,
+                    99,
+                    100,
+                    101
+                  ],
+                  "starting_column": 3,
+                  "ending_column": 4
+                },
+                "type_specific_fields": {
+                  "parent": {
+                    "type": "contract",
+                    "name": "BranchWallet",
+                    "source_mapping": {
+                      "start": 2123,
+                      "length": 1331,
+                      "filename_relative": "data/wild_raw/0x6ff323e36bfdb20502b23780695f4e77e36cde95.sol",
+                      "filename_absolute": "data/wild_raw/0x6ff323e36bfdb20502b23780695f4e77e36cde95.sol",
+                      "filename_short": "data/wild_raw/0x6ff323e36bfdb20502b23780695f4e77e36cde95.sol",
+                      "is_dependency": false,
+                      "lines": [
+                        59,
+                        60,
+                        61,
+                        62,
+                        63,
+                        64,
+                        65,
+                        66,
+                        67,
+                        68,
+                        69,
+                        70,
+                        71,
+                        72,
+                        73,
+                        74,
+                        75,
+                        76,
+                        77,
+                        78,
+                        79,
+                        80,
+                        81,
+                        82,
+                        83,
+                        84,
+                        85,
+                        86,
+                        87,
+                        88,
+                        89,
+                        90,
+                        91,
+                        92,
+                        93,
+                        94,
+                        95,
+                        96,
+                        97,
+                        98,
+                        99,
+                        100,
+                        101,
+                        102
+                      ],
+                      "starting_column": 1,
+                      "ending_column": 2
+                    }
+                  },
+                  "signature": "execute(address,uint256,bytes)"
+                }
+              }
+            }
+          }
+        ],
+        "description": "Deprecated standard detected THROW (data/wild_raw/0x6ff323e36bfdb20502b23780695f4e77e36cde95.sol#98):\n\t- Usage of \"throw\" should be replaced with \"revert()\"\n",
+        "markdown": "Deprecated standard detected [THROW](data/wild_raw/0x6ff323e36bfdb20502b23780695f4e77e36cde95.sol#L98):\n\t- Usage of \"throw\" should be replaced with \"revert()\"\n",
+        "first_markdown_element": "data/wild_raw/0x6ff323e36bfdb20502b23780695f4e77e36cde95.sol#L98",
+        "id": "6bb87a7a6116c899f693e088f97498442499a267f0faec76acb4c9d9fa2065e0",
+        "check": "deprecated-standards",
+        "impact": "Informational",
+        "confidence": "High",
+        "reference": "https://github.com/crytic/slither/wiki/Detector-Documentation#deprecated-standards"
+      },
+      {
+        "elements": [
+          {
+            "type": "node",
+            "name": "",
+            "source_mapping": {
+              "start": 3391,
+              "length": 5,
+              "filename_relative": "data/wild_raw/0x6ff323e36bfdb20502b23780695f4e77e36cde95.sol",
+              "filename_absolute": "data/wild_raw/0x6ff323e36bfdb20502b23780695f4e77e36cde95.sol",
+              "filename_short": "data/wild_raw/0x6ff323e36bfdb20502b23780695f4e77e36cde95.sol",
+              "is_dependency": false,
+              "lines": [
+                99
+              ],
+              "starting_column": 30,
+              "ending_column": 35
+            },
+            "type_specific_fields": {
+              "parent": {
+                "type": "function",
+                "name": "execute",
+                "source_mapping": {
+                  "start": 3270,
+                  "length": 181,
+                  "filename_relative": "data/wild_raw/0x6ff323e36bfdb20502b23780695f4e77e36cde95.sol",
+                  "filename_absolute": "data/wild_raw/0x6ff323e36bfdb20502b23780695f4e77e36cde95.sol",
+                  "filename_short": "data/wild_raw/0x6ff323e36bfdb20502b23780695f4e77e36cde95.sol",
+                  "is_dependency": false,
+                  "lines": [
+                    97,
+                    98,
+                    99,
+                    100,
+                    101
+                  ],
+                  "starting_column": 3,
+                  "ending_column": 4
+                },
+                "type_specific_fields": {
+                  "parent": {
+                    "type": "contract",
+                    "name": "BranchWallet",
+                    "source_mapping": {
+                      "start": 2123,
+                      "length": 1331,
+                      "filename_relative": "data/wild_raw/0x6ff323e36bfdb20502b23780695f4e77e36cde95.sol",
+                      "filename_absolute": "data/wild_raw/0x6ff323e36bfdb20502b23780695f4e77e36cde95.sol",
+                      "filename_short": "data/wild_raw/0x6ff323e36bfdb20502b23780695f4e77e36cde95.sol",
+                      "is_dependency": false,
+                      "lines": [
+                        59,
+                        60,
+                        61,
+                        62,
+                        63,
+                        64,
+                        65,
+                        66,
+                        67,
+                        68,
+                        69,
+                        70,
+                        71,
+                        72,
+                        73,
+                        74,
+                        75,
+                        76,
+                        77,
+                        78,
+                        79,
+                        80,
+                        81,
+                        82,
+                        83,
+                        84,
+                        85,
+                        86,
+                        87,
+                        88,
+                        89,
+                        90,
+                        91,
+                        92,
+                        93,
+                        94,
+                        95,
+                        96,
+                        97,
+                        98,
+                        99,
+                        100,
+                        101,
+                        102
+                      ],
+                      "starting_column": 1,
+                      "ending_column": 2
+                    }
+                  },
+                  "signature": "execute(address,uint256,bytes)"
+                }
+              }
+            }
+          }
+        ],
+        "description": "Deprecated standard detected THROW (data/wild_raw/0x6ff323e36bfdb20502b23780695f4e77e36cde95.sol#99):\n\t- Usage of \"throw\" should be replaced with \"revert()\"\n",
+        "markdown": "Deprecated standard detected [THROW](data/wild_raw/0x6ff323e36bfdb20502b23780695f4e77e36cde95.sol#L99):\n\t- Usage of \"throw\" should be replaced with \"revert()\"\n",
+        "first_markdown_element": "data/wild_raw/0x6ff323e36bfdb20502b23780695f4e77e36cde95.sol#L99",
+        "id": "6f1246f011b8f540a98585bcb61da24f95e007715cbfe07df3806a09120b0890",
+        "check": "deprecated-standards",
+        "impact": "Informational",
+        "confidence": "High",
+        "reference": "https://github.com/crytic/slither/wiki/Detector-Documentation#deprecated-standards"
+      },
+      {
+        "elements": [
+          {
+            "type": "node",
+            "name": "",
+            "source_mapping": {
+              "start": 2743,
+              "length": 5,
+              "filename_relative": "data/wild_raw/0x6ff323e36bfdb20502b23780695f4e77e36cde95.sol",
+              "filename_absolute": "data/wild_raw/0x6ff323e36bfdb20502b23780695f4e77e36cde95.sol",
+              "filename_short": "data/wild_raw/0x6ff323e36bfdb20502b23780695f4e77e36cde95.sol",
+              "is_dependency": false,
+              "lines": [
+                78
+              ],
+              "starting_column": 25,
+              "ending_column": 30
+            },
+            "type_specific_fields": {
+              "parent": {
+                "type": "function",
+                "name": "fallback",
+                "source_mapping": {
+                  "start": 2704,
+                  "length": 50,
+                  "filename_relative": "data/wild_raw/0x6ff323e36bfdb20502b23780695f4e77e36cde95.sol",
+                  "filename_absolute": "data/wild_raw/0x6ff323e36bfdb20502b23780695f4e77e36cde95.sol",
+                  "filename_short": "data/wild_raw/0x6ff323e36bfdb20502b23780695f4e77e36cde95.sol",
+                  "is_dependency": false,
+                  "lines": [
+                    77,
+                    78,
+                    79
+                  ],
+                  "starting_column": 3,
+                  "ending_column": 4
+                },
+                "type_specific_fields": {
+                  "parent": {
+                    "type": "contract",
+                    "name": "BranchWallet",
+                    "source_mapping": {
+                      "start": 2123,
+                      "length": 1331,
+                      "filename_relative": "data/wild_raw/0x6ff323e36bfdb20502b23780695f4e77e36cde95.sol",
+                      "filename_absolute": "data/wild_raw/0x6ff323e36bfdb20502b23780695f4e77e36cde95.sol",
+                      "filename_short": "data/wild_raw/0x6ff323e36bfdb20502b23780695f4e77e36cde95.sol",
+                      "is_dependency": false,
+                      "lines": [
+                        59,
+                        60,
+                        61,
+                        62,
+                        63,
+                        64,
+                        65,
+                        66,
+                        67,
+                        68,
+                        69,
+                        70,
+                        71,
+                        72,
+                        73,
+                        74,
+                        75,
+                        76,
+                        77,
+                        78,
+                        79,
+                        80,
+                        81,
+                        82,
+                        83,
+                        84,
+                        85,
+                        86,
+                        87,
+                        88,
+                        89,
+                        90,
+                        91,
+                        92,
+                        93,
+                        94,
+                        95,
+                        96,
+                        97,
+                        98,
+                        99,
+                        100,
+                        101,
+                        102
+                      ],
+                      "starting_column": 1,
+                      "ending_column": 2
+                    }
+                  },
+                  "signature": "fallback()"
+                }
+              }
+            }
+          }
+        ],
+        "description": "Deprecated standard detected THROW (data/wild_raw/0x6ff323e36bfdb20502b23780695f4e77e36cde95.sol#78):\n\t- Usage of \"throw\" should be replaced with \"revert()\"\n",
+        "markdown": "Deprecated standard detected [THROW](data/wild_raw/0x6ff323e36bfdb20502b23780695f4e77e36cde95.sol#L78):\n\t- Usage of \"throw\" should be replaced with \"revert()\"\n",
+        "first_markdown_element": "data/wild_raw/0x6ff323e36bfdb20502b23780695f4e77e36cde95.sol#L78",
+        "id": "acd6120c037424d2c11fac5d557e128f802ad26203ebbfb7ddca0355578f663d",
+        "check": "deprecated-standards",
+        "impact": "Informational",
+        "confidence": "High",
+        "reference": "https://github.com/crytic/slither/wiki/Detector-Documentation#deprecated-standards"
+      },
+      {
+        "elements": [
+          {
+            "type": "node",
+            "name": "",
+            "source_mapping": {
+              "start": 3004,
+              "length": 5,
+              "filename_relative": "data/wild_raw/0x6ff323e36bfdb20502b23780695f4e77e36cde95.sol",
+              "filename_absolute": "data/wild_raw/0x6ff323e36bfdb20502b23780695f4e77e36cde95.sol",
+              "filename_short": "data/wild_raw/0x6ff323e36bfdb20502b23780695f4e77e36cde95.sol",
+              "is_dependency": false,
+              "lines": [
+                87
+              ],
+              "starting_column": 25,
+              "ending_column": 30
+            },
+            "type_specific_fields": {
+              "parent": {
+                "type": "function",
+                "name": "send",
+                "source_mapping": {
+                  "start": 2936,
+                  "length": 152,
+                  "filename_relative": "data/wild_raw/0x6ff323e36bfdb20502b23780695f4e77e36cde95.sol",
+                  "filename_absolute": "data/wild_raw/0x6ff323e36bfdb20502b23780695f4e77e36cde95.sol",
+                  "filename_short": "data/wild_raw/0x6ff323e36bfdb20502b23780695f4e77e36cde95.sol",
+                  "is_dependency": false,
+                  "lines": [
+                    86,
+                    87,
+                    88,
+                    89,
+                    90
+                  ],
+                  "starting_column": 3,
+                  "ending_column": 4
+                },
+                "type_specific_fields": {
+                  "parent": {
+                    "type": "contract",
+                    "name": "BranchWallet",
+                    "source_mapping": {
+                      "start": 2123,
+                      "length": 1331,
+                      "filename_relative": "data/wild_raw/0x6ff323e36bfdb20502b23780695f4e77e36cde95.sol",
+                      "filename_absolute": "data/wild_raw/0x6ff323e36bfdb20502b23780695f4e77e36cde95.sol",
+                      "filename_short": "data/wild_raw/0x6ff323e36bfdb20502b23780695f4e77e36cde95.sol",
+                      "is_dependency": false,
+                      "lines": [
+                        59,
+                        60,
+                        61,
+                        62,
+                        63,
+                        64,
+                        65,
+                        66,
+                        67,
+                        68,
+                        69,
+                        70,
+                        71,
+                        72,
+                        73,
+                        74,
+                        75,
+                        76,
+                        77,
+                        78,
+                        79,
+                        80,
+                        81,
+                        82,
+                        83,
+                        84,
+                        85,
+                        86,
+                        87,
+                        88,
+                        89,
+                        90,
+                        91,
+                        92,
+                        93,
+                        94,
+                        95,
+                        96,
+                        97,
+                        98,
+                        99,
+                        100,
+                        101,
+                        102
+                      ],
+                      "starting_column": 1,
+                      "ending_column": 2
+                    }
+                  },
+                  "signature": "send(address,uint256)"
+                }
+              }
+            }
+          }
+        ],
+        "description": "Deprecated standard detected THROW (data/wild_raw/0x6ff323e36bfdb20502b23780695f4e77e36cde95.sol#87):\n\t- Usage of \"throw\" should be replaced with \"revert()\"\n",
+        "markdown": "Deprecated standard detected [THROW](data/wild_raw/0x6ff323e36bfdb20502b23780695f4e77e36cde95.sol#L87):\n\t- Usage of \"throw\" should be replaced with \"revert()\"\n",
+        "first_markdown_element": "data/wild_raw/0x6ff323e36bfdb20502b23780695f4e77e36cde95.sol#L87",
+        "id": "c9565a5040da316056ef4f7ea09f5edf5889019974c154dcf667b467a466601d",
+        "check": "deprecated-standards",
+        "impact": "Informational",
+        "confidence": "High",
+        "reference": "https://github.com/crytic/slither/wiki/Detector-Documentation#deprecated-standards"
+      },
+      {
+        "elements": [
+          {
+            "type": "node",
+            "name": "",
+            "source_mapping": {
+              "start": 3041,
+              "length": 5,
+              "filename_relative": "data/wild_raw/0x6ff323e36bfdb20502b23780695f4e77e36cde95.sol",
+              "filename_absolute": "data/wild_raw/0x6ff323e36bfdb20502b23780695f4e77e36cde95.sol",
+              "filename_short": "data/wild_raw/0x6ff323e36bfdb20502b23780695f4e77e36cde95.sol",
+              "is_dependency": false,
+              "lines": [
+                88
+              ],
+              "starting_column": 30,
+              "ending_column": 35
+            },
+            "type_specific_fields": {
+              "parent": {
+                "type": "function",
+                "name": "send",
+                "source_mapping": {
+                  "start": 2936,
+                  "length": 152,
+                  "filename_relative": "data/wild_raw/0x6ff323e36bfdb20502b23780695f4e77e36cde95.sol",
+                  "filename_absolute": "data/wild_raw/0x6ff323e36bfdb20502b23780695f4e77e36cde95.sol",
+                  "filename_short": "data/wild_raw/0x6ff323e36bfdb20502b23780695f4e77e36cde95.sol",
+                  "is_dependency": false,
+                  "lines": [
+                    86,
+                    87,
+                    88,
+                    89,
+                    90
+                  ],
+                  "starting_column": 3,
+                  "ending_column": 4
+                },
+                "type_specific_fields": {
+                  "parent": {
+                    "type": "contract",
+                    "name": "BranchWallet",
+                    "source_mapping": {
+                      "start": 2123,
+                      "length": 1331,
+                      "filename_relative": "data/wild_raw/0x6ff323e36bfdb20502b23780695f4e77e36cde95.sol",
+                      "filename_absolute": "data/wild_raw/0x6ff323e36bfdb20502b23780695f4e77e36cde95.sol",
+                      "filename_short": "data/wild_raw/0x6ff323e36bfdb20502b23780695f4e77e36cde95.sol",
+                      "is_dependency": false,
+                      "lines": [
+                        59,
+                        60,
+                        61,
+                        62,
+                        63,
+                        64,
+                        65,
+                        66,
+                        67,
+                        68,
+                        69,
+                        70,
+                        71,
+                        72,
+                        73,
+                        74,
+                        75,
+                        76,
+                        77,
+                        78,
+                        79,
+                        80,
+                        81,
+                        82,
+                        83,
+                        84,
+                        85,
+                        86,
+                        87,
+                        88,
+                        89,
+                        90,
+                        91,
+                        92,
+                        93,
+                        94,
+                        95,
+                        96,
+                        97,
+                        98,
+                        99,
+                        100,
+                        101,
+                        102
+                      ],
+                      "starting_column": 1,
+                      "ending_column": 2
+                    }
+                  },
+                  "signature": "send(address,uint256)"
+                }
+              }
+            }
+          }
+        ],
+        "description": "Deprecated standard detected THROW (data/wild_raw/0x6ff323e36bfdb20502b23780695f4e77e36cde95.sol#88):\n\t- Usage of \"throw\" should be replaced with \"revert()\"\n",
+        "markdown": "Deprecated standard detected [THROW](data/wild_raw/0x6ff323e36bfdb20502b23780695f4e77e36cde95.sol#L88):\n\t- Usage of \"throw\" should be replaced with \"revert()\"\n",
+        "first_markdown_element": "data/wild_raw/0x6ff323e36bfdb20502b23780695f4e77e36cde95.sol#L88",
+        "id": "f6c70b7f64695103414db648da5338e6e594c00436d1ac3b876a2491350c3f3f",
+        "check": "deprecated-standards",
+        "impact": "Informational",
+        "confidence": "High",
+        "reference": "https://github.com/crytic/slither/wiki/Detector-Documentation#deprecated-standards"
+      },
+      {
+        "elements": [],
+        "description": "solc-0.4.26 is an outdated solc version. Use a more recent version (at least 0.8.0), if possible.\n",
+        "markdown": "solc-0.4.26 is an outdated solc version. Use a more recent version (at least 0.8.0), if possible.\n",
+        "first_markdown_element": "",
+        "id": "c7d638b1e771d6abd47c965e1dc1d602dca6481f45f5718f0f579b9cf306ec28",
+        "check": "solc-version",
+        "impact": "Informational",
+        "confidence": "High",
+        "reference": "https://github.com/crytic/slither/wiki/Detector-Documentation#incorrect-versions-of-solidity"
+      },
+      {
+        "elements": [
+          {
+            "type": "function",
+            "name": "execute",
+            "source_mapping": {
+              "start": 3270,
+              "length": 181,
+              "filename_relative": "data/wild_raw/0x6ff323e36bfdb20502b23780695f4e77e36cde95.sol",
+              "filename_absolute": "data/wild_raw/0x6ff323e36bfdb20502b23780695f4e77e36cde95.sol",
+              "filename_short": "data/wild_raw/0x6ff323e36bfdb20502b23780695f4e77e36cde95.sol",
+              "is_dependency": false,
+              "lines": [
+                97,
+                98,
+                99,
+                100,
+                101
+              ],
+              "starting_column": 3,
+              "ending_column": 4
+            },
+            "type_specific_fields": {
+              "parent": {
+                "type": "contract",
+                "name": "BranchWallet",
+                "source_mapping": {
+                  "start": 2123,
+                  "length": 1331,
+                  "filename_relative": "data/wild_raw/0x6ff323e36bfdb20502b23780695f4e77e36cde95.sol",
+                  "filename_absolute": "data/wild_raw/0x6ff323e36bfdb20502b23780695f4e77e36cde95.sol",
+                  "filename_short": "data/wild_raw/0x6ff323e36bfdb20502b23780695f4e77e36cde95.sol",
+                  "is_dependency": false,
+                  "lines": [
+                    59,
+                    60,
+                    61,
+                    62,
+                    63,
+                    64,
+                    65,
+                    66,
+                    67,
+                    68,
+                    69,
+                    70,
+                    71,
+                    72,
+                    73,
+                    74,
+                    75,
+                    76,
+                    77,
+                    78,
+                    79,
+                    80,
+                    81,
+                    82,
+                    83,
+                    84,
+                    85,
+                    86,
+                    87,
+                    88,
+                    89,
+                    90,
+                    91,
+                    92,
+                    93,
+                    94,
+                    95,
+                    96,
+                    97,
+                    98,
+                    99,
+                    100,
+                    101,
+                    102
+                  ],
+                  "starting_column": 1,
+                  "ending_column": 2
+                }
+              },
+              "signature": "execute(address,uint256,bytes)"
+            }
+          },
+          {
+            "type": "node",
+            "name": "! _to.call.value(_value)(_data)",
+            "source_mapping": {
+              "start": 3407,
+              "length": 31,
+              "filename_relative": "data/wild_raw/0x6ff323e36bfdb20502b23780695f4e77e36cde95.sol",
+              "filename_absolute": "data/wild_raw/0x6ff323e36bfdb20502b23780695f4e77e36cde95.sol",
+              "filename_short": "data/wild_raw/0x6ff323e36bfdb20502b23780695f4e77e36cde95.sol",
+              "is_dependency": false,
+              "lines": [
+                100
+              ],
+              "starting_column": 9,
+              "ending_column": 40
+            },
+            "type_specific_fields": {
+              "parent": {
+                "type": "function",
+                "name": "execute",
+                "source_mapping": {
+                  "start": 3270,
+                  "length": 181,
+                  "filename_relative": "data/wild_raw/0x6ff323e36bfdb20502b23780695f4e77e36cde95.sol",
+                  "filename_absolute": "data/wild_raw/0x6ff323e36bfdb20502b23780695f4e77e36cde95.sol",
+                  "filename_short": "data/wild_raw/0x6ff323e36bfdb20502b23780695f4e77e36cde95.sol",
+                  "is_dependency": false,
+                  "lines": [
+                    97,
+                    98,
+                    99,
+                    100,
+                    101
+                  ],
+                  "starting_column": 3,
+                  "ending_column": 4
+                },
+                "type_specific_fields": {
+                  "parent": {
+                    "type": "contract",
+                    "name": "BranchWallet",
+                    "source_mapping": {
+                      "start": 2123,
+                      "length": 1331,
+                      "filename_relative": "data/wild_raw/0x6ff323e36bfdb20502b23780695f4e77e36cde95.sol",
+                      "filename_absolute": "data/wild_raw/0x6ff323e36bfdb20502b23780695f4e77e36cde95.sol",
+                      "filename_short": "data/wild_raw/0x6ff323e36bfdb20502b23780695f4e77e36cde95.sol",
+                      "is_dependency": false,
+                      "lines": [
+                        59,
+                        60,
+                        61,
+                        62,
+                        63,
+                        64,
+                        65,
+                        66,
+                        67,
+                        68,
+                        69,
+                        70,
+                        71,
+                        72,
+                        73,
+                        74,
+                        75,
+                        76,
+                        77,
+                        78,
+                        79,
+                        80,
+                        81,
+                        82,
+                        83,
+                        84,
+                        85,
+                        86,
+                        87,
+                        88,
+                        89,
+                        90,
+                        91,
+                        92,
+                        93,
+                        94,
+                        95,
+                        96,
+                        97,
+                        98,
+                        99,
+                        100,
+                        101,
+                        102
+                      ],
+                      "starting_column": 1,
+                      "ending_column": 2
+                    }
+                  },
+                  "signature": "execute(address,uint256,bytes)"
+                }
+              }
+            }
+          }
+        ],
+        "description": "Low level call in BranchWallet.execute(address,uint256,bytes) (data/wild_raw/0x6ff323e36bfdb20502b23780695f4e77e36cde95.sol#97-101):\n\t- ! _to.call.value(_value)(_data) (data/wild_raw/0x6ff323e36bfdb20502b23780695f4e77e36cde95.sol#100)\n",
+        "markdown": "Low level call in [BranchWallet.execute(address,uint256,bytes)](data/wild_raw/0x6ff323e36bfdb20502b23780695f4e77e36cde95.sol#L97-L101):\n\t- [! _to.call.value(_value)(_data)](data/wild_raw/0x6ff323e36bfdb20502b23780695f4e77e36cde95.sol#L100)\n",
+        "first_markdown_element": "data/wild_raw/0x6ff323e36bfdb20502b23780695f4e77e36cde95.sol#L97-L101",
+        "id": "d8040343c1f23b3c51d288d78e253502f8c60715457c4f5777b9e449003e10af",
+        "check": "low-level-calls",
+        "impact": "Informational",
+        "confidence": "High",
+        "reference": "https://github.com/crytic/slither/wiki/Detector-Documentation#low-level-calls"
+      },
+      {
+        "elements": [
+          {
+            "type": "variable",
+            "name": "_data",
+            "source_mapping": {
+              "start": 3314,
+              "length": 11,
+              "filename_relative": "data/wild_raw/0x6ff323e36bfdb20502b23780695f4e77e36cde95.sol",
+              "filename_absolute": "data/wild_raw/0x6ff323e36bfdb20502b23780695f4e77e36cde95.sol",
+              "filename_short": "data/wild_raw/0x6ff323e36bfdb20502b23780695f4e77e36cde95.sol",
+              "is_dependency": false,
+              "lines": [
+                97
+              ],
+              "starting_column": 47,
+              "ending_column": 58
+            },
+            "type_specific_fields": {
+              "parent": {
+                "type": "function",
+                "name": "execute",
+                "source_mapping": {
+                  "start": 3270,
+                  "length": 181,
+                  "filename_relative": "data/wild_raw/0x6ff323e36bfdb20502b23780695f4e77e36cde95.sol",
+                  "filename_absolute": "data/wild_raw/0x6ff323e36bfdb20502b23780695f4e77e36cde95.sol",
+                  "filename_short": "data/wild_raw/0x6ff323e36bfdb20502b23780695f4e77e36cde95.sol",
+                  "is_dependency": false,
+                  "lines": [
+                    97,
+                    98,
+                    99,
+                    100,
+                    101
+                  ],
+                  "starting_column": 3,
+                  "ending_column": 4
+                },
+                "type_specific_fields": {
+                  "parent": {
+                    "type": "contract",
+                    "name": "BranchWallet",
+                    "source_mapping": {
+                      "start": 2123,
+                      "length": 1331,
+                      "filename_relative": "data/wild_raw/0x6ff323e36bfdb20502b23780695f4e77e36cde95.sol",
+                      "filename_absolute": "data/wild_raw/0x6ff323e36bfdb20502b23780695f4e77e36cde95.sol",
+                      "filename_short": "data/wild_raw/0x6ff323e36bfdb20502b23780695f4e77e36cde95.sol",
+                      "is_dependency": false,
+                      "lines": [
+                        59,
+                        60,
+                        61,
+                        62,
+                        63,
+                        64,
+                        65,
+                        66,
+                        67,
+                        68,
+                        69,
+                        70,
+                        71,
+                        72,
+                        73,
+                        74,
+                        75,
+                        76,
+                        77,
+                        78,
+                        79,
+                        80,
+                        81,
+                        82,
+                        83,
+                        84,
+                        85,
+                        86,
+                        87,
+                        88,
+                        89,
+                        90,
+                        91,
+                        92,
+                        93,
+                        94,
+                        95,
+                        96,
+                        97,
+                        98,
+                        99,
+                        100,
+                        101,
+                        102
+                      ],
+                      "starting_column": 1,
+                      "ending_column": 2
+                    }
+                  },
+                  "signature": "execute(address,uint256,bytes)"
+                }
+              }
+            },
+            "additional_fields": {
+              "target": "parameter",
+              "convention": "mixedCase"
+            }
+          }
+        ],
+        "description": "Parameter BranchWallet.execute(address,uint256,bytes)._data (data/wild_raw/0x6ff323e36bfdb20502b23780695f4e77e36cde95.sol#97) is not in mixedCase\n",
+        "markdown": "Parameter [BranchWallet.execute(address,uint256,bytes)._data](data/wild_raw/0x6ff323e36bfdb20502b23780695f4e77e36cde95.sol#L97) is not in mixedCase\n",
+        "first_markdown_element": "data/wild_raw/0x6ff323e36bfdb20502b23780695f4e77e36cde95.sol#L97",
+        "id": "0f5ab85c59be6f0a0268a9f206187bec5f86579b6add9832c084db980e5b7f1b",
+        "check": "naming-convention",
+        "impact": "Informational",
+        "confidence": "High",
+        "reference": "https://github.com/crytic/slither/wiki/Detector-Documentation#conformance-to-solidity-naming-conventions"
+      },
+      {
+        "elements": [
+          {
+            "type": "variable",
+            "name": "_to",
+            "source_mapping": {
+              "start": 2951,
+              "length": 11,
+              "filename_relative": "data/wild_raw/0x6ff323e36bfdb20502b23780695f4e77e36cde95.sol",
+              "filename_absolute": "data/wild_raw/0x6ff323e36bfdb20502b23780695f4e77e36cde95.sol",
+              "filename_short": "data/wild_raw/0x6ff323e36bfdb20502b23780695f4e77e36cde95.sol",
+              "is_dependency": false,
+              "lines": [
+                86
+              ],
+              "starting_column": 18,
+              "ending_column": 29
+            },
+            "type_specific_fields": {
+              "parent": {
+                "type": "function",
+                "name": "send",
+                "source_mapping": {
+                  "start": 2936,
+                  "length": 152,
+                  "filename_relative": "data/wild_raw/0x6ff323e36bfdb20502b23780695f4e77e36cde95.sol",
+                  "filename_absolute": "data/wild_raw/0x6ff323e36bfdb20502b23780695f4e77e36cde95.sol",
+                  "filename_short": "data/wild_raw/0x6ff323e36bfdb20502b23780695f4e77e36cde95.sol",
+                  "is_dependency": false,
+                  "lines": [
+                    86,
+                    87,
+                    88,
+                    89,
+                    90
+                  ],
+                  "starting_column": 3,
+                  "ending_column": 4
+                },
+                "type_specific_fields": {
+                  "parent": {
+                    "type": "contract",
+                    "name": "BranchWallet",
+                    "source_mapping": {
+                      "start": 2123,
+                      "length": 1331,
+                      "filename_relative": "data/wild_raw/0x6ff323e36bfdb20502b23780695f4e77e36cde95.sol",
+                      "filename_absolute": "data/wild_raw/0x6ff323e36bfdb20502b23780695f4e77e36cde95.sol",
+                      "filename_short": "data/wild_raw/0x6ff323e36bfdb20502b23780695f4e77e36cde95.sol",
+                      "is_dependency": false,
+                      "lines": [
+                        59,
+                        60,
+                        61,
+                        62,
+                        63,
+                        64,
+                        65,
+                        66,
+                        67,
+                        68,
+                        69,
+                        70,
+                        71,
+                        72,
+                        73,
+                        74,
+                        75,
+                        76,
+                        77,
+                        78,
+                        79,
+                        80,
+                        81,
+                        82,
+                        83,
+                        84,
+                        85,
+                        86,
+                        87,
+                        88,
+                        89,
+                        90,
+                        91,
+                        92,
+                        93,
+                        94,
+                        95,
+                        96,
+                        97,
+                        98,
+                        99,
+                        100,
+                        101,
+                        102
+                      ],
+                      "starting_column": 1,
+                      "ending_column": 2
+                    }
+                  },
+                  "signature": "send(address,uint256)"
+                }
+              }
+            },
+            "additional_fields": {
+              "target": "parameter",
+              "convention": "mixedCase"
+            }
+          }
+        ],
+        "description": "Parameter BranchWallet.send(address,uint256)._to (data/wild_raw/0x6ff323e36bfdb20502b23780695f4e77e36cde95.sol#86) is not in mixedCase\n",
+        "markdown": "Parameter [BranchWallet.send(address,uint256)._to](data/wild_raw/0x6ff323e36bfdb20502b23780695f4e77e36cde95.sol#L86) is not in mixedCase\n",
+        "first_markdown_element": "data/wild_raw/0x6ff323e36bfdb20502b23780695f4e77e36cde95.sol#L86",
+        "id": "12d9d749189259aac09c9b0847802d90e6f01b842c263b052c2ddd0fd15949ac",
+        "check": "naming-convention",
+        "impact": "Informational",
+        "confidence": "High",
+        "reference": "https://github.com/crytic/slither/wiki/Detector-Documentation#conformance-to-solidity-naming-conventions"
+      },
+      {
+        "elements": [
+          {
+            "type": "variable",
+            "name": "_to",
+            "source_mapping": {
+              "start": 3288,
+              "length": 11,
+              "filename_relative": "data/wild_raw/0x6ff323e36bfdb20502b23780695f4e77e36cde95.sol",
+              "filename_absolute": "data/wild_raw/0x6ff323e36bfdb20502b23780695f4e77e36cde95.sol",
+              "filename_short": "data/wild_raw/0x6ff323e36bfdb20502b23780695f4e77e36cde95.sol",
+              "is_dependency": false,
+              "lines": [
+                97
+              ],
+              "starting_column": 21,
+              "ending_column": 32
+            },
+            "type_specific_fields": {
+              "parent": {
+                "type": "function",
+                "name": "execute",
+                "source_mapping": {
+                  "start": 3270,
+                  "length": 181,
+                  "filename_relative": "data/wild_raw/0x6ff323e36bfdb20502b23780695f4e77e36cde95.sol",
+                  "filename_absolute": "data/wild_raw/0x6ff323e36bfdb20502b23780695f4e77e36cde95.sol",
+                  "filename_short": "data/wild_raw/0x6ff323e36bfdb20502b23780695f4e77e36cde95.sol",
+                  "is_dependency": false,
+                  "lines": [
+                    97,
+                    98,
+                    99,
+                    100,
+                    101
+                  ],
+                  "starting_column": 3,
+                  "ending_column": 4
+                },
+                "type_specific_fields": {
+                  "parent": {
+                    "type": "contract",
+                    "name": "BranchWallet",
+                    "source_mapping": {
+                      "start": 2123,
+                      "length": 1331,
+                      "filename_relative": "data/wild_raw/0x6ff323e36bfdb20502b23780695f4e77e36cde95.sol",
+                      "filename_absolute": "data/wild_raw/0x6ff323e36bfdb20502b23780695f4e77e36cde95.sol",
+                      "filename_short": "data/wild_raw/0x6ff323e36bfdb20502b23780695f4e77e36cde95.sol",
+                      "is_dependency": false,
+                      "lines": [
+                        59,
+                        60,
+                        61,
+                        62,
+                        63,
+                        64,
+                        65,
+                        66,
+                        67,
+                        68,
+                        69,
+                        70,
+                        71,
+                        72,
+                        73,
+                        74,
+                        75,
+                        76,
+                        77,
+                        78,
+                        79,
+                        80,
+                        81,
+                        82,
+                        83,
+                        84,
+                        85,
+                        86,
+                        87,
+                        88,
+                        89,
+                        90,
+                        91,
+                        92,
+                        93,
+                        94,
+                        95,
+                        96,
+                        97,
+                        98,
+                        99,
+                        100,
+                        101,
+                        102
+                      ],
+                      "starting_column": 1,
+                      "ending_column": 2
+                    }
+                  },
+                  "signature": "execute(address,uint256,bytes)"
+                }
+              }
+            },
+            "additional_fields": {
+              "target": "parameter",
+              "convention": "mixedCase"
+            }
+          }
+        ],
+        "description": "Parameter BranchWallet.execute(address,uint256,bytes)._to (data/wild_raw/0x6ff323e36bfdb20502b23780695f4e77e36cde95.sol#97) is not in mixedCase\n",
+        "markdown": "Parameter [BranchWallet.execute(address,uint256,bytes)._to](data/wild_raw/0x6ff323e36bfdb20502b23780695f4e77e36cde95.sol#L97) is not in mixedCase\n",
+        "first_markdown_element": "data/wild_raw/0x6ff323e36bfdb20502b23780695f4e77e36cde95.sol#L97",
+        "id": "aa2556c94679001973a42c420ff3bd606515118e5244d7e8578182d4e0b6fac0",
+        "check": "naming-convention",
+        "impact": "Informational",
+        "confidence": "High",
+        "reference": "https://github.com/crytic/slither/wiki/Detector-Documentation#conformance-to-solidity-naming-conventions"
+      },
+      {
+        "elements": [
+          {
+            "type": "variable",
+            "name": "_value",
+            "source_mapping": {
+              "start": 3301,
+              "length": 11,
+              "filename_relative": "data/wild_raw/0x6ff323e36bfdb20502b23780695f4e77e36cde95.sol",
+              "filename_absolute": "data/wild_raw/0x6ff323e36bfdb20502b23780695f4e77e36cde95.sol",
+              "filename_short": "data/wild_raw/0x6ff323e36bfdb20502b23780695f4e77e36cde95.sol",
+              "is_dependency": false,
+              "lines": [
+                97
+              ],
+              "starting_column": 34,
+              "ending_column": 45
+            },
+            "type_specific_fields": {
+              "parent": {
+                "type": "function",
+                "name": "execute",
+                "source_mapping": {
+                  "start": 3270,
+                  "length": 181,
+                  "filename_relative": "data/wild_raw/0x6ff323e36bfdb20502b23780695f4e77e36cde95.sol",
+                  "filename_absolute": "data/wild_raw/0x6ff323e36bfdb20502b23780695f4e77e36cde95.sol",
+                  "filename_short": "data/wild_raw/0x6ff323e36bfdb20502b23780695f4e77e36cde95.sol",
+                  "is_dependency": false,
+                  "lines": [
+                    97,
+                    98,
+                    99,
+                    100,
+                    101
+                  ],
+                  "starting_column": 3,
+                  "ending_column": 4
+                },
+                "type_specific_fields": {
+                  "parent": {
+                    "type": "contract",
+                    "name": "BranchWallet",
+                    "source_mapping": {
+                      "start": 2123,
+                      "length": 1331,
+                      "filename_relative": "data/wild_raw/0x6ff323e36bfdb20502b23780695f4e77e36cde95.sol",
+                      "filename_absolute": "data/wild_raw/0x6ff323e36bfdb20502b23780695f4e77e36cde95.sol",
+                      "filename_short": "data/wild_raw/0x6ff323e36bfdb20502b23780695f4e77e36cde95.sol",
+                      "is_dependency": false,
+                      "lines": [
+                        59,
+                        60,
+                        61,
+                        62,
+                        63,
+                        64,
+                        65,
+                        66,
+                        67,
+                        68,
+                        69,
+                        70,
+                        71,
+                        72,
+                        73,
+                        74,
+                        75,
+                        76,
+                        77,
+                        78,
+                        79,
+                        80,
+                        81,
+                        82,
+                        83,
+                        84,
+                        85,
+                        86,
+                        87,
+                        88,
+                        89,
+                        90,
+                        91,
+                        92,
+                        93,
+                        94,
+                        95,
+                        96,
+                        97,
+                        98,
+                        99,
+                        100,
+                        101,
+                        102
+                      ],
+                      "starting_column": 1,
+                      "ending_column": 2
+                    }
+                  },
+                  "signature": "execute(address,uint256,bytes)"
+                }
+              }
+            },
+            "additional_fields": {
+              "target": "parameter",
+              "convention": "mixedCase"
+            }
+          }
+        ],
+        "description": "Parameter BranchWallet.execute(address,uint256,bytes)._value (data/wild_raw/0x6ff323e36bfdb20502b23780695f4e77e36cde95.sol#97) is not in mixedCase\n",
+        "markdown": "Parameter [BranchWallet.execute(address,uint256,bytes)._value](data/wild_raw/0x6ff323e36bfdb20502b23780695f4e77e36cde95.sol#L97) is not in mixedCase\n",
+        "first_markdown_element": "data/wild_raw/0x6ff323e36bfdb20502b23780695f4e77e36cde95.sol#L97",
+        "id": "ac2ee76d2b898b52a488474418fa3df4e314888e45217e5ce874f62cb4c0110a",
+        "check": "naming-convention",
+        "impact": "Informational",
+        "confidence": "High",
+        "reference": "https://github.com/crytic/slither/wiki/Detector-Documentation#conformance-to-solidity-naming-conventions"
+      },
+      {
+        "elements": [
+          {
+            "type": "variable",
+            "name": "_value",
+            "source_mapping": {
+              "start": 2964,
+              "length": 11,
+              "filename_relative": "data/wild_raw/0x6ff323e36bfdb20502b23780695f4e77e36cde95.sol",
+              "filename_absolute": "data/wild_raw/0x6ff323e36bfdb20502b23780695f4e77e36cde95.sol",
+              "filename_short": "data/wild_raw/0x6ff323e36bfdb20502b23780695f4e77e36cde95.sol",
+              "is_dependency": false,
+              "lines": [
+                86
+              ],
+              "starting_column": 31,
+              "ending_column": 42
+            },
+            "type_specific_fields": {
+              "parent": {
+                "type": "function",
+                "name": "send",
+                "source_mapping": {
+                  "start": 2936,
+                  "length": 152,
+                  "filename_relative": "data/wild_raw/0x6ff323e36bfdb20502b23780695f4e77e36cde95.sol",
+                  "filename_absolute": "data/wild_raw/0x6ff323e36bfdb20502b23780695f4e77e36cde95.sol",
+                  "filename_short": "data/wild_raw/0x6ff323e36bfdb20502b23780695f4e77e36cde95.sol",
+                  "is_dependency": false,
+                  "lines": [
+                    86,
+                    87,
+                    88,
+                    89,
+                    90
+                  ],
+                  "starting_column": 3,
+                  "ending_column": 4
+                },
+                "type_specific_fields": {
+                  "parent": {
+                    "type": "contract",
+                    "name": "BranchWallet",
+                    "source_mapping": {
+                      "start": 2123,
+                      "length": 1331,
+                      "filename_relative": "data/wild_raw/0x6ff323e36bfdb20502b23780695f4e77e36cde95.sol",
+                      "filename_absolute": "data/wild_raw/0x6ff323e36bfdb20502b23780695f4e77e36cde95.sol",
+                      "filename_short": "data/wild_raw/0x6ff323e36bfdb20502b23780695f4e77e36cde95.sol",
+                      "is_dependency": false,
+                      "lines": [
+                        59,
+                        60,
+                        61,
+                        62,
+                        63,
+                        64,
+                        65,
+                        66,
+                        67,
+                        68,
+                        69,
+                        70,
+                        71,
+                        72,
+                        73,
+                        74,
+                        75,
+                        76,
+                        77,
+                        78,
+                        79,
+                        80,
+                        81,
+                        82,
+                        83,
+                        84,
+                        85,
+                        86,
+                        87,
+                        88,
+                        89,
+                        90,
+                        91,
+                        92,
+                        93,
+                        94,
+                        95,
+                        96,
+                        97,
+                        98,
+                        99,
+                        100,
+                        101,
+                        102
+                      ],
+                      "starting_column": 1,
+                      "ending_column": 2
+                    }
+                  },
+                  "signature": "send(address,uint256)"
+                }
+              }
+            },
+            "additional_fields": {
+              "target": "parameter",
+              "convention": "mixedCase"
+            }
+          }
+        ],
+        "description": "Parameter BranchWallet.send(address,uint256)._value (data/wild_raw/0x6ff323e36bfdb20502b23780695f4e77e36cde95.sol#86) is not in mixedCase\n",
+        "markdown": "Parameter [BranchWallet.send(address,uint256)._value](data/wild_raw/0x6ff323e36bfdb20502b23780695f4e77e36cde95.sol#L86) is not in mixedCase\n",
+        "first_markdown_element": "data/wild_raw/0x6ff323e36bfdb20502b23780695f4e77e36cde95.sol#L86",
+        "id": "be8a0daa8979a22110dbb89f84eb1c069066d8b412cf37dc357e4bc3cb569ad5",
+        "check": "naming-convention",
+        "impact": "Informational",
+        "confidence": "High",
+        "reference": "https://github.com/crytic/slither/wiki/Detector-Documentation#conformance-to-solidity-naming-conventions"
+      },
+      {
+        "elements": [
+          {
+            "type": "event",
+            "name": "ETCWalletCreated",
+            "source_mapping": {
+              "start": 1032,
+              "length": 49,
+              "filename_relative": "data/wild_raw/0x6ff323e36bfdb20502b23780695f4e77e36cde95.sol",
+              "filename_absolute": "data/wild_raw/0x6ff323e36bfdb20502b23780695f4e77e36cde95.sol",
+              "filename_short": "data/wild_raw/0x6ff323e36bfdb20502b23780695f4e77e36cde95.sol",
+              "is_dependency": false,
+              "lines": [
+                23
+              ],
+              "starting_column": 3,
+              "ending_column": 52
+            },
+            "type_specific_fields": {
+              "parent": {
+                "type": "contract",
+                "name": "TriWallet",
+                "source_mapping": {
+                  "start": 744,
+                  "length": 1317,
+                  "filename_relative": "data/wild_raw/0x6ff323e36bfdb20502b23780695f4e77e36cde95.sol",
+                  "filename_absolute": "data/wild_raw/0x6ff323e36bfdb20502b23780695f4e77e36cde95.sol",
+                  "filename_short": "data/wild_raw/0x6ff323e36bfdb20502b23780695f4e77e36cde95.sol",
+                  "is_dependency": false,
+                  "lines": [
+                    12,
+                    13,
+                    14,
+                    15,
+                    16,
+                    17,
+                    18,
+                    19,
+                    20,
+                    21,
+                    22,
+                    23,
+                    24,
+                    25,
+                    26,
+                    27,
+                    28,
+                    29,
+                    30,
+                    31,
+                    32,
+                    33,
+                    34,
+                    35,
+                    36,
+                    37,
+                    38,
+                    39,
+                    40,
+                    41,
+                    42,
+                    43,
+                    44,
+                    45,
+                    46,
+                    47,
+                    48,
+                    49,
+                    50,
+                    51,
+                    52,
+                    53,
+                    54,
+                    55,
+                    56
+                  ],
+                  "starting_column": 1,
+                  "ending_column": 2
+                }
+              },
+              "signature": "ETCWalletCreated(address)"
+            }
+          }
+        ],
+        "description": "Event TriWallet.ETCWalletCreated(address) (data/wild_raw/0x6ff323e36bfdb20502b23780695f4e77e36cde95.sol#23) has address parameters but no indexed parameters\n",
+        "markdown": "Event [TriWallet.ETCWalletCreated(address)](data/wild_raw/0x6ff323e36bfdb20502b23780695f4e77e36cde95.sol#L23) has address parameters but no indexed parameters\n",
+        "first_markdown_element": "data/wild_raw/0x6ff323e36bfdb20502b23780695f4e77e36cde95.sol#L23",
+        "id": "5210fe6234939ed647782d75a27d4b8611ce6a5190a16cfefdaf5dbddd71ecb3",
+        "check": "unindexed-event-address",
+        "impact": "Informational",
+        "confidence": "High",
+        "reference": "https://github.com/crytic/slither/wiki/Detector-Documentation#unindexed-event-address-parameters"
+      },
+      {
+        "elements": [
+          {
+            "type": "event",
+            "name": "ETHWalletCreated",
+            "source_mapping": {
+              "start": 1122,
+              "length": 49,
+              "filename_relative": "data/wild_raw/0x6ff323e36bfdb20502b23780695f4e77e36cde95.sol",
+              "filename_absolute": "data/wild_raw/0x6ff323e36bfdb20502b23780695f4e77e36cde95.sol",
+              "filename_short": "data/wild_raw/0x6ff323e36bfdb20502b23780695f4e77e36cde95.sol",
+              "is_dependency": false,
+              "lines": [
+                26
+              ],
+              "starting_column": 3,
+              "ending_column": 52
+            },
+            "type_specific_fields": {
+              "parent": {
+                "type": "contract",
+                "name": "TriWallet",
+                "source_mapping": {
+                  "start": 744,
+                  "length": 1317,
+                  "filename_relative": "data/wild_raw/0x6ff323e36bfdb20502b23780695f4e77e36cde95.sol",
+                  "filename_absolute": "data/wild_raw/0x6ff323e36bfdb20502b23780695f4e77e36cde95.sol",
+                  "filename_short": "data/wild_raw/0x6ff323e36bfdb20502b23780695f4e77e36cde95.sol",
+                  "is_dependency": false,
+                  "lines": [
+                    12,
+                    13,
+                    14,
+                    15,
+                    16,
+                    17,
+                    18,
+                    19,
+                    20,
+                    21,
+                    22,
+                    23,
+                    24,
+                    25,
+                    26,
+                    27,
+                    28,
+                    29,
+                    30,
+                    31,
+                    32,
+                    33,
+                    34,
+                    35,
+                    36,
+                    37,
+                    38,
+                    39,
+                    40,
+                    41,
+                    42,
+                    43,
+                    44,
+                    45,
+                    46,
+                    47,
+                    48,
+                    49,
+                    50,
+                    51,
+                    52,
+                    53,
+                    54,
+                    55,
+                    56
+                  ],
+                  "starting_column": 1,
+                  "ending_column": 2
+                }
+              },
+              "signature": "ETHWalletCreated(address)"
+            }
+          }
+        ],
+        "description": "Event TriWallet.ETHWalletCreated(address) (data/wild_raw/0x6ff323e36bfdb20502b23780695f4e77e36cde95.sol#26) has address parameters but no indexed parameters\n",
+        "markdown": "Event [TriWallet.ETHWalletCreated(address)](data/wild_raw/0x6ff323e36bfdb20502b23780695f4e77e36cde95.sol#L26) has address parameters but no indexed parameters\n",
+        "first_markdown_element": "data/wild_raw/0x6ff323e36bfdb20502b23780695f4e77e36cde95.sol#L26",
+        "id": "ef42e11f6fb89421c25957a1ce2495b7ecff59e24afbf23b6b414dfbbe92fb9a",
+        "check": "unindexed-event-address",
+        "impact": "Informational",
+        "confidence": "High",
+        "reference": "https://github.com/crytic/slither/wiki/Detector-Documentation#unindexed-event-address-parameters"
+      },
+      {
+        "elements": [
+          {
+            "type": "function",
+            "name": "execute",
+            "source_mapping": {
+              "start": 3270,
+              "length": 181,
+              "filename_relative": "data/wild_raw/0x6ff323e36bfdb20502b23780695f4e77e36cde95.sol",
+              "filename_absolute": "data/wild_raw/0x6ff323e36bfdb20502b23780695f4e77e36cde95.sol",
+              "filename_short": "data/wild_raw/0x6ff323e36bfdb20502b23780695f4e77e36cde95.sol",
+              "is_dependency": false,
+              "lines": [
+                97,
+                98,
+                99,
+                100,
+                101
+              ],
+              "starting_column": 3,
+              "ending_column": 4
+            },
+            "type_specific_fields": {
+              "parent": {
+                "type": "contract",
+                "name": "BranchWallet",
+                "source_mapping": {
+                  "start": 2123,
+                  "length": 1331,
+                  "filename_relative": "data/wild_raw/0x6ff323e36bfdb20502b23780695f4e77e36cde95.sol",
+                  "filename_absolute": "data/wild_raw/0x6ff323e36bfdb20502b23780695f4e77e36cde95.sol",
+                  "filename_short": "data/wild_raw/0x6ff323e36bfdb20502b23780695f4e77e36cde95.sol",
+                  "is_dependency": false,
+                  "lines": [
+                    59,
+                    60,
+                    61,
+                    62,
+                    63,
+                    64,
+                    65,
+                    66,
+                    67,
+                    68,
+                    69,
+                    70,
+                    71,
+                    72,
+                    73,
+                    74,
+                    75,
+                    76,
+                    77,
+                    78,
+                    79,
+                    80,
+                    81,
+                    82,
+                    83,
+                    84,
+                    85,
+                    86,
+                    87,
+                    88,
+                    89,
+                    90,
+                    91,
+                    92,
+                    93,
+                    94,
+                    95,
+                    96,
+                    97,
+                    98,
+                    99,
+                    100,
+                    101,
+                    102
+                  ],
+                  "starting_column": 1,
+                  "ending_column": 2
+                }
+              },
+              "signature": "execute(address,uint256,bytes)"
+            }
+          }
+        ],
+        "description": "execute(address,uint256,bytes) should be declared external:\n\t- BranchWallet.execute(address,uint256,bytes) (data/wild_raw/0x6ff323e36bfdb20502b23780695f4e77e36cde95.sol#97-101)\n",
+        "markdown": "execute(address,uint256,bytes) should be declared external:\n\t- [BranchWallet.execute(address,uint256,bytes)](data/wild_raw/0x6ff323e36bfdb20502b23780695f4e77e36cde95.sol#L97-L101)\n",
+        "first_markdown_element": "data/wild_raw/0x6ff323e36bfdb20502b23780695f4e77e36cde95.sol#L97-L101",
+        "id": "280aaa4e03ae26a7ae3a21f81b4fe23aebb86c12c1234e689a1fb972c9cc00cc",
+        "check": "external-function",
+        "impact": "Optimization",
+        "confidence": "High",
+        "reference": "https://github.com/crytic/slither/wiki/Detector-Documentation#public-function-that-could-be-declared-external"
+      }
+    ]
+  }
+}

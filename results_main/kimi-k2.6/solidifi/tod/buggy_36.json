@@ -1,0 +1,25 @@
+{
+ "model_key": "moonshot/kimi-k2.6",
+ "file": "data/main/solidifi/tod/buggy_36.sol",
+ "ts": "2026-12-13T22:38:02",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   446
+  ],
+  "reason": "executeProposal函数中使用call.value发送ETH后未更新状态，且外部调用发生在状态更新之前，存在重入攻击风险"
+ },
+ "latency_s": 1.76,
+ "usage": {
+  "in": 6509,
+  "out": 54
+ },
+ "cost_cny": 0.043766,
+ "peak_mult": 1.0
+}

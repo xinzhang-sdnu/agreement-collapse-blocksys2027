@@ -1,0 +1,40 @@
+{
+ "model_key": "ark/doubao-seed-2-1-lite-260915",
+ "file": "data/main/solidifi/reentrancy/buggy_13.sol",
+ "ts": "2026-12-13T21:26:29",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   10,
+   21,
+   32,
+   45,
+   57,
+   69,
+   84,
+   97,
+   111,
+   143,
+   160,
+   176,
+   192,
+   208,
+   224,
+   240
+  ],
+  "reason": "多个函数在更新用户余额/状态前，先通过send/transfer/call向用户地址转账，攻击者可通过恶意合约的回调函数重复调用这些函数，实现重入攻击，窃取合约资金。"
+ },
+ "latency_s": 2.78,
+ "usage": {
+  "in": 3367,
+  "out": 139
+ },
+ "cost_cny": null,
+ "peak_mult": 1.0
+}

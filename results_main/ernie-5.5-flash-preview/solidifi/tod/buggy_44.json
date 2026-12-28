@@ -1,0 +1,26 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/main/solidifi/tod/buggy_44.sol",
+ "ts": "2026-12-14T09:54:47",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   25,
+   26
+  ],
+  "reason": "claimReward 系列函数先执行 msg.sender.transfer 转账再更新 claimed 状态标志，违反 checks-effects-interactions 模式，存在重入风险，且 getReward 函数转账前无任何校验可被任意调用掏空资金"
+ },
+ "latency_s": 5.21,
+ "usage": {
+  "in": 5042,
+  "out": 1198
+ },
+ "cost_cny": 0.019668,
+ "peak_mult": 1.0
+}

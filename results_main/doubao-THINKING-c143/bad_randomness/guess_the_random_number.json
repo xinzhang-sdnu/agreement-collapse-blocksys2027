@@ -1,0 +1,25 @@
+{
+ "model_key": "ark/doubao-seed-2-1-lite-THINKING",
+ "file": "data/main/curated/bad_randomness/guess_the_random_number.sol",
+ "ts": "2026-12-17T13:39:33",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "bad_randomness",
+  "lines": [
+   15
+  ],
+  "reason": "合约使用链上公开可预测的区块哈希、时间戳作为随机数生成的熵源，攻击者可轻易计算出answer值盗取合约资金"
+ },
+ "latency_s": 29.71,
+ "usage": {
+  "in": 487,
+  "out": 3052
+ },
+ "cost_cny": 0.00863,
+ "peak_mult": 1.0
+}

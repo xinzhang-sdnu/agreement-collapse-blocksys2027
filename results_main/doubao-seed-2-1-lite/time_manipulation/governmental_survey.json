@@ -1,0 +1,25 @@
+{
+ "model_key": "ark/doubao-seed-2-1-lite-260915",
+ "file": "data/main/curated/time_manipulation/governmental_survey.sol",
+ "ts": "2026-12-12T11:05:18",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "time manipulation",
+  "lines": [
+   27
+  ],
+  "reason": "合约使用block.timestamp作为时间判断依据，矿工可在一定范围内操纵该值，导致时间相关的安全逻辑被绕过。"
+ },
+ "latency_s": 1.73,
+ "usage": {
+  "in": 644,
+  "out": 54
+ },
+ "cost_cny": null,
+ "peak_mult": 1.0
+}

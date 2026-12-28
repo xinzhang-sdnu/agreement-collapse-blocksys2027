@@ -1,0 +1,26 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/wild_truth73/0xa88146aed78cba4a98eb7f6c25158587a9e49544.sol",
+ "ts": "2026-12-23T16:27:04",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "arbitrary fund withdrawal",
+  "lines": [
+   315,
+   333
+  ],
+  "reason": "invest() 为空且不记录份额，divest 允许 owner 提取任意 amount，owner 可卷走所有用户存入的资金"
+ },
+ "latency_s": 28.71,
+ "usage": {
+  "in": 3687,
+  "out": 8771
+ },
+ "cost_cny": 0.077542,
+ "peak_mult": 1.0
+}

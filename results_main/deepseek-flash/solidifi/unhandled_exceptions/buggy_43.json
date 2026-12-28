@@ -1,0 +1,37 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/main/solidifi/unhandled_exceptions/buggy_43.sol",
+ "ts": "2026-12-13T22:10:22",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "unchecked_external_call",
+  "lines": [
+   10,
+   19,
+   27,
+   33,
+   38,
+   64,
+   74,
+   85,
+   98,
+   113,
+   122,
+   129,
+   138
+  ],
+  "reason": "合约中大量可被任意调用的函数使用 send 或 call.value 向外部地址转账，却不检查返回值、不限制调用者；任何人都能转走合约余额，还会因未初始化的 address payable 变量把资金发往零地址。"
+ },
+ "latency_s": 5.95,
+ "usage": {
+  "in": 3214,
+  "out": 1901
+ },
+ "cost_cny": 0.010818,
+ "peak_mult": 1.0
+}

@@ -1,0 +1,25 @@
+{
+ "model_key": "moonshot/kimi-k2.6-thinking",
+ "file": "data/main/curated/time_manipulation/ether_lotto.sol",
+ "ts": "2026-12-17T14:14:32",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "bad_randomness",
+  "lines": [
+   43
+  ],
+  "reason": "使用区块时间戳生成随机数导致结果可被预测和操纵，矿工可通过控制时间戳影响中奖结果"
+ },
+ "latency_s": 54.08,
+ "usage": {
+  "in": 484,
+  "out": 3526
+ },
+ "cost_cny": 0.098348,
+ "peak_mult": 1.0
+}

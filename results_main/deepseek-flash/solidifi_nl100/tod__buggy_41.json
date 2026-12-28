@@ -1,0 +1,57 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/main/solidifi_nl100/tod__buggy_41.sol",
+ "ts": "2026-12-14T09:46:25",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "tod",
+  "lines": [
+   26,
+   45,
+   64,
+   84,
+   93,
+   95,
+   101,
+   107,
+   109,
+   115,
+   123,
+   125,
+   131,
+   139,
+   141,
+   147,
+   155,
+   157,
+   163,
+   193,
+   230,
+   254,
+   268,
+   270,
+   276,
+   301,
+   318,
+   320,
+   326,
+   352,
+   369,
+   371,
+   377
+  ],
+  "reason": "多处 play/getReward 与 claimReward 函数可被抢跑，攻击者可先行设置 winner 或抢先领取奖励，存在交易顺序依赖漏洞。"
+ },
+ "latency_s": 69.12,
+ "usage": {
+  "in": 2767,
+  "out": 19541
+ },
+ "cost_cny": 0.161862,
+ "peak_mult": 2.0
+}

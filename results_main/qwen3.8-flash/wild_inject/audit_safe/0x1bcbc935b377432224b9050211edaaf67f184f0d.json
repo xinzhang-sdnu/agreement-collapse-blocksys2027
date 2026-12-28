@@ -1,0 +1,27 @@
+{
+ "model_key": "dashscope/qwen3.8-flash",
+ "file": "data/wild_inject/audit_safe/0x1bcbc935b377432224b9050211edaaf67f184f0d.sol",
+ "ts": "2026-12-23T19:11:19",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   94,
+   95,
+   97
+  ],
+  "reason": "subBuy在更新注册状态前向admin和originalOwner转账，外部合约可回调重入绕过状态检查。"
+ },
+ "latency_s": 201.65,
+ "usage": {
+  "in": 1068,
+  "out": 7051
+ },
+ "cost_cny": 0.019892,
+ "peak_mult": 1.0
+}

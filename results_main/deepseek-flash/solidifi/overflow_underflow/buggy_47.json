@@ -1,0 +1,56 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/main/solidifi/overflow_underflow/buggy_47.sol",
+ "ts": "2026-12-13T17:30:14",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "integer_underflow",
+  "lines": [
+   37,
+   66,
+   77,
+   78,
+   97,
+   98,
+   129,
+   148,
+   149,
+   180,
+   187,
+   194,
+   195,
+   213,
+   227,
+   245,
+   246,
+   269,
+   270,
+   279,
+   280,
+   296,
+   315,
+   316,
+   350,
+   351,
+   363,
+   364,
+   386,
+   437,
+   475,
+   484
+  ],
+  "reason": "Solidity 0.5 未使用 SafeMath，多处 balances - _value >= 0 在无符号减法下恒为真，可绕过余额检查；transferFrom 还错误使用 allowed[from][to] 而非 msg.sender。"
+ },
+ "latency_s": 32.56,
+ "usage": {
+  "in": 4502,
+  "out": 12447
+ },
+ "cost_cny": 0.05429,
+ "peak_mult": 1.0
+}

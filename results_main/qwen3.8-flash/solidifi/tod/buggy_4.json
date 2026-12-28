@@ -1,0 +1,44 @@
+{
+ "model_key": "dashscope/qwen3.8-flash",
+ "file": "data/main/solidifi/tod/buggy_4.sol",
+ "ts": "2026-12-14T04:22:41",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   45,
+   46,
+   64,
+   65,
+   83,
+   84,
+   103,
+   104,
+   122,
+   123,
+   170,
+   171,
+   190,
+   191,
+   209,
+   210,
+   242,
+   243,
+   305,
+   306
+  ],
+  "reason": "claimReward函数在将claimed状态置位前先向msg.sender转账，攻击合约可在回调中重入重复提取奖励。"
+ },
+ "latency_s": 113.05,
+ "usage": {
+  "in": 3633,
+  "out": 11428
+ },
+ "cost_cny": 0.033762,
+ "peak_mult": 1.0
+}

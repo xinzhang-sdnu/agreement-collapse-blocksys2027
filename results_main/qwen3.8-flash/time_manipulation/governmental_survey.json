@@ -1,0 +1,25 @@
+{
+ "model_key": "dashscope/qwen3.8-flash",
+ "file": "data/main/curated/time_manipulation/governmental_survey.sol",
+ "ts": "2026-12-12T11:02:08",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "time_manipulation",
+  "lines": [
+   27
+  ],
+  "reason": "合约使用可被矿工操纵的 block.timestamp 判断重置时间，可能导致时间条件被绕过。"
+ },
+ "latency_s": 7.62,
+ "usage": {
+  "in": 514,
+  "out": 821
+ },
+ "cost_cny": 0.002628,
+ "peak_mult": 1.0
+}

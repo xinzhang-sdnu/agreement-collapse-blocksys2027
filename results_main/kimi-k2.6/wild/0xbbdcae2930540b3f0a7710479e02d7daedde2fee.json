@@ -1,0 +1,28 @@
+{
+ "model_key": "moonshot/kimi-k2.6",
+ "file": "data/wild_raw/0xbbdcae2930540b3f0a7710479e02d7daedde2fee.sol",
+ "ts": "2026-12-15T12:05:01",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   320,
+   321,
+   322,
+   323
+  ],
+  "reason": "withdraw函数在更新balances[msg.sender]=0之前先执行外部调用msg.sender.send(t)，存在重入攻击风险，攻击者可利用fallback函数递归调用withdraw重复提取资金。"
+ },
+ "latency_s": 3.77,
+ "usage": {
+  "in": 5168,
+  "out": 71
+ },
+ "cost_cny": 0.035509,
+ "peak_mult": 1.0
+}

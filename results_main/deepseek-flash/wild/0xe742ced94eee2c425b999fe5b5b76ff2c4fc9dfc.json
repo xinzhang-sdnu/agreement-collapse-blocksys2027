@@ -1,0 +1,23 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/wild_raw/0xe742ced94eee2c425b999fe5b5b76ff2c4fc9dfc.sol",
+ "ts": "2026-12-15T12:06:43",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": false,
+  "type": null,
+  "lines": [],
+  "reason": "该合约为标准 ERC20 模板实现：所有算术均使用 SafeMath，状态更新在外部调用之前（如 approveAndCall 先写 allowed 再调用 receiveApproval），无重入风险；transferAnyERC20Token 与所有权转移均有 onlyOwner 限制，未发现可利用漏洞。"
+ },
+ "latency_s": 12.97,
+ "usage": {
+  "in": 1808,
+  "out": 1395
+ },
+ "cost_cny": 0.007388,
+ "peak_mult": 1.0
+}

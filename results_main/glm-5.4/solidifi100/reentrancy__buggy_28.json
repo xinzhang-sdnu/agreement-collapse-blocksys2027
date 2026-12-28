@@ -1,0 +1,40 @@
+{
+ "model_key": "zhipu/glm-5.4",
+ "file": "data/main/solidifi100/reentrancy__buggy_28.sol",
+ "ts": "2026-12-14T09:33:02",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   59,
+   65,
+   89,
+   102,
+   129,
+   160,
+   178,
+   198,
+   210,
+   222,
+   296,
+   312,
+   338,
+   367,
+   383,
+   413
+  ],
+  "reason": "合约中多个提款函数（如withdrawFunds_re_ent17、withdrawFunds_re_ent3、withdraw_balances_re_ent1、claimReward_re_ent11等）在外部调用msg.sender.call.value/send/transfer转账之后才清零或扣减余额，状态更新发生在外部调用之后，攻击者可通过回退函数递归调用反复提取资金，存在经典重入漏洞。"
+ },
+ "latency_s": 54.37,
+ "usage": {
+  "in": 3754,
+  "out": 5864
+ },
+ "cost_cny": 0.194224,
+ "peak_mult": 1.0
+}

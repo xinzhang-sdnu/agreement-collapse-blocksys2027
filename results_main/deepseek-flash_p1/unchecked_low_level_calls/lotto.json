@@ -1,0 +1,26 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/main/curated/unchecked_low_level_calls/lotto.sol",
+ "ts": "2026-12-12T09:46:25",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "unchecked_low_level_calls",
+  "lines": [
+   20,
+   27
+  ],
+  "reason": "send 的返回值未检查，转账失败时仍会继续执行，可能导致状态错误或资金锁定。"
+ },
+ "latency_s": 1.7,
+ "usage": {
+  "in": 321,
+  "out": 410
+ },
+ "cost_cny": 0.001961,
+ "peak_mult": 1.0
+}

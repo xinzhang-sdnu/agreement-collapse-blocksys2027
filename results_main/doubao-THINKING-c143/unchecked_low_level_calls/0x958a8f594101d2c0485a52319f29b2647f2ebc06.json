@@ -1,0 +1,25 @@
+{
+ "model_key": "ark/doubao-seed-2-1-lite-THINKING",
+ "file": "data/main/curated/unchecked_low_level_calls/0x958a8f594101d2c0485a52319f29b2647f2ebc06.sol",
+ "ts": "2026-12-17T15:02:36",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "unchecked_low_level_call",
+  "lines": [
+   55
+  ],
+  "reason": "execute函数中使用低级call调用外部合约时未检查返回值，调用失败时不会回滚交易，导致操作结果与预期不一致"
+ },
+ "latency_s": 194.5,
+ "usage": {
+  "in": 1353,
+  "out": 6358
+ },
+ "cost_cny": 0.018249,
+ "peak_mult": 1.0
+}

@@ -1,0 +1,23 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/wild_truth73/0xbdc9122bc38cad9fa2443843bee9901536ef6a96.sol",
+ "ts": "2026-12-23T17:36:12",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": false,
+  "type": null,
+  "lines": [],
+  "reason": "该合约使用 SafeMath 做算术检查，发放循环有长度上限与 totalRemaining 校验，转账/销毁等关键函数均有 onlyOwner 或 onlyPayloadSize 保护且无外部调用重入路径，未发现可利用的溢出、重入或越权漏洞（getTokens 未退还未达 minReq 的以太仅损及调用者自身资金）。"
+ },
+ "latency_s": 67.08,
+ "usage": {
+  "in": 2331,
+  "out": 5272
+ },
+ "cost_cny": 0.046838,
+ "peak_mult": 2.0
+}

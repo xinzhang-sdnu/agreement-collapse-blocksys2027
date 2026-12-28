@@ -1,0 +1,25 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/main/curated/unchecked_low_level_calls/0xec329ffc97d75fe03428ae155fc7793431487f63.sol",
+ "ts": "2026-12-12T11:00:11",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "unchecked low-level call",
+  "lines": [
+   30
+  ],
+  "reason": "execute 函数中的底层 call 未检查返回值，调用失败会被静默忽略。"
+ },
+ "latency_s": 10.5,
+ "usage": {
+  "in": 1068,
+  "out": 2294
+ },
+ "cost_cny": 0.020488,
+ "peak_mult": 1.0
+}

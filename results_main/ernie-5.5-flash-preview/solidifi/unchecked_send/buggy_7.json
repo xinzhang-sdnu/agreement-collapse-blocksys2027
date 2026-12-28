@@ -1,0 +1,55 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/main/solidifi/unchecked_send/buggy_7.sol",
+ "ts": "2026-12-14T10:48:36",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "unchecked_low_level_call",
+  "lines": [
+   10,
+   13,
+   16,
+   20,
+   23,
+   26,
+   29,
+   41,
+   48,
+   55,
+   80,
+   87,
+   94,
+   101,
+   108,
+   115,
+   122,
+   131,
+   140,
+   148,
+   156,
+   162,
+   165,
+   169,
+   172,
+   175,
+   183,
+   190,
+   202,
+   218,
+   230
+  ],
+  "reason": "多个公开 payable 函数直接向调用者转账且未做访问控制，可被任意调用提取合约资金。"
+ },
+ "latency_s": 32.24,
+ "usage": {
+  "in": 1612,
+  "out": 8421
+ },
+ "cost_cny": 0.070592,
+ "peak_mult": 1.0
+}

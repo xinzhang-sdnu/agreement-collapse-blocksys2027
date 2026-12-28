@@ -1,0 +1,26 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/wild_truth73/0xdd007278b667f6bef52fd0a4c23604aa1f96039a.sol",
+ "ts": "2026-12-23T16:40:12",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   162,
+   166
+  ],
+  "reason": "sell() 函数通过 msg.sender.send 向调用者（可为恶意合约）发起外部调用并回退发送以太币，属于不受信任的外部交互，存在重入攻击风险"
+ },
+ "latency_s": 25.35,
+ "usage": {
+  "in": 1780,
+  "out": 6700
+ },
+ "cost_cny": 0.05716,
+ "peak_mult": 1.0
+}

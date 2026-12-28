@@ -1,0 +1,54 @@
+{
+ "model_key": "ark/doubao-seed-2-1-lite-260915",
+ "file": "data/main/solidifi/unhandled_exceptions/buggy_8.sol",
+ "ts": "2026-12-14T07:45:49",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "unchecked-call",
+  "lines": [
+   5,
+   16,
+   29,
+   60,
+   66,
+   73,
+   80,
+   107,
+   114,
+   130,
+   145,
+   159,
+   172,
+   185,
+   200,
+   214,
+   230,
+   244,
+   260,
+   274,
+   290,
+   304,
+   320,
+   334,
+   350,
+   364,
+   380,
+   394,
+   410,
+   424
+  ],
+  "reason": "合约中大量使用send、call等外部调用且未检查返回值，可能导致交易失败被静默忽略，资金转移异常等问题。"
+ },
+ "latency_s": 3.27,
+ "usage": {
+  "in": 4207,
+  "out": 194
+ },
+ "cost_cny": null,
+ "peak_mult": 1.0
+}

@@ -1,0 +1,25 @@
+{
+ "model_key": "dashscope/qwen3.8-flash",
+ "file": "data/main/curated/access_control/proxy.sol",
+ "ts": "2026-12-12T10:48:56",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "delegatecall_to_untrusted_callee",
+  "lines": [
+   19
+  ],
+  "reason": "任何用户都可调用 forward 并通过 delegatecall 在 Proxy 上下文中执行任意合约代码，导致存储被篡改或合约被控制。"
+ },
+ "latency_s": 4.58,
+ "usage": {
+  "in": 293,
+  "out": 322
+ },
+ "cost_cny": 0.001104,
+ "peak_mult": 1.0
+}

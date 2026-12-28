@@ -1,0 +1,28 @@
+{
+ "model_key": "moonshot/kimi-k2.6",
+ "file": "data/wild_raw/0xa1997e5476538e841cdf0a5d0990bf09a4932675.sol",
+ "ts": "2026-12-15T12:04:01",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   112,
+   134,
+   152,
+   153
+  ],
+  "reason": "buy函数中向ctry_[rID_][id].owner转账使用transfer且未遵循检查-生效-交互模式，update函数中向lastplayer转账也存在重入风险；此外withcom函数中comaddr.transfer(com_)也存在潜在问题，但更关键的是buy函数中先更新状态再转账的顺序不当，以及多处外部调用可能导致重入攻击。"
+ },
+ "latency_s": 4.65,
+ "usage": {
+  "in": 2529,
+  "out": 112
+ },
+ "cost_cny": 0.019463,
+ "peak_mult": 1.0
+}

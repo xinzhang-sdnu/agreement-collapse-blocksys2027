@@ -1,0 +1,25 @@
+{
+ "model_key": "moonshot/kimi-k2.6-thinking",
+ "file": "data/main/curated/other/name_registrar.sol",
+ "ts": "2026-12-17T13:51:56",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "uninitialized-storage-pointer",
+  "lines": [
+   23
+  ],
+  "reason": "未初始化的存储指针默认指向storage slot 0，会覆盖unlocked等关键状态变量，导致访问控制被绕过"
+ },
+ "latency_s": 103.31,
+ "usage": {
+  "in": 317,
+  "out": 4978
+ },
+ "cost_cny": 0.136466,
+ "peak_mult": 1.0
+}

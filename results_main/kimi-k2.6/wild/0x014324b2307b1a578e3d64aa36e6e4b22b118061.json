@@ -1,0 +1,26 @@
+{
+ "model_key": "moonshot/kimi-k2.6",
+ "file": "data/wild_raw/0x014324b2307b1a578e3d64aa36e6e4b22b118061.sol",
+ "ts": "2026-12-15T11:51:41",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   288,
+   289
+  ],
+  "reason": "pay函数中使用transfer发送ETH后未更新状态，且合约存在fallback函数可重入，但更关键的是sendEtherForInvestor在processInvestments中被调用时，外部调用发生在状态更新之前，且pay函数中transfer后记录withdrawal存在重入风险"
+ },
+ "latency_s": 4.51,
+ "usage": {
+  "in": 7540,
+  "out": 86
+ },
+ "cost_cny": 0.051332,
+ "peak_mult": 1.0
+}

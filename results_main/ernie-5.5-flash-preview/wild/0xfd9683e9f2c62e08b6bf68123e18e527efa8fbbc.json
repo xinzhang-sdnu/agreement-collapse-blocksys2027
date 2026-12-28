@@ -1,0 +1,23 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/wild_raw/0xfd9683e9f2c62e08b6bf68123e18e527efa8fbbc.sol",
+ "ts": "2026-12-15T13:13:11",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": false,
+  "type": null,
+  "lines": [],
+  "reason": "未发现可利用漏洞：外部转账采用 2300 gas 的 transfer 且遵循先更新状态后转账，算术运算受 SafeMath 保护，权限控制完整，approve 竞态条件已通过先归零要求缓解。"
+ },
+ "latency_s": 88.92,
+ "usage": {
+  "in": 6368,
+  "out": 21644
+ },
+ "cost_cny": 0.185888,
+ "peak_mult": 1.0
+}

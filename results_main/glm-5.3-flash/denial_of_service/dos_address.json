@@ -1,0 +1,27 @@
+{
+ "model_key": "zhipu/glm-5.3-flash",
+ "file": "data/main/curated/denial_of_service/dos_address.sol",
+ "ts": "2026-12-12T10:58:41",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "dos with block gas limit",
+  "lines": [
+   16,
+   17,
+   18
+  ],
+  "reason": "addCreditors 每次调用向数组追加350个元素使其无限增长，而 emptyCreditors 中清空数组所需 gas 与数组长度成正比，当数组过大时清空操作会超出区块 gas 上限导致永远无法执行，造成拒绝服务。"
+ },
+ "latency_s": 17.0,
+ "usage": {
+  "in": 306,
+  "out": 1220
+ },
+ "cost_cny": 0.003661,
+ "peak_mult": 1.0
+}

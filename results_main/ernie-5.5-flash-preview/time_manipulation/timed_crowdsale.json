@@ -1,0 +1,25 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/main/curated/time_manipulation/timed_crowdsale.sol",
+ "ts": "2026-12-12T10:54:46",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "timestamp dependence",
+  "lines": [
+   13
+  ],
+  "reason": "合约使用 block.timestamp 判断是否结束，存在矿工或节点操纵时间戳的风险。"
+ },
+ "latency_s": 1.77,
+ "usage": {
+  "in": 250,
+  "out": 325
+ },
+ "cost_cny": 0.0031,
+ "peak_mult": 1.0
+}

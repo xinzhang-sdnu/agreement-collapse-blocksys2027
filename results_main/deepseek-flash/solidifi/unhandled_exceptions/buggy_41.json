@@ -1,0 +1,38 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/main/solidifi/unhandled_exceptions/buggy_41.sol",
+ "ts": "2026-12-13T22:09:24",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "unchecked_external_call",
+  "lines": [
+   19,
+   25,
+   41,
+   47,
+   73,
+   79,
+   104,
+   129,
+   144,
+   163,
+   186,
+   210,
+   236,
+   257
+  ],
+  "reason": "多个 public 函数直接执行 send/call 且未检查返回值，可能导致外部调用失败被忽略或合约资金被任意转出。"
+ },
+ "latency_s": 14.86,
+ "usage": {
+  "in": 2352,
+  "out": 4414
+ },
+ "cost_cny": 0.020008,
+ "peak_mult": 1.0
+}

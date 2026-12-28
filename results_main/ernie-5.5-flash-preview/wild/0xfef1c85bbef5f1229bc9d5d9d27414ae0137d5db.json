@@ -1,0 +1,26 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/wild_raw/0xfef1c85bbef5f1229bc9d5d9d27414ae0137d5db.sol",
+ "ts": "2026-12-15T13:16:56",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   37,
+   54
+  ],
+  "reason": "payOut 在重置状态前调用外部代币 transfer，存在重入风险。"
+ },
+ "latency_s": 80.42,
+ "usage": {
+  "in": 495,
+  "out": 18394
+ },
+ "cost_cny": 0.148142,
+ "peak_mult": 1.0
+}

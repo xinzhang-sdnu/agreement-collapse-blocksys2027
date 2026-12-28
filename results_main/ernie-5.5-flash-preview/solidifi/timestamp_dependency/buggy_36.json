@@ -1,0 +1,27 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/main/solidifi/timestamp_dependency/buggy_36.sol",
+ "ts": "2026-12-13T21:07:09",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "timestamp",
+  "lines": [
+   211,
+   212,
+   213
+  ],
+  "reason": "函数使用 block.timestamp 取模决定是否转出合约余额，且 pastBlockTime 为局部变量导致限制失效，攻击者可在时间戳满足条件时提取资金。"
+ },
+ "latency_s": 58.72,
+ "usage": {
+  "in": 4893,
+  "out": 15955
+ },
+ "cost_cny": 0.137426,
+ "peak_mult": 1.0
+}

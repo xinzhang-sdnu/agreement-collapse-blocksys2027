@@ -1,0 +1,25 @@
+{
+ "model_key": "ark/doubao-seed-2-1-lite-THINKING",
+ "file": "data/main/curated/short_addresses/short_address_example.sol",
+ "ts": "2026-12-17T14:12:45",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "short_address_attack",
+  "lines": [
+   18
+  ],
+  "reason": "该合约使用旧版本Solidity，sendCoin函数未校验调用数据长度，存在短地址攻击漏洞，攻击者可构造不足长度的calldata，利用EVM自动补零的特性篡改amount参数，导致超额转账。"
+ },
+ "latency_s": 42.28,
+ "usage": {
+  "in": 503,
+  "out": 3732
+ },
+ "cost_cny": 0.010479,
+ "peak_mult": 1.0
+}

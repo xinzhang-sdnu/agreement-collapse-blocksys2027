@@ -1,0 +1,51 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/main/solidifi/overflow_underflow/buggy_26.sol",
+ "ts": "2026-12-13T17:23:28",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "integer_overflow",
+  "lines": [
+   66,
+   76,
+   82,
+   93,
+   103,
+   109,
+   110,
+   124,
+   128,
+   135,
+   149,
+   158,
+   159,
+   168,
+   176,
+   184,
+   194,
+   195,
+   206,
+   207,
+   218,
+   228,
+   237,
+   246,
+   259,
+   271,
+   283
+  ],
+  "reason": "合约使用 ^0.5.2 无内置溢出检查，多处 uint8 减10下溢、加法可上溢，且 balances_intou* 的 require(x - _value >= 0) 对无符号数恒成立，下溢后可凭空增发余额。"
+ },
+ "latency_s": 9.75,
+ "usage": {
+  "in": 2817,
+  "out": 3490
+ },
+ "cost_cny": 0.033554,
+ "peak_mult": 1.0
+}

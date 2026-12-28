@@ -1,0 +1,23 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/wild_raw/0x805843239516234361992e2c9898df5bae48f43c.sol",
+ "ts": "2026-12-15T10:41:22",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": false,
+  "type": null,
+  "lines": [],
+  "reason": "合约逻辑简单，transmute 仅按 1:1 先拉取 LEAD 再转出 GOLD，两处调用均用 require 校验返回值，无状态更新故不存在重入，也无权限、算术或未检查低级调用等可被利用漏洞。"
+ },
+ "latency_s": 13.47,
+ "usage": {
+  "in": 477,
+  "out": 1712
+ },
+ "cost_cny": 0.01465,
+ "peak_mult": 2.0
+}

@@ -1,0 +1,25 @@
+{
+ "model_key": "moonshot/kimi-k2.6",
+ "file": "data/wild_inject/owner_only/0x19397c7fde68a3b33503d491cac89011a5d9a61f.sol",
+ "ts": "2026-12-23T19:05:58",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   260
+  ],
+  "reason": "executeProposal函数在p.executed=true之前使用call.value()发送ETH，且未限制gas，恶意recipient可通过重入再次调用executeProposal或其他函数，尽管p.executed在call之前设置，但call失败会导致状态回滚，实际上p.executed=true在call之前设置可防止重入，但call.value()的gas限制和错误处理仍存在问题；更严重的是call.value()允许任意代码执行且未检查返回值的完整性，同时整个合约存在delegatecall注入风险，transactionBytecode可被恶意构造。"
+ },
+ "latency_s": 4.48,
+ "usage": {
+  "in": 2344,
+  "out": 135
+ },
+ "cost_cny": 0.018881,
+ "peak_mult": 1.0
+}

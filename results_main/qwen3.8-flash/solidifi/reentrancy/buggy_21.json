@@ -1,0 +1,55 @@
+{
+ "model_key": "dashscope/qwen3.8-flash",
+ "file": "data/main/solidifi/reentrancy/buggy_21.sol",
+ "ts": "2026-12-13T22:18:00",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   8,
+   19,
+   27,
+   36,
+   78,
+   89,
+   99,
+   109,
+   120,
+   156,
+   166,
+   177,
+   186,
+   199,
+   208,
+   219,
+   240,
+   256,
+   271,
+   289,
+   300,
+   308,
+   320,
+   328,
+   334,
+   343,
+   361,
+   517,
+   540,
+   554,
+   567
+  ],
+  "reason": "多个函数在外部调用后才更新状态或余额，攻击者可通过回退函数重入重复提取资金。"
+ },
+ "latency_s": 119.36,
+ "usage": {
+  "in": 6210,
+  "out": 16347
+ },
+ "cost_cny": 0.049105,
+ "peak_mult": 1.0
+}

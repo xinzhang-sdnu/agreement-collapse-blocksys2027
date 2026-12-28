@@ -1,0 +1,44 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/main/solidifi/reentrancy/buggy_22.sol",
+ "ts": "2026-12-13T17:38:15",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   53,
+   85,
+   107,
+   115,
+   127,
+   135,
+   145,
+   265,
+   271,
+   280,
+   291,
+   298,
+   317,
+   328,
+   348,
+   355,
+   407,
+   430,
+   463,
+   666
+  ],
+  "reason": "多处提现或奖励函数在外部调用/转账之后才清零或扣减余额，攻击者可重入重复提现。"
+ },
+ "latency_s": 26.38,
+ "usage": {
+  "in": 6201,
+  "out": 8990
+ },
+ "cost_cny": 0.042161,
+ "peak_mult": 1.0
+}

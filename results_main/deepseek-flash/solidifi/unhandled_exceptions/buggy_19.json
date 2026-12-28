@@ -1,0 +1,44 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/main/solidifi/unhandled_exceptions/buggy_19.sol",
+ "ts": "2026-12-13T21:57:42",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "access_control",
+  "lines": [
+   87,
+   88,
+   95,
+   96,
+   113,
+   114,
+   141,
+   142,
+   190,
+   192,
+   200,
+   202,
+   267,
+   268,
+   304,
+   306,
+   329,
+   330,
+   357,
+   358
+  ],
+  "reason": "多个 public 函数缺少 onlyOwner 限制，任何人可调用并向任意地址发送合约 ETH，从而盗取资金。"
+ },
+ "latency_s": 22.22,
+ "usage": {
+  "in": 2886,
+  "out": 6876
+ },
+ "cost_cny": 0.03039,
+ "peak_mult": 1.0
+}

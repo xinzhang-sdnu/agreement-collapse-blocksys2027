@@ -1,0 +1,34 @@
+{
+ "model_key": "dashscope/qwen3.8-flash",
+ "file": "data/main/solidifi/reentrancy/buggy_24.sol",
+ "ts": "2026-12-14T13:05:14",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   323,
+   349,
+   444,
+   477,
+   512,
+   594,
+   832,
+   929,
+   990,
+   1069
+  ],
+  "reason": "多个提现函数先通过 call.value 发送 ETH 再更新余额，攻击者可在 fallback 中重入重复提款。"
+ },
+ "latency_s": 235.65,
+ "usage": {
+  "in": 11385,
+  "out": 18248
+ },
+ "cost_cny": 0.058378,
+ "peak_mult": 1.0
+}

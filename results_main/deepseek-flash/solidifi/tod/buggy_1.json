@@ -1,0 +1,48 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/main/solidifi/tod/buggy_1.sol",
+ "ts": "2026-12-13T20:49:31",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "transaction_order_dependence",
+  "lines": [
+   25,
+   27,
+   33,
+   44,
+   46,
+   52,
+   131,
+   133,
+   139,
+   145,
+   147,
+   153,
+   272,
+   274,
+   280,
+   323,
+   325,
+   331,
+   364,
+   366,
+   372,
+   381,
+   383,
+   389
+  ],
+  "reason": "合约中硬编码了猜谜答案（'hello'），攻击者可通过抢跑/回跑交易成为 winner，从而截取 getReward 发送的以太币。"
+ },
+ "latency_s": 83.74,
+ "usage": {
+  "in": 3232,
+  "out": 23442
+ },
+ "cost_cny": 0.097,
+ "peak_mult": 1.0
+}

@@ -1,0 +1,26 @@
+{
+ "model_key": "ark/doubao-seed-2-1-lite-260915",
+ "file": "data/wild_raw/0xe4c94d45f7aef7018a5d66f44af780ec6023378e.sol",
+ "ts": "2026-12-15T12:49:09",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "integer overflow",
+  "lines": [
+   493,
+   500
+  ],
+  "reason": "calculateFeeDynamic函数中，当_additionalGas极大时，(_additionalGas / 100000) * absMinFee可能发生整数溢出，导致手续费计算错误，攻击者可借此少付手续费。"
+ },
+ "latency_s": 243.72,
+ "usage": {
+  "in": 7599,
+  "out": 78
+ },
+ "cost_cny": null,
+ "peak_mult": 1.0
+}

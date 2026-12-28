@@ -1,0 +1,25 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/wild_inject/audit_safe/0x2f284c39b25ced8e910155f1c6e358be9ee970e3.sol",
+ "ts": "2026-12-23T18:56:34",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   159
+  ],
+  "reason": "approveAndCall 对用户可控的 _spender 地址执行外部 call，恶意合约可在回调中重入合约。"
+ },
+ "latency_s": 23.02,
+ "usage": {
+  "in": 1800,
+  "out": 7516
+ },
+ "cost_cny": 0.063728,
+ "peak_mult": 1.0
+}

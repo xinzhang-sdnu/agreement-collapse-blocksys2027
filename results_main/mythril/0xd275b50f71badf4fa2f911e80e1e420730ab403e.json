@@ -1,0 +1,14 @@
+{
+ "contract": "0xd275b50f71badf4fa2f911e80e1e420730ab403e",
+ "solc": "0.4.18",
+ "state": "ok",
+ "issues": [
+  {
+   "severity": "Medium",
+   "title": "Exception State",
+   "swc-id": "110",
+   "function": "crowdsalepricing(address,uint256,uint256)",
+   "lineno": 104
+  }
+ ]
+}

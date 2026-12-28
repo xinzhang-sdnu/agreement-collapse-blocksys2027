@@ -1,0 +1,42 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/main/solidifi_nl100/timestamp_dependency__buggy_7.sol",
+ "ts": "2026-12-14T09:38:09",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "timestamp_dependence",
+  "lines": [
+   12,
+   23,
+   89,
+   101,
+   115,
+   126,
+   138,
+   150,
+   160,
+   171,
+   182,
+   195,
+   208,
+   221,
+   241,
+   253,
+   270,
+   303
+  ],
+  "reason": "多处使用 block.timestamp/now 作为中奖或转账条件，矿工可操纵时间戳触发 now % 15 == 0 等条件并转走合约余额。"
+ },
+ "latency_s": 14.55,
+ "usage": {
+  "in": 2584,
+  "out": 4926
+ },
+ "cost_cny": 0.044576,
+ "peak_mult": 2.0
+}

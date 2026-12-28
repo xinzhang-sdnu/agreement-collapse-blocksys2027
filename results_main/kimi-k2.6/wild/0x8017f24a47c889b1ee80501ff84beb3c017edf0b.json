@@ -1,0 +1,37 @@
+{
+ "model_key": "moonshot/kimi-k2.6",
+ "file": "data/wild_raw/0x8017f24a47c889b1ee80501ff84beb3c017edf0b.sol",
+ "ts": "2026-12-15T12:01:14",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "access control",
+  "lines": [
+   390,
+   394,
+   395,
+   396,
+   397,
+   398,
+   399,
+   400,
+   401,
+   402,
+   403,
+   404,
+   405
+  ],
+  "reason": "insert函数没有权限控制，任何用户都可以向任意索引插入数据，只需知道indexName即可；更严重的是remove函数同样缺乏权限控制，任何用户都可以删除任意索引中的任意节点，只需知道indexName和id即可，这完全破坏了数据的完整性和安全性。"
+ },
+ "latency_s": 6.47,
+ "usage": {
+  "in": 7008,
+  "out": 119
+ },
+ "cost_cny": 0.048765,
+ "peak_mult": 1.0
+}

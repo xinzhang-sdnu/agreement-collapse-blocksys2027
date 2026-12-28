@@ -1,0 +1,34 @@
+{
+ "model_key": "zhipu/glm-5.4",
+ "file": "data/main/solidifi100_50/tod__buggy_29.sol",
+ "ts": "2026-12-14T11:05:22",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "access control",
+  "lines": [
+   18,
+   26,
+   59,
+   188,
+   196,
+   215,
+   362,
+   370,
+   390,
+   438
+  ],
+  "reason": "合约被植入大量TOD后门函数：任何人都能用源码中公开的'hello'调用play_TOD成为winner，且claimReward_TOD仅需submission<10即可无权限领取资金，属于典型的隐藏后门/访问控制缺失漏洞。"
+ },
+ "latency_s": 228.27,
+ "usage": {
+  "in": 4295,
+  "out": 9681
+ },
+ "cost_cny": 0.305428,
+ "peak_mult": 1.0
+}

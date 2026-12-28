@@ -1,0 +1,26 @@
+{
+ "model_key": "dashscope/qwen3.8-flash",
+ "file": "data/wild_inject/audit_safe/0xf1379777de65845ed323a08be31c086d0131ce23.sol",
+ "ts": "2026-12-23T19:26:27",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "integer_overflow",
+  "lines": [
+   40,
+   51
+  ],
+  "reason": "转账和授权转账时对接收账户余额做加法但未使用 SafeMath 或溢出检查，在 Solidity 0.4.24 下可能发生整数溢出导致余额异常。"
+ },
+ "latency_s": 108.5,
+ "usage": {
+  "in": 1440,
+  "out": 8942
+ },
+ "cost_cny": 0.025295,
+ "peak_mult": 1.0
+}

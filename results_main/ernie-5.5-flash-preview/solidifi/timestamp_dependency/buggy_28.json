@@ -1,0 +1,28 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/main/solidifi/timestamp_dependency/buggy_28.sol",
+ "ts": "2026-12-13T21:02:05",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "timestamp",
+  "lines": [
+   77,
+   78,
+   79,
+   80
+  ],
+  "reason": "依赖区块时间且 pastBlockTime 为局部变量，满足条件时可把合约余额转给调用者。"
+ },
+ "latency_s": 56.02,
+ "usage": {
+  "in": 3144,
+  "out": 16550
+ },
+ "cost_cny": 0.138688,
+ "peak_mult": 1.0
+}

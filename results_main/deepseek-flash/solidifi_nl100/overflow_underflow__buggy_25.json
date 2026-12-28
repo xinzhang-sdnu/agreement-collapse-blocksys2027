@@ -1,0 +1,34 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/main/solidifi_nl100/overflow_underflow__buggy_25.sol",
+ "ts": "2026-12-14T09:21:01",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "integer_overflow",
+  "lines": [
+   61,
+   68,
+   121,
+   133,
+   150,
+   171,
+   218,
+   281,
+   294,
+   306
+  ],
+  "reason": "多个公开函数存在未检查的 uint8 下溢以及 require(balance - value >= 0) 可被 uint 下溢绕过，构成整数溢出漏洞。"
+ },
+ "latency_s": 54.45,
+ "usage": {
+  "in": 3539,
+  "out": 15562
+ },
+ "cost_cny": 0.131574,
+ "peak_mult": 2.0
+}

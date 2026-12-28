@@ -1,0 +1,23 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/wild_truth73/0x97683a370239817cf33ec2c2ad3b3a1884571f69.sol",
+ "ts": "2026-12-23T16:00:22",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": false,
+  "type": null,
+  "lines": [],
+  "reason": "这是 ENS 的 OwnedResolver 生产合约：写操作均受 authorised/onlyOwner 保护，只读的 interfaceImplementer 使用 staticcall 且校验返回数据，未发现重入、未检查调用或可被利用的权限绕过等实际漏洞。"
+ },
+ "latency_s": 36.37,
+ "usage": {
+  "in": 3429,
+  "out": 2982
+ },
+ "cost_cny": 0.030714,
+ "peak_mult": 2.0
+}

@@ -1,0 +1,26 @@
+{
+ "model_key": "moonshot/kimi-k2.6",
+ "file": "data/wild_raw/0x66342e803943929dc47bca1d625f42c7c725b049.sol",
+ "ts": "2026-12-15T11:59:11",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   62,
+   66
+  ],
+  "reason": "合约在enter函数中使用.send()向外部地址转账时未更新状态，且存在循环中的多次外部调用，可能被利用进行重入攻击；同时存在整数下溢漏洞，collectedFees和balance的累加可能溢出，且rand_num计算中participants.length初始为0导致除零错误。"
+ },
+ "latency_s": 2.95,
+ "usage": {
+  "in": 650,
+  "out": 96
+ },
+ "cost_cny": 0.006817,
+ "peak_mult": 1.0
+}

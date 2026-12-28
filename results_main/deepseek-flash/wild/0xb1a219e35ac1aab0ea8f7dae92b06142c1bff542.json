@@ -1,0 +1,23 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/wild_raw/0xb1a219e35ac1aab0ea8f7dae92b06142c1bff542.sol",
+ "ts": "2026-12-15T10:50:21",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": false,
+  "type": null,
+  "lines": [],
+  "reason": "这是标准的 ERC20 实现，使用 SafeMath 防止溢出，transferFrom 中先转账再用 sub 校验授权额度，额度不足会 revert，未发现重入、整数溢出或权限控制等漏洞。"
+ },
+ "latency_s": 2.37,
+ "usage": {
+  "in": 2327,
+  "out": 187
+ },
+ "cost_cny": 0.00615,
+ "peak_mult": 2.0
+}

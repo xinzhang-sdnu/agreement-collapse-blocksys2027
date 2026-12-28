@@ -1,0 +1,25 @@
+{
+ "model_key": "ark/doubao-seed-2-1-lite-THINKING",
+ "file": "data/main/curated/arithmetic/integer_overflow_minimal.sol",
+ "ts": "2026-12-17T13:33:31",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "integer underflow",
+  "lines": [
+   17
+  ],
+  "reason": "合约使用的Solidity 0.4.19版本无内置整数下溢检查，count为初始值1的无符号整数，执行count -= input时若传入大于1的input值会触发无符号整数下溢，导致count被篡改为异常大的值"
+ },
+ "latency_s": 61.02,
+ "usage": {
+  "in": 415,
+  "out": 5520
+ },
+ "cost_cny": 0.015236,
+ "peak_mult": 1.0
+}

@@ -1,0 +1,26 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/main/curated/front_running/ERC20.sol",
+ "ts": "2026-12-12T09:39:53",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "front_running",
+  "lines": [
+   110,
+   113
+  ],
+  "reason": "approve 直接覆盖授权额度，存在交易顺序依赖抢跑风险：用户修改 allowance 时攻击者可先花掉旧额度再让新额度生效。"
+ },
+ "latency_s": 7.18,
+ "usage": {
+  "in": 1116,
+  "out": 2616
+ },
+ "cost_cny": 0.01158,
+ "peak_mult": 1.0
+}

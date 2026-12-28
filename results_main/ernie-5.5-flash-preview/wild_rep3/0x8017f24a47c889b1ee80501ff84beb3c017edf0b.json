@@ -1,0 +1,25 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/wild_truth73/0x8017f24a47c889b1ee80501ff84beb3c017edf0b.sol",
+ "ts": "2026-12-23T15:28:39",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "denial_of_service",
+  "lines": [
+   285
+  ],
+  "reason": "remove 函数未正确校验节点存在性，当 id 为 0 时会将索引 root 置空，导致拒绝服务。"
+ },
+ "latency_s": 88.28,
+ "usage": {
+  "in": 7021,
+  "out": 26401
+ },
+ "cost_cny": 0.22525,
+ "peak_mult": 1.0
+}

@@ -1,0 +1,35 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/main/solidifi/reentrancy/buggy_49.sol",
+ "ts": "2026-12-13T20:45:14",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   11,
+   21,
+   29,
+   39,
+   49,
+   61,
+   78,
+   88,
+   98,
+   115,
+   138
+  ],
+  "reason": "多个函数先向 msg.sender 发送 Ether 后再更新余额或状态，缺少重入保护，可被重入攻击。"
+ },
+ "latency_s": 22.85,
+ "usage": {
+  "in": 1306,
+  "out": 6149
+ },
+ "cost_cny": 0.051804,
+ "peak_mult": 1.0
+}

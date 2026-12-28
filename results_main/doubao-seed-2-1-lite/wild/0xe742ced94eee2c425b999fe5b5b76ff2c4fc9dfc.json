@@ -1,0 +1,25 @@
+{
+ "model_key": "ark/doubao-seed-2-1-lite-260915",
+ "file": "data/wild_raw/0xe742ced94eee2c425b999fe5b5b76ff2c4fc9dfc.sol",
+ "ts": "2026-12-15T12:53:18",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "access control",
+  "lines": [
+   196
+  ],
+  "reason": "transferAnyERC20Token函数仅通过onlyOwner修饰符限制权限，owner可任意转走用户误转入合约的其他ERC20代币，存在中心化权限滥用风险。"
+ },
+ "latency_s": 2.16,
+ "usage": {
+  "in": 2074,
+  "out": 65
+ },
+ "cost_cny": null,
+ "peak_mult": 1.0
+}

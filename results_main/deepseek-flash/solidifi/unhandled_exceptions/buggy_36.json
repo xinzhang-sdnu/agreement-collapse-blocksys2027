@@ -1,0 +1,36 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/main/solidifi/unhandled_exceptions/buggy_36.sol",
+ "ts": "2026-12-13T22:07:10",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "unchecked_external_call",
+  "lines": [
+   11,
+   32,
+   59,
+   115,
+   201,
+   218,
+   235,
+   251,
+   267,
+   312,
+   406,
+   501
+  ],
+  "reason": "多个公开函数未做权限控制且忽略 send/call 返回值，任意用户可调用并将合约余额转给任意地址或零地址。"
+ },
+ "latency_s": 31.05,
+ "usage": {
+  "in": 4610,
+  "out": 9833
+ },
+ "cost_cny": 0.043942,
+ "peak_mult": 1.0
+}

@@ -1,0 +1,25 @@
+{
+ "model_key": "moonshot/kimi-k2.6-thinking",
+ "file": "data/main/curated/unchecked_low_level_calls/0x627fa62ccbb1c1b04ffaecd72a53e37fc0e17839.sol",
+ "ts": "2026-12-17T23:30:24",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "unchecked-low-level-calls",
+  "lines": [
+   44
+  ],
+  "reason": "token.call 的返回值未被检查，若外部调用失败则无法感知，可能导致 Holders 余额已清零但代币并未实际转出。"
+ },
+ "latency_s": 92.07,
+ "usage": {
+  "in": 526,
+  "out": 9401
+ },
+ "cost_cny": 0.257246,
+ "peak_mult": 1.0
+}

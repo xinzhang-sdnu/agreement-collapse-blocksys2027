@@ -1,0 +1,50 @@
+{
+ "model_key": "dashscope/qwen3.8-flash",
+ "file": "data/main/solidifi/tod/buggy_26.sol",
+ "ts": "2026-12-14T03:21:30",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "transaction-ordering-dependence",
+  "lines": [
+   68,
+   74,
+   82,
+   88,
+   96,
+   102,
+   110,
+   116,
+   124,
+   130,
+   182,
+   188,
+   197,
+   203,
+   280,
+   286,
+   297,
+   303,
+   384,
+   390,
+   425,
+   431,
+   472,
+   478,
+   488,
+   494
+  ],
+  "reason": "多个 getReward_TOD 函数将合约 ETH 转给可被 play_TOD 抢先修改的 winner，存在交易顺序依赖/抢跑漏洞。"
+ },
+ "latency_s": 96.16,
+ "usage": {
+  "in": 4364,
+  "out": 13598
+ },
+ "cost_cny": 0.040206,
+ "peak_mult": 1.0
+}

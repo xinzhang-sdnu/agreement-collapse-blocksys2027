@@ -1,0 +1,28 @@
+{
+ "model_key": "moonshot/kimi-k2.6",
+ "file": "data/wild_raw/0xd275b50f71badf4fa2f911e80e1e420730ab403e.sol",
+ "ts": "2026-12-15T12:06:06",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   261,
+   262,
+   286,
+   287
+  ],
+  "reason": "precrowdsale和crowdsale函数中先执行tokenReward.transfer向外部地址发送代币，再更新etherRaised和tokensSold状态变量，且使用call.value的transfer方式可能被重入攻击；更严重的是advisorSiphon中beneficiary.transfer和advisor.transfer可能在接收方为合约时触发重入，同时状态变量advisorCut更新在转账之后存在重入风险。"
+ },
+ "latency_s": 4.03,
+ "usage": {
+  "in": 2643,
+  "out": 119
+ },
+ "cost_cny": 0.020393,
+ "peak_mult": 1.0
+}

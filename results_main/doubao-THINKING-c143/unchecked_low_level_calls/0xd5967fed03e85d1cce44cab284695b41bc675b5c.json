@@ -1,0 +1,25 @@
+{
+ "model_key": "ark/doubao-seed-2-1-lite-THINKING",
+ "file": "data/main/curated/unchecked_low_level_calls/0xd5967fed03e85d1cce44cab284695b41bc675b5c.sol",
+ "ts": "2026-12-17T15:20:52",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "unchecked_low_level_call",
+  "lines": [
+   16
+  ],
+  "reason": "合约中对caddress的低级call调用未检查返回值，若transferFrom执行失败或目标合约不存在，函数仍会返回true，导致实际执行结果与返回状态不符。"
+ },
+ "latency_s": 17.29,
+ "usage": {
+  "in": 441,
+  "out": 1537
+ },
+ "cost_cny": 0.004503,
+ "peak_mult": 1.0
+}

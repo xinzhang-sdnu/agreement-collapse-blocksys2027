@@ -1,0 +1,26 @@
+{
+ "model_key": "ark/doubao-seed-2-1-lite-260915",
+ "file": "data/main/solidifi/timestamp_dependency/buggy_5.sol",
+ "ts": "2026-12-14T03:07:52",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "integer overflow",
+  "lines": [
+   332,
+   333
+  ],
+  "reason": "sell函数中amount * sellPrice未做溢出检查，可能导致整数溢出，使合约错误地向用户支付远高于预期的以太币，造成资金损失。"
+ },
+ "latency_s": 122.61,
+ "usage": {
+  "in": 4638,
+  "out": 67
+ },
+ "cost_cny": null,
+ "peak_mult": 1.0
+}

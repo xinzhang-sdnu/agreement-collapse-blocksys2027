@@ -1,0 +1,46 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/main/solidifi/tod/buggy_32.sol",
+ "ts": "2026-12-13T21:08:35",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "backdoor",
+  "lines": [
+   69,
+   77,
+   83,
+   91,
+   143,
+   151,
+   157,
+   165,
+   171,
+   179,
+   223,
+   231,
+   279,
+   287,
+   323,
+   331,
+   337,
+   345,
+   441,
+   449,
+   461,
+   469
+  ],
+  "reason": "合约被插入硬编码口令 'hello' 的 play_TOD/getReward_TOD 后门函数，任何人可设置 winner 并接收转入的 ETH。"
+ },
+ "latency_s": 38.57,
+ "usage": {
+  "in": 3738,
+  "out": 10691
+ },
+ "cost_cny": 0.046502,
+ "peak_mult": 1.0
+}

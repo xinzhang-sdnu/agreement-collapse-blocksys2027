@@ -1,0 +1,38 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/main/solidifi/unhandled_exceptions/buggy_18.sol",
+ "ts": "2026-12-14T10:58:10",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "unchecked_low_level_call",
+  "lines": [
+   63,
+   68,
+   80,
+   90,
+   93,
+   115,
+   132,
+   140,
+   152,
+   164,
+   215,
+   246,
+   264,
+   278
+  ],
+  "reason": "合约中大量新增函数对 send/call.value 等低级调用的返回值完全不检查（部分甚至在 1==1 等恒真条件分支中执行 send），转账失败也不会回滚，攻击者可利用失败调用静默吞掉 ETH 而不被察觉。"
+ },
+ "latency_s": 12.16,
+ "usage": {
+  "in": 5558,
+  "out": 3575
+ },
+ "cost_cny": 0.039716,
+ "peak_mult": 1.0
+}

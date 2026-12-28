@@ -1,0 +1,25 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/wild_truth73/0xbf051867fd87539d8bc1b32c45df99a4d00f8696.sol",
+ "ts": "2026-12-23T16:32:18",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "logic_error",
+  "lines": [
+   108
+  ],
+  "reason": "transferFrom 函数缺少 isRunning 修饰符，可在合约被 stop 暂停后仍绕过限制继续转账，使紧急暂停失效。"
+ },
+ "latency_s": 30.29,
+ "usage": {
+  "in": 1364,
+  "out": 8177
+ },
+ "cost_cny": 0.068144,
+ "peak_mult": 1.0
+}

@@ -1,0 +1,62 @@
+{
+ "model_key": "dashscope/qwen3.8-flash",
+ "file": "data/main/solidifi/overflow_underflow/buggy_45.sol",
+ "ts": "2026-12-13T21:09:46",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "integer_overflow_underflow",
+  "lines": [
+   11,
+   16,
+   21,
+   26,
+   32,
+   42,
+   48,
+   54,
+   80,
+   85,
+   91,
+   103,
+   104,
+   105,
+   113,
+   125,
+   135,
+   141,
+   153,
+   163,
+   203,
+   204,
+   205,
+   216,
+   227,
+   238,
+   239,
+   240,
+   254,
+   267,
+   296,
+   305,
+   306,
+   307,
+   320,
+   321,
+   322,
+   331
+  ],
+  "reason": "合约在 Solidity 0.5.11 下多处使用未检查的 uint/uint8 加减运算，存在整数溢出和下溢风险。"
+ },
+ "latency_s": 109.03,
+ "usage": {
+  "in": 3188,
+  "out": 12228
+ },
+ "cost_cny": 0.035566,
+ "peak_mult": 1.0
+}

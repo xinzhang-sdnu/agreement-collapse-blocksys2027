@@ -1,0 +1,28 @@
+{
+ "model_key": "moonshot/kimi-k2.6",
+ "file": "data/main/clean_v3/MultisigPayout.sol",
+ "ts": "2026-12-14T13:50:10",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   82,
+   83,
+   84,
+   85
+  ],
+  "reason": "execute函数在将pendingAmount置0之前先通过call转账，虽然beneficiary是immutable且在构造函数中设置，但由于call会执行目标地址的fallback/receive函数，如果beneficiary是恶意合约，可以在重入时利用pendingAmount仍为原始值的状态进行攻击；更严重的漏洞是execute函数在转账后才将pendingAmount置0，且没有重置approvals和approved状态，如果beneficiary重入调用cancel或再次execute，可能导致重复支付或状态混乱。"
+ },
+ "latency_s": 5.01,
+ "usage": {
+  "in": 632,
+  "out": 136
+ },
+ "cost_cny": 0.00778,
+ "peak_mult": 1.0
+}

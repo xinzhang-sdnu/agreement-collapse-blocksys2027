@@ -1,0 +1,29 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/wild_raw/0xc6e9292aca1d29808817f189101d718f965155d7.sol",
+ "ts": "2026-12-15T11:52:06",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "denial_of_service",
+  "lines": [
+   80,
+   81,
+   82,
+   83,
+   84
+  ],
+  "reason": "multisend 循环仅在 transfer 返回 true 时自增索引，若代币转账返回 false（如黑名单/余额不足）则 i 永不递增，导致无限循环耗尽 gas 造成拒绝服务，且未校验 values 与 dests 长度一致。"
+ },
+ "latency_s": 4.11,
+ "usage": {
+  "in": 631,
+  "out": 1150
+ },
+ "cost_cny": 0.010462,
+ "peak_mult": 2.0
+}

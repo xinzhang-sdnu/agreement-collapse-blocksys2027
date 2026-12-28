@@ -1,0 +1,26 @@
+{
+ "model_key": "ark/doubao-seed-2-1-lite-THINKING",
+ "file": "data/main/curated/reentrancy/0x7541b76cb60f4c60af330c208b0623b7f54bf615.sol",
+ "ts": "2026-12-17T14:00:01",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   29,
+   31
+  ],
+  "reason": "Collect函数先通过call向用户发起外部转账，转账成功后才扣减用户账户余额，违反检查-生效-交互原则，攻击者可在转账回调中重入该函数，在余额未更新的情况下重复提取资金。"
+ },
+ "latency_s": 17.75,
+ "usage": {
+  "in": 730,
+  "out": 1369
+ },
+ "cost_cny": 0.00428,
+ "peak_mult": 1.0
+}

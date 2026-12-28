@@ -1,0 +1,34 @@
+{
+ "model_key": "zhipu/glm-5.3-flash",
+ "file": "data/main/solidifi_small/tx_origin__buggy_46.sol",
+ "ts": "2026-12-14T09:36:53",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "tx.origin",
+  "lines": [
+   20,
+   47,
+   48,
+   73,
+   89,
+   103,
+   104,
+   127,
+   128,
+   150
+  ],
+  "reason": "多个函数使用 tx.origin 进行身份校验，易受钓鱼攻击，且 transferTo/sendto 类函数可将合约资金转出到任意地址。"
+ },
+ "latency_s": 31.45,
+ "usage": {
+  "in": 1376,
+  "out": 2600
+ },
+ "cost_cny": 0.008381,
+ "peak_mult": 1.0
+}

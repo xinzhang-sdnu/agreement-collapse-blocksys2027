@@ -1,0 +1,26 @@
+{
+ "model_key": "ark/doubao-seed-2-1-lite-260915",
+ "file": "data/main/solidifi/tod/buggy_3.sol",
+ "ts": "2026-12-14T04:11:32",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "integer overflow",
+  "lines": [
+   309,
+   310
+  ],
+  "reason": "transferFrom函数中先增加接收方余额再减少发送方余额，未检查发送方余额是否充足，可通过整数溢出伪造代币余额。"
+ },
+ "latency_s": 1.77,
+ "usage": {
+  "in": 4108,
+  "out": 63
+ },
+ "cost_cny": null,
+ "peak_mult": 1.0
+}

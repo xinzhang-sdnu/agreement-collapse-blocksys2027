@@ -1,0 +1,27 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/wild_raw/0xfc5ecc864a5f3ebbc0d63f4c4a968cab99a6c580.sol",
+ "ts": "2026-12-15T13:10:55",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "logic error",
+  "lines": [
+   320,
+   321,
+   322
+  ],
+  "reason": "Crowdsale构造函数只判断了_minimumFundingGoal却从未赋值给minimumFundingGoal，导致最低融资目标恒为0，众筹结束后永远判定成功、Failure/Refunding状态无法进入，投资者退款保障机制彻底失效"
+ },
+ "latency_s": 36.83,
+ "usage": {
+  "in": 7107,
+  "out": 8671
+ },
+ "cost_cny": 0.083582,
+ "peak_mult": 1.0
+}

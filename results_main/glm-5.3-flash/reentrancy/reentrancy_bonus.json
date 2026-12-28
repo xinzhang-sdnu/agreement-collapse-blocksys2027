@@ -1,0 +1,25 @@
+{
+ "model_key": "zhipu/glm-5.3-flash",
+ "file": "data/main/curated/reentrancy/reentrancy_bonus.sol",
+ "ts": "2026-12-12T11:06:39",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   28
+  ],
+  "reason": "getFirstWithdrawalBonus 在外部调用 withdrawReward（内部通过 recipient.call 发送以太坊）之后才设置 claimedBonus 标志，攻击者可在回调中重入多次领取奖励。"
+ },
+ "latency_s": 8.93,
+ "usage": {
+  "in": 348,
+  "out": 596
+ },
+ "cost_cny": 0.001947,
+ "peak_mult": 1.0
+}

@@ -1,0 +1,23 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/wild_truth73/0x5cdd8211f6c6148e5fb8299f757985b4907fc85f.sol",
+ "ts": "2026-12-23T15:36:15",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": false,
+  "type": null,
+  "lines": [],
+  "reason": "该合约为标准 OpenZeppelin 众筹/代币模板（GameFlip FLIP），使用 SafeMath 做算术、状态在外部调用前更新、forwardFunds 用 transfer（2300 气体）防重入，未发现可利用的重入、溢出或访问控制漏洞。"
+ },
+ "latency_s": 30.21,
+ "usage": {
+  "in": 5498,
+  "out": 2765
+ },
+ "cost_cny": 0.033116,
+ "peak_mult": 2.0
+}

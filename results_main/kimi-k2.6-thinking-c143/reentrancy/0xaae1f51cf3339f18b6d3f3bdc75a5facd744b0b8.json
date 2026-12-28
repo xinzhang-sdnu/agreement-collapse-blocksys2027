@@ -1,0 +1,25 @@
+{
+ "model_key": "moonshot/kimi-k2.6-thinking",
+ "file": "data/main/curated/reentrancy/0xaae1f51cf3339f18b6d3f3bdc75a5facd744b0b8.sol",
+ "ts": "2026-12-17T14:06:26",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   54
+  ],
+  "reason": "Collect函数中先通过msg.sender.call.value()向外部地址转账，随后才减少balances余额，违反checks-effects-interactions原则，可被攻击者重入重复提取资金"
+ },
+ "latency_s": 48.0,
+ "usage": {
+  "in": 499,
+  "out": 3850
+ },
+ "cost_cny": 0.107193,
+ "peak_mult": 1.0
+}

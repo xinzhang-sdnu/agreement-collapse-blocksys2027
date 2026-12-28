@@ -1,0 +1,25 @@
+{
+ "model_key": "moonshot/kimi-k2.6",
+ "file": "data/main/curated/access_control/wallet_02_refund_nosub.sol",
+ "ts": "2026-12-12T11:08:05",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "access control",
+  "lines": [
+   36
+  ],
+  "reason": "refund函数在转账后未将用户余额清零，导致攻击者可重复调用refund()来耗尽合约资金"
+ },
+ "latency_s": 2.34,
+ "usage": {
+  "in": 369,
+  "out": 51
+ },
+ "cost_cny": 0.003776,
+ "peak_mult": 1.0
+}

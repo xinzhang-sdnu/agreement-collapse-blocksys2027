@@ -1,0 +1,23 @@
+{
+ "model_key": "moonshot/kimi-k2.6",
+ "file": "data/main/clean/TimeLockVault.sol",
+ "ts": "2026-12-13T17:24:12",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": false,
+  "type": null,
+  "lines": [],
+  "reason": "该合约逻辑简单且安全，owner和unlockBlock均为immutable不可变，withdraw函数正确检查了调用者权限和时间锁条件，使用call发送ETH后检查了返回值，不存在重入、权限绕过、时间操纵等常见漏洞。"
+ },
+ "latency_s": 2.62,
+ "usage": {
+  "in": 221,
+  "out": 71
+ },
+ "cost_cny": 0.003354,
+ "peak_mult": 1.0
+}

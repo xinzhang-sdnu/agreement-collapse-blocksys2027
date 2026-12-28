@@ -1,0 +1,26 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/wild_truth73/0x7777777189c4e413bbe6ea9df6c2b4f34f53cdd3.sol",
+ "ts": "2026-12-23T15:50:03",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "incorrect_calculation",
+  "lines": [
+   450,
+   454
+  ],
+  "reason": "distribute 使用参与者当前 ETH 余额而非众筹出资额计算代币，参与者可在分发前转入 ETH 抬高余额以领取更多代币。"
+ },
+ "latency_s": 105.12,
+ "usage": {
+  "in": 3619,
+  "out": 11046
+ },
+ "cost_cny": 0.095606,
+ "peak_mult": 2.0
+}

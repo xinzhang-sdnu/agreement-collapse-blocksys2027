@@ -1,0 +1,28 @@
+{
+ "model_key": "ark/doubao-seed-2-1-lite-THINKING",
+ "file": "data/main/curated/unchecked_low_level_calls/0x89c1b3807d4c67df034fffb62f3509561218d30b.sol",
+ "ts": "2026-12-17T15:00:44",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "unchecked_low_level_calls",
+  "lines": [
+   162,
+   175,
+   180,
+   192
+  ],
+  "reason": "deliver函数中多处低级调用未检查返回值，若调用失败会导致资金滞留、请求状态异常，且无法触发交易回滚"
+ },
+ "latency_s": 22.16,
+ "usage": {
+  "in": 2596,
+  "out": 1680
+ },
+ "cost_cny": 0.006613,
+ "peak_mult": 1.0
+}

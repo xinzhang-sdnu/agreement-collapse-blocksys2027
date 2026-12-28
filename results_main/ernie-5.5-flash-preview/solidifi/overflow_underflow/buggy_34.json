@@ -1,0 +1,33 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/main/solidifi/overflow_underflow/buggy_34.sol",
+ "ts": "2026-12-13T17:26:14",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "integer_overflow",
+  "lines": [
+   17,
+   27,
+   28,
+   29,
+   44,
+   153,
+   176,
+   177,
+   178
+  ],
+  "reason": "多处使用未检查的 uint/uint8 加减导致整数下溢或溢出，可绕过余额和锁定时间检查。"
+ },
+ "latency_s": 39.49,
+ "usage": {
+  "in": 5875,
+  "out": 11747
+ },
+ "cost_cny": 0.105726,
+ "peak_mult": 1.0
+}

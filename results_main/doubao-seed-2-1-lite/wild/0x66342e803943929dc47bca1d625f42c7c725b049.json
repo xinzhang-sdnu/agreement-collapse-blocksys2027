@@ -1,0 +1,26 @@
+{
+ "model_key": "ark/doubao-seed-2-1-lite-260915",
+ "file": "data/wild_raw/0x66342e803943929dc47bca1d625f42c7c725b049.sol",
+ "ts": "2026-12-15T12:21:47",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "integer overflow",
+  "lines": [
+   15,
+   50
+  ],
+  "reason": "构造函数中计算随机数时对空数组取模会触发整数下溢，导致合约部署失败"
+ },
+ "latency_s": 2.47,
+ "usage": {
+  "in": 928,
+  "out": 52
+ },
+ "cost_cny": null,
+ "peak_mult": 1.0
+}

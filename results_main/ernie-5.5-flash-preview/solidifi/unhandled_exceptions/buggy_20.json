@@ -1,0 +1,55 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/main/solidifi/unhandled_exceptions/buggy_20.sol",
+ "ts": "2026-12-14T10:59:28",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "unchecked external call",
+  "lines": [
+   35,
+   46,
+   57,
+   70,
+   82,
+   87,
+   102,
+   137,
+   154,
+   181,
+   186,
+   191,
+   194,
+   205,
+   213,
+   217,
+   244,
+   250,
+   257,
+   266,
+   284,
+   296,
+   317,
+   337,
+   356,
+   394,
+   409,
+   415,
+   426,
+   441,
+   456
+  ],
+  "reason": "大量 send/call 转账未检查返回值（部分还忽略 revert 或先发钱后置状态），转账失败时静默成功，导致资金丢失与状态不一致。"
+ },
+ "latency_s": 17.04,
+ "usage": {
+  "in": 3615,
+  "out": 5054
+ },
+ "cost_cny": 0.047662,
+ "peak_mult": 1.0
+}

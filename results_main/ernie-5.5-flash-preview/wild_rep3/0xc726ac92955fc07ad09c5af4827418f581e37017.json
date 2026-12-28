@@ -1,0 +1,25 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/wild_truth73/0xc726ac92955fc07ad09c5af4827418f581e37017.sol",
+ "ts": "2026-12-23T15:49:33",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   75
+  ],
+  "reason": "checkDate() 在重置状态前通过 leader.send(this.balance) 向外部地址转账，未更新状态且send失败无回退，攻击者作为leader可在回滚中重入合约"
+ },
+ "latency_s": 19.38,
+ "usage": {
+  "in": 1267,
+  "out": 5102
+ },
+ "cost_cny": 0.04335,
+ "peak_mult": 1.0
+}

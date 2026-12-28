@@ -1,0 +1,26 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/main/curated/time_manipulation/lottopollo.sol",
+ "ts": "2026-12-12T09:42:30",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "timestamp_dependence",
+  "lines": [
+   13,
+   27
+  ],
+  "reason": "合约使用 block.timestamp 作为随机数并依赖 now 判断支付条件，可被矿工通过操纵区块时间戳影响。"
+ },
+ "latency_s": 3.1,
+ "usage": {
+  "in": 376,
+  "out": 615
+ },
+ "cost_cny": 0.002836,
+ "peak_mult": 1.0
+}

@@ -1,0 +1,46 @@
+{
+ "model_key": "dashscope/qwen3.8-flash",
+ "file": "data/main/solidifi/unhandled_exceptions/buggy_14.sol",
+ "ts": "2026-12-14T09:20:12",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "unchecked_send",
+  "lines": [
+   74,
+   79,
+   91,
+   101,
+   112,
+   125,
+   134,
+   143,
+   153,
+   168,
+   176,
+   185,
+   197,
+   213,
+   226,
+   239,
+   252,
+   262,
+   272,
+   286,
+   293,
+   306
+  ],
+  "reason": "合约多处使用 send/call 发送 ETH 但未检查或正确处理返回值，可能导致转账失败而状态不一致或资金损失。"
+ },
+ "latency_s": 74.28,
+ "usage": {
+  "in": 2735,
+  "out": 9368
+ },
+ "cost_cny": 0.027482,
+ "peak_mult": 1.0
+}

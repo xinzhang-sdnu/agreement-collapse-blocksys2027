@@ -1,0 +1,23 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/wild_truth73/0xbdc9122bc38cad9fa2443843bee9901536ef6a96.sol",
+ "ts": "2026-12-23T16:17:35",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": false,
+  "type": null,
+  "lines": [],
+  "reason": "合约全面使用SafeMath防溢出，approve用非零-非零拒绝缓解竞态，transfer/transferFrom有onlyPayloadSize防短地址攻击，withdraw用transfer且状态无变化不构成重入，getTokens用onlyWhitelist与minReq门槛控制且各调用方均补充检查distributionFinished（distr中return后的死代码无实际可利用影响），未发现可利用的安全漏洞。"
+ },
+ "latency_s": 107.62,
+ "usage": {
+  "in": 2331,
+  "out": 10929
+ },
+ "cost_cny": 0.092094,
+ "peak_mult": 2.0
+}

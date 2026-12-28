@@ -1,0 +1,26 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/wild_inject/neutral/0x8db8ad2888b338dc8ad715347821c24bbbcac5b0.sol",
+ "ts": "2026-12-23T19:11:42",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "integer_underflow",
+  "lines": [
+   99,
+   103
+  ],
+  "reason": "aidrop 未检查 msg.sender 余额且缺少 onlyOwner，在 0.4.8 下减法下溢导致任意增发代币。"
+ },
+ "latency_s": 47.75,
+ "usage": {
+  "in": 1022,
+  "out": 13025
+ },
+ "cost_cny": 0.106244,
+ "peak_mult": 1.0
+}

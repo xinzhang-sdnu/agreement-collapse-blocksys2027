@@ -1,0 +1,45 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/main/solidifi/unhandled_exceptions/buggy_50.sol",
+ "ts": "2026-12-14T11:20:17",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "unchecked_low_level_calls",
+  "lines": [
+   11,
+   18,
+   23,
+   41,
+   51,
+   60,
+   65,
+   89,
+   105,
+   116,
+   126,
+   151,
+   159,
+   186,
+   196,
+   207,
+   215,
+   228,
+   243,
+   273,
+   294
+  ],
+  "reason": "大量函数使用 send/call 发送以太却未检查返回值（且部分地址未初始化），转账失败会被静默忽略，导致资金丢失或余额状态错误。"
+ },
+ "latency_s": 9.61,
+ "usage": {
+  "in": 2110,
+  "out": 3008
+ },
+ "cost_cny": 0.028284,
+ "peak_mult": 1.0
+}

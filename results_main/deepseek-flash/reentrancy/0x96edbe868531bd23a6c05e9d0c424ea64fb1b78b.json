@@ -1,0 +1,26 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/main/curated/reentrancy/0x96edbe868531bd23a6c05e9d0c424ea64fb1b78b.sol",
+ "ts": "2026-12-12T09:41:14",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   63,
+   65
+  ],
+  "reason": "Collect 在扣减余额前通过 call.value 向用户转账，攻击者可利用回退函数重入并重复提取资金。"
+ },
+ "latency_s": 3.16,
+ "usage": {
+  "in": 636,
+  "out": 877
+ },
+ "cost_cny": 0.004144,
+ "peak_mult": 1.0
+}

@@ -1,0 +1,29 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/main/solidifi/overflow_underflow/buggy_29.sol",
+ "ts": "2026-12-13T17:24:10",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "integer overflow/underflow",
+  "lines": [
+   19,
+   27,
+   33,
+   34,
+   35
+  ],
+  "reason": "多处 uint8/uint 运算未用 SafeMath 直接相减或相加导致下溢/上溢，且 require(balance - _value >= 0) 对无符号数恒为真无法防护"
+ },
+ "latency_s": 5.89,
+ "usage": {
+  "in": 3539,
+  "out": 1418
+ },
+ "cost_cny": 0.018422,
+ "peak_mult": 1.0
+}

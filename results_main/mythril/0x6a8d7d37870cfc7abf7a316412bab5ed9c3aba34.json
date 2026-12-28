@@ -1,0 +1,49 @@
+{
+ "contract": "0x6a8d7d37870cfc7abf7a316412bab5ed9c3aba34",
+ "solc": "0.4.26",
+ "state": "ok",
+ "issues": [
+  {
+   "severity": "Medium",
+   "title": "Exception State",
+   "swc-id": "110",
+   "function": "transfer(address,uint256)",
+   "lineno": 61
+  },
+  {
+   "severity": "Low",
+   "title": "State access after external call",
+   "swc-id": "107",
+   "function": "destroy()",
+   "lineno": 416
+  },
+  {
+   "severity": "Medium",
+   "title": "Exception State",
+   "swc-id": "110",
+   "function": "transfer(address,uint256)",
+   "lineno": 61
+  },
+  {
+   "severity": "Low",
+   "title": "Dependence on predictable environment variable",
+   "swc-id": "120",
+   "function": "refundGameAfterLongInactivity()",
+   "lineno": 397
+  },
+  {
+   "severity": "Low",
+   "title": "Dependence on predictable environment variable",
+   "swc-id": "120",
+   "function": "refundGameAfterLongInactivity()",
+   "lineno": 22
+  },
+  {
+   "severity": "Medium",
+   "title": "Exception State",
+   "swc-id": "110",
+   "function": "transfer(address,uint256)",
+   "lineno": 61
+  }
+ ]
+}

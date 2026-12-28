@@ -1,0 +1,33 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/wild_truth73/0x5fe5b7546d1628f7348b023a0393de1fc825a4fd.sol",
+ "ts": "2026-12-23T15:21:57",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "predictable_randomness",
+  "lines": [
+   22,
+   126,
+   127,
+   128,
+   129,
+   130,
+   131,
+   133,
+   134
+  ],
+  "reason": "随机数由 block.number、block.difficulty、block.timestamp、block.gaslimit 和可读取的 privSeed 决定，矿工或攻击者可预测或操纵结果并获利。"
+ },
+ "latency_s": 34.07,
+ "usage": {
+  "in": 1229,
+  "out": 9671
+ },
+ "cost_cny": 0.079826,
+ "peak_mult": 1.0
+}

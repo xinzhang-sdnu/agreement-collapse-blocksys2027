@@ -1,0 +1,29 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/wild_truth73/0x48f7e7c9814f4de7f01dd32174c0ec839a8d8d3e.sol",
+ "ts": "2026-12-23T15:29:49",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   135,
+   138,
+   144,
+   148,
+   149
+  ],
+  "reason": "sendReward在向外转账/调用forwarder之后才清零voters的fullVotes与weightedVotes，且无重入锁，外部调用期间状态未更新，存在重入重复领取奖励的风险。"
+ },
+ "latency_s": 99.16,
+ "usage": {
+  "in": 1983,
+  "out": 16925
+ },
+ "cost_cny": 0.139366,
+ "peak_mult": 2.0
+}

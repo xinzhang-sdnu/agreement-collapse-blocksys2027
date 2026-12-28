@@ -1,0 +1,27 @@
+{
+ "model_key": "ark/doubao-seed-2-1-lite-260915",
+ "file": "data/main/curated/arithmetic/tokensalechallenge.sol",
+ "ts": "2026-12-12T11:02:58",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "integer overflow",
+  "lines": [
+   23,
+   25,
+   33
+  ],
+  "reason": "合约使用Solidity 0.4.21版本，未开启溢出检查，buy函数中numTokens * PRICE_PER_TOKEN存在整数溢出风险，攻击者可构造超大numTokens使乘积溢出为等于msg.value的小值，以极低成本购买大量代币，后续通过sell函数转出合约余额获利。"
+ },
+ "latency_s": 2.7,
+ "usage": {
+  "in": 584,
+  "out": 100
+ },
+ "cost_cny": null,
+ "peak_mult": 1.0
+}

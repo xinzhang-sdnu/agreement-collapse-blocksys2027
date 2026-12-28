@@ -1,0 +1,29 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/wild_raw/0xb17694da33c2ac8b911850d823b32087a61bc9d2.sol",
+ "ts": "2026-12-15T10:50:09",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "integer_overflow",
+  "lines": [
+   85,
+   88,
+   89,
+   90,
+   192
+  ],
+  "reason": "mintToken 只对 totalSupply + mintedAmount 做溢出判断，随后 mintedAmount * multiplier 的乘法以及 balance、totalSupply 的加法都未用 SafeMath 保护；回调函数里的 amountRaised 加法也是 unchecked，可能发生整数溢出，导致代币数量被错误放大或归零。"
+ },
+ "latency_s": 11.11,
+ "usage": {
+  "in": 2181,
+  "out": 3531
+ },
+ "cost_cny": 0.03261,
+ "peak_mult": 2.0
+}

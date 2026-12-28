@@ -1,0 +1,26 @@
+{
+ "model_key": "ark/doubao-seed-2-1-lite-260915",
+ "file": "data/wild_raw/0x0dd88f1d1cbc9bcdda5ddd9e9fc86e8183f8f3b9.sol",
+ "ts": "2026-12-15T12:02:38",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "unchecked_return",
+  "lines": [
+   353,
+   355
+  ],
+  "reason": "withdrawForeignTokens函数未检查ForeignToken.transfer的返回值，若转账失败会静默丢失代币。"
+ },
+ "latency_s": 1.98,
+ "usage": {
+  "in": 3219,
+  "out": 55
+ },
+ "cost_cny": null,
+ "peak_mult": 1.0
+}

@@ -1,0 +1,58 @@
+{
+ "model_key": "zhipu/glm-5.3-flash",
+ "file": "data/main/solidifi_small/tx_origin__buggy_2.sol",
+ "ts": "2026-12-14T10:25:14",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "tx_origin",
+  "lines": [
+   9,
+   10,
+   14,
+   15,
+   19,
+   20,
+   25,
+   26,
+   30,
+   31,
+   35,
+   36,
+   40,
+   44,
+   48,
+   49,
+   53,
+   59,
+   60,
+   85,
+   86,
+   110,
+   111,
+   138,
+   139,
+   150,
+   160,
+   161,
+   174,
+   183,
+   184,
+   194,
+   202,
+   203
+  ],
+  "reason": "多个函数使用 tx.origin 做身份验证并允许转出合约资金，易受钓鱼攻击，诱导合约所有者签名交易即可窃取资金。"
+ },
+ "latency_s": 59.72,
+ "usage": {
+  "in": 1813,
+  "out": 4586
+ },
+ "cost_cny": 0.014291,
+ "peak_mult": 1.0
+}

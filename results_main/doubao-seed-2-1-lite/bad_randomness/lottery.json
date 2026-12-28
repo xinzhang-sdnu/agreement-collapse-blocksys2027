@@ -1,0 +1,26 @@
+{
+ "model_key": "ark/doubao-seed-2-1-lite-260915",
+ "file": "data/main/curated/bad_randomness/lottery.sol",
+ "ts": "2026-12-12T11:03:08",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "bad randomness",
+  "lines": [
+   38,
+   42
+  ],
+  "reason": "合约使用公开可预测的block.number作为随机数来源，攻击者可通过控制区块高度精准判断中奖结果，存在随机数可预测漏洞。"
+ },
+ "latency_s": 2.34,
+ "usage": {
+  "in": 793,
+  "out": 62
+ },
+ "cost_cny": null,
+ "peak_mult": 1.0
+}

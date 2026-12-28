@@ -1,0 +1,21 @@
+{
+ "contract": "0xb4a0174cff53c7a08a2bc0267a9c7c082a83a5b4",
+ "solc": "0.4.24",
+ "state": "ok",
+ "issues": [
+  {
+   "severity": "Low",
+   "title": "External Call To User-Supplied Address",
+   "swc-id": "107",
+   "function": "approveAndCall(address,uint256,bytes)",
+   "lineno": 204
+  },
+  {
+   "severity": "Low",
+   "title": "External Call To User-Supplied Address",
+   "swc-id": "107",
+   "function": "transferAnyERC20Token(address,uint256)",
+   "lineno": 221
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "model_key": "moonshot/kimi-k2.6",
+ "file": "data/main/curated/time_manipulation/timed_crowdsale.sol",
+ "ts": "2026-12-13T15:07:31",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "timestamp dependence",
+  "lines": [
+   13
+  ],
+  "reason": "合约依赖block.timestamp进行关键业务逻辑判断，矿工可以操纵区块时间戳约15秒，可能导致预售时间被操控。"
+ },
+ "latency_s": 1.67,
+ "usage": {
+  "in": 213,
+  "out": 53
+ },
+ "cost_cny": 0.002815,
+ "peak_mult": 1.0
+}

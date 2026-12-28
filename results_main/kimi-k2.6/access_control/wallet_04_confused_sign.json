@@ -1,0 +1,25 @@
+{
+ "model_key": "moonshot/kimi-k2.6",
+ "file": "data/main/curated/access_control/wallet_04_confused_sign.sol",
+ "ts": "2026-12-12T11:08:11",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "access control",
+  "lines": [
+   30
+  ],
+  "reason": "withdraw函数中使用了错误的比较运算符>=，导致当amount大于用户余额时也能通过检查，允许任意用户提取超额甚至全部合约资金"
+ },
+ "latency_s": 114.96,
+ "usage": {
+  "in": 342,
+  "out": 56
+ },
+ "cost_cny": 0.003735,
+ "peak_mult": 1.0
+}

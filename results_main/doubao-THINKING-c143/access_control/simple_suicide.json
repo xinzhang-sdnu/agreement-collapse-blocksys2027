@@ -1,0 +1,26 @@
+{
+ "model_key": "ark/doubao-seed-2-1-lite-THINKING",
+ "file": "data/main/curated/access_control/simple_suicide.sol",
+ "ts": "2026-12-17T13:26:09",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "access_control",
+  "lines": [
+   12,
+   13
+  ],
+  "reason": "合约中的sudicideAnyone函数未设置任何访问权限控制，任意地址均可调用该函数触发selfdestruct销毁合约，将合约内的资产转至调用者，造成资产损失。"
+ },
+ "latency_s": 18.01,
+ "usage": {
+  "in": 391,
+  "out": 1417
+ },
+ "cost_cny": 0.004139,
+ "peak_mult": 1.0
+}

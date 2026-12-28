@@ -1,0 +1,32 @@
+{
+ "model_key": "zhipu/glm-5.3-flash",
+ "file": "data/main/solidifi_small/overflow_underflow__buggy_10.sol",
+ "ts": "2026-12-14T09:24:52",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "integer overflow",
+  "lines": [
+   10,
+   15,
+   26,
+   32,
+   50,
+   62,
+   72,
+   85
+  ],
+  "reason": "编译器版本低于0.8且无算术溢出保护，increaseLockTime 中 lockTime 累加可整数溢出回绕从而绕过 withdraw 的时间锁检查，另有多处注入的整数上溢/下溢运算。"
+ },
+ "latency_s": 76.59,
+ "usage": {
+  "in": 895,
+  "out": 5519
+ },
+ "cost_cny": 0.016169,
+ "peak_mult": 1.0
+}

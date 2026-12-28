@@ -1,0 +1,26 @@
+{
+ "model_key": "moonshot/kimi-k2.6",
+ "file": "data/main/curated/denial_of_service/dos_simple.sol",
+ "ts": "2026-12-12T11:22:14",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "dos",
+  "lines": [
+   17,
+   18
+  ],
+  "reason": "循环中大量写入storage导致gas消耗过高，可能超过区块gas限制造成拒绝服务，且数组长度无严格上限控制。"
+ },
+ "latency_s": 52.36,
+ "usage": {
+  "in": 242,
+  "out": 55
+ },
+ "cost_cny": 0.003058,
+ "peak_mult": 1.0
+}

@@ -1,0 +1,23 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/wild_inject/owner_only/0x7777777189c4e413bbe6ea9df6c2b4f34f53cdd3.sol",
+ "ts": "2026-12-23T19:28:35",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": false,
+  "type": null,
+  "lines": [],
+  "reason": "所有状态变更函数（mint、finishMinting、pause/unpause、destroy、distribute）均受 onlyOwner 或 onlyMintMasterOrOwner 保护，转账基于 SafeMath 且有零地址校验，distribute 中对 crowdsale 的调用均为只读查询且合约地址在构造时由 owner 设定，不存在外部可利用的重入或访问控制漏洞。"
+ },
+ "latency_s": 9.73,
+ "usage": {
+  "in": 3657,
+  "out": 2050
+ },
+ "cost_cny": 0.011857,
+ "peak_mult": 1.0
+}

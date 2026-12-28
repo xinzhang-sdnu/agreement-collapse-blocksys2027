@@ -1,0 +1,27 @@
+{
+ "model_key": "moonshot/kimi-k2.6",
+ "file": "data/main/curated/arithmetic/tokensalechallenge.sol",
+ "ts": "2026-12-12T11:17:13",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "integer_overflow",
+  "lines": [
+   23,
+   25,
+   33
+  ],
+  "reason": "buy函数中numTokens * PRICE_PER_TOKEN存在整数溢出，攻击者可传入极大numTokens使乘积恰好等于较小msg.value，从而免费获取大量代币；sell函数中numTokens * PRICE_PER_TOKEN同样溢出可导致超额转账"
+ },
+ "latency_s": 53.87,
+ "usage": {
+  "in": 353,
+  "out": 79
+ },
+ "cost_cny": 0.004428,
+ "peak_mult": 1.0
+}

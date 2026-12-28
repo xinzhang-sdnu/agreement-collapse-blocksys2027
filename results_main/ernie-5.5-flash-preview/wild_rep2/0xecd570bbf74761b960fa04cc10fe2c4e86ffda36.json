@@ -1,0 +1,26 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/wild_truth73/0xecd570bbf74761b960fa04cc10fe2c4e86ffda36.sol",
+ "ts": "2026-12-23T16:40:58",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "race_condition",
+  "lines": [
+   160,
+   164
+  ],
+  "reason": "approve函数直接覆盖当前授权额度且未先归零，存在ERC20经典的授权竞态（双重花费/front-running）风险"
+ },
+ "latency_s": 26.97,
+ "usage": {
+  "in": 4039,
+  "out": 8413
+ },
+ "cost_cny": 0.075382,
+ "peak_mult": 1.0
+}

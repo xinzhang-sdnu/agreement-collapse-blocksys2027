@@ -1,0 +1,27 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/wild_truth73/0x6a8d7d37870cfc7abf7a316412bab5ed9c3aba34.sol",
+ "ts": "2026-12-23T15:22:31",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "bad randomness",
+  "lines": [
+   353,
+   357,
+   359
+  ],
+  "reason": "使用 blockhash 作为随机数来源，矿工或用户可预测并操纵开奖结果。"
+ },
+ "latency_s": 109.77,
+ "usage": {
+  "in": 3470,
+  "out": 29071
+ },
+ "cost_cny": 0.239508,
+ "peak_mult": 1.0
+}

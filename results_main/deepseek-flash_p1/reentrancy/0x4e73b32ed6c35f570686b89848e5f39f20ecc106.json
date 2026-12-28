@@ -1,0 +1,26 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/main/curated/reentrancy/0x4e73b32ed6c35f570686b89848e5f39f20ecc106.sol",
+ "ts": "2026-12-12T09:40:42",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   54,
+   56
+  ],
+  "reason": "Collect 中先通过 call.value 向 msg.sender 转账，之后才扣减余额，攻击者可在 fallback 中重入并重复提款。"
+ },
+ "latency_s": 3.07,
+ "usage": {
+  "in": 570,
+  "out": 792
+ },
+ "cost_cny": 0.003738,
+ "peak_mult": 1.0
+}

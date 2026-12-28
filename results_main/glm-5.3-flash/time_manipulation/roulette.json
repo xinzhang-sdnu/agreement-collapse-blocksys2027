@@ -1,0 +1,26 @@
+{
+ "model_key": "zhipu/glm-5.3-flash",
+ "file": "data/main/curated/time_manipulation/roulette.sol",
+ "ts": "2026-12-12T11:10:15",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "time manipulation",
+  "lines": [
+   18,
+   20
+  ],
+  "reason": "合约依赖区块时间戳 now 来判定中奖（now % 15 == 0），矿工可操纵时间戳使自己赢得全部合约余额。"
+ },
+ "latency_s": 10.24,
+ "usage": {
+  "in": 283,
+  "out": 764
+ },
+ "cost_cny": 0.002366,
+ "peak_mult": 1.0
+}

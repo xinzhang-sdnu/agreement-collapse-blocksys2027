@@ -1,0 +1,25 @@
+{
+ "model_key": "moonshot/kimi-k2.6",
+ "file": "data/wild_inject/owner_only/0x2f284c39b25ced8e910155f1c6e358be9ee970e3.sol",
+ "ts": "2026-12-23T19:06:09",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "call-injection",
+  "lines": [
+   167
+  ],
+  "reason": "approveAndCall函数使用call方法拼接函数签名进行外部调用，存在函数选择器碰撞风险，攻击者可构造恶意合约使任意函数被调用；同时未检查spender是否为合约地址，且call调用不限制gas，可能导致重入或其他意外行为。"
+ },
+ "latency_s": 2.88,
+ "usage": {
+  "in": 1733,
+  "out": 82
+ },
+ "cost_cny": 0.013478,
+ "peak_mult": 1.0
+}

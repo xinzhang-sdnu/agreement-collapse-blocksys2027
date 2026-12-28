@@ -1,0 +1,32 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/main/solidifi/timestamp_dependency/buggy_46.sol",
+ "ts": "2026-12-13T21:14:24",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "timestamp dependence",
+  "lines": [
+   21,
+   22,
+   49,
+   73,
+   87,
+   98,
+   119,
+   139
+  ],
+  "reason": "合约多处依赖 block.timestamp 进行逻辑判断和状态赋值（尤其 play_tmstmp31 用精确时间戳决定 winner），矿工可在一定范围内操纵区块时间戳影响结果。"
+ },
+ "latency_s": 8.1,
+ "usage": {
+  "in": 1300,
+  "out": 2478
+ },
+ "cost_cny": 0.022424,
+ "peak_mult": 1.0
+}

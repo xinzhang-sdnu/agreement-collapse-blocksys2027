@@ -1,0 +1,41 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/main/solidifi/reentrancy/buggy_15.sol",
+ "ts": "2026-12-13T17:42:32",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   16,
+   27,
+   35,
+   45,
+   54,
+   63,
+   74,
+   86,
+   95,
+   121,
+   150,
+   170,
+   195,
+   215,
+   240,
+   264,
+   292
+  ],
+  "reason": "多个函数在外部调用后更新状态，攻击者可在回调中重入并重复提取资金或绕过限制。"
+ },
+ "latency_s": 44.29,
+ "usage": {
+  "in": 2834,
+  "out": 12263
+ },
+ "cost_cny": 0.103772,
+ "peak_mult": 1.0
+}

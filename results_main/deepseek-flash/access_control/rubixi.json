@@ -1,0 +1,26 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/main/curated/access_control/rubixi.sol",
+ "ts": "2026-12-12T09:38:01",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "access_control",
+  "lines": [
+   23,
+   24
+  ],
+  "reason": "DynamicPyramid 不是构造函数而是公开函数，任何人都能调用并夺取 creator 权限。"
+ },
+ "latency_s": 2.91,
+ "usage": {
+  "in": 1473,
+  "out": 457
+ },
+ "cost_cny": 0.003301,
+ "peak_mult": 1.0
+}

@@ -1,0 +1,26 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/main/solidifi/tod/buggy_41.sol",
+ "ts": "2026-12-14T09:52:39",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   32,
+   33
+  ],
+  "reason": "claimReward 类函数先执行 msg.sender.transfer 外部转账后才设置 claimed 状态标志，违反检查-生效-交互顺序，存在重入风险"
+ },
+ "latency_s": 14.69,
+ "usage": {
+  "in": 3311,
+  "out": 3926
+ },
+ "cost_cny": 0.03803,
+ "peak_mult": 1.0
+}

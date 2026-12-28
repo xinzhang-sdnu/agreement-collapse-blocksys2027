@@ -1,0 +1,31 @@
+{
+ "model_key": "dashscope/qwen3.8-flash",
+ "file": "data/wild_inject/owner_only/0x1bcbc935b377432224b9050211edaaf67f184f0d.sol",
+ "ts": "2026-12-23T19:55:05",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   94,
+   95,
+   97,
+   98,
+   99,
+   100,
+   102
+  ],
+  "reason": "subBuy 在更新 regPeriod 和调用 ENS 前向 originalOwner 转账，若收款方为恶意合约可重入绕过状态检查并重复执行购买逻辑。"
+ },
+ "latency_s": 177.55,
+ "usage": {
+  "in": 1067,
+  "out": 5742
+ },
+ "cost_cny": 0.016357,
+ "peak_mult": 1.0
+}

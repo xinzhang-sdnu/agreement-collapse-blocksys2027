@@ -1,0 +1,23 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/wild_truth73/0x85ea0df59947bd97e592d9756e965c3f55fb6ebe.sol",
+ "ts": "2026-12-23T17:27:47",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": false,
+  "type": null,
+  "lines": [],
+  "reason": "敏感操作（mint/transferFrom/whitelistBurnFrom 受 inWhitelist 约束，transferEth/transferERC20 受 onlyVault 约束，setWhitelist/setNameTAOPositionAddress/transferOwnership 受 onlyTheAO 约束，代币转账经 SafeMath 与 require 校验）均已被恰当授权与检查，未发现可被外部利用的重入、整数溢出或访问控制漏洞。"
+ },
+ "latency_s": 188.84,
+ "usage": {
+  "in": 8787,
+  "out": 19554
+ },
+ "cost_cny": 0.174006,
+ "peak_mult": 2.0
+}

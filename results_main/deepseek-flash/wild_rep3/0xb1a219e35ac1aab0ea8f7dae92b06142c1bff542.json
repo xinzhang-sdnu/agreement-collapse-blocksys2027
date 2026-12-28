@@ -1,0 +1,23 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/wild_truth73/0xb1a219e35ac1aab0ea8f7dae92b06142c1bff542.sol",
+ "ts": "2026-12-23T17:40:18",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": false,
+  "type": null,
+  "lines": [],
+  "reason": "标准ERC20实现，使用SafeMath进行算术运算，余额与授权检查齐全，mint/burn等特权函数均为internal未对外暴露，未发现可利用漏洞。"
+ },
+ "latency_s": 2.47,
+ "usage": {
+  "in": 2327,
+  "out": 161
+ },
+ "cost_cny": 0.005942,
+ "peak_mult": 2.0
+}

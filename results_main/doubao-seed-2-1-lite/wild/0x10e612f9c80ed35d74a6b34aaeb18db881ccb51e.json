@@ -1,0 +1,25 @@
+{
+ "model_key": "ark/doubao-seed-2-1-lite-260915",
+ "file": "data/wild_raw/0x10e612f9c80ed35d74a6b34aaeb18db881ccb51e.sol",
+ "ts": "2026-12-15T12:03:19",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "logic bug",
+  "lines": [
+   497
+  ],
+  "reason": "isScoreBetter函数中平局比较时，两次判断均使用newScore.difference < oldScore.difference，导致分数和分差相同时无法正确返回false，破坏了排名逻辑。"
+ },
+ "latency_s": 2.47,
+ "usage": {
+  "in": 6016,
+  "out": 67
+ },
+ "cost_cny": null,
+ "peak_mult": 1.0
+}

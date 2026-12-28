@@ -1,0 +1,56 @@
+{
+ "model_key": "ark/doubao-seed-2-1-lite-260915",
+ "file": "data/main/solidifi/unchecked_send/buggy_44.sol",
+ "ts": "2026-12-14T07:02:10",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "unchecked-call",
+  "lines": [
+   10,
+   18,
+   22,
+   30,
+   38,
+   46,
+   54,
+   62,
+   70,
+   78,
+   86,
+   94,
+   102,
+   110,
+   118,
+   126,
+   134,
+   142,
+   190,
+   200,
+   208,
+   216,
+   224,
+   232,
+   240,
+   248,
+   256,
+   264,
+   272,
+   280,
+   288,
+   296
+  ],
+  "reason": "合约中存在大量无权限控制的公共 payable 函数，每个函数都会向调用者无条件转账 1 ether，攻击者可反复调用这些函数耗尽合约的以太币，造成资金损失。"
+ },
+ "latency_s": 2.56,
+ "usage": {
+  "in": 3202,
+  "out": 211
+ },
+ "cost_cny": null,
+ "peak_mult": 1.0
+}

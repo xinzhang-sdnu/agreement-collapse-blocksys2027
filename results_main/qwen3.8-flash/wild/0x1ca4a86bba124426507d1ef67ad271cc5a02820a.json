@@ -1,0 +1,30 @@
+{
+ "model_key": "dashscope/qwen3.8-flash",
+ "file": "data/wild_raw/0x1ca4a86bba124426507d1ef67ad271cc5a02820a.sol",
+ "ts": "2026-12-15T12:32:01",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "logic_error",
+  "lines": [
+   10,
+   13,
+   19,
+   21,
+   33,
+   35
+  ],
+  "reason": "合约依赖硬编码区块哈希和 block.blockhash 判断主链，超过检查窗口或在分叉链上会误判 isMainChain，导致 ETH/代币被错误路由。"
+ },
+ "latency_s": 336.45,
+ "usage": {
+  "in": 564,
+  "out": 8428
+ },
+ "cost_cny": 0.023207,
+ "peak_mult": 1.0
+}

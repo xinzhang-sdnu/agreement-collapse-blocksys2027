@@ -1,0 +1,27 @@
+{
+ "model_key": "moonshot/kimi-k2.6",
+ "file": "data/wild_truth73/0x10e612f9c80ed35d74a6b34aaeb18db881ccb51e.sol",
+ "ts": "2026-12-23T15:00:23",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   338,
+   339,
+   340
+  ],
+  "reason": "closeContestAndPayWinners函数中连续进行三笔ERC20转账，虽然此处是简单转账且topThree[0].submitter等地址不可控，但更关键的是该合约未遵循checks-effects-interactions模式且未使用重入锁；更严重的是refundRemaining函数中erc20.transfer(msg.sender, amount)可被重入利用，且该函数在OPEN_FOR_ENTRIES状态下允许owner提取任意金额，存在权限滥用风险；此外submitEntry中存在frontrunning风险，entries映射可被预先占用。"
+ },
+ "latency_s": 3.39,
+ "usage": {
+  "in": 5119,
+  "out": 141
+ },
+ "cost_cny": 0.037081,
+ "peak_mult": 1.0
+}

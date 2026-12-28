@@ -1,0 +1,33 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/main/solidifi_nl100/unhandled_exceptions__buggy_49.sol",
+ "ts": "2026-12-14T10:18:25",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "unchecked_low_level_calls",
+  "lines": [
+   10,
+   16,
+   19,
+   23,
+   32,
+   61,
+   65,
+   75,
+   89
+  ],
+  "reason": "多处 send/call 返回值未检查，且公开函数可向任意地址转账，可能耗尽合约余额。"
+ },
+ "latency_s": 26.19,
+ "usage": {
+  "in": 971,
+  "out": 6315
+ },
+ "cost_cny": 0.052462,
+ "peak_mult": 2.0
+}

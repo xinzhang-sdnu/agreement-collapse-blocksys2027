@@ -1,0 +1,48 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/main/solidifi/tod/buggy_49.sol",
+ "ts": "2026-12-13T21:23:47",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "access_control",
+  "lines": [
+   67,
+   71,
+   75,
+   77,
+   83,
+   87,
+   91,
+   93,
+   102,
+   106,
+   110,
+   112,
+   142,
+   146,
+   150,
+   152,
+   185,
+   189,
+   193,
+   195,
+   212,
+   216,
+   220,
+   222
+  ],
+  "reason": "play_TOD* 可被任意人设置 winner，getReward_TOD* 无访问控制地将 msg.value 转给 winner，构成可盗取用户 ETH 的后门/蜜罐。"
+ },
+ "latency_s": 49.73,
+ "usage": {
+  "in": 1674,
+  "out": 12924
+ },
+ "cost_cny": 0.05337,
+ "peak_mult": 1.0
+}

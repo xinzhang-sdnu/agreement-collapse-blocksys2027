@@ -1,0 +1,26 @@
+{
+ "model_key": "ark/doubao-seed-2-1-lite-260915",
+ "file": "data/wild_inject/owner_only/0x74e781098648c956fb661d1d480f3174b654e6f1.sol",
+ "ts": "2026-12-23T19:05:17",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   1017,
+   1020
+  ],
+  "reason": "withdrawTokens函数未添加nonReentrant防重入修饰符，且先将用户余额置零后再调用_deliverTokens转账，若转账的ERC20代币存在回调逻辑，攻击者可通过重入重复提取代币。"
+ },
+ "latency_s": 123.19,
+ "usage": {
+  "in": 8140,
+  "out": 86
+ },
+ "cost_cny": 0.006744,
+ "peak_mult": 1.0
+}

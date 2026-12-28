@@ -1,0 +1,28 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/wild_truth73/0xdd007278b667f6bef52fd0a4c23604aa1f96039a.sol",
+ "ts": "2026-12-23T17:43:56",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "integer_overflow",
+  "lines": [
+   138,
+   139,
+   157,
+   166
+  ],
+  "reason": "Solidity 0.4 无内置溢出检查：sell() 中 amount*sellPrice 未做乘法溢出校验（可回绕导致支付错误），mintToken()/buy() 对 balanceOf 与 totalSupply 的加法同样未做溢出保护。"
+ },
+ "latency_s": 114.86,
+ "usage": {
+  "in": 1846,
+  "out": 14139
+ },
+ "cost_cny": 0.116804,
+ "peak_mult": 2.0
+}

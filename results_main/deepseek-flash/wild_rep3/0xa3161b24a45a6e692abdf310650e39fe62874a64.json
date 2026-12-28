@@ -1,0 +1,23 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/wild_truth73/0xa3161b24a45a6e692abdf310650e39fe62874a64.sol",
+ "ts": "2026-12-23T17:38:14",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": false,
+  "type": null,
+  "lines": [],
+  "reason": "合约是标准 OpenZeppelin ERC20 实现，使用 SafeMath 防溢出，总量计算在 uint256 范围内，无重入、无可见的权限或算术漏洞。"
+ },
+ "latency_s": 2.88,
+ "usage": {
+  "in": 3090,
+  "out": 290
+ },
+ "cost_cny": 0.0085,
+ "peak_mult": 2.0
+}

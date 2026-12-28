@@ -1,0 +1,25 @@
+{
+ "model_key": "zhipu/glm-5.3-flash",
+ "file": "data/main/curated/reentrancy/0x4e73b32ed6c35f570686b89848e5f39f20ecc106.sol",
+ "ts": "2026-12-12T11:03:03",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   54
+  ],
+  "reason": "Collect 函数在更新余额之前使用 call.value 向外部地址发送以太币，攻击者可在 fallback 中重入重复提取资金"
+ },
+ "latency_s": 9.33,
+ "usage": {
+  "in": 501,
+  "out": 732
+ },
+ "cost_cny": 0.00245,
+ "peak_mult": 1.0
+}

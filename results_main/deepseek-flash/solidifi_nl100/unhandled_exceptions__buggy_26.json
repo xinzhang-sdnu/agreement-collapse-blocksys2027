@@ -1,0 +1,35 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/main/solidifi_nl100/unhandled_exceptions__buggy_26.sol",
+ "ts": "2026-12-14T10:15:35",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "unchecked_low_level_calls",
+  "lines": [
+   62,
+   120,
+   196,
+   81,
+   91,
+   108,
+   115,
+   149,
+   181,
+   218,
+   248
+  ],
+  "reason": "合约中注入的多个函数对 call/send 的返回值不做检查（如 callee.call.value(1 ether) 与 dst.call.value(msg.value)(\"\")），且部分函数无访问控制在失败时也无回滚，可被任意人调用并静默失败或配合重入/资金转移造成风险。"
+ },
+ "latency_s": 8.55,
+ "usage": {
+  "in": 2313,
+  "out": 2774
+ },
+ "cost_cny": 0.026818,
+ "peak_mult": 2.0
+}

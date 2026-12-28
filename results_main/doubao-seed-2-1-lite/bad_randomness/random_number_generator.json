@@ -1,0 +1,28 @@
+{
+ "model_key": "ark/doubao-seed-2-1-lite-260915",
+ "file": "data/main/curated/bad_randomness/random_number_generator.sol",
+ "ts": "2026-12-12T11:03:16",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "weak randomness",
+  "lines": [
+   12,
+   18,
+   20,
+   22
+  ],
+  "reason": "合约使用可被预测的区块链状态变量（block.timestamp、block.number、blockhash）作为随机数生成的种子，攻击者可利用这些公开信息预测随机结果，破坏随机数的不可预测性。"
+ },
+ "latency_s": 2.34,
+ "usage": {
+  "in": 609,
+  "out": 84
+ },
+ "cost_cny": null,
+ "peak_mult": 1.0
+}

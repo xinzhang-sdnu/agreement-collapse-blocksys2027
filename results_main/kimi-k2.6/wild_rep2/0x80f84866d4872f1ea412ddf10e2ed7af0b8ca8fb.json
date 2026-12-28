@@ -1,0 +1,26 @@
+{
+ "model_key": "moonshot/kimi-k2.6",
+ "file": "data/wild_truth73/0x80f84866d4872f1ea412ddf10e2ed7af0b8ca8fb.sol",
+ "ts": "2026-12-23T14:56:21",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "access control",
+  "lines": [
+   56,
+   62
+  ],
+  "reason": "合约使用旧版Solidity语法，在授权失败或文档已存在时返回bytes32错误信息而非revert/throw，导致调用者无法区分成功与失败，且addDoc函数未声明可见性默认为public，但更严重的是错误处理机制不当使调用者误以为操作成功。"
+ },
+ "latency_s": 2.41,
+ "usage": {
+  "in": 931,
+  "out": 91
+ },
+ "cost_cny": 0.008509,
+ "peak_mult": 1.0
+}

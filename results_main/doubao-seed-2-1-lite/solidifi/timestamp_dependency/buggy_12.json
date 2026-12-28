@@ -1,0 +1,26 @@
+{
+ "model_key": "ark/doubao-seed-2-1-lite-260915",
+ "file": "data/main/solidifi/timestamp_dependency/buggy_12.sol",
+ "ts": "2026-12-14T00:50:34",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "integer overflow",
+  "lines": [
+   181,
+   222
+  ],
+  "reason": "合约使用的 Solidity 版本低于 0.8.0，未启用内置整数溢出检查，且仅在部分运算中使用 SafeMath 库，transfer 函数中 balances[_to] + _value 的加法运算未做溢出防护，攻击者可构造该值溢出为 0 绕过校验，实现超额转账。"
+ },
+ "latency_s": 2.76,
+ "usage": {
+  "in": 5341,
+  "out": 102
+ },
+ "cost_cny": null,
+ "peak_mult": 1.0
+}

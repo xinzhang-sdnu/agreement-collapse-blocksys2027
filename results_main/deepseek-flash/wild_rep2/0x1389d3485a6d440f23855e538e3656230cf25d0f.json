@@ -1,0 +1,29 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/wild_truth73/0x1389d3485a6d440f23855e538e3656230cf25d0f.sol",
+ "ts": "2026-12-23T14:58:59",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "logic_error",
+  "lines": [
+   397,
+   402,
+   403,
+   404,
+   405
+  ],
+  "reason": "预售额度用尽后（now<start 且 weiRaised>=presaleCap），duringPresale 为 false 却会落入基于 start 的档位判断，由于 now<start<=start+3天 始终成立而被错误授以 1250（25% 奖励）而非基准价 1000，绕过了预售上限。"
+ },
+ "latency_s": 99.06,
+ "usage": {
+  "in": 3502,
+  "out": 11179
+ },
+ "cost_cny": 0.096436,
+ "peak_mult": 2.0
+}

@@ -1,0 +1,29 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/wild_raw/0xfef1c85bbef5f1229bc9d5d9d27414ae0137d5db.sol",
+ "ts": "2026-12-15T12:11:52",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   26,
+   37,
+   41,
+   54,
+   55
+  ],
+  "reason": "play() 在重置 currWinner/lastAuctionStart 等状态之前先调用 payOut() 对外部代币合约发起 transfer，且 setTokenAddress 无权限控制可被抢设为恶意代币，攻击者可在 transfer 回调中重入 play() 重复领取奖励。"
+ },
+ "latency_s": 16.92,
+ "usage": {
+  "in": 527,
+  "out": 2561
+ },
+ "cost_cny": 0.010771,
+ "peak_mult": 1.0
+}

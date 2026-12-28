@@ -1,0 +1,23 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/wild_raw/0x97683a370239817cf33ec2c2ad3b3a1884571f69.sol",
+ "ts": "2026-12-15T10:45:18",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": false,
+  "type": null,
+  "lines": [],
+  "reason": "该合约是标准 ENS OwnedResolver，所有修改函数均通过 authorised 修饰符校验 owner，外部调用均为 staticcall 只读，无资金操作、重入或权限绕过漏洞。"
+ },
+ "latency_s": 11.35,
+ "usage": {
+  "in": 3429,
+  "out": 783
+ },
+ "cost_cny": 0.013122,
+ "peak_mult": 2.0
+}

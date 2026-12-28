@@ -1,0 +1,29 @@
+{
+ "model_key": "moonshot/kimi-k2.6-thinking",
+ "file": "data/main/curated/bad_randomness/lucky_doubler.sol",
+ "ts": "2026-12-17T13:38:45",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "bad_randomness",
+  "lines": [
+   127,
+   128,
+   129,
+   130,
+   132
+  ],
+  "reason": "使用可预测的区块哈希作为随机数种子，矿工能够操控或预先计算随机结果，破坏合约公平性。"
+ },
+ "latency_s": 44.88,
+ "usage": {
+  "in": 1371,
+  "out": 3391
+ },
+ "cost_cny": 0.100469,
+ "peak_mult": 1.0
+}

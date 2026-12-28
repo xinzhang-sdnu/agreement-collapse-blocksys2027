@@ -1,0 +1,52 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/main/solidifi/unchecked_send/buggy_44.sol",
+ "ts": "2026-12-13T21:52:07",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "access_control",
+  "lines": [
+   10,
+   11,
+   19,
+   20,
+   26,
+   27,
+   29,
+   30,
+   33,
+   34,
+   44,
+   45,
+   52,
+   53,
+   61,
+   62,
+   69,
+   70,
+   77,
+   78,
+   85,
+   86,
+   91,
+   92,
+   97,
+   98,
+   103,
+   104
+  ],
+  "reason": "合约中大量注入的 bug_unchk_send* 函数为 public payable 且无任何权限校验，任意用户都可调用并把合约余额以 1 ether 转给自己，导致资金被任意提取耗尽。"
+ },
+ "latency_s": 4.97,
+ "usage": {
+  "in": 2837,
+  "out": 1593
+ },
+ "cost_cny": 0.009209,
+ "peak_mult": 1.0
+}

@@ -1,0 +1,63 @@
+{
+ "contract": "0xca16790e9bb125392960e78befff1d4df4cb5b58",
+ "solc": "0.4.11",
+ "state": "ok",
+ "issues": [
+  {
+   "severity": "Medium",
+   "title": "Exception State",
+   "swc-id": "110",
+   "function": "constructor",
+   "lineno": 23
+  },
+  {
+   "severity": "High",
+   "title": "Integer Arithmetic Bugs",
+   "swc-id": "101",
+   "function": "fallback",
+   "lineno": 30
+  },
+  {
+   "severity": "Low",
+   "title": "Dependence on predictable environment variable",
+   "swc-id": "116",
+   "function": "fallback",
+   "lineno": 31
+  },
+  {
+   "severity": "Low",
+   "title": "Dependence on predictable environment variable",
+   "swc-id": "116",
+   "function": "fallback",
+   "lineno": 31
+  },
+  {
+   "severity": "Low",
+   "title": "Dependence on predictable environment variable",
+   "swc-id": "120",
+   "function": "fallback",
+   "lineno": 38
+  },
+  {
+   "severity": "Medium",
+   "title": "Transaction Order Dependence",
+   "swc-id": "114",
+   "function": "fallback",
+   "lineno": 38
+  },
+  {
+   "severity": "Medium",
+   "title": "Unchecked return value from external call.",
+   "swc-id": "104",
+   "function": "fallback",
+   "lineno": 38
+  },
+  {
+   "severity": "High",
+   "title": "Unprotected Ether Withdrawal",
+   "swc-id": "105",
+   "function": "fallback",
+   "lineno": 38
+  }
+ ]
+}

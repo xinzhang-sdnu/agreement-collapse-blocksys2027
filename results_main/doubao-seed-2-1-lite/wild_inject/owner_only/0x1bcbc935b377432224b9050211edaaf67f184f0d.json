@@ -1,0 +1,26 @@
+{
+ "model_key": "ark/doubao-seed-2-1-lite-260915",
+ "file": "data/wild_inject/owner_only/0x1bcbc935b377432224b9050211edaaf67f184f0d.sol",
+ "ts": "2026-12-23T19:05:05",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   100,
+   101
+  ],
+  "reason": "subBuy函数中先执行外部转账调用再更新状态，攻击者可通过恶意合约重入该函数，重复触发转账逻辑窃取资金。"
+ },
+ "latency_s": 1.81,
+ "usage": {
+  "in": 1233,
+  "out": 63
+ },
+ "cost_cny": 0.001156,
+ "peak_mult": 1.0
+}

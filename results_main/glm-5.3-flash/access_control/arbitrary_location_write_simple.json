@@ -1,0 +1,26 @@
+{
+ "model_key": "zhipu/glm-5.3-flash",
+ "file": "data/main/curated/access_control/arbitrary_location_write_simple.sol",
+ "ts": "2026-12-12T10:44:35",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "arbitrary_location_write",
+  "lines": [
+   27,
+   28
+  ],
+  "reason": "第27行的require恒为真（数组长度为无符号数），第28行在空数组时对bonusCodes.length自减会发生下溢变为2^256-1，从而可通过UpdateBonusCodeAt向任意存储位置写入（如覆盖owner）"
+ },
+ "latency_s": 48.39,
+ "usage": {
+  "in": 346,
+  "out": 3708
+ },
+ "cost_cny": 0.010659,
+ "peak_mult": 1.0
+}

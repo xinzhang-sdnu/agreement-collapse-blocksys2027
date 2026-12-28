@@ -1,0 +1,28 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/main/solidifi/unhandled_exceptions/buggy_47.sol",
+ "ts": "2026-12-14T11:16:36",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "unchecked external call",
+  "lines": [
+   63,
+   76,
+   87,
+   125
+  ],
+  "reason": "cash_unchk34 等 public 函数将固定 Ether 发送给调用者指定地址且未检查 send 返回值，攻击者可任意提取合约余额"
+ },
+ "latency_s": 80.48,
+ "usage": {
+  "in": 3257,
+  "out": 19562
+ },
+ "cost_cny": 0.16301,
+ "peak_mult": 1.0
+}

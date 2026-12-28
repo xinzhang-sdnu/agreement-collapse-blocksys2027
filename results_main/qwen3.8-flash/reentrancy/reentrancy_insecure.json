@@ -1,0 +1,25 @@
+{
+ "model_key": "dashscope/qwen3.8-flash",
+ "file": "data/main/curated/reentrancy/reentrancy_insecure.sol",
+ "ts": "2026-12-12T11:01:16",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   17
+  ],
+  "reason": "合约在外部调用转账后才清零用户余额，攻击者可利用回退函数重入重复提取资金。"
+ },
+ "latency_s": 5.05,
+ "usage": {
+  "in": 330,
+  "out": 442
+ },
+ "cost_cny": 0.001457,
+ "peak_mult": 1.0
+}

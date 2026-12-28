@@ -1,0 +1,28 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/main/solidifi/tod/buggy_35.sol",
+ "ts": "2026-12-14T09:46:38",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   157,
+   158,
+   165,
+   166
+  ],
+  "reason": "setReward/claimReward 等函数先执行 transfer 再更新 claimed/reward 状态，违反检查-生效-交互顺序，攻击者可在 receive 中重入重复领取合约余额。"
+ },
+ "latency_s": 8.58,
+ "usage": {
+  "in": 7204,
+  "out": 2734
+ },
+ "cost_cny": 0.03628,
+ "peak_mult": 1.0
+}

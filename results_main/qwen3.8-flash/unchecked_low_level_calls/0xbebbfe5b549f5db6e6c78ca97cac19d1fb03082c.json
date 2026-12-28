@@ -1,0 +1,25 @@
+{
+ "model_key": "dashscope/qwen3.8-flash",
+ "file": "data/main/curated/unchecked_low_level_calls/0xbebbfe5b549f5db6e6c78ca97cac19d1fb03082c.sol",
+ "ts": "2026-12-12T11:11:29",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "unchecked_low_level_calls",
+  "lines": [
+   14
+  ],
+  "reason": "proxy 函数使用低级别 call 发送 ETH 但未检查返回值，调用失败时可能导致资金丢失或状态不一致。"
+ },
+ "latency_s": 26.58,
+ "usage": {
+  "in": 442,
+  "out": 2712
+ },
+ "cost_cny": 0.007676,
+ "peak_mult": 1.0
+}

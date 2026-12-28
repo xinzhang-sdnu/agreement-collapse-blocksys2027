@@ -1,0 +1,25 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/main/curated/arithmetic/integer_overflow_1.sol",
+ "ts": "2026-12-12T10:47:39",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "integer_overflow",
+  "lines": [
+   14
+  ],
+  "reason": "sellerBalance 加法运算未做溢出检查，当 value 较大时会发生整数溢出。"
+ },
+ "latency_s": 3.01,
+ "usage": {
+  "in": 283,
+  "out": 562
+ },
+ "cost_cny": 0.005062,
+ "peak_mult": 1.0
+}

@@ -1,0 +1,23 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/wild_raw/0x1343a86d1837fa3b15d2a3349e48fbcb3d970a88.sol",
+ "ts": "2026-12-15T10:18:15",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": false,
+  "type": null,
+  "lines": [],
+  "reason": "所有状态变更函数均有权限或归属校验，_transfer 遵循先改状态后回调接收方以规避重入，销毁/转移时的数组索引维护正确且代币ID不复用，未发现可利用漏洞。"
+ },
+ "latency_s": 102.13,
+ "usage": {
+  "in": 4721,
+  "out": 12292
+ },
+ "cost_cny": 0.107778,
+ "peak_mult": 2.0
+}

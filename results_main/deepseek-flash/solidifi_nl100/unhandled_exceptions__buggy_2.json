@@ -1,0 +1,39 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/main/solidifi_nl100/unhandled_exceptions__buggy_2.sol",
+ "ts": "2026-12-14T10:14:20",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "unchecked_low_level_calls",
+  "lines": [
+   16,
+   20,
+   30,
+   40,
+   45,
+   50,
+   71,
+   77,
+   136,
+   164,
+   174,
+   184,
+   201,
+   230,
+   238
+  ],
+  "reason": "多个 public 函数直接执行 send/call 发送 ETH 且未检查返回值，部分无访问控制，可被任意人利用转走合约余额。"
+ },
+ "latency_s": 35.82,
+ "usage": {
+  "in": 1917,
+  "out": 8307
+ },
+ "cost_cny": 0.07029,
+ "peak_mult": 2.0
+}

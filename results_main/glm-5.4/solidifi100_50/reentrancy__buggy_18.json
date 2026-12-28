@@ -1,0 +1,37 @@
+{
+ "model_key": "zhipu/glm-5.4",
+ "file": "data/main/solidifi100_50/reentrancy__buggy_18.sol",
+ "ts": "2026-12-14T10:15:18",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   75,
+   81,
+   101,
+   107,
+   115,
+   167,
+   211,
+   250,
+   256,
+   282,
+   290,
+   298,
+   325
+  ],
+  "reason": "合约中多个提款函数（如 withdrawFunds_re_ent10、withdraw_balances_re_ent21 等）在更新余额状态之前就通过 send/transfer/call.value 向 msg.sender 发送以太币，攻击者可利用回退函数重入并重复提取资金"
+ },
+ "latency_s": 174.48,
+ "usage": {
+  "in": 6578,
+  "out": 6923
+ },
+ "cost_cny": 0.246468,
+ "peak_mult": 1.0
+}

@@ -1,0 +1,49 @@
+{
+ "model_key": "dashscope/qwen3.8-flash",
+ "file": "data/main/solidifi/reentrancy/buggy_42.sol",
+ "ts": "2026-12-13T23:28:41",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   11,
+   21,
+   30,
+   45,
+   61,
+   106,
+   113,
+   122,
+   133,
+   143,
+   151,
+   163,
+   172,
+   182,
+   193,
+   200,
+   216,
+   232,
+   248,
+   266,
+   279,
+   288,
+   299,
+   312,
+   328
+  ],
+  "reason": "多个提款、领奖和购票函数在发送以太币后才更新余额或状态，攻击者可在回调中重入重复提取资金。"
+ },
+ "latency_s": 118.02,
+ "usage": {
+  "in": 3587,
+  "out": 13596
+ },
+ "cost_cny": 0.039579,
+ "peak_mult": 1.0
+}

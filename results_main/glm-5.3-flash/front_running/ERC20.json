@@ -1,0 +1,26 @@
+{
+ "model_key": "zhipu/glm-5.3-flash",
+ "file": "data/main/curated/front_running/ERC20.sol",
+ "ts": "2026-12-12T10:59:56",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "front-running",
+  "lines": [
+   110,
+   113
+  ],
+  "reason": "approve 函数直接覆盖旧授权额度，存在交易顺序依赖（竞态）漏洞，恶意 spender 可抢先花掉旧额度再使用新额度。"
+ },
+ "latency_s": 16.42,
+ "usage": {
+  "in": 1030,
+  "out": 1334
+ },
+ "cost_cny": 0.004559,
+ "peak_mult": 1.0
+}

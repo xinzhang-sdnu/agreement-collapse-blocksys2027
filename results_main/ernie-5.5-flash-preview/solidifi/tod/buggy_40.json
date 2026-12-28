@@ -1,0 +1,30 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/main/solidifi/tod/buggy_40.sol",
+ "ts": "2026-12-14T09:52:33",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "transaction_ordering_dependence",
+  "lines": [
+   198,
+   199,
+   200,
+   201,
+   202,
+   203
+  ],
+  "reason": "play_TODxx通过硬编码答案('hello')设定winner，getReward_TODxx将msg.value转给winner，答案公开且可预测，攻击者可通过交易排序抢跑(front-running)窃取奖励，属于交易顺序依赖(TOD)漏洞。"
+ },
+ "latency_s": 4.55,
+ "usage": {
+  "in": 6184,
+  "out": 1070
+ },
+ "cost_cny": 0.020928,
+ "peak_mult": 1.0
+}

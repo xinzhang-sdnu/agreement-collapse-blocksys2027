@@ -1,0 +1,29 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/main/solidifi/timestamp_dependency/buggy_25.sol",
+ "ts": "2026-12-13T20:59:10",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "timestamp_manipulation",
+  "lines": [
+   18,
+   61,
+   190,
+   249,
+   273
+  ],
+  "reason": "使用 now % 15 == 0 作为领取全部余额的条件，区块时间戳可被预测或操纵，任意用户可在满足条件时转走合约余额。"
+ },
+ "latency_s": 45.94,
+ "usage": {
+  "in": 3609,
+  "out": 11317
+ },
+ "cost_cny": 0.097754,
+ "peak_mult": 1.0
+}

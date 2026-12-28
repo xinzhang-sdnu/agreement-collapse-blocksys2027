@@ -1,0 +1,27 @@
+{
+ "model_key": "moonshot/kimi-k2.6",
+ "file": "data/wild_truth73/0xb4a0174cff53c7a08a2bc0267a9c7c082a83a5b4.sol",
+ "ts": "2026-12-23T15:04:34",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "approve-and-call",
+  "lines": [
+   155,
+   156,
+   157
+  ],
+  "reason": "approveAndCall函数在调用外部合约receiveApproval前已更新授权状态，但receiveApproval执行失败时不会回滚授权，且存在重入风险；更关键的是该函数未检查spender是否为合约地址，若spender为普通地址则调用会失败，但授权已生效，可能导致后续转账异常。"
+ },
+ "latency_s": 2.47,
+ "usage": {
+  "in": 1664,
+  "out": 98
+ },
+ "cost_cny": 0.013462,
+ "peak_mult": 1.0
+}

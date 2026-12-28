@@ -1,0 +1,25 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/main/solidifi/tod/buggy_35.sol",
+ "ts": "2026-12-13T21:11:01",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "incorrect_fee_accounting",
+  "lines": [
+   782
+  ],
+  "reason": "交易手续费始终累加到地址(0)的feeAccount余额，导致非ETH交易可虚增ETH费用并由owner提取用户ETH。"
+ },
+ "latency_s": 54.0,
+ "usage": {
+  "in": 7589,
+  "out": 17567
+ },
+ "cost_cny": 0.077857,
+ "peak_mult": 1.0
+}

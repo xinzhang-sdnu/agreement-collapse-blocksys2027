@@ -1,0 +1,37 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/main/solidifi/unhandled_exceptions/buggy_17.sol",
+ "ts": "2026-12-13T21:57:30",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "unchecked_low_level_calls",
+  "lines": [
+   48,
+   49,
+   58,
+   72,
+   90,
+   95,
+   100,
+   103,
+   108,
+   114,
+   120,
+   129,
+   134
+  ],
+  "reason": "合约中大量公共函数（如 callee.send、callee.call.value()、addr.send(42 ether) 等）无任何访问控制且未检查低级调用返回值，任意用户可直接转走合约余额或触发失败而不被感知。"
+ },
+ "latency_s": 5.98,
+ "usage": {
+  "in": 2988,
+  "out": 1828
+ },
+ "cost_cny": 0.0103,
+ "peak_mult": 1.0
+}

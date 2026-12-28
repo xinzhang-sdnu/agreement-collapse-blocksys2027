@@ -1,0 +1,47 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/main/solidifi/unhandled_exceptions/buggy_7.sol",
+ "ts": "2026-12-13T22:13:46",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "unchecked_external_call",
+  "lines": [
+   19,
+   35,
+   53,
+   57,
+   69,
+   77,
+   87,
+   113,
+   131,
+   144,
+   158,
+   166,
+   176,
+   214,
+   223,
+   230,
+   235,
+   248,
+   252,
+   279,
+   293,
+   309,
+   322
+  ],
+  "reason": "多处 public 函数调用 send/call 后未检查返回值且缺少权限控制，任意人可触发向任意地址转账并可能耗尽合约余额。"
+ },
+ "latency_s": 24.62,
+ "usage": {
+  "in": 2328,
+  "out": 6830
+ },
+ "cost_cny": 0.029648,
+ "peak_mult": 1.0
+}

@@ -1,0 +1,23 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/wild_truth73/0xa3161b24a45a6e692abdf310650e39fe62874a64.sol",
+ "ts": "2026-12-23T16:26:35",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": false,
+  "type": null,
+  "lines": [],
+  "reason": "未发现明确漏洞，合约采用SafeMath、无外部调用且权限控制完整"
+ },
+ "latency_s": 27.79,
+ "usage": {
+  "in": 2985,
+  "out": 6283
+ },
+ "cost_cny": 0.056234,
+ "peak_mult": 1.0
+}

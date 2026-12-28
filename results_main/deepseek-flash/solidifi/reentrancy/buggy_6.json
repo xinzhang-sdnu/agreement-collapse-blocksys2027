@@ -1,0 +1,54 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/main/solidifi/reentrancy/buggy_6.sol",
+ "ts": "2026-12-13T20:33:18",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   13,
+   24,
+   30,
+   38,
+   45,
+   55,
+   66,
+   85,
+   98,
+   112,
+   142,
+   156,
+   168,
+   184,
+   196,
+   210,
+   224,
+   241,
+   255,
+   269,
+   281,
+   293,
+   303,
+   313,
+   320,
+   335,
+   348,
+   365,
+   385,
+   403
+  ],
+  "reason": "多个函数在更新余额或状态前向 msg.sender 发送 ETH 或调用外部合约，存在重入漏洞。"
+ },
+ "latency_s": 13.09,
+ "usage": {
+  "in": 3642,
+  "out": 5010
+ },
+ "cost_cny": 0.023682,
+ "peak_mult": 1.0
+}

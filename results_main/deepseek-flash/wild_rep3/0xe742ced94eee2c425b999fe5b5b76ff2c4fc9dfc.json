@@ -1,0 +1,23 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/wild_truth73/0xe742ced94eee2c425b999fe5b5b76ff2c4fc9dfc.sol",
+ "ts": "2026-12-23T17:45:52",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": false,
+  "type": null,
+  "lines": [],
+  "reason": "该合约是标准 ERC20 模板，使用了 SafeMath 并正确更新授权与余额，仅有的外部调用 approveAndCall 在授权更新之后进行且符合 MiniMe 惯例，未发现可利用漏洞。"
+ },
+ "latency_s": 3.5,
+ "usage": {
+  "in": 1808,
+  "out": 336
+ },
+ "cost_cny": 0.006304,
+ "peak_mult": 2.0
+}

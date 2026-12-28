@@ -1,0 +1,28 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/main/solidifi/timestamp_dependency/buggy_7.sol",
+ "ts": "2026-12-14T09:28:55",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "bad_randomness",
+  "lines": [
+   102,
+   103,
+   104,
+   105
+  ],
+  "reason": "抽奖函数用可被矿工操纵的 block.timestamp（now % 15 == 0）决定赢家并转走全部余额，随机结果可预测且 pastBlockTime 为局部变量重置使防刷失效"
+ },
+ "latency_s": 9.87,
+ "usage": {
+  "in": 2578,
+  "out": 3337
+ },
+ "cost_cny": 0.031852,
+ "peak_mult": 1.0
+}

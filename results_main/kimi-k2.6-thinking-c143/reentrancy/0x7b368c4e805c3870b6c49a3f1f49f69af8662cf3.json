@@ -1,0 +1,25 @@
+{
+ "model_key": "moonshot/kimi-k2.6-thinking",
+ "file": "data/main/curated/reentrancy/0x7b368c4e805c3870b6c49a3f1f49f69af8662cf3.sol",
+ "ts": "2026-12-17T14:03:51",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   29
+  ],
+  "reason": "Collect函数在减少用户余额之前先通过call.value向msg.sender发送ETH，攻击者可利用重入调用重复提取资金。"
+ },
+ "latency_s": 10.82,
+ "usage": {
+  "in": 476,
+  "out": 804
+ },
+ "cost_cny": 0.024802,
+ "peak_mult": 1.0
+}

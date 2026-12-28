@@ -1,0 +1,23 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/wild_truth73/0x7dc69e8d98dd1e2b876cda39e50312dcd47ea7c7.sol",
+ "ts": "2026-12-23T17:26:56",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": false,
+  "type": null,
+  "lines": [],
+  "reason": "该合约为标准 OpenZeppelin 风格 ERC20 实现，使用 SafeMath 进行算术校验，仅构造函数铸币且无外部调用或重入风险，未发现明显漏洞。"
+ },
+ "latency_s": 2.67,
+ "usage": {
+  "in": 1873,
+  "out": 199
+ },
+ "cost_cny": 0.005338,
+ "peak_mult": 2.0
+}

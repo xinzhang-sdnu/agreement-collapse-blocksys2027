@@ -1,0 +1,30 @@
+{
+ "model_key": "dashscope/qwen3.8-flash",
+ "file": "data/main/solidifi/tod/buggy_33.sol",
+ "ts": "2026-12-14T03:56:42",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "race_condition",
+  "lines": [
+   28,
+   32,
+   38,
+   43,
+   47,
+   53
+  ],
+  "reason": "合约中多个 play/getReward_TOD 函数存在交易顺序依赖，攻击者可抢跑覆盖 winner 并窃取受害者通过 getReward 发送的 ETH。"
+ },
+ "latency_s": 234.89,
+ "usage": {
+  "in": 4402,
+  "out": 13120
+ },
+ "cost_cny": 0.038946,
+ "peak_mult": 1.0
+}

@@ -1,0 +1,25 @@
+{
+ "model_key": "ark/doubao-seed-2-1-lite-THINKING",
+ "file": "data/main/curated/other/open_address_lottery.sol",
+ "ts": "2026-12-17T13:52:46",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "uninitialized storage",
+  "lines": [
+   91
+  ],
+  "reason": "forceReseed函数中声明的SeedComponents类型局部变量s未指定memory，属于未初始化的storage指针，会指向合约存储槽0，对其成员赋值会意外覆盖LuckyNumber等存储变量，owner可借此控制中奖条件侵吞合约资金"
+ },
+ "latency_s": 96.03,
+ "usage": {
+  "in": 1329,
+  "out": 9589
+ },
+ "cost_cny": 0.026954,
+ "peak_mult": 1.0
+}

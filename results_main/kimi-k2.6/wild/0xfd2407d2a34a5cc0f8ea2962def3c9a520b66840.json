@@ -1,0 +1,40 @@
+{
+ "model_key": "moonshot/kimi-k2.6",
+ "file": "data/wild_raw/0xfd2407d2a34a5cc0f8ea2962def3c9a520b66840.sol",
+ "ts": "2026-12-15T12:08:27",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   214,
+   215,
+   228,
+   229,
+   241,
+   242,
+   255,
+   256,
+   271,
+   272,
+   285,
+   286,
+   301,
+   302,
+   315,
+   316
+  ],
+  "reason": "合约在claimDividendShare、cancelOrder和takeOrder多处使用send/transfer后未更新状态或在外部调用前未更新状态，且approveAndCall存在经典重入风险，同时整数除法截断和错误的条件判断导致资金损失风险。"
+ },
+ "latency_s": 4.36,
+ "usage": {
+  "in": 3741,
+  "out": 129
+ },
+ "cost_cny": 0.0278,
+ "peak_mult": 1.0
+}

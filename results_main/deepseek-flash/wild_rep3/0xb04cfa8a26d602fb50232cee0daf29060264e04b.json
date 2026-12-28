@@ -1,0 +1,25 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/wild_truth73/0xb04cfa8a26d602fb50232cee0daf29060264e04b.sol",
+ "ts": "2026-12-23T17:38:18",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "short_addresses",
+  "lines": [
+   119
+  ],
+  "reason": "approve() 缺少 onlyPayloadSize 修饰符来校验 msg.data.length，与 transfer/transferFrom/addApproval 不一致，可能被短地址攻击构造非预期的授权参数。"
+ },
+ "latency_s": 118.94,
+ "usage": {
+  "in": 4109,
+  "out": 15597
+ },
+ "cost_cny": 0.132994,
+ "peak_mult": 2.0
+}

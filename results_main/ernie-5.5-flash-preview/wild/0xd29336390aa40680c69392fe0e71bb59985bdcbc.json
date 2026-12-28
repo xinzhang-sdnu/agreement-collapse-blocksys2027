@@ -1,0 +1,26 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol",
+ "ts": "2026-12-15T12:57:14",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "state variable shadowing",
+  "lines": [
+   419,
+   421
+  ],
+  "reason": "MedCoin 重新声明 cap 遮蔽了父合约 CappedToken 的 cap，使传给基类构造函数的 cap 为尚未初始化的 0，导致 require(_cap > 0) 失败、合约无法正常部署或上限逻辑失效。"
+ },
+ "latency_s": 78.68,
+ "usage": {
+  "in": 3156,
+  "out": 21782
+ },
+ "cost_cny": 0.180568,
+ "peak_mult": 1.0
+}

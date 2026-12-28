@@ -1,0 +1,25 @@
+{
+ "model_key": "ark/doubao-seed-2-1-lite-260915",
+ "file": "data/main/curated/unchecked_low_level_calls/0xb7c5c5aa4d42967efe906e1b66cb8df9cebf04f7.sol",
+ "ts": "2026-12-12T11:06:56",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   25
+  ],
+  "reason": "withdraw函数先通过call.value向用户转账，后更新用户余额，未使用检查-交互-效果模式，攻击者可通过fallback函数重入withdraw函数，在余额未清零前多次提取资金。"
+ },
+ "latency_s": 2.79,
+ "usage": {
+  "in": 460,
+  "out": 73
+ },
+ "cost_cny": null,
+ "peak_mult": 1.0
+}

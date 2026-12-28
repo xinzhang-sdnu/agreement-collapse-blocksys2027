@@ -1,0 +1,29 @@
+{
+ "model_key": "zhipu/glm-5.4",
+ "file": "data/main/solidifi100_50/timestamp_dependency__buggy_49.sol",
+ "ts": "2026-12-14T10:26:39",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "timestamp dependence",
+  "lines": [
+   16,
+   18,
+   19,
+   20,
+   21
+  ],
+  "reason": "bug_tmstmp40 中 pastBlockTime 被声明为局部变量导致每块一次下注的限制失效，且以 now % 15 == 0 作为中奖条件依赖区块时间戳，矿工可操纵时间戳赢走合约全部余额，属于典型的时间戳依赖/弱随机数彩票漏洞。"
+ },
+ "latency_s": 21.68,
+ "usage": {
+  "in": 860,
+  "out": 1756
+ },
+ "cost_cny": 0.056048,
+ "peak_mult": 1.0
+}

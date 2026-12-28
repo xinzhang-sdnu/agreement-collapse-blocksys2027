@@ -1,0 +1,26 @@
+{
+ "model_key": "ark/doubao-seed-2-1-lite-THINKING",
+ "file": "data/main/curated/access_control/unprotected0.sol",
+ "ts": "2026-12-17T13:26:28",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "access_control",
+  "lines": [
+   25,
+   28
+  ],
+  "reason": "changeOwner函数未使用onlyowner修饰符进行权限校验，任意地址均可调用该函数修改合约owner，存在权限被恶意接管的风险"
+ },
+ "latency_s": 47.16,
+ "usage": {
+  "in": 480,
+  "out": 3670
+ },
+ "cost_cny": 0.010293,
+ "peak_mult": 1.0
+}

@@ -1,0 +1,48 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/main/solidifi/overflow_underflow/buggy_37.sol",
+ "ts": "2026-12-13T17:26:58",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "integer_underflow",
+  "lines": [
+   55,
+   56,
+   57,
+   129,
+   130,
+   131,
+   208,
+   209,
+   210,
+   234,
+   235,
+   236,
+   254,
+   255,
+   256,
+   263,
+   264,
+   265,
+   316,
+   317,
+   318,
+   337,
+   338,
+   339
+  ],
+  "reason": "多个公开函数在 Solidity 0.5 中未使用 SafeMath，余额减法可下溢绕过检查并任意增加余额。"
+ },
+ "latency_s": 16.38,
+ "usage": {
+  "in": 4193,
+  "out": 5855
+ },
+ "cost_cny": 0.027613,
+ "peak_mult": 1.0
+}

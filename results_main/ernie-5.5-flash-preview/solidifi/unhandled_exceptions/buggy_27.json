@@ -1,0 +1,32 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/main/solidifi/unhandled_exceptions/buggy_27.sol",
+ "ts": "2026-12-14T11:02:49",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "unchecked_external_call",
+  "lines": [
+   179,
+   192,
+   202,
+   227,
+   237,
+   245,
+   268,
+   438
+  ],
+  "reason": "多个公开函数忽略 send/call 返回值并向任意地址转出合约 ETH，导致资产可被任意调用者转走。"
+ },
+ "latency_s": 66.23,
+ "usage": {
+  "in": 4540,
+  "out": 19640
+ },
+ "cost_cny": 0.1662,
+ "peak_mult": 1.0
+}

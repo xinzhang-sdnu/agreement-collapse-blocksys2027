@@ -1,0 +1,29 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/main/solidifi/tod/buggy_42.sol",
+ "ts": "2026-12-14T09:52:55",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   386,
+   390,
+   391,
+   393,
+   394
+  ],
+  "reason": "redeem 在设置 redeemed 标志和清零 tokens 之前进行外部 token 转账，攻击者可通过重入重复赎回。"
+ },
+ "latency_s": 53.58,
+ "usage": {
+  "in": 3608,
+  "out": 17991
+ },
+ "cost_cny": 0.151144,
+ "peak_mult": 1.0
+}

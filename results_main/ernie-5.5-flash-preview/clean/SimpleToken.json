@@ -1,0 +1,23 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/main/clean/SimpleToken.sol",
+ "ts": "2026-12-13T17:18:35",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": false,
+  "type": null,
+  "lines": [],
+  "reason": "无外部调用且使用0.8溢出检查，转账授权逻辑符合标准未发现漏洞"
+ },
+ "latency_s": 5.41,
+ "usage": {
+  "in": 493,
+  "out": 1207
+ },
+ "cost_cny": 0.010642,
+ "peak_mult": 1.0
+}

@@ -1,0 +1,26 @@
+{
+ "model_key": "ark/doubao-seed-2-1-lite-260915",
+ "file": "data/wild_raw/0x6a8d7d37870cfc7abf7a316412bab5ed9c3aba34.sol",
+ "ts": "2026-12-15T12:21:54",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "business logic",
+  "lines": [
+   340,
+   341
+  ],
+  "reason": "awardPrizes函数中两次调用rand生成随机数，两次随机结果独立无关联，导致头奖中奖条件几乎不可能达成，头奖资金将被永久锁定在合约中。"
+ },
+ "latency_s": 2.47,
+ "usage": {
+  "in": 4116,
+  "out": 72
+ },
+ "cost_cny": null,
+ "peak_mult": 1.0
+}

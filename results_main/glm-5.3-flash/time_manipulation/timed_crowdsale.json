@@ -1,0 +1,25 @@
+{
+ "model_key": "zhipu/glm-5.3-flash",
+ "file": "data/main/curated/time_manipulation/timed_crowdsale.sol",
+ "ts": "2026-12-12T11:10:26",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "timestamp dependence",
+  "lines": [
+   13
+  ],
+  "reason": "合约使用 block.timestamp 作为众筹结束的判定条件，矿工可小幅操纵时间戳从而影响 isSaleFinished 的返回结果。"
+ },
+ "latency_s": 7.21,
+ "usage": {
+  "in": 223,
+  "out": 438
+ },
+ "cost_cny": 0.001405,
+ "peak_mult": 1.0
+}

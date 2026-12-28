@@ -1,0 +1,39 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/main/solidifi/tod/buggy_20.sol",
+ "ts": "2026-12-13T20:58:24",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "tod",
+  "lines": [
+   33,
+   35,
+   37,
+   41,
+   43,
+   50,
+   58,
+   266,
+   274,
+   302,
+   310,
+   316,
+   324,
+   724,
+   732
+  ],
+  "reason": "合约多处插入 _TOD 奖励/猜谜函数，公开可调用且依赖交易顺序，存在抢跑（Transaction Order Dependence）风险。"
+ },
+ "latency_s": 35.71,
+ "usage": {
+  "in": 5682,
+  "out": 12108
+ },
+ "cost_cny": 0.054114,
+ "peak_mult": 1.0
+}

@@ -1,0 +1,38 @@
+{
+ "model_key": "dashscope/qwen3.8-flash",
+ "file": "data/main/solidifi/tod/buggy_9.sol",
+ "ts": "2026-12-14T05:24:33",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "transaction_ordering_dependence",
+  "lines": [
+   66,
+   113,
+   127,
+   141,
+   156,
+   170,
+   226,
+   242,
+   258,
+   356,
+   379,
+   498,
+   559,
+   613
+  ],
+  "reason": "getReward 函数把 ETH 转给可被任何人通过 play 抢先设置的 winner，存在交易顺序依赖/抢跑漏洞。"
+ },
+ "latency_s": 78.5,
+ "usage": {
+  "in": 5309,
+  "out": 9460
+ },
+ "cost_cny": 0.029789,
+ "peak_mult": 1.0
+}

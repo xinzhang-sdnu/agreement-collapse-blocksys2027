@@ -1,0 +1,27 @@
+{
+ "model_key": "moonshot/kimi-k2.6",
+ "file": "data/wild_raw/0x80d9c4f6209044de069c545f68644419b520a02f.sol",
+ "ts": "2026-12-15T12:01:29",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   40,
+   62,
+   63
+  ],
+  "reason": "合约在enter函数中多次使用send()进行外部调用（向msg.sender退款、向owner发送费用、向早期参与者支付），且在这些外部调用之后未更新关键状态变量，攻击者可通过fallback函数重入；同时存在逻辑错误导致collectedFees计算错误（应使用amount/10而非累加后再发送），且while循环中的send失败会导致整个交易回滚。"
+ },
+ "latency_s": 4.01,
+ "usage": {
+  "in": 444,
+  "out": 115
+ },
+ "cost_cny": 0.005991,
+ "peak_mult": 1.0
+}

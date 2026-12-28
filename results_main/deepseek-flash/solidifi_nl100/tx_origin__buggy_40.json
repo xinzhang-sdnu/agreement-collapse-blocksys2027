@@ -1,0 +1,58 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/main/solidifi_nl100/tx_origin__buggy_40.sol",
+ "ts": "2026-12-14T10:01:05",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "tx_origin_authentication",
+  "lines": [
+   89,
+   90,
+   101,
+   102,
+   111,
+   112,
+   137,
+   138,
+   157,
+   158,
+   167,
+   168,
+   177,
+   178,
+   191,
+   192,
+   216,
+   217,
+   238,
+   239,
+   246,
+   247,
+   251,
+   252,
+   256,
+   257,
+   276,
+   277,
+   285,
+   286,
+   294,
+   295,
+   304,
+   305
+  ],
+  "reason": "多处函数使用 tx.origin 与调用者可控参数比较进行授权，任何人都可传入自身地址通过校验并转走合约余额或发起任意 call。"
+ },
+ "latency_s": 29.83,
+ "usage": {
+  "in": 2505,
+  "out": 5307
+ },
+ "cost_cny": 0.047466,
+ "peak_mult": 2.0
+}

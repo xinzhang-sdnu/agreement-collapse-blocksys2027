@@ -1,0 +1,25 @@
+{
+ "model_key": "moonshot/kimi-k2.6",
+ "file": "data/main/solidifi/unchecked_send/buggy_47.sol",
+ "ts": "2026-12-14T11:41:07",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "access control",
+  "lines": [
+   225
+  ],
+  "reason": "burn函数没有onlyAdmin修饰符，任何人都可以在IEO结束后将founder的余额清零，导致创始人代币被恶意销毁。"
+ },
+ "latency_s": 2.65,
+ "usage": {
+  "in": 2156,
+  "out": 54
+ },
+ "cost_cny": 0.015472,
+ "peak_mult": 1.0
+}

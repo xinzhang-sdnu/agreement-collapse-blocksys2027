@@ -1,0 +1,25 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/wild_truth73/0xc726ac92955fc07ad09c5af4827418f581e37017.sol",
+ "ts": "2026-12-23T17:37:20",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "unchecked_send",
+  "lines": [
+   75
+  ],
+  "reason": "第75行 leader.send(this.balance) 未检查返回值，若 leader 为合约且接收失败，奖金不会发放但游戏仍会重置。"
+ },
+ "latency_s": 24.99,
+ "usage": {
+  "in": 1302,
+  "out": 3151
+ },
+ "cost_cny": 0.027812,
+ "peak_mult": 2.0
+}

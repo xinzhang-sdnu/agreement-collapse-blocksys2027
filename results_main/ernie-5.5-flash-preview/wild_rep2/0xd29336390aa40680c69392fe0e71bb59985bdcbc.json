@@ -1,0 +1,26 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/wild_truth73/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol",
+ "ts": "2026-12-23T16:37:07",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "variable shadowing",
+  "lines": [
+   419,
+   421
+  ],
+  "reason": "MedCoin 重新声明了 cap 变量遮蔽了父合约 CappedToken 的 cap，导致 mint 的上限检查使用了错误的变量，且基类构造函数收到未初始化的 cap 为 0 会使上限失效或部署回退"
+ },
+ "latency_s": 37.12,
+ "usage": {
+  "in": 3156,
+  "out": 11950
+ },
+ "cost_cny": 0.101912,
+ "peak_mult": 1.0
+}

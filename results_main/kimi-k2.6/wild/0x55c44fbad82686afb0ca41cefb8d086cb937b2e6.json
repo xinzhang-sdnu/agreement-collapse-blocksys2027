@@ -1,0 +1,25 @@
+{
+ "model_key": "moonshot/kimi-k2.6",
+ "file": "data/wild_raw/0x55c44fbad82686afb0ca41cefb8d086cb937b2e6.sol",
+ "ts": "2026-12-15T11:57:52",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   88
+  ],
+  "reason": "withdraw函数使用call.value()向owner发送以太币，但没有先更新合约状态或限制重入，虽然owner是可信的，但仍存在重入风险；更严重的漏洞是setSoftCapDeadline函数缺少对deadline是否已过的检查，且fallback函数中capAmount未初始化时为0会导致任何金额都触发截止，但最明确的是call.value()的重入风险。"
+ },
+ "latency_s": 4.16,
+ "usage": {
+  "in": 556,
+  "out": 108
+ },
+ "cost_cny": 0.00653,
+ "peak_mult": 1.0
+}

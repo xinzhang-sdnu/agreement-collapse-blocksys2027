@@ -1,0 +1,27 @@
+{
+ "model_key": "dashscope/qwen3.8-flash",
+ "file": "data/wild_raw/0x1bcbc935b377432224b9050211edaaf67f184f0d.sol",
+ "ts": "2026-12-15T12:50:57",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   92,
+   93,
+   95
+  ],
+  "reason": "subBuy 在更新 regPeriod 等状态前向外部地址转账，恶意接收方可重入绕过购买限制并重复执行购买逻辑。"
+ },
+ "latency_s": 117.17,
+ "usage": {
+  "in": 1029,
+  "out": 11566
+ },
+ "cost_cny": 0.032051,
+ "peak_mult": 1.0
+}

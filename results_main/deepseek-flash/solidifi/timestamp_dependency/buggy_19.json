@@ -1,0 +1,36 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/main/solidifi/timestamp_dependency/buggy_19.sol",
+ "ts": "2026-12-13T20:36:58",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "timestamp_dependence",
+  "lines": [
+   151,
+   152,
+   170,
+   171,
+   194,
+   195,
+   250,
+   251,
+   275,
+   276,
+   300,
+   301
+  ],
+  "reason": "多个公开 payable 函数用 block.timestamp 取模判断中奖并直接转走合约全部余额，结果可被择时或矿工操纵。"
+ },
+ "latency_s": 15.56,
+ "usage": {
+  "in": 3403,
+  "out": 5617
+ },
+ "cost_cny": 0.025871,
+ "peak_mult": 1.0
+}

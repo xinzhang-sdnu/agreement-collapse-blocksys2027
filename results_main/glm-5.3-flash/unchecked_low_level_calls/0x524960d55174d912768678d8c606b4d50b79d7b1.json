@@ -1,0 +1,25 @@
+{
+ "model_key": "zhipu/glm-5.3-flash",
+ "file": "data/main/curated/unchecked_low_level_calls/0x524960d55174d912768678d8c606b4d50b79d7b1.sol",
+ "ts": "2026-12-12T11:19:44",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "unchecked low level call",
+  "lines": [
+   21
+  ],
+  "reason": "第21行 contract_address.call 的返回值未做检查，低级调用失败时不会回滚或感知错误。"
+ },
+ "latency_s": 11.97,
+ "usage": {
+  "in": 310,
+  "out": 953
+ },
+ "cost_cny": 0.002916,
+ "peak_mult": 1.0
+}

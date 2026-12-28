@@ -1,0 +1,28 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/main/solidifi/timestamp_dependency/buggy_35.sol",
+ "ts": "2026-12-13T20:43:24",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "backdoor",
+  "lines": [
+   133,
+   137,
+   143,
+   144
+  ],
+  "reason": "合约中注入的 play_tmstmp22/bug_tmstmp12 等公开函数（其它同类函数也一样）可被任意人调用，当 block.timestamp 满足 now % 15 == 0 时直接通过 msg.sender.transfer(address(this).balance) 把合约全部以太余额转给调用者，是能偷走所有用户存款的后门，不受 onlyOwner 限制。"
+ },
+ "latency_s": 14.49,
+ "usage": {
+  "in": 6037,
+  "out": 4110
+ },
+ "cost_cny": 0.022477,
+ "peak_mult": 1.0
+}

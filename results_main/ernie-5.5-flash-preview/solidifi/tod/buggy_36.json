@@ -1,0 +1,26 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/main/solidifi/tod/buggy_36.sol",
+ "ts": "2026-12-14T09:49:02",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   24,
+   25
+  ],
+  "reason": "claimReward 函数在 msg.sender.transfer 外部调用之后才将 claimed_TOD24 置为 true，违反 Checks-Effects-Interactions 顺序，存在重入风险"
+ },
+ "latency_s": 9.21,
+ "usage": {
+  "in": 6614,
+  "out": 2447
+ },
+ "cost_cny": 0.032804,
+ "peak_mult": 1.0
+}

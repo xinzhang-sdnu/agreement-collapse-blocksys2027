@@ -1,0 +1,23 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/wild_truth73/0x533ef0984b2faa227acc620c67cce12aa39cd8cd.sol",
+ "ts": "2026-12-23T17:09:56",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": false,
+  "type": null,
+  "lines": [],
+  "reason": "合约使用 SafeMath 防止溢出，转账等外部调用前已完成状态更新，访问控制完善，未发现可利用漏洞。"
+ },
+ "latency_s": 73.43,
+ "usage": {
+  "in": 1807,
+  "out": 7823
+ },
+ "cost_cny": 0.066198,
+ "peak_mult": 2.0
+}

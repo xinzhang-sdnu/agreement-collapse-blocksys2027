@@ -1,0 +1,25 @@
+{
+ "model_key": "moonshot/kimi-k2.6",
+ "file": "data/wild_raw/0x0b1388b295223252f6c023d1c7d994db285be072.sol",
+ "ts": "2026-12-15T11:52:04",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "access control",
+  "lines": [
+   137
+  ],
+  "reason": "setWesionAddress函数允许owner任意修改Wesion代币地址，存在恶意替换代币合约地址的风险，可能导致后续转账操作将错误代币转出或造成资金损失。"
+ },
+ "latency_s": 2.34,
+ "usage": {
+  "in": 852,
+  "out": 64
+ },
+ "cost_cny": 0.007266,
+ "peak_mult": 1.0
+}

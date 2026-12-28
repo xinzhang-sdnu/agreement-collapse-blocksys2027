@@ -1,0 +1,28 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/main/curated/unchecked_low_level_calls/0x89c1b3807d4c67df034fffb62f3509561218d30b.sol",
+ "ts": "2026-12-12T10:57:26",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "unchecked_low_level_call",
+  "lines": [
+   162,
+   175,
+   180,
+   192
+  ],
+  "reason": "send、退款和回调等低层调用的返回值均未检查，调用失败后仍继续执行并扣除请求响应计数，可能导致费用或退款丢失。"
+ },
+ "latency_s": 11.96,
+ "usage": {
+  "in": 2197,
+  "out": 3549
+ },
+ "cost_cny": 0.032786,
+ "peak_mult": 1.0
+}

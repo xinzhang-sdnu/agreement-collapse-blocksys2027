@@ -1,0 +1,25 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/main/curated/front_running/FindThisHash.sol",
+ "ts": "2026-12-12T10:50:13",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "front_running",
+  "lines": [
+   17
+  ],
+  "reason": "解题交易在内存池中公开 solution，任何人可抢跑复制该答案转走1000 ether奖励"
+ },
+ "latency_s": 1.25,
+ "usage": {
+  "in": 301,
+  "out": 195
+ },
+ "cost_cny": 0.002162,
+ "peak_mult": 1.0
+}

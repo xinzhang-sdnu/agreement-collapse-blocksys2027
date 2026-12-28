@@ -1,0 +1,44 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/main/solidifi_nl100/timestamp_dependency__buggy_27.sol",
+ "ts": "2026-12-14T09:35:06",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "timestamp_dependence",
+  "lines": [
+   143,
+   144,
+   154,
+   155,
+   174,
+   175,
+   213,
+   214,
+   260,
+   261,
+   274,
+   275,
+   351,
+   352,
+   464,
+   465,
+   490,
+   491,
+   516,
+   517
+  ],
+  "reason": "多个 payable 函数依赖 block.timestamp/now，条件满足时会把合约全部余额转给调用者，存在时间依赖和资金被抽干风险。"
+ },
+ "latency_s": 23.75,
+ "usage": {
+  "in": 4948,
+  "out": 8611
+ },
+ "cost_cny": 0.078784,
+ "peak_mult": 2.0
+}

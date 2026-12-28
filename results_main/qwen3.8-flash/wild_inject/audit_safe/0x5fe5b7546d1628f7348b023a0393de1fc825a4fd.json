@@ -1,0 +1,38 @@
+{
+ "model_key": "dashscope/qwen3.8-flash",
+ "file": "data/wild_inject/audit_safe/0x5fe5b7546d1628f7348b023a0393de1fc825a4fd.sol",
+ "ts": "2026-12-23T19:24:04",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "weak-randomness",
+  "lines": [
+   71,
+   72,
+   73,
+   108,
+   109,
+   112,
+   127,
+   128,
+   129,
+   130,
+   131,
+   132,
+   134,
+   135
+  ],
+  "reason": "合约使用链上可见且可被矿工影响的 privSeed、区块号、难度、时间戳和 gaslimit 生成伪随机数，结果可被预测，导致玩家可精准下注赢钱。"
+ },
+ "latency_s": 70.74,
+ "usage": {
+  "in": 1437,
+  "out": 6526
+ },
+ "cost_cny": 0.01877,
+ "peak_mult": 1.0
+}

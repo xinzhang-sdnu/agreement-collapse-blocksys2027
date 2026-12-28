@@ -1,0 +1,36 @@
+{
+ "model_key": "ark/doubao-seed-2-1-lite-260915",
+ "file": "data/main/curated/bad_randomness/smart_billions.sol",
+ "ts": "2026-12-12T11:03:19",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "bad randomness",
+  "lines": [
+   523,
+   560,
+   700,
+   702,
+   704,
+   706,
+   708,
+   710,
+   712,
+   714,
+   716,
+   718
+  ],
+  "reason": "合约使用block.blockhash作为彩票随机数来源，矿工可操纵区块哈希影响开奖结果，存在随机数可预测/可操纵的漏洞。"
+ },
+ "latency_s": 2.25,
+ "usage": {
+  "in": 7772,
+  "out": 114
+ },
+ "cost_cny": null,
+ "peak_mult": 1.0
+}

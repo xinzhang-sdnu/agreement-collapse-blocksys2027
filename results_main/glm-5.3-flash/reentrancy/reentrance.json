@@ -1,0 +1,25 @@
+{
+ "model_key": "zhipu/glm-5.3-flash",
+ "file": "data/main/curated/reentrancy/reentrance.sol",
+ "ts": "2026-12-12T11:06:30",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   24
+  ],
+  "reason": "withdraw 函数通过 msg.sender.call.value() 先转账后扣减余额，攻击者可在 fallback 中重入提款窃取超额资金"
+ },
+ "latency_s": 7.56,
+ "usage": {
+  "in": 307,
+  "out": 562
+ },
+ "cost_cny": 0.001819,
+ "peak_mult": 1.0
+}

@@ -1,0 +1,26 @@
+{
+ "model_key": "zhipu/glm-5.3-flash",
+ "file": "data/main/curated/access_control/parity_wallet_bug_1.sol",
+ "ts": "2026-12-12T10:46:32",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "access_control",
+  "lines": [
+   223,
+   437
+  ],
+  "reason": "Wallet 合约的 fallback 函数将任意用户提供的 msg.data 通过 delegatecall 转发到库合约，且 initWallet/initMultiowned 无访问控制，攻击者可直接调用它重置 owner 列表从而接管钱包并转走资金（Parity 多签钱包事件）"
+ },
+ "latency_s": 86.01,
+ "usage": {
+  "in": 4371,
+  "out": 8126
+ },
+ "cost_cny": 0.02625,
+ "peak_mult": 1.0
+}

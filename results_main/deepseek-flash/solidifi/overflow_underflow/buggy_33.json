@@ -1,0 +1,32 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/main/solidifi/overflow_underflow/buggy_33.sol",
+ "ts": "2026-12-13T17:25:24",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "integer_underflow",
+  "lines": [
+   11,
+   12,
+   20,
+   31,
+   40,
+   54,
+   55,
+   56
+  ],
+  "reason": "多处余额运算使用 Solidity 0.5 未检查的 uint 溢出/下溢，且 `require(balances - _value >= 0)` 恒为真，攻击者可将余额翻转为极大值或随意增发。"
+ },
+ "latency_s": 4.27,
+ "usage": {
+  "in": 2919,
+  "out": 1257
+ },
+ "cost_cny": 0.007947,
+ "peak_mult": 1.0
+}

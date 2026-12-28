@@ -1,0 +1,25 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/main/curated/denial_of_service/send_loop.sol",
+ "ts": "2026-12-12T10:50:03",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "denial_of_service",
+  "lines": [
+   24
+  ],
+  "reason": "循环中 require send 失败会导致整个交易回滚，单次失败即可阻塞所有退款"
+ },
+ "latency_s": 4.48,
+ "usage": {
+  "in": 370,
+  "out": 849
+ },
+ "cost_cny": 0.007532,
+ "peak_mult": 1.0
+}

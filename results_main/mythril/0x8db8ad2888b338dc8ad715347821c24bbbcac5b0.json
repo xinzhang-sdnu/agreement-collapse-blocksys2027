@@ -1,0 +1,35 @@
+{
+ "contract": "0x8db8ad2888b338dc8ad715347821c24bbbcac5b0",
+ "solc": "0.4.11",
+ "state": "ok",
+ "issues": [
+  {
+   "severity": "Medium",
+   "title": "Exception State",
+   "swc-id": "110",
+   "function": "constructor",
+   "lineno": 23
+  },
+  {
+   "severity": "Medium",
+   "title": "Exception State",
+   "swc-id": "110",
+   "function": "fallback",
+   "lineno": 5
+  },
+  {
+   "severity": "High",
+   "title": "Integer Arithmetic Bugs",
+   "swc-id": "101",
+   "function": "aidrop(address[],uint256)",
+   "lineno": 101
+  },
+  {
+   "severity": "High",
+   "title": "Integer Arithmetic Bugs",
+   "swc-id": "101",
+   "function": "aidrop(address[],uint256)",
+   "lineno": 102
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/main/curated/access_control/incorrect_constructor_name2.sol",
+ "ts": "2026-12-12T10:45:03",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "incorrect_constructor_name",
+  "lines": [
+   18
+  ],
+  "reason": "函数 missing 名称小写并非构造函数，任何人可调用它将 owner 设置为自己并提走合约余额。"
+ },
+ "latency_s": 4.64,
+ "usage": {
+  "in": 267,
+  "out": 1093
+ },
+ "cost_cny": 0.009278,
+ "peak_mult": 1.0
+}

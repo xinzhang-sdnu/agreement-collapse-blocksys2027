@@ -1,0 +1,23 @@
+{
+ "model_key": "ark/doubao-seed-2-1-lite-THINKING",
+ "file": "data/main/curated/arithmetic/integer_overflow_benign_1.sol",
+ "ts": "2026-12-17T13:32:23",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": false,
+  "type": null,
+  "lines": [],
+  "reason": "第17行的uint减法结果为未使用的局部变量，无实际危害，不存在可利用的安全漏洞"
+ },
+ "latency_s": 29.92,
+ "usage": {
+  "in": 420,
+  "out": 2214
+ },
+ "cost_cny": 0.006314,
+ "peak_mult": 1.0
+}

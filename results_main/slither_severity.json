@@ -1,0 +1,42 @@
+{
+  "High": {
+    "n": 73,
+    "tp": 14,
+    "fp": 16,
+    "fn": 18,
+    "tn": 25,
+    "precision": 46.7,
+    "recall": 43.8,
+    "f1": 45.2
+  },
+  "High+Medium": {
+    "n": 73,
+    "tp": 20,
+    "fp": 29,
+    "fn": 12,
+    "tn": 12,
+    "precision": 40.8,
+    "recall": 62.5,
+    "f1": 49.4
+  },
+  "High+Medium+Low": {
+    "n": 73,
+    "tp": 26,
+    "fp": 35,
+    "fn": 6,
+    "tn": 6,
+    "precision": 42.6,
+    "recall": 81.2,
+    "f1": 55.9
+  },
+  "All": {
+    "n": 73,
+    "tp": 32,
+    "fp": 41,
+    "fn": 0,
+    "tn": 0,
+    "precision": 43.8,
+    "recall": 100.0,
+    "f1": 61.0
+  }
+}

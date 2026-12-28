@@ -1,0 +1,30 @@
+{
+ "model_key": "ark/doubao-seed-2-1-lite-THINKING",
+ "file": "data/main/curated/access_control/arbitrary_location_write_simple.sol",
+ "ts": "2026-12-17T13:14:51",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "arbitrary-write",
+  "lines": [
+   15,
+   19,
+   21,
+   22,
+   25,
+   27
+  ],
+  "reason": "PushBonusCode、PopBonusCode、UpdateBonusCodeAt均未做访问控制，任何人可调用；PopBonusCode中的require因数组长度为无符号整数恒为真，无法阻止空数组时执行length--引发的整数下溢，使数组长度变为极大值，导致UpdateBonusCodeAt的索引校验失效，可任意写入存储位置。"
+ },
+ "latency_s": 69.66,
+ "usage": {
+  "in": 560,
+  "out": 6524
+ },
+ "cost_cny": 0.018063,
+ "peak_mult": 1.0
+}

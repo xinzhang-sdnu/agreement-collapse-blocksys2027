@@ -1,0 +1,27 @@
+{
+ "model_key": "dashscope/qwen3.8-flash",
+ "file": "data/wild_raw/0x032747313c4e914b5fce356ab8dc4df551972dcd.sol",
+ "ts": "2026-12-15T11:51:31",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   166,
+   169,
+   177
+  ],
+  "reason": "payEther 在更新 paid 状态前向 msg.sender 和卖家地址发送 ETH，且未检查交易是否已支付，导致重入或重复支付漏洞。"
+ },
+ "latency_s": 65.57,
+ "usage": {
+  "in": 1981,
+  "out": 9104
+ },
+ "cost_cny": 0.026166,
+ "peak_mult": 1.0
+}

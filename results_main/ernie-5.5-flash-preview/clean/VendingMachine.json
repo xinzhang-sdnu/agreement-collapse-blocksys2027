@@ -1,0 +1,25 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/main/clean/VendingMachine.sol",
+ "ts": "2026-12-13T17:18:46",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   32
+  ],
+  "reason": "collectRevenue 在向 seller 发起外部调用时未使用重入锁，可能被重入导致库存或资产被非法操纵。"
+ },
+ "latency_s": 32.98,
+ "usage": {
+  "in": 349,
+  "out": 7841
+ },
+ "cost_cny": 0.063426,
+ "peak_mult": 1.0
+}

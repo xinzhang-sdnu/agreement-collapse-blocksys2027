@@ -1,0 +1,28 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/wild_raw/0x1e6b7d459af96e916548d27b0e72ce17ccb7db74.sol",
+ "ts": "2026-12-15T10:23:30",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "double_voting",
+  "lines": [
+   127,
+   132,
+   135,
+   137
+  ],
+  "reason": "submitBallot/addBallotAndVoter 未检查 voterToBallotID[msg.sender] 是否已存在，同一地址可在投票期内重复提交多张选票并累加 nVotesCast，造成刷票、破坏投票唯一性。"
+ },
+ "latency_s": 24.24,
+ "usage": {
+  "in": 1606,
+  "out": 5495
+ },
+ "cost_cny": 0.047172,
+ "peak_mult": 2.0
+}

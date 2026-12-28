@@ -1,0 +1,26 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/wild_raw/0xbbdcae2930540b3f0a7710479e02d7daedde2fee.sol",
+ "ts": "2026-12-15T12:42:34",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "access control",
+  "lines": [
+   120,
+   144
+  ],
+  "reason": "createCoin、setAdv、setHomeAdv 等函数缺少权限或所有权校验，任意用户均可调用并篡改他人币的 adv 等数据"
+ },
+ "latency_s": 44.31,
+ "usage": {
+  "in": 5311,
+  "out": 12078
+ },
+ "cost_cny": 0.107246,
+ "peak_mult": 1.0
+}

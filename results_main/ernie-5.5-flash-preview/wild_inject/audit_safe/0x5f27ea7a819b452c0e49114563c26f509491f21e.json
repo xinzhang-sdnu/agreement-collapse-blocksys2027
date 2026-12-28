@@ -1,0 +1,25 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/wild_inject/audit_safe/0x5f27ea7a819b452c0e49114563c26f509491f21e.sol",
+ "ts": "2026-12-23T18:57:04",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   187
+  ],
+  "reason": "approveAndCallWithSender 在授权后调用外部合约 spender.receiveApproval 且未加重入锁，攻击者可在回调中重入合约。"
+ },
+ "latency_s": 58.36,
+ "usage": {
+  "in": 4682,
+  "out": 16405
+ },
+ "cost_cny": 0.140604,
+ "peak_mult": 1.0
+}

@@ -1,0 +1,51 @@
+{
+ "model_key": "zhipu/glm-5.4",
+ "file": "data/main/solidifi100_50/reentrancy__buggy_5.sol",
+ "ts": "2026-12-14T10:18:30",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   10,
+   20,
+   39,
+   68,
+   80,
+   91,
+   97,
+   117,
+   126,
+   138,
+   162,
+   186,
+   216,
+   264,
+   286,
+   313,
+   337,
+   354,
+   362,
+   373,
+   400,
+   420,
+   438,
+   453,
+   470,
+   481,
+   496
+  ],
+  "reason": "多个提款函数（如 withdraw_balances_re_ent21、withdrawFunds_re_ent17 等）在清零或扣减余额之前就通过 call.value/send/transfer 向 msg.sender 发送以太币，外部调用可重入再次提款，导致合约资金被耗尽。"
+ },
+ "latency_s": 333.84,
+ "usage": {
+  "in": 4595,
+  "out": 10009
+ },
+ "cost_cny": 0.317012,
+ "peak_mult": 1.0
+}

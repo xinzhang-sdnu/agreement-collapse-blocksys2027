@@ -1,0 +1,52 @@
+{
+ "model_key": "dashscope/qwen3.8-flash",
+ "file": "data/main/solidifi/timestamp_dependency/buggy_35.sol",
+ "ts": "2026-12-14T01:25:58",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "timestamp_dependence",
+  "lines": [
+   142,
+   143,
+   144,
+   145,
+   273,
+   274,
+   275,
+   276,
+   291,
+   292,
+   293,
+   294,
+   320,
+   321,
+   322,
+   323,
+   385,
+   386,
+   387,
+   388,
+   412,
+   413,
+   414,
+   415,
+   457,
+   458,
+   459,
+   460
+  ],
+  "reason": "合约在多个 payable 函数中使用可预测的 block.timestamp/now 判断中奖并转移合约余额，且每区块限制因局部变量无效，攻击者可在特定时间取走资金。"
+ },
+ "latency_s": 115.74,
+ "usage": {
+  "in": 6106,
+  "out": 14571
+ },
+ "cost_cny": 0.044227,
+ "peak_mult": 1.0
+}

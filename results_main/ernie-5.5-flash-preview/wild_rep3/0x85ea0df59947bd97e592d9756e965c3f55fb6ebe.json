@@ -1,0 +1,25 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/wild_truth73/0x85ea0df59947bd97e592d9756e965c3f55fb6ebe.sol",
+ "ts": "2026-12-23T15:30:46",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "unchecked_return_value",
+  "lines": [
+   306
+  ],
+  "reason": "transferERC20 未检查 ERC20 transfer 的返回值，转账失败仍返回 true，可能导致调用方误判资产已转出。"
+ },
+ "latency_s": 114.83,
+ "usage": {
+  "in": 8296,
+  "out": 36736
+ },
+ "cost_cny": 0.31048,
+ "peak_mult": 1.0
+}

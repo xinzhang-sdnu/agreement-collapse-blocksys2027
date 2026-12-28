@@ -1,0 +1,32 @@
+{
+ "model_key": "moonshot/kimi-k2.6",
+ "file": "data/wild_raw/0xbdc9122bc38cad9fa2443843bee9901536ef6a96.sol",
+ "ts": "2026-12-15T12:05:07",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "integer overflow",
+  "lines": [
+   148,
+   149,
+   150,
+   151,
+   152,
+   153,
+   154,
+   155
+  ],
+  "reason": "distr函数中totalDistributed.add(_amount)和balances[_to].add(_amount)可能发生整数溢出，且函数末尾的if条件在return true之后永远不会执行，导致totalDistributed可以超过totalSupply"
+ },
+ "latency_s": 3.64,
+ "usage": {
+  "in": 2183,
+  "out": 91
+ },
+ "cost_cny": 0.016647,
+ "peak_mult": 1.0
+}

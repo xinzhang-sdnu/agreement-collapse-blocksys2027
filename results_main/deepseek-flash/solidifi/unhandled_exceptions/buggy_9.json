@@ -1,0 +1,48 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/main/solidifi/unhandled_exceptions/buggy_9.sol",
+ "ts": "2026-12-13T22:14:18",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "unchecked_external_call",
+  "lines": [
+   59,
+   68,
+   87,
+   92,
+   97,
+   107,
+   117,
+   124,
+   129,
+   137,
+   147,
+   153,
+   190,
+   201,
+   213,
+   228,
+   249,
+   267,
+   283,
+   300,
+   322,
+   343,
+   368,
+   380
+  ],
+  "reason": "多个 public 函数使用未检查返回值的 send/call，任意调用者可让合约向指定地址发送 ETH 或触发外部调用，造成资金盗取或锁死风险。"
+ },
+ "latency_s": 23.01,
+ "usage": {
+  "in": 3255,
+  "out": 6698
+ },
+ "cost_cny": 0.030047,
+ "peak_mult": 1.0
+}

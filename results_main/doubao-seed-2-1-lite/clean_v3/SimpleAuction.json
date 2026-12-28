@@ -1,0 +1,26 @@
+{
+ "model_key": "ark/doubao-seed-2-1-lite-260915",
+ "file": "data/main/clean_v3/SimpleAuction.sol",
+ "ts": "2026-12-13T20:41:41",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   30,
+   31
+  ],
+  "reason": "withdrawPending函数在将待退款金额转账给用户前未完成状态更新，外部调用msg.sender.call{value: amount}可能被恶意合约利用重入攻击，重复提取退款。"
+ },
+ "latency_s": 2.48,
+ "usage": {
+  "in": 639,
+  "out": 72
+ },
+ "cost_cny": null,
+ "peak_mult": 1.0
+}

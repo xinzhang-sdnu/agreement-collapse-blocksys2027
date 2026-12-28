@@ -1,0 +1,29 @@
+{
+ "model_key": "moonshot/kimi-k2.6",
+ "file": "data/wild_inject/audit_safe/0x055438c9a40324921b21665ae24f7efad4c56a6e.sol",
+ "ts": "2026-12-23T18:55:36",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "integer_overflow",
+  "lines": [
+   26,
+   27,
+   48,
+   49,
+   50
+  ],
+  "reason": "合约使用 Solidity 0.4.21 版本，transfer 和 transferFrom 函数中的 balanceOf[to] += value 操作存在整数溢出风险，攻击者可通过溢出将余额变为极大值；同时 transferFrom 中 allowance 减法也可能下溢。"
+ },
+ "latency_s": 4.54,
+ "usage": {
+  "in": 8030,
+  "out": 94
+ },
+ "cost_cny": 0.054733,
+ "peak_mult": 1.0
+}

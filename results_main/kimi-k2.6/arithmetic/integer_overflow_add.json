@@ -1,0 +1,25 @@
+{
+ "model_key": "moonshot/kimi-k2.6",
+ "file": "data/main/curated/arithmetic/integer_overflow_add.sol",
+ "ts": "2026-12-12T11:12:03",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "integer_overflow",
+  "lines": [
+   17
+  ],
+  "reason": "uint256类型的count与input相加时未做溢出检查，当结果超过2^256-1时会发生整数上溢，导致count值异常变小。"
+ },
+ "latency_s": 2.56,
+ "usage": {
+  "in": 211,
+  "out": 60
+ },
+ "cost_cny": 0.002991,
+ "peak_mult": 1.0
+}

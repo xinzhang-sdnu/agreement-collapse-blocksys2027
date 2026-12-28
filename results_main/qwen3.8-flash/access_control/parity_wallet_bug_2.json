@@ -1,0 +1,26 @@
+{
+ "model_key": "dashscope/qwen3.8-flash",
+ "file": "data/main/curated/access_control/parity_wallet_bug_2.sol",
+ "ts": "2026-12-12T10:47:14",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "access_control",
+  "lines": [
+   226,
+   233
+  ],
+  "reason": "initWallet 和 kill 等关键管理函数存在访问控制缺陷，可能导致未授权初始化或自毁。"
+ },
+ "latency_s": 92.76,
+ "usage": {
+  "in": 4154,
+  "out": 10987
+ },
+ "cost_cny": 0.032988,
+ "peak_mult": 1.0
+}

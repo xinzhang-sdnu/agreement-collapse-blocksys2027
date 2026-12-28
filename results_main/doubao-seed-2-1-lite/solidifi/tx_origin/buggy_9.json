@@ -1,0 +1,30 @@
+{
+ "model_key": "ark/doubao-seed-2-1-lite-260915",
+ "file": "data/main/solidifi/tx_origin/buggy_9.sol",
+ "ts": "2026-12-14T06:54:55",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "unchecked call return",
+  "lines": [
+   100,
+   118,
+   180,
+   200,
+   260,
+   318
+  ],
+  "reason": "合约中多个transferTo_txorigin系列函数使用to.call.value(amount)发送以太币，未检查call的返回值，若转账失败会静默丢失资金，存在资金安全风险。"
+ },
+ "latency_s": 122.68,
+ "usage": {
+  "in": 3653,
+  "out": 93
+ },
+ "cost_cny": null,
+ "peak_mult": 1.0
+}

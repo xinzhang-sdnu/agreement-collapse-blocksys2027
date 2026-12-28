@@ -1,0 +1,25 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/main/solidifi/unhandled_exceptions/buggy_14.sol",
+ "ts": "2026-12-14T10:55:32",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "unchecked_send",
+  "lines": [
+   293
+  ],
+  "reason": "winner_unchk46.send 的返回值未检查，且收款地址未加限制，可被用于随意转出合约 Ether"
+ },
+ "latency_s": 50.25,
+ "usage": {
+  "in": 2314,
+  "out": 14293
+ },
+ "cost_cny": 0.118972,
+ "peak_mult": 1.0
+}

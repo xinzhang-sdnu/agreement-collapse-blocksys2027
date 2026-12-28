@@ -1,0 +1,27 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/main/solidifi/overflow_underflow/buggy_38.sol",
+ "ts": "2026-12-13T17:27:15",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "integer_underflow",
+  "lines": [
+   57,
+   58,
+   59
+  ],
+  "reason": "transfer_intou22 等函数对 uint 做减法后仍用 >=0 检查，该条件恒为真且随后减法可下溢，导致余额映射可被任意篡改。"
+ },
+ "latency_s": 18.8,
+ "usage": {
+  "in": 3688,
+  "out": 6059
+ },
+ "cost_cny": 0.027924,
+ "peak_mult": 1.0
+}

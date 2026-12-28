@@ -1,0 +1,47 @@
+{
+ "model_key": "dashscope/qwen3.8-flash",
+ "file": "data/main/solidifi/tx_origin/buggy_21.sol",
+ "ts": "2026-12-14T05:42:48",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "tx_origin",
+  "lines": [
+   6,
+   10,
+   14,
+   19,
+   58,
+   64,
+   70,
+   76,
+   82,
+   115,
+   121,
+   127,
+   133,
+   139,
+   145,
+   151,
+   167,
+   179,
+   190,
+   205,
+   230,
+   252,
+   267
+  ],
+  "reason": "合约多处使用 tx.origin 进行权限校验，攻击者可直接调用并传入自身 tx.origin 绕过检查并转移合约资产。"
+ },
+ "latency_s": 62.83,
+ "usage": {
+  "in": 4973,
+  "out": 6968
+ },
+ "cost_cny": 0.022792,
+ "peak_mult": 1.0
+}

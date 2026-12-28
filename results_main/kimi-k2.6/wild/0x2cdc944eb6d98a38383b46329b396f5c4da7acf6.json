@@ -1,0 +1,25 @@
+{
+ "model_key": "moonshot/kimi-k2.6",
+ "file": "data/wild_raw/0x2cdc944eb6d98a38383b46329b396f5c4da7acf6.sol",
+ "ts": "2026-12-15T11:56:12",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   117
+  ],
+  "reason": "approveAndCall函数使用call调用外部合约且未遵循检查-生效-交互模式，虽然此处allowed已先更新，但call调用外部合约存在重入风险；更严重的是该函数存在delegatecall-like风险，且整体合约存在approve双花漏洞（未处理approve从非零到非零的更改）。"
+ },
+ "latency_s": 3.68,
+ "usage": {
+  "in": 1182,
+  "out": 96
+ },
+ "cost_cny": 0.010275,
+ "peak_mult": 1.0
+}

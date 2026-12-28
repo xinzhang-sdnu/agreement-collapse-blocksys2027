@@ -1,0 +1,30 @@
+{
+ "model_key": "moonshot/kimi-k2.6",
+ "file": "data/wild_inject/owner_only/0x055438c9a40324921b21665ae24f7efad4c56a6e.sol",
+ "ts": "2026-12-23T19:05:34",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "integer overflow",
+  "lines": [
+   24,
+   25,
+   43,
+   44,
+   57,
+   58
+  ],
+  "reason": "合约使用 Solidity 0.4.21 版本，未使用 SafeMath 库，transfer、transferFrom 函数中的加减操作存在整数溢出风险，可能导致余额异常或无限转账。"
+ },
+ "latency_s": 3.67,
+ "usage": {
+  "in": 8033,
+  "out": 82
+ },
+ "cost_cny": 0.054428,
+ "peak_mult": 1.0
+}

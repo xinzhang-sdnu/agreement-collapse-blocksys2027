@@ -1,0 +1,27 @@
+{
+ "model_key": "dashscope/qwen3.8-flash",
+ "file": "data/wild_raw/0x7777777189c4e413bbe6ea9df6c2b4f34f53cdd3.sol",
+ "ts": "2026-12-15T13:34:54",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "balance_manipulation",
+  "lines": [
+   451,
+   455,
+   456
+  ],
+  "reason": "合约在 distribute 中使用 participant.balance 计算空投代币，参与者可通过临时增减 ETH 余额操纵获得的代币数量。"
+ },
+ "latency_s": 313.07,
+ "usage": {
+  "in": 3933,
+  "out": 9282
+ },
+ "cost_cny": 0.028208,
+ "peak_mult": 1.0
+}

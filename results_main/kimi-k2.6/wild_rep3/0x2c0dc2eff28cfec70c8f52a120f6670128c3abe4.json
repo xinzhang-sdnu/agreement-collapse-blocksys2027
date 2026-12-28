@@ -1,0 +1,25 @@
+{
+ "model_key": "moonshot/kimi-k2.6",
+ "file": "data/wild_truth73/0x2c0dc2eff28cfec70c8f52a120f6670128c3abe4.sol",
+ "ts": "2026-12-23T15:01:49",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "access control",
+  "lines": [
+   1
+  ],
+  "reason": "Solidity 0.4.24版本存在已知编译器漏洞，且合约缺少所有权控制机制，burn函数可被任意调用销毁任意账户代币，同时构造函数参数未进行有效性校验可能导致初始化异常。"
+ },
+ "latency_s": 2.07,
+ "usage": {
+  "in": 980,
+  "out": 70
+ },
+ "cost_cny": 0.00826,
+ "peak_mult": 1.0
+}

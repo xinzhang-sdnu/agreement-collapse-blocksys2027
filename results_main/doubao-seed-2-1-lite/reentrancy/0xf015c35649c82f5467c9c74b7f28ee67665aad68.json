@@ -1,0 +1,25 @@
+{
+ "model_key": "ark/doubao-seed-2-1-lite-260915",
+ "file": "data/main/curated/reentrancy/0xf015c35649c82f5467c9c74b7f28ee67665aad68.sol",
+ "ts": "2026-12-12T11:04:41",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   29
+  ],
+  "reason": "Collect函数中先通过call.value向用户转账，再更新用户余额，攻击者可通过fallback函数重入Collect函数，在余额未扣减前多次提取资金。"
+ },
+ "latency_s": 2.32,
+ "usage": {
+  "in": 729,
+  "out": 64
+ },
+ "cost_cny": null,
+ "peak_mult": 1.0
+}

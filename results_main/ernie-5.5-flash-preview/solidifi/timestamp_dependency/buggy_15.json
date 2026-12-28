@@ -1,0 +1,27 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/main/solidifi/timestamp_dependency/buggy_15.sol",
+ "ts": "2026-12-13T20:52:02",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "bad randomness",
+  "lines": [
+   31,
+   33,
+   35
+  ],
+  "reason": "bug_tmstmp8/36/40 用 now % 15 == 0 依赖区块时间戳决定中奖可被矿工操纵，且 pastBlockTime 为函数内局部变量使每区块限次校验失效"
+ },
+ "latency_s": 6.97,
+ "usage": {
+  "in": 2370,
+  "out": 1793
+ },
+ "cost_cny": 0.019084,
+ "peak_mult": 1.0
+}

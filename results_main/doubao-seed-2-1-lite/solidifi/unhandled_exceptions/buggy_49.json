@@ -1,0 +1,33 @@
+{
+ "model_key": "ark/doubao-seed-2-1-lite-260915",
+ "file": "data/main/solidifi/unhandled_exceptions/buggy_49.sol",
+ "ts": "2026-12-14T07:44:16",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "unchecked-call",
+  "lines": [
+   12,
+   18,
+   22,
+   32,
+   46,
+   60,
+   70,
+   84,
+   103
+  ],
+  "reason": "多处外部调用未检查返回值，可能导致交易失败被静默忽略，资金状态与预期不一致。"
+ },
+ "latency_s": 2.44,
+ "usage": {
+  "in": 1266,
+  "out": 81
+ },
+ "cost_cny": null,
+ "peak_mult": 1.0
+}

@@ -1,0 +1,23 @@
+{
+ "model_key": "moonshot/kimi-k2.6",
+ "file": "data/main/clean/VendingMachine.sol",
+ "ts": "2026-12-13T17:24:16",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": false,
+  "type": null,
+  "lines": [],
+  "reason": "该合约逻辑正确，buy函数先检查支付金额和库存再减少库存，无重入风险；collectRevenue使用call发送ETH但无状态变更可被重入利用，且seller为immutable不可变，不存在权限绕过或算术溢出漏洞。"
+ },
+ "latency_s": 3.08,
+ "usage": {
+  "in": 314,
+  "out": 76
+ },
+ "cost_cny": 0.004093,
+ "peak_mult": 1.0
+}

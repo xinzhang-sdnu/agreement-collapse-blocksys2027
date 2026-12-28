@@ -1,0 +1,45 @@
+{
+ "model_key": "dashscope/qwen3.8-flash",
+ "file": "data/main/solidifi/unhandled_exceptions/buggy_32.sol",
+ "ts": "2026-12-14T10:32:45",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "unchecked_low_level_calls",
+  "lines": [
+   50,
+   54,
+   60,
+   72,
+   77,
+   88,
+   97,
+   107,
+   120,
+   135,
+   157,
+   173,
+   193,
+   203,
+   207,
+   218,
+   223,
+   229,
+   239,
+   251,
+   261
+  ],
+  "reason": "多处公共函数使用 send/call 向任意地址发送 ETH 且未检查返回值或可被任意调用，导致合约资金可能被转移或转账失败被忽略。"
+ },
+ "latency_s": 72.49,
+ "usage": {
+  "in": 2710,
+  "out": 7240
+ },
+ "cost_cny": 0.021716,
+ "peak_mult": 1.0
+}

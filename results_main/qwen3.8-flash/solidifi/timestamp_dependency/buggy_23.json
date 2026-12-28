@@ -1,0 +1,48 @@
+{
+ "model_key": "dashscope/qwen3.8-flash",
+ "file": "data/main/solidifi/timestamp_dependency/buggy_23.sol",
+ "ts": "2026-12-14T00:49:30",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "timestamp_dependence",
+  "lines": [
+   156,
+   159,
+   161,
+   162,
+   246,
+   249,
+   251,
+   252,
+   289,
+   292,
+   294,
+   295,
+   332,
+   335,
+   337,
+   338,
+   431,
+   434,
+   436,
+   437,
+   441,
+   444,
+   446,
+   447
+  ],
+  "reason": "多个payable函数依赖now/block.timestamp且每区块一次限制因局部变量未初始化而失效，攻击者可在时间戳整除15时调用并转走合约全部ETH。"
+ },
+ "latency_s": 86.24,
+ "usage": {
+  "in": 5027,
+  "out": 10161
+ },
+ "cost_cny": 0.031456,
+ "peak_mult": 1.0
+}

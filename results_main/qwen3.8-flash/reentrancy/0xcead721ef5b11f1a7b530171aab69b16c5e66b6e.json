@@ -1,0 +1,26 @@
+{
+ "model_key": "dashscope/qwen3.8-flash",
+ "file": "data/main/curated/reentrancy/0xcead721ef5b11f1a7b530171aab69b16c5e66b6e.sol",
+ "ts": "2026-12-12T11:00:09",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   29,
+   31
+  ],
+  "reason": "Collect函数在外部转账后才扣减用户余额，允许恶意合约在回调中重入重复提取资金。"
+ },
+ "latency_s": 11.47,
+ "usage": {
+  "in": 592,
+  "out": 1053
+ },
+ "cost_cny": 0.003317,
+ "peak_mult": 1.0
+}

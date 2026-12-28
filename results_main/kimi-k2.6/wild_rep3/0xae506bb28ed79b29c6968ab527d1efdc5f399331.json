@@ -1,0 +1,28 @@
+{
+ "model_key": "moonshot/kimi-k2.6",
+ "file": "data/wild_truth73/0xae506bb28ed79b29c6968ab527d1efdc5f399331.sol",
+ "ts": "2026-12-23T15:04:20",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "access control",
+  "lines": [
+   18,
+   19,
+   26,
+   27
+  ],
+  "reason": "changeOwner和newSale函数使用if-return模式进行权限检查而非require/revert，导致未授权调用静默失败而非回滚交易，且newSale中totalTokens和numberOfSales的加法运算存在整数溢出风险（Solidity 0.4.x版本无内置保护）。"
+ },
+ "latency_s": 2.0,
+ "usage": {
+  "in": 405,
+  "out": 96
+ },
+ "cost_cny": 0.005224,
+ "peak_mult": 1.0
+}

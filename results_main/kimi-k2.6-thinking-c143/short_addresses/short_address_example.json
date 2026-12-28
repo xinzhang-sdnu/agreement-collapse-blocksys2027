@@ -1,0 +1,25 @@
+{
+ "model_key": "moonshot/kimi-k2.6-thinking",
+ "file": "data/main/curated/short_addresses/short_address_example.sol",
+ "ts": "2026-12-17T14:14:09",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "short_addresses",
+  "lines": [
+   18
+  ],
+  "reason": "合约未验证地址参数长度，在Solidity 0.4.11中存在短地址攻击风险，恶意调用者可通过构造不足20字节的地址篡改相邻参数解析结果"
+ },
+ "latency_s": 20.92,
+ "usage": {
+  "in": 285,
+  "out": 991
+ },
+ "cost_cny": 0.028609,
+ "peak_mult": 1.0
+}

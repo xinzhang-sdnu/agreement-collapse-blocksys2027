@@ -1,0 +1,25 @@
+{
+ "model_key": "moonshot/kimi-k2.6-thinking",
+ "file": "data/main/curated/reentrancy/0x23a91059fdc9579a9fbd0edc5f2ea0bfdb70deb4.sol",
+ "ts": "2026-12-17T13:58:47",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   38
+  ],
+  "reason": "CashOut函数在使用call发送以太币后才更新用户余额，存在重入攻击漏洞，攻击者可在回调函数中重复调用CashOut提取超额资金。"
+ },
+ "latency_s": 19.05,
+ "usage": {
+  "in": 420,
+  "out": 924
+ },
+ "cost_cny": 0.027678,
+ "peak_mult": 1.0
+}

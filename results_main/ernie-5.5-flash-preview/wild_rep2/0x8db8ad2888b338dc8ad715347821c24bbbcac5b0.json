@@ -1,0 +1,26 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/wild_truth73/0x8db8ad2888b338dc8ad715347821c24bbbcac5b0.sol",
+ "ts": "2026-12-23T16:20:26",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "access control",
+  "lines": [
+   95,
+   99
+  ],
+  "reason": "aidrop 函数将 onlyOwner 注释掉且无任何访问控制，任何人都能调用并在 balances[msg.sender]-=_amount 处因 0.4.x 无溢出检查产生整型下溢凭空增发代币"
+ },
+ "latency_s": 10.98,
+ "usage": {
+  "in": 1003,
+  "out": 2947
+ },
+ "cost_cny": 0.025582,
+ "peak_mult": 1.0
+}

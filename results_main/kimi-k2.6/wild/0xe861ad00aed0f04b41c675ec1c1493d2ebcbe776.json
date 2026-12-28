@@ -1,0 +1,26 @@
+{
+ "model_key": "moonshot/kimi-k2.6",
+ "file": "data/wild_raw/0xe861ad00aed0f04b41c675ec1c1493d2ebcbe776.sol",
+ "ts": "2026-12-15T12:07:13",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "access control",
+  "lines": [
+   74,
+   75
+  ],
+  "reason": "funnel函数没有访问控制修饰符，任何地址都可以调用该函数将合约余额转给beta地址，导致资金被恶意提取。"
+ },
+ "latency_s": 2.36,
+ "usage": {
+  "in": 434,
+  "out": 59
+ },
+ "cost_cny": 0.004414,
+ "peak_mult": 1.0
+}

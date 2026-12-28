@@ -1,0 +1,992 @@
+[
+ {
+  "contract": "0x5cdd8211f6c6148e5fb8299f757985b4907fc85f",
+  "slither_hm": 4,
+  "slither_detail": "arbitrary-send-erc20@?; tautology@?; unused-return@?",
+  "deepseek": false,
+  "ds_reason": "合约基于 OpenZeppelin 标准模式，购买前更新状态并用 transfer 转发资金无重入风险，铸币与关键函数均有 onlyOwner/canMint/",
+  "kimi": true,
+  "kimi_reason": "PreSaleExtended.setExtendedTokenCap中extendedTokenCap初始值为0，第一次调用时require(_extende",
+  "class": "B-有分歧"
+ },
+ {
+  "contract": "0x0000610024bae4de00eb00ee7ee8321e4cc900b9",
+  "slither_hm": 3,
+  "slither_detail": "constant-function-asm@?; constant-function-asm@?; locked-ether@?",
+  "deepseek": false,
+  "ds_reason": "该合约为标准的 OwnedUpgradeabilityProxy 实现：所有管理函数均有 onlyProxyOwner/onlyPendingProxyOwne",
+  "kimi": true,
+  "kimi_reason": "fallback函数中的delegatecall硬编码了implementationPosition的常量哈希值0xc20777594ecafd73f44a72",
+  "class": "B-有分歧"
+ },
+ {
+  "contract": "0x1ca4a86bba124426507d1ef67ad271cc5a02820a",
+  "slither_hm": 3,
+  "slither_detail": "msg-value-in-nonpayable@?; msg-value-in-nonpayable@?; incorrect-equality@?",
+  "deepseek": false,
+  "ds_reason": "两处 send 的返回值均被检查并在失败时用 throw 原子回滚，tokenSplit 只从 msg.sender 自身划转资产，且合约无其他可被重入利用的状",
+  "kimi": true,
+  "kimi_reason": "合约的 etherSplit 和 tokenSplit 函数没有设置访问控制修饰符，任何人都可以调用这些函数来转移资金；更严重的是，tokenSplit 函数使",
+  "class": "B-有分歧"
+ },
+ {
+  "contract": "0xf410f14ac0ffdc07da6dbe019bdce03d9cff29ec",
+  "slither_hm": 2,
+  "slither_detail": "divide-before-multiply@?; erc20-interface@?",
+  "deepseek": false,
+  "ds_reason": "合约使用SafeMath且先更新状态再进行外部调用（先更新weiRaised再transfer/send），资金转发用send并检查返回值，未见重入、溢出或未检",
+  "kimi": true,
+  "kimi_reason": "buyTokens函数中tokens计算使用(weiAmount / 100) * _price，由于除法先于乘法，可能导致整数精度丢失，且未使用SafeMat",
+  "class": "B-有分歧"
+ },
+ {
+  "contract": "0x1343a86d1837fa3b15d2a3349e48fbcb3d970a88",
+  "slither_hm": 1,
+  "slither_detail": "controlled-array-length@?",
+  "deepseek": false,
+  "ds_reason": "所有状态变更函数均有权限或归属校验，_transfer 遵循先改状态后回调接收方以规避重入，销毁/转移时的数组索引维护正确且代币ID不复用，未发现可利用漏洞。",
+  "kimi": true,
+  "kimi_reason": "_safeTransferFrom函数在转账后才检查onERC721Received回调返回值，且使用call而非状态检查保护，存在重入攻击风险；同时destr",
+  "class": "B-有分歧"
+ },
+ {
+  "contract": "0x1389d3485a6d440f23855e538e3656230cf25d0f",
+  "slither_hm": 1,
+  "slither_detail": "unused-return@?",
+  "deepseek": false,
+  "ds_reason": "合约使用SafeMath防止溢出、onlyOwner权限控制、状态更新先于外部调用的防重入顺序，且approve竞态已缓解，未发现可被利用的重入、溢出或权限绕过",
+  "kimi": true,
+  "kimi_reason": "getRate函数中rate.sub(rate.div(10))存在整数溢出风险，当rate较小时（如100）rate.div(10)=10，sub操作可能下溢",
+  "class": "B-有分歧"
+ },
+ {
+  "contract": "0x2169cce281717d204fa0ecf846a6171e96234d72",
+  "slither_hm": 1,
+  "slither_detail": "locked-ether@?",
+  "deepseek": false,
+  "ds_reason": "该合约基于标准OpenZeppelin库实现，使用SafeMath并正确处理余额与授权校验，未见重入、溢出或权限绕过等漏洞。",
+  "kimi": true,
+  "kimi_reason": "StandardToken的approve函数存在经典的approve race condition漏洞，允许通过交易排序攻击同时消耗旧授权和新授权额度，虽然合",
+  "class": "B-有分歧"
+ },
+ {
+  "contract": "0x32b6ddf4912141d1387860606ed4503bf87a6196",
+  "slither_hm": 1,
+  "slither_detail": "locked-ether@?",
+  "deepseek": false,
+  "ds_reason": "标准ERC20模板实现，使用SafeMath处理加减乘除，构造函数与合约同名正确初始化并仅执行一次，转账/授权均先校验余额与额度，无重入、整数溢出或权限绕过漏洞",
+  "kimi": true,
+  "kimi_reason": "approve函数未先清零再设置新值，存在经典的ERC20 approve双花攻击漏洞：用户A授权用户B额度为N，后改为M时，B可在交易被打包前抢先消费N额度再",
+  "class": "B-有分歧"
+ },
+ {
+  "contract": "0x6ff323e36bfdb20502b23780695f4e77e36cde95",
+  "slither_hm": 1,
+  "slither_detail": "arbitrary-send-eth@?",
+  "deepseek": false,
+  "ds_reason": "未发现可利用的安全漏洞；资金转出受 owner 权限控制，distribute 仅将余额发送到固定的对应子钱包，且使用 send 检查返回值。",
+  "kimi": true,
+  "kimi_reason": "BranchWallet.execute函数使用了call.value()进行外部调用，可能导致delegatecall注入攻击，且未检查调用目标是否为合约或用",
+  "class": "B-有分歧"
+ },
+ {
+  "contract": "0x97683a370239817cf33ec2c2ad3b3a1884571f69",
+  "slither_hm": 1,
+  "slither_detail": "shadowing-state@?",
+  "deepseek": false,
+  "ds_reason": "该合约是标准 ENS OwnedResolver，所有修改函数均通过 authorised 修饰符校验 owner，外部调用均为 staticcall 只读，无",
+  "kimi": false,
+  "kimi_reason": "该合约是ENS官方的标准解析器实现，所有状态变更函数均通过authorised修饰符进行权限控制，最终由OwnedResolver.isAuthorised检查",
+  "class": "B-有分歧"
+ },
+ {
+  "contract": "0xa88146aed78cba4a98eb7f6c25158587a9e49544",
+  "slither_hm": 1,
+  "slither_detail": "constant-function-asm@?",
+  "deepseek": false,
+  "ds_reason": "关键操作均受 onlyOwner/onlyOraclize 保护，safeSend 先校验余额后转账且无状态可被重入利用，未发现可被外部利用的漏洞。",
+  "kimi": true,
+  "kimi_reason": "invest函数没有访问控制，任何人都可以向合约发送ETH；更严重的是，safeSend函数使用addr.call.gas(safeGas).value(val",
+  "class": "B-有分歧"
+ },
+ {
+  "contract": "0xae506bb28ed79b29c6968ab527d1efdc5f399331",
+  "slither_hm": 1,
+  "slither_detail": "controlled-array-length@?",
+  "deepseek": false,
+  "ds_reason": "合约仅由 owner 写入销售记录，无以太币转账、外部调用或状态回写，fallback 直接 throw，不存在可利用的重入、越权或算术漏洞（仅未授权调用时静默",
+  "kimi": true,
+  "kimi_reason": "changeOwner和newSale函数使用if-return模式进行权限检查而非require/revert，调用失败时静默返回不会回滚交易，可能导致用户误",
+  "class": "B-有分歧"
+ },
+ {
+  "contract": "0xb4a0174cff53c7a08a2bc0267a9c7c082a83a5b4",
+  "slither_hm": 1,
+  "slither_detail": "locked-ether@?",
+  "deepseek": false,
+  "ds_reason": "该合约是标准的 SafeMath ERC20 模板，余额与授权均在外部调用前更新，仅 owner 可调用 transferAnyERC20Token，未发现重入",
+  "kimi": true,
+  "kimi_reason": "approve函数未检查之前授权值是否为零，存在经典ERC20双花攻击风险：用户修改授权值时，spender可能在前一笔授权被替换前抢先消费，导致额外损失",
+  "class": "B-有分歧"
+ },
+ {
+  "contract": "0xb7bbf6d2f5372022cc07b6677a9eb49ce78da8c3",
+  "slither_hm": 1,
+  "slither_detail": "erc20-interface@?",
+  "deepseek": false,
+  "ds_reason": "该合约采用标准的ERC20模板实现，_transfer中已含地址零检查、余额检查、溢出检查与断言，无重入、访问控制或明显整数溢出漏洞。",
+  "kimi": true,
+  "kimi_reason": "balanceOf[_to] + _value > balanceOf[_to] 的溢出检查在 Solidity 0.4.16 中无效，因为加法溢出后会回绕，条",
+  "class": "B-有分歧"
+ },
+ {
+  "contract": "0xc8fe4a2d14cb9027ef955d15e8bf811a6db0bf74",
+  "slither_hm": 1,
+  "slither_detail": "unchecked-transfer@?",
+  "deepseek": false,
+  "ds_reason": "该合约使用 SafeMath 并遵循先更新状态再通过 transfer 转发资金的顺序，购买逻辑受白名单、时间与上限校验保护，claimTokens 和 ini",
+  "kimi": true,
+  "kimi_reason": "buy函数中使用+=操作符直接累加msg.value到investorBalances和totalInvestedInWei，未使用SafeMath库，可能导致",
+  "class": "B-有分歧"
+ },
+ {
+  "contract": "0xe742ced94eee2c425b999fe5b5b76ff2c4fc9dfc",
+  "slither_hm": 1,
+  "slither_detail": "locked-ether@?",
+  "deepseek": false,
+  "ds_reason": "该合约为标准 ERC20 模板实现：所有算术均使用 SafeMath，状态更新在外部调用之前（如 approveAndCall 先写 allowed 再调用 r",
+  "kimi": true,
+  "kimi_reason": "transferOwnership函数设置newOwner后未立即转移所有权，且缺少事件记录，但更严重的是合约注释声明为测试版本且开发者声明不承担责任，同时ap",
+  "class": "B-有分歧"
+ },
+ {
+  "contract": "0x032747313c4e914b5fce356ab8dc4df551972dcd",
+  "slither_hm": 0,
+  "slither_detail": "",
+  "deepseek": true,
+  "ds_reason": "payEther 中 etherAskedFor + transactionFee 未防溢出，卖家可设极大 amount 使所需付款回绕为 0，且 send 失",
+  "kimi": true,
+  "kimi_reason": "payEther函数中先通过send发送退款和卖家款项，后更新交易状态标记为已支付，存在重入攻击风险，攻击者可在接收ETH时重入调用其他函数。",
+  "class": "B-有分歧"
+ },
+ {
+  "contract": "0x055438c9a40324921b21665ae24f7efad4c56a6e",
+  "slither_hm": 0,
+  "slither_detail": "",
+  "deepseek": true,
+  "ds_reason": "构造函数名与合约名不一致，SimpleERC20Token() 变成任意人可调用的公开函数，可任意将 totalSupply 赋值给自己余额。",
+  "kimi": true,
+  "kimi_reason": "合约使用Solidity 0.4.21版本，transfer和transferFrom函数中的加减操作没有使用SafeMath库，存在整数溢出漏洞，可能导致余额",
+  "class": "B-有分歧"
+ },
+ {
+  "contract": "0x0b1388b295223252f6c023d1c7d994db285be072",
+  "slither_hm": 0,
+  "slither_detail": "",
+  "deepseek": false,
+  "ds_reason": "所有敏感函数均受 onlyOwner 保护，无外部调用后的状态更改，也不存在重入、溢出或权限绕过漏洞。",
+  "kimi": true,
+  "kimi_reason": "setWesionAddress函数允许owner任意修改Wesion代币地址，存在恶意替换代币合约地址的风险，可能导致后续转账操作将错误代币转出或造成资金损失",
+  "class": "B-有分歧"
+ },
+ {
+  "contract": "0x17683235257f2089e3e4acc9497f25386a529507",
+  "slither_hm": 0,
+  "slither_detail": "",
+  "deepseek": true,
+  "ds_reason": "构造函数 MyTestWallet7 名称与合约名不符且未设可见性，任何人都能调用它成为 me 并随后调用 withdraw 提取资金。",
+  "kimi": true,
+  "kimi_reason": "构造函数名称与合约名不一致（MyTestWallet7 vs HelpMeSave），导致构造函数变为普通函数，任何人可调用初始化me变量，从而夺取合约控制权",
+  "class": "B-有分歧"
+ },
+ {
+  "contract": "0x17b1df92e60ba24539ee2674d8017e9ea6e02e86",
+  "slither_hm": 0,
+  "slither_detail": "",
+  "deepseek": false,
+  "ds_reason": "该合约为标准 ERC20 实现，使用 SafeMath 防溢出，转账/授权均有 whenNotPaused 与零地址校验，approve 采用先清零再设置的竞态",
+  "kimi": true,
+  "kimi_reason": "Ownable合约的transferOwnership函数未验证newOwner是否为零地址，虽然有空检查但owner可能意外设置为0地址导致合约失去所有权控制",
+  "class": "B-有分歧"
+ },
+ {
+  "contract": "0x1e6b7d459af96e916548d27b0e72ce17ccb7db74",
+  "slither_hm": 0,
+  "slither_detail": "",
+  "deepseek": true,
+  "ds_reason": "submitBallot/addBallotAndVoter 未检查 voterToBallotID[msg.sender] 是否已存在，同一地址可在投票期内重",
+  "kimi": true,
+  "kimi_reason": "notBanned修饰符在地址被禁用时仅触发Error事件而不回滚交易，导致被禁用的地址仍能成功执行投票函数，访问控制失效。",
+  "class": "B-有分歧"
+ },
+ {
+  "contract": "0x273930d21e01ee25e4c219b63259d214872220a2",
+  "slither_hm": 0,
+  "slither_detail": "",
+  "deepseek": true,
+  "ds_reason": "execute/confirm 在删除 m_txs[_h] 等状态更新之前就先执行外部 `_to.call.value(...)` 调用（且授权仅依赖 tx.o",
+  "kimi": true,
+  "kimi_reason": "合约使用 tx.origin 进行身份验证而非 msg.sender，导致钓鱼攻击风险，攻击者可通过恶意合约诱导用户在不知情的情况下调用 Wallet 合约的敏",
+  "class": "B-有分歧"
+ },
+ {
+  "contract": "0x276c5c6ca8507ed7bac085fc9b9521f4f54b58d3",
+  "slither_hm": 0,
+  "slither_detail": "",
+  "deepseek": true,
+  "ds_reason": "withdraw 先通过 msg.sender.send 发送以太再更新 balances，违反 checks-effects-interactions，存在重",
+  "kimi": true,
+  "kimi_reason": "withdraw函数先执行msg.sender.send(amount)转账，再更新balances[addr]余额，攻击者可在接收ETH时通过fallback",
+  "class": "B-有分歧"
+ },
+ {
+  "contract": "0x2c0dc2eff28cfec70c8f52a120f6670128c3abe4",
+  "slither_hm": 0,
+  "slither_detail": "",
+  "deepseek": false,
+  "ds_reason": "该合约是标准 ERC20 实现，使用 SafeMath 防止溢出，transfer/transferFrom/burn 均正确校验余额、allowance 和零",
+  "kimi": true,
+  "kimi_reason": "approve函数存在经典的前置交易（front-running）和双重花费漏洞，未处理从非零值到非零值的授权变更，攻击者可利用此漏洞进行恶意转账",
+  "class": "B-有分歧"
+ },
+ {
+  "contract": "0x2cdc944eb6d98a38383b46329b396f5c4da7acf6",
+  "slither_hm": 0,
+  "slither_detail": "",
+  "deepseek": true,
+  "ds_reason": "approveAndCall 在写入授权后对外部 _spender 执行低级 call 且无重入保护，被调用合约可在回调中重入代币的授权/转账逻辑。",
+  "kimi": true,
+  "kimi_reason": "approveAndCall函数使用call调用外部合约且未遵循检查-生效-交互模式，虽然此处allowed已先更新，但call调用外部合约存在重入风险；更严重",
+  "class": "B-有分歧"
+ },
+ {
+  "contract": "0x2de700d9fdb8b80af8cef9aa7c46f98304ff8bcd",
+  "slither_hm": 0,
+  "slither_detail": "",
+  "deepseek": true,
+  "ds_reason": "noValue 修饰器经 _safeSend/_unsafeSend 用 call.value 向 msg.sender 转账并转发全部 gas，且该外部调用发",
+  "kimi": true,
+  "kimi_reason": "sendToOwner函数中先通过_unsafeSend发送ETH，再调用multiAsset.transfer，存在重入攻击风险，且_unsafeSend使用",
+  "class": "B-有分歧"
+ },
+ {
+  "contract": "0x2f284c39b25ced8e910155f1c6e358be9ee970e3",
+  "slither_hm": 0,
+  "slither_detail": "",
+  "deepseek": true,
+  "ds_reason": "transfer/transferFrom 中 balances[_to] += _value 未使用 SafeMath，也未按注释中的防回绕判断校验加法结果，",
+  "kimi": true,
+  "kimi_reason": "approveAndCall函数使用call进行外部调用，可能触发重入攻击，且未遵循检查-生效-交互模式。",
+  "class": "B-有分歧"
+ },
+ {
+  "contract": "0x55c44fbad82686afb0ca41cefb8d086cb937b2e6",
+  "slither_hm": 0,
+  "slither_detail": "",
+  "deepseek": true,
+  "ds_reason": "回退函数先收下 ETH 才用 this.balance > capAmount 判断上限，单笔超额转账仍被接受且无退款/找零机制，公开募集金额可被单笔交易直接突",
+  "kimi": true,
+  "kimi_reason": "withdraw函数使用call.value()向owner发送以太币，但没有先更新合约状态或限制重入，虽然owner是可信的，但仍存在重入风险；更严重的漏洞是",
+  "class": "B-有分歧"
+ },
+ {
+  "contract": "0x59d79bb8247ede55189c3c9e41342b4d17b97299",
+  "slither_hm": 0,
+  "slither_detail": "",
+  "deepseek": true,
+  "ds_reason": "pragma 允许在 0.5.0 以下的版本编译，算术未检查：sell() 中 amount * sellPrice 可能溢出导致校验绕过，buy() 中当 b",
+  "kimi": true,
+  "kimi_reason": "TokenERC20的_transfer函数使用require(balanceOf[_to] + _value > balanceOf[_to])检查溢出，但在",
+  "class": "B-有分歧"
+ },
+ {
+  "contract": "0x5f27ea7a819b452c0e49114563c26f509491f21e",
+  "slither_hm": 0,
+  "slither_detail": "",
+  "deepseek": true,
+  "ds_reason": "confirmBurnLimitsChange 在 delete 后仍通过 storage 指针读取 limits.min/limits.max，导致写入的 b",
+  "kimi": true,
+  "kimi_reason": "batchTransfer函数没有onlyProxy修饰符且允许任意调用者直接操作余额，攻击者可以调用batchTransfer转移任意用户的余额；同时conf",
+  "class": "B-有分歧"
+ },
+ {
+  "contract": "0x611ce695290729805e138c9c14dbddf132e76de3",
+  "slither_hm": 0,
+  "slither_detail": "",
+  "deepseek": false,
+  "ds_reason": "该合约仅包含由 onlyOwner 保护的状态设置函数与只读查询函数，没有任何外部调用、以太币转账或重入风险点，未发现可利用漏洞。",
+  "kimi": true,
+  "kimi_reason": "transferOwnership函数缺少访问控制修饰符，虽然定义了onlyOwner修饰符但忘记使用，导致任何人都能转移合约所有权。",
+  "class": "B-有分歧"
+ },
+ {
+  "contract": "0x66342e803943929dc47bca1d625f42c7c725b049",
+  "slither_hm": 0,
+  "slither_detail": "",
+  "deepseek": true,
+  "ds_reason": "状态变量初始化及首次 enter 时对初始长度为 0 的 participants 数组取模，会触发除零异常导致部署或调用失败。",
+  "kimi": true,
+  "kimi_reason": "合约在enter函数中使用.send()向外部地址转账时未更新状态，且存在循环中的多次外部调用，可能被利用进行重入攻击；同时存在整数下溢漏洞，collected",
+  "class": "B-有分歧"
+ },
+ {
+  "contract": "0x6777c314b412f0196aca852632969f63e7971340",
+  "slither_hm": 0,
+  "slither_detail": "",
+  "deepseek": true,
+  "ds_reason": "__callback 在 delete tasks[id] 与 oraclizeRequests[oraclizeId] 状态清零之前就对外调用用户可控的 ca",
+  "kimi": true,
+  "kimi_reason": "__callback函数中先执行sender.send(releasedEther)进行外部调用，之后才删除oraclizeRequests和tasks状态，且",
+  "class": "B-有分歧"
+ },
+ {
+  "contract": "0x76f74ff20be1e1a77e00fa4b9de61a2abc5dbf05",
+  "slither_hm": 0,
+  "slither_detail": "",
+  "deepseek": true,
+  "ds_reason": "fallback 函数中 msg.value * unitsOneEthCanBuy 未做溢出检查，攻击者可用超大 msg.value 使乘积回绕为极小值，从而",
+  "kimi": true,
+  "kimi_reason": "fallback函数中msg.value * unitsOneEthCanBuy可能发生整数溢出，导致用户用极少ETH换取大量代币；同时未检查加法溢出，且存在重",
+  "class": "B-有分歧"
+ },
+ {
+  "contract": "0x78a154d0618401cc07d92e9e0fbb5d093dad9bdb",
+  "slither_hm": 0,
+  "slither_detail": "",
+  "deepseek": false,
+  "ds_reason": "该代币合约使用SafeMath进行加减乘运算，_transfer在重写后正确保留了safeguard与冻结账户校验，转账、授权和销毁逻辑一致，未发现重入、整数溢",
+  "kimi": true,
+  "kimi_reason": "_transfer函数中使用require(balanceOf[_to].add(_value) > balanceOf[_to])检查溢出，但add函数本身会",
+  "class": "B-有分歧"
+ },
+ {
+  "contract": "0x795fd7c53cf869a4f98cfc438a0abfaed195ba24",
+  "slither_hm": 0,
+  "slither_detail": "",
+  "deepseek": true,
+  "ds_reason": "正确答案以明文形式出现在交易调用数据中，攻击者可监控内存池窃取答案并抢先（更高 gas）调用 Try 窃取合约全部余额。",
+  "kimi": true,
+  "kimi_reason": "所有用户都能看到未加密的_response参数和responseHash，矿工或其他用户可以通过监听内存池中的Try交易，获取正确答案后抢先发送更高gas的交易",
+  "class": "B-有分歧"
+ },
+ {
+  "contract": "0x7dc69e8d98dd1e2b876cda39e50312dcd47ea7c7",
+  "slither_hm": 0,
+  "slither_detail": "",
+  "deepseek": false,
+  "ds_reason": "这是标准的OpenZeppelin ERC20实现，使用SafeMath防溢出、approve有竞态条件缓解、transferFrom正确扣减授权、构造函数正确",
+  "kimi": true,
+  "kimi_reason": "INITIAL_SUPPLY 计算中 1600000000 * (10 ** uint256(decimals)) 可能发生整数溢出，因为 Solidity 0",
+  "class": "B-有分歧"
+ },
+ {
+  "contract": "0x805843239516234361992e2c9898df5bae48f43c",
+  "slither_hm": 0,
+  "slither_detail": "",
+  "deepseek": false,
+  "ds_reason": "合约逻辑简单，transmute 仅按 1:1 先拉取 LEAD 再转出 GOLD，两处调用均用 require 校验返回值，无状态更新故不存在重入，也无权限、",
+  "kimi": true,
+  "kimi_reason": "合约使用 transferFrom 和 transfer 的返回值进行 require 检查，但 IERC20 接口中这些函数声明为 returns (bool",
+  "class": "B-有分歧"
+ },
+ {
+  "contract": "0x80d9c4f6209044de069c545f68644419b520a02f",
+  "slither_hm": 0,
+  "slither_detail": "",
+  "deepseek": true,
+  "ds_reason": "while 循环中先向外部地址 persons[payoutIdx].etherAddress 发送以太币，之后才更新 balance 与 payoutIdx ",
+  "kimi": true,
+  "kimi_reason": "合约在enter函数中多次使用send()进行外部调用（向msg.sender退款、向owner发送费用、向早期参与者支付），且在这些外部调用之后未更新关键状态",
+  "class": "B-有分歧"
+ },
+ {
+  "contract": "0x80f84866d4872f1ea412ddf10e2ed7af0b8ca8fb",
+  "slither_hm": 0,
+  "slither_detail": "",
+  "deepseek": false,
+  "ds_reason": "未发现重入、访问控制绕过或未检查外部调用等漏洞，addDoc 仅管理员可调用且合约无外部调用。",
+  "kimi": true,
+  "kimi_reason": "addDoc函数中授权失败时仅返回错误bytes32值而非revert/throw，导致未授权调用者误以为操作成功，且docIndex从0开始使得sha256D",
+  "class": "B-有分歧"
+ },
+ {
+  "contract": "0x8db8ad2888b338dc8ad715347821c24bbbcac5b0",
+  "slither_hm": 0,
+  "slither_detail": "",
+  "deepseek": true,
+  "ds_reason": "aidrop函数未限制调用者（onlyOwner被注释），且balances[msg.sender] -= _amount未做溢出检查，任何人可通过下溢凭空增发",
+  "kimi": true,
+  "kimi_reason": "aidrop函数中未检查msg.sender余额是否充足，且未检查_amount>0，当余额不足时会发生整数下溢，导致msg.sender余额异常增大。",
+  "class": "B-有分歧"
+ },
+ {
+  "contract": "0xa3161b24a45a6e692abdf310650e39fe62874a64",
+  "slither_hm": 0,
+  "slither_detail": "",
+  "deepseek": false,
+  "ds_reason": "该合约为基于 OpenZeppelin 的标准 ERC20 实现，算术使用 SafeMath、权限用 onlyOwner 控制、转账有零地址与余额校验且无外部调",
+  "kimi": true,
+  "kimi_reason": "approve函数存在经典的ERC20授权竞态条件漏洞，攻击者可能通过交易排序攻击同时消耗旧授权和新授权额度。",
+  "class": "B-有分歧"
+ },
+ {
+  "contract": "0xb04cfa8a26d602fb50232cee0daf29060264e04b",
+  "slither_hm": 0,
+  "slither_detail": "",
+  "deepseek": false,
+  "ds_reason": "该合约遵循检查-生效-交互模式，upgrade() 在外部调用前已更新余额与总供应量；onlyPayloadSize 防短地址攻击，approve 已缓解竞态，",
+  "kimi": true,
+  "kimi_reason": "setUpgradeAgent函数中调用upgradeAgent.originalSupply()时未处理外部调用可能失败的情况，且originalSupply",
+  "class": "B-有分歧"
+ },
+ {
+  "contract": "0xb9ecee3caa88e1864b8264b18d74a267c79aa2d1",
+  "slither_hm": 0,
+  "slither_detail": "",
+  "deepseek": true,
+  "ds_reason": "player_declare_taking_too_long 可被重复调用并重复累加 locked_funds_for_revealed_spins，使 res",
+  "kimi": true,
+  "kimi_reason": "player_collect_winnings函数中使用send发送Ether后再更新already_paid状态，虽然send有gas限制但仍存在重入风险；更",
+  "class": "B-有分歧"
+ },
+ {
+  "contract": "0xbf35faa9c265baf50c9cff8c389c363b05753275",
+  "slither_hm": 0,
+  "slither_detail": "",
+  "deepseek": true,
+  "ds_reason": "confirm 中先对外部地址 call 转账、后 delete m_txs，重入时同一 owner 可再次满足 onlymanyowners 并重复执行同一交",
+  "kimi": true,
+  "kimi_reason": "execute和confirm函数使用.call.value()进行外部调用，且调用发生在状态更新之前，存在重入攻击风险；同时confirm函数在删除m_txs",
+  "class": "B-有分歧"
+ },
+ {
+  "contract": "0xc230a313200417c7dc31fc4cb06f2b0c7ee94e93",
+  "slither_hm": 0,
+  "slither_detail": "",
+  "deepseek": false,
+  "ds_reason": "标准 ERC20 实现，使用 SafeMath 防护溢出，转账均有零地址与余额检查，无外部调用或重入风险，构造函数一次性固定总量。",
+  "kimi": true,
+  "kimi_reason": "approve函数未先归零再设置新值，存在经典的ERC20 approve竞态条件漏洞，攻击者可通过交易排序利用新旧授权额度双重花费。",
+  "class": "B-有分歧"
+ },
+ {
+  "contract": "0xc6e9292aca1d29808817f189101d718f965155d7",
+  "slither_hm": 0,
+  "slither_detail": "",
+  "deepseek": true,
+  "ds_reason": "multisend 循环仅在 transfer 返回 true 时自增索引，若代币转账返回 false（如黑名单/余额不足）则 i 永不递增，导致无限循环耗尽 ",
+  "kimi": true,
+  "kimi_reason": "multisend函数中如果某个transfer失败会无限循环导致gas耗尽，且未检查dests和values数组长度一致可能导致数组越界访问",
+  "class": "B-有分歧"
+ },
+ {
+  "contract": "0xc98c7b13b2577be006b4bf04418a115d43b1489e",
+  "slither_hm": 0,
+  "slither_detail": "",
+  "deepseek": true,
+  "ds_reason": "Draw 中 hit2Count 可能为 0（无 hit2 或无人购票时），执行 hit2Value / hit2Count 会除零回退并因 prepareBl",
+  "kimi": true,
+  "kimi_reason": "合约多处使用send进行转账且未采用checks-effects-interactions模式，如BuyTicket、InvestWithdraw、Invest",
+  "class": "B-有分歧"
+ },
+ {
+  "contract": "0xdce089eb3d02ce734a13ff67e66b80c0c6395c65",
+  "slither_hm": 0,
+  "slither_detail": "",
+  "deepseek": true,
+  "ds_reason": "setNewBlock 函数没有任何权限校验（无 onlyOwner 修饰符），任意用户都可任意篡改合约中的关键状态数据并触发事件。",
+  "kimi": true,
+  "kimi_reason": "transfer和transferFrom函数中balances[_to] += _value未检查溢出，当balances[_to] + _value超过ui",
+  "class": "B-有分歧"
+ },
+ {
+  "contract": "0xdf61756a3f3f97e0bc6b8df9caebf8c44f548541",
+  "slither_hm": 0,
+  "slither_detail": "",
+  "deepseek": true,
+  "ds_reason": "settleBets 在循环中向多个玩家地址执行 transfer，若任一接收方为拒绝接收 ETH 的合约，整笔结算交易会 revert，攻击者可用此类合约下注",
+  "kimi": true,
+  "kimi_reason": "合约文件缺少 SPDX 许可证标识符，且 EthexJackpot 合约中的 migrate 函数和 EthexLoto 合约中的 migrate 函数虽然限制",
+  "class": "B-有分歧"
+ },
+ {
+  "contract": "0xe4c94d45f7aef7018a5d66f44af780ec6023378e",
+  "slither_hm": 0,
+  "slither_detail": "",
+  "deepseek": true,
+  "ds_reason": "_transferFrom 在手续费转账前将 __isAllowed 设为 true，手续费转账失败时直接返回且未恢复，导致该标志永久为 true，后续可直接通",
+  "kimi": true,
+  "kimi_reason": "fallback函数中使用call.value()进行外部调用，且未遵循检查-生效-交互模式，存在重入攻击风险；同时emitTransfer和emitAppro",
+  "class": "B-有分歧"
+ },
+ {
+  "contract": "0xe70e90fdd2b9d3e27bdd56ef249ee1d408f40be2",
+  "slither_hm": 0,
+  "slither_detail": "",
+  "deepseek": false,
+  "ds_reason": "未发现明显安全漏洞，访问控制、状态更新和哈希生成逻辑均合理。",
+  "kimi": true,
+  "kimi_reason": "transferEnable函数缺少isOwner修饰符，任何用户都可以为任意blob启用转账接收权限，导致恶意用户可以预先启用转账，然后等待blob所有者调用",
+  "class": "B-有分歧"
+ },
+ {
+  "contract": "0xe881f7a33ac239dd8bb5a3897b92d8624d59982d",
+  "slither_hm": 0,
+  "slither_detail": "",
+  "deepseek": false,
+  "ds_reason": "这是标准ERC20教程Token实现，_transfer含余额与溢出校验，transferFrom/approve/burn/burnFrom逻辑正确；仅存在E",
+  "kimi": true,
+  "kimi_reason": "Solidity 0.5.0之前版本无内置溢出检查，第36行totalSupply计算、第49行加法检查、第51-52行余额加减均存在整数溢出风险，且appro",
+  "class": "B-有分歧"
+ },
+ {
+  "contract": "0xebc7fdce290d380a295d6024b56b4d7fe410f53e",
+  "slither_hm": 0,
+  "slither_detail": "",
+  "deepseek": false,
+  "ds_reason": "所有状态修改函数均受 onlyOwner 保护，kill/selfdestruct 与 delegate 也仅限 owner，无常外部调用与重入风险；owner",
+  "kimi": true,
+  "kimi_reason": "Owned合约的构造函数未使用constructor关键字且与合约同名，在Solidity 0.4.22+后虽仍兼容但存在隐患；更严重的是delegate函数缺",
+  "class": "B-有分歧"
+ },
+ {
+  "contract": "0xec5d37bffa78f924c42b3715e3e2411a60d7fa08",
+  "slither_hm": 0,
+  "slither_detail": "",
+  "deepseek": true,
+  "ds_reason": "短链与记录发送者均由 tx.origin 结合 block.number 计算，可预测且依赖 tx.origin，导致钓鱼/抢先占用（同区块同发起者会产生相同 ",
+  "kimi": true,
+  "kimi_reason": "合约在generateShortLink函数中使用tx.origin作为随机性来源生成短链接，且addChainyData函数将tx.origin记录为send",
+  "class": "B-有分歧"
+ },
+ {
+  "contract": "0xecd570bbf74761b960fa04cc10fe2c4e86ffda36",
+  "slither_hm": 0,
+  "slither_detail": "",
+  "deepseek": true,
+  "ds_reason": "multiDistribute 中用未受 SafeMath 保护的 `balances[sale] -= amount` 与 `balances[addr] +",
+  "kimi": true,
+  "kimi_reason": "multiDistribute函数中balances[sale] -= amount和balances[addr] += amount未使用SafeMath进行",
+  "class": "B-有分歧"
+ },
+ {
+  "contract": "0xf1379777de65845ed323a08be31c086d0131ce23",
+  "slither_hm": 0,
+  "slither_detail": "",
+  "deepseek": true,
+  "ds_reason": "approve 直接覆盖覆盖式设置 allowance 而未校验旧值/先清零，配合 transferFrom 存在抢跑（front-running）或竞态条件风",
+  "kimi": true,
+  "kimi_reason": "transfer和transferFrom函数中balances[_to] += _value未检查溢出，攻击者可向任意地址转账导致余额异常增大；同时appro",
+  "class": "B-有分歧"
+ },
+ {
+  "contract": "0xfd2407d2a34a5cc0f8ea2962def3c9a520b66840",
+  "slither_hm": 0,
+  "slither_detail": "",
+  "deepseek": true,
+  "ds_reason": "claimDividendShare 中先通过 msg.sender.send 向调用者发送以太再清零 claimableFeesOf 存在外部调用先于状态更新",
+  "kimi": true,
+  "kimi_reason": "合约在claimDividendShare、cancelOrder和takeOrder多处使用send/transfer后未更新状态或在外部调用前未更新状态，且",
+  "class": "B-有分歧"
+ },
+ {
+  "contract": "0xfd9683e9f2c62e08b6bf68123e18e527efa8fbbc",
+  "slither_hm": 0,
+  "slither_detail": "",
+  "deepseek": true,
+  "ds_reason": "returnWei() 直接向 owner 转账 this.balance，未扣除 pendingWithdrawals 中属于用户的多付退款/阶段奖励，own",
+  "kimi": true,
+  "kimi_reason": "withdraw函数在将pendingWithdrawals置零之前先执行了msg.sender.transfer(weiAmount)，存在重入攻击风险，攻击",
+  "class": "B-有分歧"
+ },
+ {
+  "contract": "0xfef1c85bbef5f1229bc9d5d9d27414ae0137d5db",
+  "slither_hm": 0,
+  "slither_detail": "",
+  "deepseek": true,
+  "ds_reason": "play() 在重置 currWinner/lastAuctionStart 等状态之前先调用 payOut() 对外部代币合约发起 transfer，且 se",
+  "kimi": true,
+  "kimi_reason": "setTokenAddress函数缺乏访问控制，任何人都能调用且只能设置一次，攻击者可以抢先设置恶意代币地址；同时play函数使用msg.sender.bala",
+  "class": "B-有分歧"
+ },
+ {
+  "contract": "0xbbdcae2930540b3f0a7710479e02d7daedde2fee",
+  "slither_hm": 29,
+  "slither_detail": "controlled-array-length@?; controlled-array-length@?; controlled-array-length@?",
+  "deepseek": true,
+  "ds_reason": "setAdv 未校验 coins[i].coinOwner 是否为调用者，任何用户可修改任意币的广告信息。",
+  "kimi": true,
+  "kimi_reason": "withdraw函数在更新balances[msg.sender]=0之前先执行外部调用msg.sender.send(t)，存在重入攻击风险，攻击者可利用fa",
+  "class": "A-三方均判漏洞"
+ },
+ {
+  "contract": "0x5fe5b7546d1628f7348b023a0393de1fc825a4fd",
+  "slither_hm": 18,
+  "slither_detail": "weak-prng@?; weak-prng@?; msg-value-in-nonpayable@?",
+  "deepseek": true,
+  "ds_reason": "随机数完全由可预测的区块变量(block.number/difficulty/timestamp/gaslimit)加上可从链上历史推算的确定性私有种子 pri",
+  "kimi": true,
+  "kimi_reason": "generateRand()使用可预测的区块变量（block.number、block.difficulty、block.timestamp、block.gas",
+  "class": "A-三方均判漏洞"
+ },
+ {
+  "contract": "0x90fc38eb9592940e6d5bae221313d749ee26369b",
+  "slither_hm": 18,
+  "slither_detail": "arbitrary-send-eth@?; weak-prng@?; msg-value-loop@?",
+  "deepseek": true,
+  "ds_reason": "开奖结果由 block.blockhash(playerblock+BlockDelay) 与玩家地址一起做 sha3 后对 37 取模生成；在开奖前，这个结果",
+  "kimi": true,
+  "kimi_reason": "合约在ProcessGame函数中先更新状态变量wheelResult，然后通过send向玩家发送奖金，但getGameResult函数在计算奖金时依赖外部调用",
+  "class": "A-三方均判漏洞"
+ },
+ {
+  "contract": "0x014324b2307b1a578e3d64aa36e6e4b22b118061",
+  "slither_hm": 15,
+  "slither_detail": "arbitrary-send-eth@?; controlled-array-length@?; controlled-array-length@?",
+  "deepseek": true,
+  "ds_reason": "合约使用 Solidity 0.5 且未引入 SafeMath，多处减法无下溢保护（如 getDailyIncomeForUser 返回的 dailyIncom",
+  "kimi": true,
+  "kimi_reason": "pay函数中使用transfer发送ETH后未更新状态，且合约存在fallback函数可重入，但更关键的是sendEtherForInvestor在proces",
+  "class": "A-三方均判漏洞"
+ },
+ {
+  "contract": "0x48f7e7c9814f4de7f01dd32174c0ec839a8d8d3e",
+  "slither_hm": 12,
+  "slither_detail": "arbitrary-send-eth@?; arbitrary-send-eth@?; controlled-array-length@?",
+  "deepseek": true,
+  "ds_reason": "sendCryptoVersusReward 无任何权限校验，任何人都能在挑战结束后立刻把 cryptoVersusPrize 清零并转走，导致之后 sendR",
+  "kimi": true,
+  "kimi_reason": "sendReward函数中存在重入攻击漏洞：先通过to.transfer和forwarder.forward进行外部调用，然后才更新voters状态，攻击者可在",
+  "class": "A-三方均判漏洞"
+ },
+ {
+  "contract": "0xd275b50f71badf4fa2f911e80e1e420730ab403e",
+  "slither_hm": 12,
+  "slither_detail": "reentrancy-eth@?; unchecked-transfer@?; unchecked-transfer@?",
+  "deepseek": true,
+  "ds_reason": "在precrowdsale和crowdsale函数中，外部调用tokenReward.transfer发生在presold、tokensSold、etherRa",
+  "kimi": true,
+  "kimi_reason": "precrowdsale和crowdsale函数中先执行tokenReward.transfer向外部地址发送代币，再更新etherRaised和tokensS",
+  "class": "A-三方均判漏洞"
+ },
+ {
+  "contract": "0xfc5ecc864a5f3ebbc0d63f4c4a968cab99a6c580",
+  "slither_hm": 10,
+  "slither_detail": "reentrancy-eth@?; unchecked-transfer@?; uninitialized-state@?",
+  "deepseek": true,
+  "ds_reason": "investInternal 中 isBreakingCap(tokenAmount, weiAmount, ...) 与 calculatePrice(wei",
+  "kimi": true,
+  "kimi_reason": "refund函数在修改balances状态前使用send向投资者转账，存在重入攻击风险，攻击者可利用fallback函数重复调用refund窃取资金。",
+  "class": "A-三方均判漏洞"
+ },
+ {
+  "contract": "0xd79b4c6791784184e2755b2fc1659eaab0f80456",
+  "slither_hm": 7,
+  "slither_detail": "msg-value-in-nonpayable@?; uninitialized-state@?; divide-before-multiply@?",
+  "deepseek": true,
+  "ds_reason": "serverSeed 在下注后才由 feed 设置，服务器可抢跑玩家 claim 交易中泄露的 secret 并穷举出使玩家必然失败（从而吞掉下注）的种子；同时",
+  "kimi": true,
+  "kimi_reason": "lockBetsForWithdraw和unlockBets函数中使用了uint betsLocked = block.number和uint betsLock",
+  "class": "A-三方均判漏洞"
+ },
+ {
+  "contract": "0x0dd88f1d1cbc9bcdda5ddd9e9fc86e8183f8f3b9",
+  "slither_hm": 6,
+  "slither_detail": "divide-before-multiply@?; divide-before-multiply@?; divide-before-multiply@?",
+  "deepseek": true,
+  "ds_reason": "getTokens() 在 msg.value 为 0 时 tokens 为 0，会直接进入零值空投分支，因此任何人无需支付即可免费领取 10e18 代币；pr",
+  "kimi": true,
+  "kimi_reason": "SafeMath的add函数使用assert检查溢出，但Solidity 0.4.24中assert会消耗所有gas，且合约中deadline/round2/r",
+  "class": "A-三方均判漏洞"
+ },
+ {
+  "contract": "0x6a8d7d37870cfc7abf7a316412bab5ed9c3aba34",
+  "slither_hm": 6,
+  "slither_detail": "arbitrary-send-eth@?; weak-prng@?; weak-prng@?",
+  "deepseek": true,
+  "ds_reason": "中奖号码来自 block.blockhash(block.number-1)/block.number-100 等可预测且可被矿工/玩家操控的链上数据，攻击者可",
+  "kimi": true,
+  "kimi_reason": "awardPrizes和distributeJackpot中使用transfer向未知地址发送以太币，且先转账后更新状态，存在重入攻击风险；refundGame",
+  "class": "A-三方均判漏洞"
+ },
+ {
+  "contract": "0xcab39d1c7383fc9682a1221bffacbce2bdd967ca",
+  "slither_hm": 6,
+  "slither_detail": "msg-value-in-nonpayable@?; msg-value-in-nonpayable@?; msg-value-in-nonpayable@?",
+  "deepseek": true,
+  "ds_reason": "签名哈希未区分函数且未包含合约地址，configure与recoverUser哈希结构相同，oracle可将租户对recoverUser的签名重放为config",
+  "kimi": true,
+  "kimi_reason": "onlyOracle修饰符在msg.sender不等于oracle时未执行revert/throw，仅记录Error事件后继续执行，导致权限检查失效，任何人都能",
+  "class": "A-三方均判漏洞"
+ },
+ {
+  "contract": "0xe861ad00aed0f04b41c675ec1c1493d2ebcbe776",
+  "slither_hm": 6,
+  "slither_detail": "arbitrary-send-eth@?; arbitrary-send-eth@?; msg-value-in-nonpayable@?",
+  "deepseek": true,
+  "ds_reason": "while 循环用 payoutIdx 直接索引定长 persons 数组，后续会越界触发 throw 使回退函数永久 revert 并锁定资金；同时 funn",
+  "kimi": true,
+  "kimi_reason": "funnel函数没有访问控制修饰符，任何地址都可以调用该函数将合约余额转给beta地址，导致资金被恶意提取。",
+  "class": "A-三方均判漏洞"
+ },
+ {
+  "contract": "0x109c4f2ccc82c4d77bde15f306707320294aea3f",
+  "slither_hm": 4,
+  "slither_detail": "msg-value-in-nonpayable@?; unchecked-send@?; unchecked-send@?",
+  "deepseek": true,
+  "ds_reason": "多处 send 返回值未检查，转账失败仍继续扣减 treeBalance，会导致账目与资金不一致并可能使资金永久锁定。",
+  "kimi": true,
+  "kimi_reason": "eachLevelGets/numInLevel-1 和 treeBalance -= eachLevelGets/numInLevel-1 存在整数下溢风险，",
+  "class": "A-三方均判漏洞"
+ },
+ {
+  "contract": "0x10e612f9c80ed35d74a6b34aaeb18db881ccb51e",
+  "slither_hm": 4,
+  "slither_detail": "unchecked-transfer@?; unchecked-transfer@?; unchecked-transfer@?",
+  "deepseek": true,
+  "ds_reason": "isScoreBetter 第二个分差判断误用 `<`（应为 `>`）导致排序/并列判定错误，且 scoreAndSortEntry 解码 scoreA/sco",
+  "kimi": true,
+  "kimi_reason": "closeOracleVoting函数缺少onlyOwner修饰符，任何地址都可以调用该函数并尝试关闭预言机投票，虽然需要70%以上预言机同意，但存在前置状态操",
+  "class": "A-三方均判漏洞"
+ },
+ {
+  "contract": "0x74e781098648c956fb661d1d480f3174b654e6f1",
+  "slither_hm": 3,
+  "slither_detail": "arbitrary-send-erc20@?; arbitrary-send-erc20@?; arbitrary-send-erc20@?",
+  "deepseek": true,
+  "ds_reason": "MocoCrowdsale 重写的三参 _preValidatePurchase 未调用 super 且不含 onlyWhileOpen，被 buyTokens",
+  "kimi": true,
+  "kimi_reason": "MocoCrowdsale合约中的buyTokens函数和buyTokensAsset函数缺少nonReentrant修饰符，且_processPurchase",
+  "class": "A-三方均判漏洞"
+ },
+ {
+  "contract": "0x7777777189c4e413bbe6ea9df6c2b4f34f53cdd3",
+  "slither_hm": 3,
+  "slither_detail": "reentrancy-no-eth@?; reentrancy-no-eth@?; write-after-write@?",
+  "deepseek": true,
+  "ds_reason": "distribute() 用 participant.balance（地址实时 ETH 余额）而非实际投资额计算代币数量，余额可被外部转账/提走随意操纵，导致配",
+  "kimi": true,
+  "kimi_reason": "mint函数临时修改owner变量存在严重安全问题，恶意mintMaster可通过在super.mint调用期间利用外部调用回调合约，此时owner被临时设置为",
+  "class": "A-三方均判漏洞"
+ },
+ {
+  "contract": "0xbdc9122bc38cad9fa2443843bee9901536ef6a96",
+  "slither_hm": 3,
+  "slither_detail": "divide-before-multiply@?; divide-before-multiply@?; shadowing-abstract@?",
+  "deepseek": true,
+  "ds_reason": "fallback调用getTokens时，若msg.value<minReq不会回滚也不退款，多余ETH也不退还，用户资金会被合约吞掉，且minReq为0时任何",
+  "kimi": true,
+  "kimi_reason": "distr函数中totalDistributed.add(_amount)和balances[_to].add(_amount)可能发生整数溢出，且函数末尾的i",
+  "class": "A-三方均判漏洞"
+ },
+ {
+  "contract": "0xc9059beddc6b00535bd6221a064eac2a891b3eea",
+  "slither_hm": 3,
+  "slither_detail": "unchecked-transfer@?; reentrancy-no-eth@?; reentrancy-no-eth@?",
+  "deepseek": true,
+  "ds_reason": "合约声明 pragma ^0.4.18 但使用了 0.4.22 才引入的 constructor 关键字，在 0.4.18 编译时 Ownable 与 lock",
+  "kimi": true,
+  "kimi_reason": "lock函数声明返回bool但实际没有return语句，且更严重的是release函数中token_reward.transfer的返回值未被检查，同时合约使用",
+  "class": "A-三方均判漏洞"
+ },
+ {
+  "contract": "0xca16790e9bb125392960e78befff1d4df4cb5b58",
+  "slither_hm": 3,
+  "slither_detail": "controlled-array-length@?; weak-prng@?; unchecked-send@?",
+  "deepseek": true,
+  "ds_reason": "使用 block.blockhash(block.number - 1) 取模作为随机数决定赢家，矿工/攻击者可预测或操纵结果，且 send 返回值未检查会导致",
+  "kimi": true,
+  "kimi_reason": "任何人都可以调用fallback函数参与游戏，没有权限控制导致可以恶意注册大量地址操纵中奖概率。",
+  "class": "A-三方均判漏洞"
+ },
+ {
+  "contract": "0x19397c7fde68a3b33503d491cac89011a5d9a61f",
+  "slither_hm": 2,
+  "slither_detail": "arbitrary-send-erc20@?; reentrancy-eth@?",
+  "deepseek": true,
+  "ds_reason": "removeMember 删除成员时未清除 memberId 映射（也未同步移位后的索引），被移除的地址仍能通过 onlyMembers 检查继续创建提案和投票",
+  "kimi": true,
+  "kimi_reason": "executeProposal函数在设置p.executed=true之前使用call.value()发送以太币，且transactionBytecode可为任",
+  "class": "A-三方均判漏洞"
+ },
+ {
+  "contract": "0x30cc0e266cf33b8eac6a99cbd98e39b890cfd69b",
+  "slither_hm": 2,
+  "slither_detail": "erc20-interface@?; erc20-interface@?",
+  "deepseek": true,
+  "ds_reason": "mintToken、buy 与 sell 中的加减乘运算均未做溢出检查（且 mintToken 在仅有所有者时可任意增发），可导致余额与总量溢出或价格计算异常。",
+  "kimi": true,
+  "kimi_reason": "transfer和transferFrom函数中balanceOf[_to] + _value的溢出检查在Solidity 0.4.2中无效，因为加法溢出后回绕",
+  "class": "A-三方均判漏洞"
+ },
+ {
+  "contract": "0x85ea0df59947bd97e592d9756e965c3f55fb6ebe",
+  "slither_hm": 2,
+  "slither_detail": "unchecked-transfer@?; tautology@?",
+  "deepseek": true,
+  "ds_reason": "TAO.transferERC20 调用任意 ERC20 的 transfer 时未检查其返回值而恒返回 true，代币转账可能静默失败（若传入非标准/返回 f",
+  "kimi": true,
+  "kimi_reason": "_transfer函数中require(balanceOf[_to] + _value > balanceOf[_to])存在整数溢出漏洞，当balanceOf",
+  "class": "A-三方均判漏洞"
+ },
+ {
+  "contract": "0xa1997e5476538e841cdf0a5d0990bf09a4932675",
+  "slither_hm": 2,
+  "slither_detail": "arbitrary-send-eth@?; constant-function-asm@?",
+  "deepseek": true,
+  "ds_reason": "buy()与update()中先通过transfer向外发送ETH再修改owner/price/lastplayer/validplayers等状态，违反CEI",
+  "kimi": true,
+  "kimi_reason": "buy函数中向ctry_[rID_][id].owner转账使用transfer且未遵循检查-生效-交互模式，update函数中向lastplayer转账也存在",
+  "class": "A-三方均判漏洞"
+ },
+ {
+  "contract": "0xbf051867fd87539d8bc1b32c45df99a4d00f8696",
+  "slither_hm": 2,
+  "slither_detail": "erc20-interface@?; erc20-interface@?",
+  "deepseek": true,
+  "ds_reason": "紧急停止开关 isRunning 只加在 transfer 上，而未加在 transferFrom（及 approve）上，导致 stopped 期间持有授权的",
+  "kimi": true,
+  "kimi_reason": "第70行使用 require(balanceOf[to] + value > balanceOf[to]) 检查溢出，但在 Solidity 0.4.24 中无",
+  "class": "A-三方均判漏洞"
+ },
+ {
+  "contract": "0xc726ac92955fc07ad09c5af4827418f581e37017",
+  "slither_hm": 2,
+  "slither_detail": "arbitrary-send-eth@?; unchecked-send@?",
+  "deepseek": true,
+  "ds_reason": "条件使用 > 而非 >=，允许异或值等于当前难度，攻击者可重放上一任 leaderHash 对应原像来以相同难度夺取 leader 并最终领奖。",
+  "kimi": true,
+  "kimi_reason": "使用 block.timestamp 作为随机数种子生成 leaderHash，矿工可以预测和操控时间戳来获得优势，且 reset() 函数中基于时间戳的哈希可",
+  "class": "A-三方均判漏洞"
+ },
+ {
+  "contract": "0xdd007278b667f6bef52fd0a4c23604aa1f96039a",
+  "slither_hm": 2,
+  "slither_detail": "erc20-interface@?; erc20-interface@?",
+  "deepseek": true,
+  "ds_reason": "buy()/sell() 未检查 frozenAccount，被冻结账户仍可卖出代币换取以太从而绕过冻结限制；同时 buy() 中 msg.value / bu",
+  "kimi": true,
+  "kimi_reason": "合约使用 Solidity 0.4.2 版本，balanceOf[_to] + _value < balanceOf[_to] 的溢出检查在编译器版本低于 0.",
+  "class": "A-三方均判漏洞"
+ },
+ {
+  "contract": "0x0aab7417de4f1b8255c7bcef24ffe5ad0e0441f9",
+  "slither_hm": 1,
+  "slither_detail": "uninitialized-state@?",
+  "deepseek": true,
+  "ds_reason": "在 _sell 中调用 _transferEther(msg.sender, tokenAmount) 误将 tokenAmount 而非换算得到的 ether",
+  "kimi": true,
+  "kimi_reason": "_sell函数中调用_transferEther时错误地传入了tokenAmount而非计算出的etherAmount，导致用户卖出代币时收到的以太币数量错误（",
+  "class": "A-三方均判漏洞"
+ },
+ {
+  "contract": "0x1bcbc935b377432224b9050211edaaf67f184f0d",
+  "slither_hm": 1,
+  "slither_detail": "reentrancy-no-eth@?",
+  "deepseek": true,
+  "ds_reason": "subExpiry 由列表者任意设置且未做上限校验，now + subExpiry 可溢出使 regPeriod 变小，从而允许同一子域名被重复购买并覆盖原所有",
+  "kimi": true,
+  "kimi_reason": "subBuy函数中先向admin和originalOwner转账，后更新状态记录，且使用transfer可能存在重入风险，同时状态更新在转账之后违反checks",
+  "class": "A-三方均判漏洞"
+ },
+ {
+  "contract": "0x349cfdbc2bdf230f90eb8755901f5d6de50d11e9",
+  "slither_hm": 1,
+  "slither_detail": "divide-before-multiply@?",
+  "deepseek": true,
+  "ds_reason": "approve 直接覆盖授权额度存在被抢跑(front-running)的竞态风险，同时 createTokens 中先除法后乘法会造成精度损失，小额交易可能付",
+  "kimi": true,
+  "kimi_reason": "createTokens函数中tokens计算使用div后再mul，若RATE极大可能导致乘法溢出；且合约使用Solidity 0.4.25版本，未使用Safe",
+  "class": "A-三方均判漏洞"
+ },
+ {
+  "contract": "0x533ef0984b2faa227acc620c67cce12aa39cd8cd",
+  "slither_hm": 1,
+  "slither_detail": "unchecked-transfer@?",
+  "deepseek": true,
+  "ds_reason": "approveAndCall 在调用外部用户可控合约的 receiveApproval 前仅设置了授权，外部回调过程中可重入代币合约的 transferFrom",
+  "kimi": true,
+  "kimi_reason": "OwnedInterface 中的 onlyOwner 修饰符没有权限检查逻辑，任何继承或使用该接口的合约都会因为空修饰符而失去访问控制保护。",
+  "class": "A-三方均判漏洞"
+ },
+ {
+  "contract": "0x8017f24a47c889b1ee80501ff84beb3c017edf0b",
+  "slither_hm": 1,
+  "slither_detail": "uninitialized-local@?",
+  "deepseek": true,
+  "ds_reason": "remove函数在替换节点时错误地将replacementNode.left设置为已清空的nodeToDelete.left，导致替换节点的左子树丢失。",
+  "kimi": true,
+  "kimi_reason": "insert函数没有权限控制，任何用户都可以向任意索引插入数据，只需知道indexName即可；更严重的是remove函数同样缺乏权限控制，任何用户都可以删除任",
+  "class": "A-三方均判漏洞"
+ },
+ {
+  "contract": "0x9c113186cc4c56697bbe40f7617ffdc66d41c7da",
+  "slither_hm": 1,
+  "slither_detail": "erc20-interface@?",
+  "deepseek": true,
+  "ds_reason": "burnFrom 只检查授权额度却未扣减 allowance，被授权者可反复调用 burn 烧毁授权人余额。",
+  "kimi": true,
+  "kimi_reason": "Solidity 0.4.8 版本没有内置的整数溢出保护，合约中多处使用 > 而非 >= 进行比较，且使用 + 和 - 运算未使用 SafeMath，存在整数溢",
+  "class": "A-三方均判漏洞"
+ },
+ {
+  "contract": "0xb17694da33c2ac8b911850d823b32087a61bc9d2",
+  "slither_hm": 1,
+  "slither_detail": "shadowing-state@?",
+  "deepseek": true,
+  "ds_reason": "mintToken 只对 totalSupply + mintedAmount 做溢出判断，随后 mintedAmount * multiplier 的乘法以及",
+  "kimi": true,
+  "kimi_reason": "fallback函数中multiSigWallet.send(msg.value)在更新状态前执行，且使用send而非transfer，存在重入攻击风险；同时存",
+  "class": "A-三方均判漏洞"
+ },
+ {
+  "contract": "0xd29336390aa40680c69392fe0e71bb59985bdcbc",
+  "slither_hm": 1,
+  "slither_detail": "shadowing-state@?",
+  "deepseek": true,
+  "ds_reason": "MedCoin 重新声明了 uint256 cap，遮蔽了父合约 CappedToken 的 cap 状态变量，导致构造函数 CappedToken(cap) ",
+  "kimi": true,
+  "kimi_reason": "MedCoin合约中cap变量使用uint256 cap = 50000000 * (10 ** 18)计算，在Solidity 0.4.24中常量运算可能溢出",
+  "class": "A-三方均判漏洞"
+ },
+ {
+  "contract": "0xd2d111c0f3cf09777815b71dd3cac9d435bd760c",
+  "slither_hm": 1,
+  "slither_detail": "arbitrary-send-erc20@?",
+  "deepseek": true,
+  "ds_reason": "onlyOwner 修饰器只写了 if(msg.sender == owner) _; 而没有 else revert，未授权调用不会回滚而是静默成功，属于缺陷",
+  "kimi": true,
+  "kimi_reason": "onlyOwner修饰符缺少require/assert验证，条件不满足时不会回滚交易而是静默跳过函数体执行，导致非所有者也能调用本应受限制的函数",
+  "class": "A-三方均判漏洞"
+ },
+ {
+  "contract": "0xf2956001f8cf0ff7ec7742a32f2040c81c65d4f2",
+  "slither_hm": 1,
+  "slither_detail": "locked-ether@?",
+  "deepseek": true,
+  "ds_reason": "Solidity 0.4.24 的算术没有检查，因此 transfer/transferFrom 中 `balances - _value` 会先下溢回绕，再参",
+  "kimi": true,
+  "kimi_reason": "transfer和transferFrom函数中使用减法检查锁仓余额时未使用SafeMath，当balances小于balanceLocked时会导致整数下溢；",
+  "class": "A-三方均判漏洞"
+ },
+ {
+  "contract": "0x7714365713c0167e07d1c19a168ba9a2c392d84b",
+  "slither_hm": 0,
+  "slither_detail": "",
+  "deepseek": false,
+  "ds_reason": "合约仅由 onlyOwner 保护的 addHash 写入时间戳，并检查哈希未重复且时间戳不会为 0，Ownable 权限控制正确，未见明显漏洞。",
+  "kimi": false,
+  "kimi_reason": "该合约是一个简单的哈希存储合约，仅包含基本的CRUD操作，没有外部调用、转账或复杂状态变更，不存在重入、溢出、访问控制绕过等常见漏洞，owner权限检查正确，t",
+  "class": "C-三方均判净"
+ },
+ {
+  "contract": "0xb1a219e35ac1aab0ea8f7dae92b06142c1bff542",
+  "slither_hm": 0,
+  "slither_detail": "",
+  "deepseek": false,
+  "ds_reason": "这是标准的 ERC20 实现，使用 SafeMath 防止溢出，transferFrom 中先转账再用 sub 校验授权额度，额度不足会 revert，未发现重",
+  "kimi": false,
+  "kimi_reason": "该ERC20合约实现了标准的代币功能，使用了SafeMath库防止整数溢出/下溢，transfer和transferFrom函数中状态变更顺序正确（先扣减余额再",
+  "class": "C-三方均判净"
+ }
+]

@@ -1,0 +1,25 @@
+{
+ "model_key": "moonshot/kimi-k2.6-thinking",
+ "file": "data/main/curated/denial_of_service/auction.sol",
+ "ts": "2026-12-17T13:41:36",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "denial_of_service",
+  "lines": [
+   23
+  ],
+  "reason": "合约使用 send 向原领先者退款，若接收地址的 fallback 函数抛出异常会导致整笔交易回滚，攻击者可恶意锁定拍卖使其无法正常出价。"
+ },
+ "latency_s": 10.61,
+ "usage": {
+  "in": 308,
+  "out": 615
+ },
+ "cost_cny": 0.018607,
+ "peak_mult": 1.0
+}

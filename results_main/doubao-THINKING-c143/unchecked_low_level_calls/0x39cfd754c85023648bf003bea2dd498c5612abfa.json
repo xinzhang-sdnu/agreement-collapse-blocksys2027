@@ -1,0 +1,26 @@
+{
+ "model_key": "ark/doubao-seed-2-1-lite-THINKING",
+ "file": "data/main/curated/unchecked_low_level_calls/0x39cfd754c85023648bf003bea2dd498c5612abfa.sol",
+ "ts": "2026-12-17T14:36:22",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "unchecked_calls",
+  "lines": [
+   44,
+   97
+  ],
+  "reason": "合约第44行和第97行的低级调用未校验返回值，调用失败时仍会继续执行后续逻辑，可能导致用户余额被错误扣减或资产无法正常转出。"
+ },
+ "latency_s": 67.99,
+ "usage": {
+  "in": 812,
+  "out": 6241
+ },
+ "cost_cny": 0.0175,
+ "peak_mult": 1.0
+}

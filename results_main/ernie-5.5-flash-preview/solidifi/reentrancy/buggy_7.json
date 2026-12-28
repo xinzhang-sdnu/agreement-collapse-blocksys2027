@@ -1,0 +1,33 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/main/solidifi/reentrancy/buggy_7.sol",
+ "ts": "2026-12-13T20:47:22",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   11,
+   55,
+   66,
+   112,
+   156,
+   168,
+   210,
+   292,
+   327
+  ],
+  "reason": "多处提现和购买函数在 .call.value 外部调用之后才将余额或计数器清零/更新，违反 checks-effects-interactions 模式，攻击者可通过 fallback 重入窃取资金"
+ },
+ "latency_s": 19.8,
+ "usage": {
+  "in": 3405,
+  "out": 7329
+ },
+ "cost_cny": 0.065442,
+ "peak_mult": 1.0
+}

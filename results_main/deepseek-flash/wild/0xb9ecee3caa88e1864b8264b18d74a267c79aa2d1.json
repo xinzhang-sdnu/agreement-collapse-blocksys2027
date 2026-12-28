@@ -1,0 +1,26 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/wild_raw/0xb9ecee3caa88e1864b8264b18d74a267c79aa2d1.sol",
+ "ts": "2026-12-15T10:50:35",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "integer_underflow",
+  "lines": [
+   191,
+   234
+  ],
+  "reason": "player_declare_taking_too_long 可被重复调用并重复累加 locked_funds_for_revealed_spins，使 reserved_funds 超过合约余额，owner_withdraw 中的减法下溢可绕过预留资金检查。"
+ },
+ "latency_s": 46.91,
+ "usage": {
+  "in": 3433,
+  "out": 11886
+ },
+ "cost_cny": 0.101954,
+ "peak_mult": 2.0
+}

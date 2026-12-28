@@ -1,0 +1,23 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/wild_truth73/0xb4a0174cff53c7a08a2bc0267a9c7c082a83a5b4.sol",
+ "ts": "2026-12-23T16:15:53",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": false,
+  "type": null,
+  "lines": [],
+  "reason": "该合约为标准BokkyPooBah ERC20模板，使用SafeMath并且无重入/权限绕过问题，approve的竞态为EIP-20规范已知行为，不构成漏洞。"
+ },
+ "latency_s": 3.8,
+ "usage": {
+  "in": 1830,
+  "out": 310
+ },
+ "cost_cny": 0.00614,
+ "peak_mult": 2.0
+}

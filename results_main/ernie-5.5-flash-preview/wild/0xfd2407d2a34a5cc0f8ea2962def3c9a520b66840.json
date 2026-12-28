@@ -1,0 +1,29 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/wild_raw/0xfd2407d2a34a5cc0f8ea2962def3c9a520b66840.sol",
+ "ts": "2026-12-15T13:11:33",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   165,
+   217,
+   224,
+   261,
+   268
+  ],
+  "reason": "claimDividendShare 和 takeOrder 在转账后才更新状态，且 var sorder = sellOrders[orderNo] 只是内存副本，订单实际仍是 open，攻击者可通过 fallback 或恶意代币合约重入，反复领取分红或成交，耗尽合约的 ETH 和代币余额。"
+ },
+ "latency_s": 95.9,
+ "usage": {
+  "in": 3800,
+  "out": 24576
+ },
+ "cost_cny": 0.204208,
+ "peak_mult": 1.0
+}

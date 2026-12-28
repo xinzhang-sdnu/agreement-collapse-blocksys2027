@@ -1,0 +1,23 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/wild_truth73/0x1ca4a86bba124426507d1ef67ad271cc5a02820a.sol",
+ "ts": "2026-12-23T15:04:12",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": false,
+  "type": null,
+  "lines": [],
+  "reason": "合约逻辑正确：构造函数基于硬编码的区块哈希判定链身份，etherSplit 用 send 限制转账并使失败时回滚，fallback 直接 throw，tokenSplit 校验了 msg.value 与 transferFrom 返回值，未发现重入、未检查返回值或访问控制等可利用漏洞。"
+ },
+ "latency_s": 14.28,
+ "usage": {
+  "in": 513,
+  "out": 1944
+ },
+ "cost_cny": 0.016578,
+ "peak_mult": 2.0
+}

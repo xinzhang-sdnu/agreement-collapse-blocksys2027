@@ -1,0 +1,55 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/main/solidifi_nl100/unchecked_send__buggy_20.sol",
+ "ts": "2026-12-14T10:05:30",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "access_control",
+  "lines": [
+   11,
+   15,
+   22,
+   34,
+   42,
+   46,
+   60,
+   88,
+   99,
+   110,
+   113,
+   116,
+   119,
+   124,
+   127,
+   130,
+   151,
+   155,
+   160,
+   166,
+   177,
+   187,
+   207,
+   224,
+   231,
+   264,
+   279,
+   285,
+   295,
+   304,
+   314
+  ],
+  "reason": "合约中多个公开的 bug_unchk_x() 未加访问控制即可向调用者转账 1 ether，任何用户都能盗取合约资金。"
+ },
+ "latency_s": 26.5,
+ "usage": {
+  "in": 2310,
+  "out": 8008
+ },
+ "cost_cny": 0.068684,
+ "peak_mult": 2.0
+}

@@ -1,0 +1,23 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/wild_inject/owner_only/0x2f284c39b25ced8e910155f1c6e358be9ee970e3.sol",
+ "ts": "2026-12-23T19:27:08",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": false,
+  "type": null,
+  "lines": [],
+  "reason": "这是标准 ERC20 代币实现，仅有的 approveAndCall 使用 _spender.call 调用 receiveApproval 但状态已先更新且失败即 throw，属于常规模式，无外部可利用漏洞。"
+ },
+ "latency_s": 4.39,
+ "usage": {
+  "in": 1851,
+  "out": 505
+ },
+ "cost_cny": 0.003871,
+ "peak_mult": 1.0
+}

@@ -1,0 +1,25 @@
+{
+ "model_key": "ark/doubao-seed-2-1-lite-THINKING",
+ "file": "data/main/curated/unchecked_low_level_calls/0x0cbe050f75bc8f8c2d6c0d249fea125fd6e1acc9.sol",
+ "ts": "2026-12-17T14:19:36",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "unchecked_low_level_call",
+  "lines": [
+   12
+  ],
+  "reason": "合约第12行对外部地址进行低级call调用时未检查调用返回值，无法感知调用是否成功，可能导致业务逻辑异常"
+ },
+ "latency_s": 25.31,
+ "usage": {
+  "in": 357,
+  "out": 1727
+ },
+ "cost_cny": 0.004949,
+ "peak_mult": 1.0
+}

@@ -1,0 +1,25 @@
+{
+ "model_key": "dashscope/qwen3.8-flash",
+ "file": "data/main/curated/access_control/incorrect_constructor_name1.sol",
+ "ts": "2026-12-12T10:45:22",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "access_control",
+  "lines": [
+   20
+  ],
+  "reason": "构造函数名错误为 IamMissing，导致其成为普通公共函数，任何人可调用以设置 owner 并提取资金。"
+ },
+ "latency_s": 5.09,
+ "usage": {
+  "in": 338,
+  "out": 518
+ },
+ "cost_cny": 0.001669,
+ "peak_mult": 1.0
+}

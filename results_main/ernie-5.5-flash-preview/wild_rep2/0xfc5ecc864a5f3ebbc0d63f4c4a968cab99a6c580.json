@@ -1,0 +1,26 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/wild_truth73/0xfc5ecc864a5f3ebbc0d63f4c4a968cab99a6c580.sol",
+ "ts": "2026-12-23T16:42:21",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "logic_error",
+  "lines": [
+   370,
+   131
+  ],
+  "reason": "calculatePrice 定义参数顺序为 (value, tokensSold, weiRaised, ...)，但第370行调用时把 weiRaised 和 tokensSold 两个参数传反，导致代币定价计算错误并可能造成资金/代币分配不当。"
+ },
+ "latency_s": 33.76,
+ "usage": {
+  "in": 7107,
+  "out": 10814
+ },
+ "cost_cny": 0.100726,
+ "peak_mult": 1.0
+}

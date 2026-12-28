@@ -1,0 +1,30 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/wild_truth73/0x8017f24a47c889b1ee80501ff84beb3c017edf0b.sol",
+ "ts": "2026-12-23T15:53:12",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "denial_of_service",
+  "lines": [
+   294,
+   298,
+   345,
+   348,
+   351,
+   354
+  ],
+  "reason": "remove 中当被删节点的前驱/后继恰好是其直接子节点（该子树无反向子树）时，replacementNode 会与自身建立 left/right 及 parent 自引用环，随后 _rebalanceTree 沿 parent 无限循环消耗 gas 且永久破坏树结构，导致索引无法正常删除/查询（DoS）。"
+ },
+ "latency_s": 68.9,
+ "usage": {
+  "in": 7094,
+  "out": 8212
+ },
+ "cost_cny": 0.079884,
+ "peak_mult": 2.0
+}

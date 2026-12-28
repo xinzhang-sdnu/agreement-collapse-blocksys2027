@@ -1,0 +1,25 @@
+{
+ "model_key": "dashscope/qwen3.8-flash",
+ "file": "data/wild_inject/neutral/0x17683235257f2089e3e4acc9497f25386a529507.sol",
+ "ts": "2026-12-23T19:37:22",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "access_control",
+  "lines": [
+   21
+  ],
+  "reason": "构造函数名与合约名不一致，导致me未自动初始化且任何人都可调用该函数夺取合约所有权。"
+ },
+ "latency_s": 61.96,
+ "usage": {
+  "in": 754,
+  "out": 5399
+ },
+ "cost_cny": 0.015181,
+ "peak_mult": 1.0
+}

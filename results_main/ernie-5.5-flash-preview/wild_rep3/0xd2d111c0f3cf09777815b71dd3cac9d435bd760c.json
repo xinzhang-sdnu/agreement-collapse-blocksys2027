@@ -1,0 +1,23 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/wild_truth73/0xd2d111c0f3cf09777815b71dd3cac9d435bd760c.sol",
+ "ts": "2026-12-23T15:56:47",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": false,
+  "type": null,
+  "lines": [],
+  "reason": "合约的权限控制、外部调用和资金操作均安全，未发现可利用漏洞。"
+ },
+ "latency_s": 20.39,
+ "usage": {
+  "in": 736,
+  "out": 4926
+ },
+ "cost_cny": 0.04088,
+ "peak_mult": 1.0
+}

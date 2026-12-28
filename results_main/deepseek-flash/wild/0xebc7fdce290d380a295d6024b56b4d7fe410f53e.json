@@ -1,0 +1,23 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/wild_raw/0xebc7fdce290d380a295d6024b56b4d7fe410f53e.sol",
+ "ts": "2026-12-15T12:07:20",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": false,
+  "type": null,
+  "lines": [],
+  "reason": "所有状态修改函数均受 onlyOwner 保护，kill/selfdestruct 与 delegate 也仅限 owner，无常外部调用与重入风险；owner(string) 恒返回 0 属于功能未实现的设计占位，不构成可利用漏洞。"
+ },
+ "latency_s": 11.98,
+ "usage": {
+  "in": 660,
+  "out": 2814
+ },
+ "cost_cny": 0.011916,
+ "peak_mult": 1.0
+}

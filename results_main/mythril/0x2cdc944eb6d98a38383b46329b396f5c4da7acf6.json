@@ -1,0 +1,21 @@
+{
+ "contract": "0x2cdc944eb6d98a38383b46329b396f5c4da7acf6",
+ "solc": "0.4.18",
+ "state": "ok",
+ "issues": [
+  {
+   "severity": "High",
+   "title": "Integer Arithmetic Bugs",
+   "swc-id": "101",
+   "function": "name()",
+   "lineno": 97
+  },
+  {
+   "severity": "Low",
+   "title": "External Call To User-Supplied Address",
+   "swc-id": "107",
+   "function": "approveAndCall(address,uint256,bytes)",
+   "lineno": null
+  }
+ ]
+}

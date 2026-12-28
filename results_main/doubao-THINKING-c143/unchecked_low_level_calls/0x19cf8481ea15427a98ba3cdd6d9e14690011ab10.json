@@ -1,0 +1,26 @@
+{
+ "model_key": "ark/doubao-seed-2-1-lite-THINKING",
+ "file": "data/main/curated/unchecked_low_level_calls/0x19cf8481ea15427a98ba3cdd6d9e14690011ab10.sol",
+ "ts": "2026-12-17T23:27:17",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "logic_error",
+  "lines": [
+   439,
+   465
+  ],
+  "reason": "439行migrate函数的迁移状态判断条件写反，导致迁移功能无法按设计启用；465行refundTRA函数未扣除用户的代币余额，用户退款后仍可保留并使用代币，造成合约资产损失。"
+ },
+ "latency_s": 85.06,
+ "usage": {
+  "in": 4696,
+  "out": 7783
+ },
+ "cost_cny": 0.024771,
+ "peak_mult": 1.0
+}

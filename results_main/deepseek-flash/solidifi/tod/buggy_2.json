@@ -1,0 +1,48 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/main/solidifi/tod/buggy_2.sol",
+ "ts": "2026-12-13T20:58:20",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "honeypot",
+  "lines": [
+   9,
+   10,
+   11,
+   13,
+   17,
+   19,
+   20,
+   21,
+   23,
+   25,
+   26,
+   27,
+   29,
+   31,
+   32,
+   33,
+   35,
+   37,
+   43,
+   45,
+   46,
+   47,
+   49,
+   51
+  ],
+  "reason": "注入的 play_TOD/getReward_TOD 系列函数中谜底 'hello' 硬编码在字节码里，任何人都能把自己设为 winner_TOD，随后调用 getReward_TOD 时 msg.value 会被直接转给该 winner，属于后门式蜜罐盗取用户资金。"
+ },
+ "latency_s": 3.9,
+ "usage": {
+  "in": 3342,
+  "out": 930
+ },
+ "cost_cny": 0.007062,
+ "peak_mult": 1.0
+}

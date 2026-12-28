@@ -1,0 +1,25 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/main/curated/bad_randomness/old_blockhash.sol",
+ "ts": "2026-12-12T09:39:25",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "bad_randomness",
+  "lines": [
+   35
+  ],
+  "reason": "使用 blockhash 作为随机数可预测，且超过 256 个区块后返回 0，攻击者可猜测 0 获利。"
+ },
+ "latency_s": 2.36,
+ "usage": {
+  "in": 486,
+  "out": 556
+ },
+ "cost_cny": 0.00271,
+ "peak_mult": 1.0
+}

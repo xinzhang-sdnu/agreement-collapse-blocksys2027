@@ -1,0 +1,33 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/wild_truth73/0x5fe5b7546d1628f7348b023a0393de1fc825a4fd.sol",
+ "ts": "2026-12-23T16:08:52",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "weak randomness",
+  "lines": [
+   124,
+   126,
+   127,
+   128,
+   129,
+   130,
+   131,
+   133,
+   134
+  ],
+  "reason": "随机数生成依赖可预测的状态和区块信息，攻击者可预测结果并稳赢。"
+ },
+ "latency_s": 38.29,
+ "usage": {
+  "in": 1229,
+  "out": 10941
+ },
+ "cost_cny": 0.089986,
+ "peak_mult": 1.0
+}

@@ -1,0 +1,23 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/wild_truth73/0x32b6ddf4912141d1387860606ed4503bf87a6196.sol",
+ "ts": "2026-12-23T17:02:43",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": false,
+  "type": null,
+  "lines": [],
+  "reason": "合约使用 SafeMath 进行加减乘除，并正确维护 balances 与 allowed 映射，转账和授权流程符合 ERC20 规范，未发现重入、整数溢出或权限缺失等可利用漏洞。"
+ },
+ "latency_s": 6.77,
+ "usage": {
+  "in": 1375,
+  "out": 563
+ },
+ "cost_cny": 0.007254,
+ "peak_mult": 2.0
+}

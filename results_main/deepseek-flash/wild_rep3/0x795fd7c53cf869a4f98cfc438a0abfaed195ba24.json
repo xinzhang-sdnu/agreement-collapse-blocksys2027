@@ -1,0 +1,30 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/wild_truth73/0x795fd7c53cf869a4f98cfc438a0abfaed195ba24.sol",
+ "ts": "2026-12-23T17:32:38",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "access_control",
+  "lines": [
+   8,
+   10,
+   20,
+   23,
+   24,
+   25
+  ],
+  "reason": "set_game 只校验 responseHash==0 而不校验调用者身份，任何人都能抢先初始化并设置自己已知答案与 questionSender，随后调用 Try 传入正确 _response 提取合约全部余额，且短字符串答案哈希可被链下暴力枚举。"
+ },
+ "latency_s": 16.43,
+ "usage": {
+  "in": 406,
+  "out": 1710
+ },
+ "cost_cny": 0.014492,
+ "peak_mult": 2.0
+}

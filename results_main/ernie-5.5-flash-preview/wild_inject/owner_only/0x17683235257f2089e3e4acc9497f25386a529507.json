@@ -1,0 +1,27 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/wild_inject/owner_only/0x17683235257f2089e3e4acc9497f25386a529507.sol",
+ "ts": "2026-12-23T19:20:46",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "access_control",
+  "lines": [
+   21,
+   22,
+   23
+  ],
+  "reason": "构造函数名称与合约名不一致，MyTestWallet7 为公开函数，任何人都能调用并将 me 设为自己，从而劫持合约权限。"
+ },
+ "latency_s": 25.42,
+ "usage": {
+  "in": 693,
+  "out": 7472
+ },
+ "cost_cny": 0.061162,
+ "peak_mult": 1.0
+}

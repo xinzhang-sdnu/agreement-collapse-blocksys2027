@@ -1,0 +1,32 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/wild_raw/0x8017f24a47c889b1ee80501ff84beb3c017edf0b.sol",
+ "ts": "2026-12-15T10:40:28",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "logic_error",
+  "lines": [
+   312,
+   313,
+   314,
+   315,
+   316,
+   317,
+   318,
+   346
+  ],
+  "reason": "remove函数在替换节点时错误地将replacementNode.left设置为已清空的nodeToDelete.left，导致替换节点的左子树丢失。"
+ },
+ "latency_s": 53.69,
+ "usage": {
+  "in": 7094,
+  "out": 19726
+ },
+ "cost_cny": 0.171996,
+ "peak_mult": 2.0
+}

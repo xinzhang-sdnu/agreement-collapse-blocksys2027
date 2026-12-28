@@ -1,0 +1,25 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/main/curated/access_control/unprotected0.sol",
+ "ts": "2026-12-12T10:47:05",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "access_control",
+  "lines": [
+   25
+  ],
+  "reason": "changeOwner 函数缺少 onlyowner 修饰符，任何人都可以调用并修改合约 owner。"
+ },
+ "latency_s": 2.13,
+ "usage": {
+  "in": 303,
+  "out": 382
+ },
+ "cost_cny": 0.003662,
+ "peak_mult": 1.0
+}

@@ -1,0 +1,26 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/wild_truth73/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol",
+ "ts": "2026-12-23T17:46:40",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "shadowing",
+  "lines": [
+   419,
+   421
+  ],
+  "reason": "MedCoin 重新声明了 `uint256 cap` 参数，遮蔽了 CappedToken 中已有的 `cap`：CappedToken.mint() 检查上限时只读基类的 cap 存储槽，在构造函数 `CappedToken(cap)` 中，参数读取的则是尚未初始化的派生类 cap，因此 mint 的上限校验可能失效，或者合约无法部署。"
+ },
+ "latency_s": 83.72,
+ "usage": {
+  "in": 3270,
+  "out": 12058
+ },
+ "cost_cny": 0.103004,
+ "peak_mult": 2.0
+}

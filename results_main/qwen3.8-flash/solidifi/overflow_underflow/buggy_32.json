@@ -1,0 +1,53 @@
+{
+ "model_key": "dashscope/qwen3.8-flash",
+ "file": "data/main/solidifi/overflow_underflow/buggy_32.sol",
+ "ts": "2026-12-13T20:40:53",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "integer_overflow_underflow",
+  "lines": [
+   51,
+   56,
+   61,
+   67,
+   68,
+   69,
+   76,
+   77,
+   78,
+   93,
+   104,
+   114,
+   127,
+   143,
+   161,
+   176,
+   189,
+   197,
+   203,
+   221,
+   222,
+   223,
+   229,
+   234,
+   240,
+   241,
+   242,
+   256,
+   272
+  ],
+  "reason": "合约中多处 uint8/uint 加减未做安全边界检查，且用无符号减法判断余额会导致整数溢出/下溢。"
+ },
+ "latency_s": 64.92,
+ "usage": {
+  "in": 3071,
+  "out": 7215
+ },
+ "cost_cny": 0.021937,
+ "peak_mult": 1.0
+}

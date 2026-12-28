@@ -1,0 +1,41 @@
+{
+ "model_key": "dashscope/qwen3.8-flash",
+ "file": "data/main/solidifi/unchecked_send/buggy_41.sol",
+ "ts": "2026-12-14T08:25:44",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "unchecked_send",
+  "lines": [
+   18,
+   21,
+   24,
+   28,
+   33,
+   36,
+   41,
+   46,
+   51,
+   70,
+   93,
+   108,
+   126,
+   143,
+   164,
+   181,
+   201
+  ],
+  "reason": "合约中多处 bug_unchk_send 函数向 msg.sender 发送固定 ETH 且未检查或处理发送失败风险，属于未检查发送漏洞。"
+ },
+ "latency_s": 67.53,
+ "usage": {
+  "in": 2085,
+  "out": 7734
+ },
+ "cost_cny": 0.02255,
+ "peak_mult": 1.0
+}

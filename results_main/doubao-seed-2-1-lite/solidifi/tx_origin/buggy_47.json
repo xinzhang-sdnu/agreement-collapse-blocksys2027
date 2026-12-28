@@ -1,0 +1,26 @@
+{
+ "model_key": "ark/doubao-seed-2-1-lite-260915",
+ "file": "data/main/solidifi/tx_origin/buggy_47.sol",
+ "ts": "2026-12-14T06:48:33",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   290,
+   291
+  ],
+  "reason": "invest函数中先更新用户代币余额和合约募资额，再通过deposit.transfer(msg.value)向外部地址转账，未遵循检查-生效-交互（CEI）安全模式，攻击者可通过恶意合约的fallback函数重入invest函数，在硬顶校验前重复获取代币，造成合约资产损失。"
+ },
+ "latency_s": 3.64,
+ "usage": {
+  "in": 3666,
+  "out": 102
+ },
+ "cost_cny": null,
+ "peak_mult": 1.0
+}

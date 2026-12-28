@@ -1,0 +1,26 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/wild_raw/0xc98c7b13b2577be006b4bf04418a115d43b1489e.sol",
+ "ts": "2026-12-15T12:54:00",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   302,
+   303
+  ],
+  "reason": "OwnerGetFee 在将 ownerBalance 置零前通过 send 向 owner 转账，若 owner 为合约可重入重复提取资金。"
+ },
+ "latency_s": 77.03,
+ "usage": {
+  "in": 4641,
+  "out": 19628
+ },
+ "cost_cny": 0.166306,
+ "peak_mult": 1.0
+}

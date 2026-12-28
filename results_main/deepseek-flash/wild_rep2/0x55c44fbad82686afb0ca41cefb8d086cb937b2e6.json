@@ -1,0 +1,25 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/wild_truth73/0x55c44fbad82686afb0ca41cefb8d086cb937b2e6.sol",
+ "ts": "2026-12-23T15:34:40",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   77
+  ],
+  "reason": "withdraw 使用底层 call.value 向 owner 转账全部余额，缺少重入保护，若 owner 为合约可在回退中重入该函数并绕过 deadline 检查。"
+ },
+ "latency_s": 94.35,
+ "usage": {
+  "in": 625,
+  "out": 7746
+ },
+ "cost_cny": 0.063218,
+ "peak_mult": 2.0
+}

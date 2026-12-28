@@ -1,0 +1,36 @@
+{
+ "model_key": "dashscope/qwen3.8-flash",
+ "file": "data/main/solidifi/timestamp_dependency/buggy_40.sol",
+ "ts": "2026-12-14T01:33:25",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "timestamp_dependence",
+  "lines": [
+   234,
+   235,
+   308,
+   309,
+   357,
+   358,
+   413,
+   414,
+   512,
+   513,
+   527,
+   528
+  ],
+  "reason": "多个 payable 函数依赖 block.timestamp 且局部变量限制无效，在 now%15==0 时任何人可取出合约全部余额。"
+ },
+ "latency_s": 68.93,
+ "usage": {
+  "in": 5890,
+  "out": 10112
+ },
+ "cost_cny": 0.032014,
+ "peak_mult": 1.0
+}

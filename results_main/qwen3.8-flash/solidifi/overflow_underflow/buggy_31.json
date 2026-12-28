@@ -1,0 +1,45 @@
+{
+ "model_key": "dashscope/qwen3.8-flash",
+ "file": "data/main/solidifi/overflow_underflow/buggy_31.sol",
+ "ts": "2026-12-13T20:36:37",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "integer_overflow",
+  "lines": [
+   98,
+   99,
+   100,
+   107,
+   121,
+   122,
+   123,
+   136,
+   137,
+   138,
+   158,
+   170,
+   183,
+   203,
+   214,
+   236,
+   241,
+   248,
+   263,
+   288,
+   303
+  ],
+  "reason": "合约在 Solidity 0.5 下多处未使用 SafeMath 进行加/减运算，可发生整数溢出或下溢，导致余额检查绕过和锁定时长被篡改。"
+ },
+ "latency_s": 216.15,
+ "usage": {
+  "in": 3218,
+  "out": 9879
+ },
+ "cost_cny": 0.029248,
+ "peak_mult": 1.0
+}

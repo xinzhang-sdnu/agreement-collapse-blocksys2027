@@ -1,0 +1,56 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/main/solidifi/unchecked_send/buggy_47.sol",
+ "ts": "2026-12-14T10:44:13",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "unchecked_send",
+  "lines": [
+   14,
+   17,
+   20,
+   25,
+   28,
+   31,
+   62,
+   69,
+   82,
+   98,
+   104,
+   110,
+   122,
+   133,
+   138,
+   143,
+   147,
+   151,
+   157,
+   160,
+   165,
+   175,
+   186,
+   193,
+   200,
+   209,
+   225,
+   256,
+   263,
+   274,
+   282,
+   289
+  ],
+  "reason": "多个 public payable 函数未限制访问即向调用者转账 1 ether，任意用户可调用提取合约余额。"
+ },
+ "latency_s": 63.55,
+ "usage": {
+  "in": 2215,
+  "out": 18238
+ },
+ "cost_cny": 0.150334,
+ "peak_mult": 1.0
+}

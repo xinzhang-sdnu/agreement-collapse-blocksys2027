@@ -1,0 +1,36 @@
+{
+ "model_key": "zhipu/glm-5.3-flash",
+ "file": "data/main/solidifi/overflow_underflow/buggy_11.sol",
+ "ts": "2026-12-13T17:16:52",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "integer overflow",
+  "lines": [
+   188,
+   199,
+   200,
+   201,
+   211,
+   260,
+   261,
+   262,
+   281,
+   282,
+   283,
+   380
+  ],
+  "reason": "Solidity 0.5.x 算术运算不自动检查溢出，transfer_undrflow2 等公开函数中 require(balances-_value>=0) 对 uint 下溢恒成立，任何人可将余额下溢为极大值，且 increaseLockTime 累加可溢出绕过时间锁提币。"
+ },
+ "latency_s": 99.1,
+ "usage": {
+  "in": 3404,
+  "out": 8382
+ },
+ "cost_cny": 0.026193,
+ "peak_mult": 1.0
+}

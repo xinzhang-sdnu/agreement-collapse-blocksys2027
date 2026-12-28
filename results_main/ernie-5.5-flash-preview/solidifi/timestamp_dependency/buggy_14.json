@@ -1,0 +1,54 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/main/solidifi/timestamp_dependency/buggy_14.sol",
+ "ts": "2026-12-13T20:51:20",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "timestamp dependence",
+  "lines": [
+   73,
+   75,
+   76,
+   77,
+   78,
+   83,
+   85,
+   86,
+   87,
+   88,
+   101,
+   103,
+   104,
+   105,
+   106,
+   133,
+   135,
+   136,
+   137,
+   138,
+   158,
+   160,
+   161,
+   162,
+   163,
+   180,
+   182,
+   183,
+   184,
+   185
+  ],
+  "reason": "多处使用 now/block.timestamp 判断派奖且局部变量未持久化，结果可被矿工和用户预测操纵。"
+ },
+ "latency_s": 40.74,
+ "usage": {
+  "in": 2583,
+  "out": 12070
+ },
+ "cost_cny": 0.101726,
+ "peak_mult": 1.0
+}

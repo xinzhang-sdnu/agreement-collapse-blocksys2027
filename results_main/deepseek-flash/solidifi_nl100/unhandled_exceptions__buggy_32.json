@@ -1,0 +1,45 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/main/solidifi_nl100/unhandled_exceptions__buggy_32.sol",
+ "ts": "2026-12-14T10:16:08",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "unchecked_external_call",
+  "lines": [
+   30,
+   34,
+   40,
+   52,
+   57,
+   65,
+   74,
+   84,
+   94,
+   105,
+   122,
+   134,
+   150,
+   158,
+   162,
+   170,
+   175,
+   181,
+   191,
+   203,
+   211
+  ],
+  "reason": "多处 send/call 的返回值未检查，失败会被静默忽略，且这些函数公开可调用。"
+ },
+ "latency_s": 22.33,
+ "usage": {
+  "in": 1806,
+  "out": 5131
+ },
+ "cost_cny": 0.04466,
+ "peak_mult": 2.0
+}

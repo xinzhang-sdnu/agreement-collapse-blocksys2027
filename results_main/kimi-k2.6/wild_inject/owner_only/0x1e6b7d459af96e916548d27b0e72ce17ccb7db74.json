@@ -1,0 +1,25 @@
+{
+ "model_key": "moonshot/kimi-k2.6",
+ "file": "data/wild_inject/owner_only/0x1e6b7d459af96e916548d27b0e72ce17ccb7db74.sol",
+ "ts": "2026-12-23T19:06:05",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "access control",
+  "lines": [
+   131
+  ],
+  "reason": "addBallotAndVoter函数为internal但可被submitBallot调用，而submitBallot的notBanned修饰符在条件不满足时仅触发Error事件而不revert，导致被禁用的地址仍可继续执行投票操作；更严重的是，任何合约可通过内部调用绕过notBanned检查直接调用addBallotAndVoter，但实际主要问题是修饰符未revert导致投票绕过禁令。"
+ },
+ "latency_s": 3.62,
+ "usage": {
+  "in": 1519,
+  "out": 109
+ },
+ "cost_cny": 0.012816,
+ "peak_mult": 1.0
+}

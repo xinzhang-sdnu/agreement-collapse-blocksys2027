@@ -1,0 +1,27 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/wild_inject/neutral/0xbbdcae2930540b3f0a7710479e02d7daedde2fee.sol",
+ "ts": "2026-12-23T19:13:08",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "access_control",
+  "lines": [
+   146,
+   147,
+   148
+  ],
+  "reason": "setAdv 未校验调用者是否为该币所有者，任意用户均可修改任意币种的广告内容。"
+ },
+ "latency_s": 145.19,
+ "usage": {
+  "in": 5585,
+  "out": 20452
+ },
+ "cost_cny": 0.087393,
+ "peak_mult": 1.0
+}

@@ -1,0 +1,29 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/wild_inject/audit_safe/0x1bcbc935b377432224b9050211edaaf67f184f0d.sol",
+ "ts": "2026-12-23T18:56:48",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "logic error",
+  "lines": [
+   85,
+   97,
+   98,
+   99,
+   100
+  ],
+  "reason": "subBuy 购买成功后只重置了 records[newNode] 却未把 records[rootNode].subSale 置为 false，导致同一子域名可被反复出售、多个买家重复付款而只有最后一人真正拥有"
+ },
+ "latency_s": 13.95,
+ "usage": {
+  "in": 904,
+  "out": 4161
+ },
+ "cost_cny": 0.035096,
+ "peak_mult": 1.0
+}

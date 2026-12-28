@@ -1,0 +1,14 @@
+{
+ "contract": "0x1ca4a86bba124426507d1ef67ad271cc5a02820a",
+ "solc": "0.4.23",
+ "state": "ok",
+ "issues": [
+  {
+   "severity": "Low",
+   "title": "Dependence on predictable environment variable",
+   "swc-id": "120",
+   "function": "constructor",
+   "lineno": 13
+  }
+ ]
+}

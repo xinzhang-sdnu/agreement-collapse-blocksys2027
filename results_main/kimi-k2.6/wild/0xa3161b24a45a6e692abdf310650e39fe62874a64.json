@@ -1,0 +1,25 @@
+{
+ "model_key": "moonshot/kimi-k2.6",
+ "file": "data/wild_raw/0xa3161b24a45a6e692abdf310650e39fe62874a64.sol",
+ "ts": "2026-12-15T12:04:08",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "approve race condition",
+  "lines": [
+   261
+  ],
+  "reason": "approve函数存在经典的ERC20授权竞态条件漏洞，攻击者可能通过交易排序攻击同时消耗旧授权和新授权额度。"
+ },
+ "latency_s": 2.79,
+ "usage": {
+  "in": 2872,
+  "out": 55
+ },
+ "cost_cny": 0.020153,
+ "peak_mult": 1.0
+}

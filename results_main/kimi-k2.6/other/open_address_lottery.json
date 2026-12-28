@@ -1,0 +1,25 @@
+{
+ "model_key": "moonshot/kimi-k2.6",
+ "file": "data/main/curated/other/open_address_lottery.sol",
+ "ts": "2026-12-12T11:27:11",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "honeypot / uninitialized storage pointer",
+  "lines": [
+   91
+  ],
+  "reason": "forceReseed函数中SeedComponents s未使用memory关键字，导致s指向storage slot 0（即owner变量），攻击者可通过控制s.component1覆盖owner地址，但实际这是蜜罐陷阱——看似可劫持owner权限，实则因函数修饰和合约逻辑设计让攻击者误以为有利可图却最终亏损。"
+ },
+ "latency_s": 56.82,
+ "usage": {
+  "in": 1049,
+  "out": 98
+ },
+ "cost_cny": 0.009465,
+ "peak_mult": 1.0
+}

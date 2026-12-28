@@ -1,0 +1,43 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/main/solidifi/tx_origin/buggy_46.sol",
+ "ts": "2026-12-13T21:39:27",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "access_control",
+  "lines": [
+   19,
+   20,
+   46,
+   47,
+   48,
+   72,
+   73,
+   88,
+   89,
+   90,
+   102,
+   103,
+   104,
+   126,
+   127,
+   128,
+   149,
+   150,
+   151
+  ],
+  "reason": "合约包含多个使用 tx.origin 校验且 owner 可由调用者传入的公开提款/调用函数，攻击者可把自己地址作为 owner 参数通过校验并转走合约资金。"
+ },
+ "latency_s": 7.2,
+ "usage": {
+  "in": 1506,
+  "out": 2193
+ },
+ "cost_cny": 0.010278,
+ "peak_mult": 1.0
+}

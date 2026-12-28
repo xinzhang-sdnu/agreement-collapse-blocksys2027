@@ -1,0 +1,25 @@
+{
+ "model_key": "moonshot/kimi-k2.6",
+ "file": "data/wild_truth73/0x0b1388b295223252f6c023d1c7d994db285be072.sol",
+ "ts": "2026-12-23T14:51:38",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "access control",
+  "lines": [
+   120
+  ],
+  "reason": "transferWesion函数使用assert而非require进行Wesion.transfer检查，assert会消耗所有gas且不应用于外部调用验证；更严重的是setWesionAddress函数允许owner任意修改Wesion代币地址，结合transferWesion可形成后门转移任意代币，且batchTransfer未检查Wesion余额是否充足，可能导致转账失败时assert抛出消耗全部gas。"
+ },
+ "latency_s": 2.89,
+ "usage": {
+  "in": 852,
+  "out": 107
+ },
+ "cost_cny": 0.008427,
+ "peak_mult": 1.0
+}

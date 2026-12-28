@@ -1,0 +1,28 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/wild_inject/audit_safe/0x1bcbc935b377432224b9050211edaaf67f184f0d.sol",
+ "ts": "2026-12-23T18:56:46",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   94,
+   95,
+   97,
+   102
+  ],
+  "reason": "subBuy 在更新 records 和调用 setSubnodeOwner 前先向 admin 与 originalOwner 转账，存在重入风险。"
+ },
+ "latency_s": 84.69,
+ "usage": {
+  "in": 950,
+  "out": 10870
+ },
+ "cost_cny": 0.04443,
+ "peak_mult": 1.0
+}

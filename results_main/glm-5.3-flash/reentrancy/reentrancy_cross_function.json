@@ -1,0 +1,25 @@
+{
+ "model_key": "zhipu/glm-5.3-flash",
+ "file": "data/main/curated/reentrancy/reentrancy_cross_function.sol",
+ "ts": "2026-12-12T11:06:48",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   24
+  ],
+  "reason": "withdrawBalance 在外部调用 msg.sender.call 后才清零余额，攻击者可在回调中调用 transfer() 转移尚未清零的余额，构成跨函数重入漏洞"
+ },
+ "latency_s": 7.79,
+ "usage": {
+  "in": 308,
+  "out": 557
+ },
+ "cost_cny": 0.001806,
+ "peak_mult": 1.0
+}

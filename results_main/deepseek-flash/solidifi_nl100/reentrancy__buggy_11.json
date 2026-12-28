@@ -1,0 +1,50 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/main/solidifi_nl100/reentrancy__buggy_11.sol",
+ "ts": "2026-12-14T09:27:02",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   38,
+   58,
+   66,
+   76,
+   96,
+   121,
+   132,
+   140,
+   156,
+   172,
+   186,
+   197,
+   205,
+   214,
+   223,
+   236,
+   258,
+   274,
+   290,
+   311,
+   333,
+   359,
+   373,
+   392,
+   409,
+   427
+  ],
+  "reason": "多个提现/奖励函数在通过 call/transfer/send 向 msg.sender 转账后才清零余额或更新状态，可被重入重复提取。"
+ },
+ "latency_s": 16.25,
+ "usage": {
+  "in": 3116,
+  "out": 5579
+ },
+ "cost_cny": 0.050864,
+ "peak_mult": 2.0
+}

@@ -1,0 +1,25 @@
+{
+ "model_key": "dashscope/qwen3.8-flash",
+ "file": "data/main/curated/denial_of_service/send_loop.sol",
+ "ts": "2026-12-12T10:55:37",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "denial_of_service",
+  "lines": [
+   23
+  ],
+  "reason": "refundAll 在循环中用 require(send) 转账，任一 send 失败会导致整笔交易回滚，造成拒绝服务。"
+ },
+ "latency_s": 8.09,
+ "usage": {
+  "in": 444,
+  "out": 839
+ },
+ "cost_cny": 0.00262,
+ "peak_mult": 1.0
+}

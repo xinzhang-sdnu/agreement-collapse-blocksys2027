@@ -1,0 +1,25 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/wild_raw/0xc98c7b13b2577be006b4bf04418a115d43b1489e.sol",
+ "ts": "2026-12-15T11:53:06",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "division by zero",
+  "lines": [
+   271
+  ],
+  "reason": "Draw 中 hit2Count 可能为 0（无 hit2 或无人购票时），执行 hit2Value / hit2Count 会除零回退并因 prepareBlock 已设置使抽奖流程卡死。"
+ },
+ "latency_s": 58.95,
+ "usage": {
+  "in": 4824,
+  "out": 16535
+ },
+ "cost_cny": 0.141928,
+ "peak_mult": 2.0
+}

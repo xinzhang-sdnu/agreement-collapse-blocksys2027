@@ -1,0 +1,26 @@
+{
+ "model_key": "moonshot/kimi-k2.6",
+ "file": "data/main/curated/reentrancy/spank_chain_payment.sol",
+ "ts": "2026-12-12T11:44:05",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   426,
+   430
+  ],
+  "reason": "LCOpenTimeout函数中先执行外部转账调用（transfer/transferFrom），后删除通道状态（delete Channels[_lcID]），且注释明确标记了REENTRANCY，攻击者可利用重入在状态删除前重复调用提取资金。"
+ },
+ "latency_s": 4.44,
+ "usage": {
+  "in": 8849,
+  "out": 82
+ },
+ "cost_cny": 0.059733,
+ "peak_mult": 1.0
+}

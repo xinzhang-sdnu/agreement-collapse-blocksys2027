@@ -1,0 +1,63 @@
+{
+ "model_key": "dashscope/qwen3.8-flash",
+ "file": "data/main/solidifi/tx_origin/buggy_29.sol",
+ "ts": "2026-12-14T06:00:02",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "tx_origin",
+  "lines": [
+   17,
+   18,
+   19,
+   25,
+   26,
+   27,
+   30,
+   31,
+   32,
+   155,
+   156,
+   157,
+   163,
+   164,
+   165,
+   185,
+   186,
+   187,
+   247,
+   248,
+   249,
+   252,
+   253,
+   254,
+   257,
+   258,
+   259,
+   286,
+   287,
+   288,
+   339,
+   340,
+   341,
+   362,
+   363,
+   364,
+   382,
+   383,
+   384
+  ],
+  "reason": "合约中多个公开函数使用 tx.origin 作为权限判断且 owner_txorigin 由调用者传入，攻击者可传入自身 EOA 地址绕过检查并转移合约 ETH。"
+ },
+ "latency_s": 64.51,
+ "usage": {
+  "in": 3580,
+  "out": 6750
+ },
+ "cost_cny": 0.021089,
+ "peak_mult": 1.0
+}

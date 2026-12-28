@@ -1,0 +1,25 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/main/curated/unchecked_low_level_calls/0xb37f18af15bafb869a065b61fc83cfc44ed9cc27.sol",
+ "ts": "2026-12-12T10:58:33",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "unchecked_ll_calls",
+  "lines": [
+   33
+  ],
+  "reason": "sendMoney 使用 _target.call.value(_value)() 却未检查返回的 success 布尔值，转账失败也会被当作成功继续执行。"
+ },
+ "latency_s": 1.67,
+ "usage": {
+  "in": 298,
+  "out": 431
+ },
+ "cost_cny": 0.004044,
+ "peak_mult": 1.0
+}

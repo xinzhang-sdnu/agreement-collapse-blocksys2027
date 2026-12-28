@@ -1,0 +1,25 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/main/curated/reentrancy/reentrancy_dao.sol",
+ "ts": "2026-12-12T10:53:27",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   18
+  ],
+  "reason": "外部调用发生在清零用户额度之前，攻击者可在回调中重复提取余额。"
+ },
+ "latency_s": 3.16,
+ "usage": {
+  "in": 307,
+  "out": 512
+ },
+ "cost_cny": 0.00471,
+ "peak_mult": 1.0
+}

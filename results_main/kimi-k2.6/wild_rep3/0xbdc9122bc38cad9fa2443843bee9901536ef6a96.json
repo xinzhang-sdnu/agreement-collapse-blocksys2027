@@ -1,0 +1,25 @@
+{
+ "model_key": "moonshot/kimi-k2.6",
+ "file": "data/wild_truth73/0xbdc9122bc38cad9fa2443843bee9901536ef6a96.sol",
+ "ts": "2026-12-23T15:04:39",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "integer overflow",
+  "lines": [
+   178
+  ],
+  "reason": "distr函数中totalDistributed.add(_amount)和totalRemaining.sub(_amount)后，if (totalDistributed >= totalSupply)条件判断不可达，存在死代码；更严重的是distributeAmounts中使用uint8循环变量i，当addresses.length超过255时会导致整数溢出，无限循环耗尽gas。"
+ },
+ "latency_s": 2.36,
+ "usage": {
+  "in": 2183,
+  "out": 91
+ },
+ "cost_cny": 0.016647,
+ "peak_mult": 1.0
+}

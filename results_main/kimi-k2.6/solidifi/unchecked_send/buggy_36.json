@@ -1,0 +1,25 @@
+{
+ "model_key": "moonshot/kimi-k2.6",
+ "file": "data/main/solidifi/unchecked_send/buggy_36.sol",
+ "ts": "2026-12-14T11:31:01",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   353
+  ],
+  "reason": "executeProposal函数在更新p.executed状态之前，通过call.value(p.amount)(transactionBytecode)向外部地址发送Ether，存在重入攻击风险，攻击者可在回调中重复执行提案提取资金。"
+ },
+ "latency_s": 2.72,
+ "usage": {
+  "in": 3585,
+  "out": 71
+ },
+ "cost_cny": 0.025219,
+ "peak_mult": 1.0
+}

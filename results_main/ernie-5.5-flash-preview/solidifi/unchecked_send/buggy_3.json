@@ -1,0 +1,26 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/main/solidifi/unchecked_send/buggy_3.sol",
+ "ts": "2026-12-14T10:33:45",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "integer_underflow",
+  "lines": [
+   100,
+   106
+  ],
+  "reason": "transferFrom 错误检查调用者余额而非 _from 余额，_from 余额不足时减法下溢导致代币增发"
+ },
+ "latency_s": 46.38,
+ "usage": {
+  "in": 1616,
+  "out": 12350
+ },
+ "cost_cny": 0.102032,
+ "peak_mult": 1.0
+}

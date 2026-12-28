@@ -1,0 +1,32 @@
+{
+ "model_key": "ark/doubao-seed-2-1-lite-THINKING",
+ "file": "data/main/curated/unchecked_low_level_calls/0x627fa62ccbb1c1b04ffaecd72a53e37fc0e17839.sol",
+ "ts": "2026-12-17T14:47:37",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "unchecked_low_level_call",
+  "lines": [
+   38,
+   44,
+   54,
+   70,
+   72,
+   82,
+   92,
+   96
+  ],
+  "reason": "合约存在多处安全问题：Token合约重复定义owner变量遮蔽父合约权限变量，第44行低级call未检查返回值，initTokenBank无权限控制任何人可调用，存款要求金额大于最低额导致等于最低额的资金被锁死，无SafeMath导致余额加减存在整数溢出风险，代币提款时先清零用户余额再转账易导致资金损失，以太币提款未校验金额不超过用户余额。"
+ },
+ "latency_s": 100.87,
+ "usage": {
+  "in": 781,
+  "out": 8475
+ },
+ "cost_cny": 0.023507,
+ "peak_mult": 1.0
+}

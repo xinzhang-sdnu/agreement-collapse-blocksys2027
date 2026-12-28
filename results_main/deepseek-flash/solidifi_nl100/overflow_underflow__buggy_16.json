@@ -1,0 +1,30 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/main/solidifi_nl100/overflow_underflow__buggy_16.sol",
+ "ts": "2026-12-14T09:19:04",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "integer_underflow",
+  "lines": [
+   44,
+   45,
+   46,
+   224,
+   225,
+   226
+  ],
+  "reason": "多个 transfer 函数用 uint 减法做 require(balances - _value >= 0) 恒为真，随后减法下溢可任意伪造余额。"
+ },
+ "latency_s": 43.56,
+ "usage": {
+  "in": 4461,
+  "out": 14092
+ },
+ "cost_cny": 0.121658,
+ "peak_mult": 2.0
+}

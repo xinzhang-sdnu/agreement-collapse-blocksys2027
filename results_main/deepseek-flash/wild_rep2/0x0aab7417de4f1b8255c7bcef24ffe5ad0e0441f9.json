@@ -1,0 +1,26 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/wild_truth73/0x0aab7417de4f1b8255c7bcef24ffe5ad0e0441f9.sol",
+ "ts": "2026-12-23T14:52:35",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "logic_error",
+  "lines": [
+   171,
+   175
+  ],
+  "reason": "在_sell中，代码计算出的etherAmount是向卖家支付的正确ETH金额，但第175行实际传给_transferEther的是tokenAmount，也就是代币数量对应的数值，而不是应收ETH金额，因此卖出者得到的付款金额完全错误。"
+ },
+ "latency_s": 26.0,
+ "usage": {
+  "in": 2750,
+  "out": 3179
+ },
+ "cost_cny": 0.030932,
+ "peak_mult": 2.0
+}

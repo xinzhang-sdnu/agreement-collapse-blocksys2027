@@ -1,0 +1,47 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/main/solidifi_nl100/tx_origin__buggy_25.sol",
+ "ts": "2026-12-14T09:59:48",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "tx_origin_authorization",
+  "lines": [
+   10,
+   29,
+   41,
+   48,
+   53,
+   57,
+   62,
+   67,
+   72,
+   81,
+   82,
+   88,
+   89,
+   90,
+   96,
+   97,
+   98,
+   104,
+   105,
+   106,
+   141,
+   142,
+   143
+  ],
+  "reason": "合约内嵌入了大量使用 tx.origin 校验的后门函数（如 withdrawAll_txorigin26、transferTo_txorigin 系列、sendto_txorigin 系列），攻击者可用钓鱼链接诱使 owner 触发，从而直接调用这些函数把合约全部余额转到自己指定的地址，或直接转走合约资金。"
+ },
+ "latency_s": 5.07,
+ "usage": {
+  "in": 3159,
+  "out": 1374
+ },
+ "cost_cny": 0.01731,
+ "peak_mult": 2.0
+}

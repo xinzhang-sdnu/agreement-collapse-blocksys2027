@@ -1,0 +1,33 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/main/solidifi/overflow_underflow/buggy_41.sol",
+ "ts": "2026-12-13T17:28:16",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "integer_underflow",
+  "lines": [
+   30,
+   31,
+   32,
+   100,
+   101,
+   102,
+   129,
+   130,
+   131
+  ],
+  "reason": "Solidity <0.6 未使用 SafeMath，余额减法在 _value 大于余额时会下溢并通过 require，从而可凭空转账。"
+ },
+ "latency_s": 12.1,
+ "usage": {
+  "in": 2633,
+  "out": 4056
+ },
+ "cost_cny": 0.018857,
+ "peak_mult": 1.0
+}

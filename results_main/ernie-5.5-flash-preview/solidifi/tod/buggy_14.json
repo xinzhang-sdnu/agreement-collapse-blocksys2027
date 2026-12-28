@@ -1,0 +1,26 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/main/solidifi/tod/buggy_14.sol",
+ "ts": "2026-12-14T09:31:57",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   151,
+   152
+  ],
+  "reason": "claimReward 函数先执行 msg.sender.transfer 外部转账，之后才将 claimed 标志置为 true，违反 Checks-Effects-Interactions 顺序，存在重入漏洞。"
+ },
+ "latency_s": 11.06,
+ "usage": {
+  "in": 3512,
+  "out": 3948
+ },
+ "cost_cny": 0.038608,
+ "peak_mult": 1.0
+}

@@ -1,0 +1,27 @@
+{
+ "model_key": "ark/doubao-seed-2-1-lite-260915",
+ "file": "data/main/solidifi/unchecked_send/buggy_21.sol",
+ "ts": "2026-12-14T06:58:22",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "unchecked low-level calls",
+  "lines": [
+   169,
+   183,
+   196
+  ],
+  "reason": "合约中调用transfer、transferFrom等外部函数时未检查返回值，若调用失败会导致状态与实际转账不一致，引发资金损失。"
+ },
+ "latency_s": 1.86,
+ "usage": {
+  "in": 4767,
+  "out": 70
+ },
+ "cost_cny": null,
+ "peak_mult": 1.0
+}

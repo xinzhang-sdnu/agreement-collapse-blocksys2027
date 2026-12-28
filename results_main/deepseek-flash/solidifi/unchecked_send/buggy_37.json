@@ -1,0 +1,36 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/main/solidifi/unchecked_send/buggy_37.sol",
+ "ts": "2026-12-13T21:50:22",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "access_control",
+  "lines": [
+   30,
+   36,
+   42,
+   48,
+   59,
+   71,
+   105,
+   112,
+   141,
+   170,
+   190,
+   222
+  ],
+  "reason": "合约中混入大量未受保护的 payable 后门函数（bug_unchk_send*），任何人都能调用它们把合约账户里的 ETH 转给调用者，造成资金被任意转走。"
+ },
+ "latency_s": 6.43,
+ "usage": {
+  "in": 2588,
+  "out": 1916
+ },
+ "cost_cny": 0.010252,
+ "peak_mult": 1.0
+}

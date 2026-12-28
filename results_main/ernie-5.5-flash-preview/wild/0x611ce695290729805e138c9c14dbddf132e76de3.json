@@ -1,0 +1,23 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/wild_raw/0x611ce695290729805e138c9c14dbddf132e76de3.sol",
+ "ts": "2026-12-15T12:19:52",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": false,
+  "type": null,
+  "lines": [],
+  "reason": "合约有onlyOwner访问控制、无外部调用或转账（无重入）、也无 risky 数值运算，未发现可利用漏洞"
+ },
+ "latency_s": 5.29,
+ "usage": {
+  "in": 506,
+  "out": 1219
+ },
+ "cost_cny": 0.010764,
+ "peak_mult": 1.0
+}

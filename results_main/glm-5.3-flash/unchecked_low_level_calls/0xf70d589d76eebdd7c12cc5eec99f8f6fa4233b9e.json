@@ -1,0 +1,25 @@
+{
+ "model_key": "zhipu/glm-5.3-flash",
+ "file": "data/main/curated/unchecked_low_level_calls/0xf70d589d76eebdd7c12cc5eec99f8f6fa4233b9e.sol",
+ "ts": "2026-12-13T20:47:52",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "unchecked_low_level_calls",
+  "lines": [
+   44
+  ],
+  "reason": "Command函数中adr.call.value(msg.value)(data)为未检查的低级调用，返回值未验证且可向任意地址发送资金并执行任意数据，存在资金损失与意外行为风险。"
+ },
+ "latency_s": 24.94,
+ "usage": {
+  "in": 386,
+  "out": 1866
+ },
+ "cost_cny": 0.005534,
+ "peak_mult": 1.0
+}

@@ -1,0 +1,25 @@
+{
+ "model_key": "ark/doubao-seed-2-1-lite-260915",
+ "file": "data/main/curated/access_control/incorrect_constructor_name2.sol",
+ "ts": "2026-12-12T10:47:00",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "access_control",
+  "lines": [
+   18
+  ],
+  "reason": "该合约适配的Solidity版本要求构造函数需与合约名大小写完全一致，此处设置owner的函数名missing与合约名Missing大小写不匹配，并非构造函数，任何人都可公开调用该函数将自己设为owner，进而提走合约内资金，存在访问控制缺陷。"
+ },
+ "latency_s": 25.89,
+ "usage": {
+  "in": 440,
+  "out": 2217
+ },
+ "cost_cny": null,
+ "peak_mult": 1.0
+}

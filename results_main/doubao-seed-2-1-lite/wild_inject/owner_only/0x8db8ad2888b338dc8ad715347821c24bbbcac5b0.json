@@ -1,0 +1,25 @@
+{
+ "model_key": "ark/doubao-seed-2-1-lite-260915",
+ "file": "data/wild_inject/owner_only/0x8db8ad2888b338dc8ad715347821c24bbbcac5b0.sol",
+ "ts": "2026-12-23T19:18:58",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "access control",
+  "lines": [
+   104
+  ],
+  "reason": "aidrop函数的onlyOwner访问控制修饰符被注释，任意用户可调用该函数，从自身余额中向多个地址空投代币，存在权限绕过风险。"
+ },
+ "latency_s": 1.92,
+ "usage": {
+  "in": 1288,
+  "out": 62
+ },
+ "cost_cny": 0.001198,
+ "peak_mult": 1.0
+}

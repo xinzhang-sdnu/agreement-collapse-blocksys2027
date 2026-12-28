@@ -1,0 +1,28 @@
+{
+ "model_key": "ark/doubao-seed-2-1-lite-THINKING",
+ "file": "data/main/curated/unchecked_low_level_calls/0x7a4349a749e59a5736efb7826ee3496a2dfd5489.sol",
+ "ts": "2026-12-17T14:55:26",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "logic_error,access_control,unchecked_calls",
+  "lines": [
+   25,
+   26,
+   33,
+   44
+  ],
+  "reason": "合约存在多处漏洞：GetFreebie函数先将含用户转入资金的全部合约余额转给Owner，再向用户转账已为0的余额，导致用户资金被侵占；withdraw函数中硬编码地址可直接修改Owner并提走全部资金，存在权限后门；Command函数的低级别call未检查返回值，调用失败时不会回滚交易。"
+ },
+ "latency_s": 94.77,
+ "usage": {
+  "in": 612,
+  "out": 8248
+ },
+ "cost_cny": 0.022759,
+ "peak_mult": 1.0
+}

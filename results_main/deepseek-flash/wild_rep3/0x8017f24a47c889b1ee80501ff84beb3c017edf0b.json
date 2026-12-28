@@ -1,0 +1,28 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/wild_truth73/0x8017f24a47c889b1ee80501ff84beb3c017edf0b.sol",
+ "ts": "2026-12-23T17:32:55",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "logic_error",
+  "lines": [
+   302,
+   312,
+   313,
+   346
+  ],
+  "reason": "remove()中当替换节点恰为待删节点的直接子节点时，parent与nodeToDelete指向同一存储节点，第313行先把nodeToDelete.left改成replacementNode.right，第346行又用被覆盖后的值赋给replacementNode.left，导致该子节点的子树丢失、树指针损坏（对称分支同样存在该问题）。"
+ },
+ "latency_s": 72.88,
+ "usage": {
+  "in": 7094,
+  "out": 9867
+ },
+ "cost_cny": 0.093124,
+ "peak_mult": 2.0
+}

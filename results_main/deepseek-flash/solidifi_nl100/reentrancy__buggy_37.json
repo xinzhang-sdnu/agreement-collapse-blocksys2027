@@ -1,0 +1,44 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/main/solidifi_nl100/reentrancy__buggy_37.sol",
+ "ts": "2026-12-14T09:31:07",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   66,
+   68,
+   104,
+   106,
+   124,
+   125,
+   142,
+   146,
+   162,
+   163,
+   312,
+   314,
+   340,
+   342,
+   436,
+   438,
+   512,
+   516,
+   530,
+   534
+  ],
+  "reason": "多个 withdraw/claim 函数在外部调用（call/send/transfer）之后才更新余额，存在重入漏洞。"
+ },
+ "latency_s": 25.26,
+ "usage": {
+  "in": 3423,
+  "out": 8161
+ },
+ "cost_cny": 0.072134,
+ "peak_mult": 2.0
+}

@@ -1,0 +1,25 @@
+{
+ "model_key": "moonshot/kimi-k2.6",
+ "file": "data/wild_raw/0xbf051867fd87539d8bc1b32c45df99a4d00f8696.sol",
+ "ts": "2026-12-15T12:05:12",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "integer_overflow",
+  "lines": [
+   70
+  ],
+  "reason": "第70行使用 require(balanceOf[to] + value > balanceOf[to]) 检查溢出，但在 Solidity 0.4.24 中无溢出保护，加法可能先溢出为0再比较，导致绕过检查；同时 _transfer 中 balanceOf[to] 的加法也未使用 SafeMath。"
+ },
+ "latency_s": 3.6,
+ "usage": {
+  "in": 1300,
+  "out": 91
+ },
+ "cost_cny": 0.010907,
+ "peak_mult": 1.0
+}

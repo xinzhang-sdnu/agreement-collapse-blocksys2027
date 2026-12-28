@@ -1,0 +1,54 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/main/solidifi/tod/buggy_30.sol",
+ "ts": "2026-12-13T21:07:28",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "access_control",
+  "lines": [
+   340,
+   351,
+   355,
+   371,
+   372,
+   382,
+   397,
+   408,
+   412,
+   420,
+   431,
+   435,
+   452,
+   463,
+   467,
+   476,
+   477,
+   485,
+   514,
+   525,
+   529,
+   549,
+   560,
+   564,
+   589,
+   590,
+   598,
+   624,
+   635,
+   639
+  ],
+  "reason": "合约中被插入了多个无访问控制的 claimReward_TOD/play_TOD/getReward_TOD 后门函数，任意用户可调用并触发转账或状态修改。"
+ },
+ "latency_s": 51.23,
+ "usage": {
+  "in": 8680,
+  "out": 17077
+ },
+ "cost_cny": 0.076988,
+ "peak_mult": 1.0
+}

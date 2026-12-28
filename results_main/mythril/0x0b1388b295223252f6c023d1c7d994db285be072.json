@@ -1,0 +1,35 @@
+{
+ "contract": "0x0b1388b295223252f6c023d1c7d994db285be072",
+ "solc": "0.5.17",
+ "state": "ok",
+ "issues": [
+  {
+   "severity": "High",
+   "title": "Unprotected Ether Withdrawal",
+   "swc-id": "105",
+   "function": "withdrawEther(address,uint256)",
+   "lineno": 72
+  },
+  {
+   "severity": "Low",
+   "title": "External Call To User-Supplied Address",
+   "swc-id": "107",
+   "function": "rescueTokens(address,address,uint256)",
+   "lineno": 60
+  },
+  {
+   "severity": "Low",
+   "title": "Multiple Calls in a Single Transaction",
+   "swc-id": "113",
+   "function": "rescueTokens(address,address,uint256)",
+   "lineno": 60
+  },
+  {
+   "severity": "Medium",
+   "title": "Exception State",
+   "swc-id": "110",
+   "function": "rescueTokens(address,address,uint256)",
+   "lineno": 54
+  }
+ ]
+}

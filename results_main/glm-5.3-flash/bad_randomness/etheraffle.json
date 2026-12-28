@@ -1,0 +1,30 @@
+{
+ "model_key": "zhipu/glm-5.3-flash",
+ "file": "data/main/curated/bad_randomness/etheraffle.sol",
+ "ts": "2026-12-12T10:55:03",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "bad_randomness",
+  "lines": [
+   49,
+   99,
+   101,
+   103,
+   114,
+   158
+  ],
+  "reason": "开奖随机数使用 block.coinbase、block.difficulty、msg.sender 等可预测的链上数据作为熵源，矿工或攻击者可预先计算并操纵中奖号码获取奖励。"
+ },
+ "latency_s": 27.01,
+ "usage": {
+  "in": 1323,
+  "out": 2484
+ },
+ "cost_cny": 0.008014,
+ "peak_mult": 1.0
+}

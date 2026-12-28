@@ -1,0 +1,26 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/wild_raw/0xd29336390aa40680c69392fe0e71bb59985bdcbc.sol",
+ "ts": "2026-12-15T11:55:47",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "state variable shadowing",
+  "lines": [
+   419,
+   421
+  ],
+  "reason": "MedCoin 重新声明了 uint256 cap，遮蔽了父合约 CappedToken 的 cap 状态变量，导致构造函数 CappedToken(cap) 传入的是新变量（且初始化顺序上有尚未赋值/为0的风险），上限校验机制被破坏。"
+ },
+ "latency_s": 21.63,
+ "usage": {
+  "in": 3270,
+  "out": 6399
+ },
+ "cost_cny": 0.057732,
+ "peak_mult": 2.0
+}

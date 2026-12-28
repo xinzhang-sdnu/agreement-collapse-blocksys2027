@@ -1,0 +1,23 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/wild_truth73/0x1e6b7d459af96e916548d27b0e72ce17ccb7db74.sol",
+ "ts": "2026-12-23T16:51:15",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": false,
+  "type": null,
+  "lines": [],
+  "reason": "合约无外部调用不存在重入，且所有状态变更函数均通过函数体条件执行正确做了访问控制，未发现经典高危漏洞。"
+ },
+ "latency_s": 16.46,
+ "usage": {
+  "in": 1525,
+  "out": 3939
+ },
+ "cost_cny": 0.034562,
+ "peak_mult": 1.0
+}

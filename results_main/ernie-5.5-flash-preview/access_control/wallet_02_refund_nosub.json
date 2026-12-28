@@ -1,0 +1,25 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/main/curated/access_control/wallet_02_refund_nosub.sol",
+ "ts": "2026-12-12T10:47:08",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "access control",
+  "lines": [
+   36
+  ],
+  "reason": "refund() 转账后未将 balances[msg.sender] 清零，用户可重复调用 refund() 反复领取同一笔余额，导致余额被掏空。"
+ },
+ "latency_s": 1.07,
+ "usage": {
+  "in": 413,
+  "out": 93
+ },
+ "cost_cny": 0.00157,
+ "peak_mult": 1.0
+}

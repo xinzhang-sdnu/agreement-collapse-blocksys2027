@@ -1,0 +1,58 @@
+{
+ "model_key": "dashscope/qwen3.8-flash",
+ "file": "data/main/solidifi/reentrancy/buggy_37.sol",
+ "ts": "2026-12-13T23:09:03",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   33,
+   45,
+   57,
+   70,
+   86,
+   96,
+   104,
+   116,
+   124,
+   134,
+   144,
+   154,
+   171,
+   186,
+   195,
+   205,
+   221,
+   237,
+   251,
+   266,
+   272,
+   281,
+   292,
+   300,
+   321,
+   337,
+   353,
+   374,
+   396,
+   423,
+   437,
+   456,
+   473,
+   491
+  ],
+  "reason": "合约多处先向外部地址发送 ETH 或调用外部合约，之后才更新余额、标志位或状态，攻击者可利用回退函数重入重复提取资金。"
+ },
+ "latency_s": 113.3,
+ "usage": {
+  "in": 4880,
+  "out": 17734
+ },
+ "cost_cny": 0.051786,
+ "peak_mult": 1.0
+}

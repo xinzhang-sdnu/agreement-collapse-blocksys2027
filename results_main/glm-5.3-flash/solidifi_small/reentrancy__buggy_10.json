@@ -1,0 +1,32 @@
+{
+ "model_key": "zhipu/glm-5.3-flash",
+ "file": "data/main/solidifi_small/reentrancy__buggy_10.sol",
+ "ts": "2026-12-14T09:28:10",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   13,
+   19,
+   33,
+   40,
+   58,
+   75,
+   90,
+   103
+  ],
+  "reason": "多个提现函数在send/call外部转账后才更新余额或状态（如第75行call转账后才清零余额），且call会调用攻击者fallback，可递归重入重复提取资金。"
+ },
+ "latency_s": 45.56,
+ "usage": {
+  "in": 1048,
+  "out": 4140
+ },
+ "cost_cny": 0.01243,
+ "peak_mult": 1.0
+}

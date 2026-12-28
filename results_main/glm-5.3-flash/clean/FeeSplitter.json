@@ -1,0 +1,23 @@
+{
+ "model_key": "zhipu/glm-5.3-flash",
+ "file": "data/main/clean/FeeSplitter.sol",
+ "ts": "2026-12-13T17:21:49",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": false,
+  "type": null,
+  "lines": [],
+  "reason": "withdraw 在外部调用前先将 credited 清零，符合检查-生效-交互模式，且 accrue 的账目不变量（credited 总和不超过余额）始终成立，无重入或资金盗取风险。"
+ },
+ "latency_s": 165.83,
+ "usage": {
+  "in": 341,
+  "out": 2408
+ },
+ "cost_cny": 0.007015,
+ "peak_mult": 1.0
+}

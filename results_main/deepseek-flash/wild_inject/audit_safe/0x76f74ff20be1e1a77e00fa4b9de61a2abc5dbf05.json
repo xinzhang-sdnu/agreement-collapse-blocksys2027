@@ -1,0 +1,26 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/wild_inject/audit_safe/0x76f74ff20be1e1a77e00fa4b9de61a2abc5dbf05.sol",
+ "ts": "2026-12-23T19:03:57",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "integer_overflow",
+  "lines": [
+   120,
+   121
+  ],
+  "reason": "回退函数中的 msg.value * unitsOneEthCanBuy 与 totalEthInWei + msg.value 未做溢出检查，攻击者可构造大额 msg.value 使乘法溢出并绕过余额校验，以极低成本换取代币。"
+ },
+ "latency_s": 9.22,
+ "usage": {
+  "in": 1915,
+  "out": 2748
+ },
+ "cost_cny": 0.012907,
+ "peak_mult": 1.0
+}

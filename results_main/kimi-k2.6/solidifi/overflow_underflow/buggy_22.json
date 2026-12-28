@@ -1,0 +1,25 @@
+{
+ "model_key": "moonshot/kimi-k2.6",
+ "file": "data/main/solidifi/overflow_underflow/buggy_22.sol",
+ "ts": "2026-12-13T17:36:47",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   372
+  ],
+  "reason": "executeProposal函数在更新p.executed状态之前使用call.value进行外部调用，存在重入攻击风险，攻击者可在回调中重复执行提案提取资金。"
+ },
+ "latency_s": 3.24,
+ "usage": {
+  "in": 5354,
+  "out": 62
+ },
+ "cost_cny": 0.036475,
+ "peak_mult": 1.0
+}

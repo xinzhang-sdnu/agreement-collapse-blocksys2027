@@ -1,0 +1,57 @@
+{
+ "model_key": "zhipu/glm-5.4",
+ "file": "data/main/solidifi100_50/overflow_underflow__buggy_22.sol",
+ "ts": "2026-12-14T10:12:14",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "integer overflow",
+  "lines": [
+   11,
+   20,
+   34,
+   39,
+   64,
+   65,
+   66,
+   76,
+   81,
+   134,
+   135,
+   136,
+   221,
+   226,
+   242,
+   243,
+   244,
+   262,
+   263,
+   264,
+   271,
+   272,
+   273,
+   389,
+   390,
+   391,
+   519,
+   520,
+   521,
+   554,
+   555,
+   556,
+   611
+  ],
+  "reason": "合约被注入大量整数溢出/下溢漏洞：transfer函数中require(balances-_value>=0)对无符号整数恒为真导致余额可下溢凭空增发，lockTime可被溢出操纵时间锁，withdraw_intou函数任何人可反复调用提取合约ETH，且executeProposal中yea-nay在反对票多时也会下溢。"
+ },
+ "latency_s": 230.75,
+ "usage": {
+  "in": 5374,
+  "out": 11826
+ },
+ "cost_cny": 0.37412,
+ "peak_mult": 1.0
+}

@@ -1,0 +1,49 @@
+{
+ "contract": "0xc726ac92955fc07ad09c5af4827418f581e37017",
+ "solc": "0.4.23",
+ "state": "ok",
+ "issues": [
+  {
+   "severity": "High",
+   "title": "Integer Arithmetic Bugs",
+   "swc-id": "101",
+   "function": "changeLeaderMessage(string)",
+   "lineno": 133
+  },
+  {
+   "severity": "High",
+   "title": "Integer Arithmetic Bugs",
+   "swc-id": "101",
+   "function": "overthrow(string)",
+   "lineno": 87
+  },
+  {
+   "severity": "High",
+   "title": "Integer Arithmetic Bugs",
+   "swc-id": "101",
+   "function": "constructor",
+   "lineno": 40
+  },
+  {
+   "severity": "High",
+   "title": "Integer Arithmetic Bugs",
+   "swc-id": "101",
+   "function": "GameEnds()",
+   "lineno": 156
+  },
+  {
+   "severity": "Low",
+   "title": "Dependence on predictable environment variable",
+   "swc-id": "116",
+   "function": "overthrow(string)",
+   "lineno": 70
+  },
+  {
+   "severity": "Low",
+   "title": "Integer Arithmetic Bugs",
+   "swc-id": "101",
+   "function": "changeLeaderMessage(string)",
+   "lineno": null
+  }
+ ]
+}

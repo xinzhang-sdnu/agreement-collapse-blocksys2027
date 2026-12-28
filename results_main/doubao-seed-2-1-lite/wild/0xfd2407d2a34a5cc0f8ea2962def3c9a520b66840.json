@@ -1,0 +1,38 @@
+{
+ "model_key": "ark/doubao-seed-2-1-lite-260915",
+ "file": "data/wild_raw/0xfd2407d2a34a5cc0f8ea2962def3c9a520b66840.sol",
+ "ts": "2026-12-15T12:53:50",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "integer overflow",
+  "lines": [
+   104,
+   128,
+   217,
+   224,
+   232,
+   240,
+   250,
+   257,
+   265,
+   273,
+   283,
+   290,
+   298,
+   306
+  ],
+  "reason": "transfer、transferFrom、takeOrder等函数中使用balanceOf[_to] + _value < balanceOf[_to]的方式检测溢出，该检测在uint256类型下无法正确识别溢出场景，存在整数溢出漏洞。"
+ },
+ "latency_s": 123.05,
+ "usage": {
+  "in": 4533,
+  "out": 142
+ },
+ "cost_cny": null,
+ "peak_mult": 1.0
+}

@@ -1,0 +1,41 @@
+{
+ "model_key": "dashscope/qwen3.8-flash",
+ "file": "data/main/solidifi/unchecked_send/buggy_15.sol",
+ "ts": "2026-12-14T06:55:17",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "unchecked_send",
+  "lines": [
+   14,
+   17,
+   20,
+   24,
+   29,
+   32,
+   37,
+   42,
+   47,
+   66,
+   89,
+   104,
+   122,
+   139,
+   160,
+   177,
+   197
+  ],
+  "reason": "合约存在多处未检查或不安全的外部转账调用，可能导致交易失败或合约 ETH 被任意提取。"
+ },
+ "latency_s": 35.34,
+ "usage": {
+  "in": 2060,
+  "out": 4565
+ },
+ "cost_cny": 0.013973,
+ "peak_mult": 1.0
+}

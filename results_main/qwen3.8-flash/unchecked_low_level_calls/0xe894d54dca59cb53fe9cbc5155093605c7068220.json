@@ -1,0 +1,25 @@
+{
+ "model_key": "dashscope/qwen3.8-flash",
+ "file": "data/main/curated/unchecked_low_level_calls/0xe894d54dca59cb53fe9cbc5155093605c7068220.sol",
+ "ts": "2026-12-12T11:13:48",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "unchecked_ll_calls",
+  "lines": [
+   17
+  ],
+  "reason": "未检查 caddress.call 的返回值，转账失败时仍返回 true，可能导致状态不一致或资金丢失"
+ },
+ "latency_s": 5.93,
+ "usage": {
+  "in": 334,
+  "out": 480
+ },
+ "cost_cny": 0.001563,
+ "peak_mult": 1.0
+}

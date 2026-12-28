@@ -1,0 +1,26 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/wild_truth73/0x805843239516234361992e2c9898df5bae48f43c.sol",
+ "ts": "2026-12-23T17:27:00",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   37,
+   41
+  ],
+  "reason": "transmute 在状态校验缺失的情况下连续发起两次外部代币调用（先 LEAD.transferFrom 后 GOLD.transfer），既未遵循检查-生效-交互模式也无重入锁，若代币带回调钩子（如 ERC777/恶意 token）可在转账回调中重入反复兑换，破坏合约的 1:1 兑换不变量并耗尽 GOLD 储备。"
+ },
+ "latency_s": 45.58,
+ "usage": {
+  "in": 477,
+  "out": 4463
+ },
+ "cost_cny": 0.036658,
+ "peak_mult": 2.0
+}

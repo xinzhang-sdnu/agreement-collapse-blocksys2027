@@ -1,0 +1,34 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/main/solidifi/tod/buggy_29.sol",
+ "ts": "2026-12-14T09:42:46",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "transaction-ordering-dependence",
+  "lines": [
+   17,
+   18,
+   20,
+   26,
+   28,
+   59,
+   60,
+   61,
+   63,
+   64
+  ],
+  "reason": "大量 TOD 函数（如 play/getReward、setReward/claimReward）无访问控制且先到先得，奖励归属完全取决于交易上链顺序，存在交易顺序依赖（抢跑/front-running）漏洞"
+ },
+ "latency_s": 19.35,
+ "usage": {
+  "in": 4361,
+  "out": 5438
+ },
+ "cost_cny": 0.052226,
+ "peak_mult": 1.0
+}

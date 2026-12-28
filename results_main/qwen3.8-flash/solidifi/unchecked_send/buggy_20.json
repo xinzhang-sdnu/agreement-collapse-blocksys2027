@@ -1,0 +1,55 @@
+{
+ "model_key": "dashscope/qwen3.8-flash",
+ "file": "data/main/solidifi/unchecked_send/buggy_20.sol",
+ "ts": "2026-12-14T07:06:26",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "access_control",
+  "lines": [
+   32,
+   36,
+   43,
+   55,
+   66,
+   70,
+   84,
+   118,
+   129,
+   154,
+   157,
+   160,
+   163,
+   172,
+   175,
+   178,
+   199,
+   203,
+   208,
+   214,
+   225,
+   235,
+   255,
+   272,
+   282,
+   319,
+   334,
+   340,
+   350,
+   359,
+   371
+  ],
+  "reason": "合约中大量 bug_unchk_send 函数为 public payable 且无权限检查，任意用户可调用并让合约向调用者转账 1 ether，导致未授权资金提取。"
+ },
+ "latency_s": 97.45,
+ "usage": {
+  "in": 3343,
+  "out": 10851
+ },
+ "cost_cny": 0.031972,
+ "peak_mult": 1.0
+}

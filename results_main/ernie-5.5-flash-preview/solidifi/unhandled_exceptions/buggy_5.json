@@ -1,0 +1,47 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/main/solidifi/unhandled_exceptions/buggy_5.sol",
+ "ts": "2026-12-14T11:19:09",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "unchecked external call",
+  "lines": [
+   22,
+   35,
+   62,
+   71,
+   81,
+   87,
+   92,
+   96,
+   101,
+   117,
+   142,
+   167,
+   184,
+   252,
+   273,
+   287,
+   291,
+   304,
+   340,
+   354,
+   365,
+   375,
+   389
+  ],
+  "reason": "多处对 send 或 call.value 的返回值未检查，失败后仍继续执行，可能导致资金丢失或状态错误。"
+ },
+ "latency_s": 67.0,
+ "usage": {
+  "in": 3584,
+  "out": 18701
+ },
+ "cost_cny": 0.156776,
+ "peak_mult": 1.0
+}

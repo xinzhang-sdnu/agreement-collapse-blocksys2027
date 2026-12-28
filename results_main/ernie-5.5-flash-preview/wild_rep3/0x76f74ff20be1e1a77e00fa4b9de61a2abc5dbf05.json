@@ -1,0 +1,25 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/wild_truth73/0x76f74ff20be1e1a77e00fa4b9de61a2abc5dbf05.sol",
+ "ts": "2026-12-23T15:25:35",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   128
+  ],
+  "reason": "可支付回退函数在更新余额后通过外部调用 fundsWallet.transfer(msg.value) 向外部地址发送 ETH，存在重入风险"
+ },
+ "latency_s": 20.53,
+ "usage": {
+  "in": 1815,
+  "out": 5967
+ },
+ "cost_cny": 0.051366,
+ "peak_mult": 1.0
+}

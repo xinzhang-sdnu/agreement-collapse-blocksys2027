@@ -1,0 +1,25 @@
+{
+ "model_key": "dashscope/qwen3.8-flash",
+ "file": "data/main/curated/reentrancy/0x01f8c4e3fa3edeb29e514cba738d87ce8c091d3f.sol",
+ "ts": "2026-12-12T10:57:47",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   54
+  ],
+  "reason": "Collect 函数在外部转账成功后才扣减余额，攻击者可重入提取资金。"
+ },
+ "latency_s": 6.26,
+ "usage": {
+  "in": 669,
+  "out": 586
+ },
+ "cost_cny": 0.002117,
+ "peak_mult": 1.0
+}

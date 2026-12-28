@@ -1,0 +1,34 @@
+{
+ "model_key": "dashscope/qwen3.8-flash",
+ "file": "data/main/solidifi/reentrancy/buggy_20.sol",
+ "ts": "2026-12-13T22:12:08",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   34,
+   44,
+   59,
+   105,
+   127,
+   166,
+   223,
+   272,
+   312,
+   508
+  ],
+  "reason": "多个提现函数在外部 call.value 转账后才更新余额或状态，攻击者合约可重入重复提取资金。"
+ },
+ "latency_s": 66.53,
+ "usage": {
+  "in": 5338,
+  "out": 8133
+ },
+ "cost_cny": 0.02623,
+ "peak_mult": 1.0
+}

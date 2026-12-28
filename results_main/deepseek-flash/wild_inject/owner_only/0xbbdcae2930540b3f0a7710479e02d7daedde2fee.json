@@ -1,0 +1,32 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/wild_inject/owner_only/0xbbdcae2930540b3f0a7710479e02d7daedde2fee.sol",
+ "ts": "2026-12-23T19:22:45",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "access_control",
+  "lines": [
+   146,
+   147,
+   148,
+   152,
+   153,
+   154,
+   408,
+   409
+  ],
+  "reason": "setAdv/setHomeAdv 未校验调用者是否为对应币或首页广告的所有者，且 acceptTOS 可让任意地址自授 TOS，导致任意用户可篡改广告状态。"
+ },
+ "latency_s": 86.6,
+ "usage": {
+  "in": 5604,
+  "out": 13082
+ },
+ "cost_cny": 0.057932,
+ "peak_mult": 1.0
+}

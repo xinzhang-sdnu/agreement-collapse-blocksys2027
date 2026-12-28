@@ -1,0 +1,25 @@
+{
+ "model_key": "moonshot/kimi-k2.6",
+ "file": "data/wild_inject/owner_only/0x0aab7417de4f1b8255c7bcef24ffe5ad0e0441f9.sol",
+ "ts": "2026-12-23T19:05:38",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "wrong transfer amount",
+  "lines": [
+   191
+  ],
+  "reason": "_sell函数中_transferEther(msg.sender, tokenAmount)错误地转出了tokenAmount数量的以太币，而非计算出的etherAmount，导致用户卖出代币时获得的以太币数量错误。"
+ },
+ "latency_s": 2.7,
+ "usage": {
+  "in": 2628,
+  "out": 66
+ },
+ "cost_cny": 0.018864,
+ "peak_mult": 1.0
+}

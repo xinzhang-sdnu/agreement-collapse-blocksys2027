@@ -1,0 +1,30 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/main/curated/bad_randomness/etheraffle.sol",
+ "ts": "2026-12-12T10:48:35",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "bad randomness",
+  "lines": [
+   49,
+   99,
+   101,
+   103,
+   114,
+   158
+  ],
+  "reason": "合约使用 block.coinbase、msg.sender、block.difficulty 和 block.number 等链上可预测值生成随机数，攻击者可预测或操纵开奖结果。"
+ },
+ "latency_s": 11.66,
+ "usage": {
+  "in": 1360,
+  "out": 2939
+ },
+ "cost_cny": 0.026232,
+ "peak_mult": 1.0
+}

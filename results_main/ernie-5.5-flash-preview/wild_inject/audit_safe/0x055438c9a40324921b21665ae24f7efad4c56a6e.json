@@ -1,0 +1,26 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/wild_inject/audit_safe/0x055438c9a40324921b21665ae24f7efad4c56a6e.sol",
+ "ts": "2026-12-23T18:55:36",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "unprotected_constructor",
+  "lines": [
+   17,
+   18
+  ],
+  "reason": "初始化函数名与合约名不一致，变成任何人都能调用的公开函数，可任意设置自身余额，导致增发。"
+ },
+ "latency_s": 17.32,
+ "usage": {
+  "in": 7522,
+  "out": 4609
+ },
+ "cost_cny": 0.051916,
+ "peak_mult": 1.0
+}

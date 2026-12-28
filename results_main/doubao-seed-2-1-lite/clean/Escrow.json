@@ -1,0 +1,23 @@
+{
+ "model_key": "ark/doubao-seed-2-1-lite-260915",
+ "file": "data/main/clean/Escrow.sol",
+ "ts": "2026-12-13T17:15:22",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": false,
+  "type": null,
+  "lines": [],
+  "reason": "合约无明显安全漏洞，状态检查与资金转移逻辑符合安全规范"
+ },
+ "latency_s": 1.17,
+ "usage": {
+  "in": 480,
+  "out": 36
+ },
+ "cost_cny": null,
+ "peak_mult": 1.0
+}

@@ -1,0 +1,23 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/wild_truth73/0xcab39d1c7383fc9682a1221bffacbce2bdd967ca.sol",
+ "ts": "2026-12-23T15:51:38",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": false,
+  "type": null,
+  "lines": [],
+  "reason": "所有修改状态的函数均受 onlyOracle 限制、外部调用目标 callDestination 由可信 oracle 配置、且 nonce 机制防止重放，故 recoverUser 中的外部调用无法被重入利用，未发现可利用漏洞。"
+ },
+ "latency_s": 27.13,
+ "usage": {
+  "in": 1057,
+  "out": 7184
+ },
+ "cost_cny": 0.059586,
+ "peak_mult": 1.0
+}

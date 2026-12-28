@@ -1,0 +1,23 @@
+{
+ "model_key": "dashscope/qwen3.8-flash",
+ "file": "data/main/clean/Bank.sol",
+ "ts": "2026-12-13T17:15:22",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": false,
+  "type": null,
+  "lines": [],
+  "reason": "withdraw 在外部调用前已更新余额，符合 checks-effects-interactions，未发现可利用漏洞。"
+ },
+ "latency_s": 5.18,
+ "usage": {
+  "in": 288,
+  "out": 403
+ },
+ "cost_cny": 0.001319,
+ "peak_mult": 1.0
+}

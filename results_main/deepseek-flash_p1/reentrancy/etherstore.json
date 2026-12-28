@@ -1,0 +1,26 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/main/curated/reentrancy/etherstore.sol",
+ "ts": "2026-12-12T09:41:44",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   27,
+   28
+  ],
+  "reason": "合约在更新 balances 和 lastWithdrawTime 之前通过 call.value 向 msg.sender 发送以太币，攻击者可利用回调重入 withdrawFunds 重复提款。"
+ },
+ "latency_s": 1.88,
+ "usage": {
+  "in": 397,
+  "out": 470
+ },
+ "cost_cny": 0.002277,
+ "peak_mult": 1.0
+}

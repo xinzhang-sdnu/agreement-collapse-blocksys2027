@@ -1,0 +1,35 @@
+{
+ "contract": "0xd79b4c6791784184e2755b2fc1659eaab0f80456",
+ "solc": "0.4.23",
+ "state": "ok",
+ "issues": [
+  {
+   "severity": "High",
+   "title": "Integer Arithmetic Bugs",
+   "swc-id": "101",
+   "function": "calcWinnings(uint256,uint256)",
+   "lineno": 85
+  },
+  {
+   "severity": "High",
+   "title": "Integer Arithmetic Bugs",
+   "swc-id": "101",
+   "function": "calcWinnings(uint256,uint256)",
+   "lineno": 85
+  },
+  {
+   "severity": "Medium",
+   "title": "Exception State",
+   "swc-id": "110",
+   "function": "calcWinnings(uint256,uint256)",
+   "lineno": 83
+  },
+  {
+   "severity": "Medium",
+   "title": "Unchecked return value from external call.",
+   "swc-id": "104",
+   "function": "roll(uint256,bytes32)",
+   "lineno": 30
+  }
+ ]
+}

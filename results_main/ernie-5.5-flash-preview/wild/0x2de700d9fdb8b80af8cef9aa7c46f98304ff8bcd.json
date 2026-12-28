@@ -1,0 +1,27 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/wild_raw/0x2de700d9fdb8b80af8cef9aa7c46f98304ff8bcd.sol",
+ "ts": "2026-12-15T12:08:00",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   25,
+   79,
+   208
+  ],
+  "reason": "noValue 与 sendToOwner 通过 _unsafeSend 的 .call.value()() 在状态变更前对外部地址发起调用并转发全部 gas，且无重入锁，sendToOwner 更是先外部转账再执行 multiAsset.transfer，违反 Checks-Effects-Interactions，存在重入风险。"
+ },
+ "latency_s": 26.74,
+ "usage": {
+  "in": 1965,
+  "out": 7554
+ },
+ "cost_cny": 0.064362,
+ "peak_mult": 1.0
+}

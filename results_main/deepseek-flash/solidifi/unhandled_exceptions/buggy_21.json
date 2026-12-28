@@ -1,0 +1,43 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/main/solidifi/unhandled_exceptions/buggy_21.sol",
+ "ts": "2026-12-13T21:58:43",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "unchecked_external_call",
+  "lines": [
+   7,
+   13,
+   23,
+   28,
+   67,
+   77,
+   82,
+   121,
+   126,
+   132,
+   138,
+   165,
+   182,
+   212,
+   225,
+   250,
+   293,
+   467,
+   475
+  ],
+  "reason": "多处 public 函数使用 call/send 且未检查返回值或权限，任何人可触发向任意地址转账，可能盗取合约 ETH 或导致转账失败被忽略。"
+ },
+ "latency_s": 26.46,
+ "usage": {
+  "in": 4804,
+  "out": 8780
+ },
+ "cost_cny": 0.039924,
+ "peak_mult": 1.0
+}

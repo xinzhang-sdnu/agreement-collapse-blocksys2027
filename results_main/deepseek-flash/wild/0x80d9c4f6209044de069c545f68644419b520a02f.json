@@ -1,0 +1,28 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/wild_raw/0x80d9c4f6209044de069c545f68644419b520a02f.sol",
+ "ts": "2026-12-15T10:41:37",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   61,
+   63,
+   65,
+   66
+  ],
+  "reason": "while 循环中先向外部地址 persons[payoutIdx].etherAddress 发送以太币，之后才更新 balance 与 payoutIdx 等状态，且没有重入锁或先更新状态，属于外部调用先于状态修改的重入风险模式。"
+ },
+ "latency_s": 52.75,
+ "usage": {
+  "in": 508,
+  "out": 7841
+ },
+ "cost_cny": 0.063744,
+ "peak_mult": 2.0
+}

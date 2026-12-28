@@ -1,0 +1,25 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/wild_raw/0x6777c314b412f0196aca852632969f63e7971340.sol",
+ "ts": "2026-12-15T12:20:09",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "access_control",
+  "lines": [
+   595
+  ],
+  "reason": "retryOraclizeRequest 未验证调用者身份，任何人可反复重试任务并消耗合约资金。"
+ },
+ "latency_s": 97.53,
+ "usage": {
+  "in": 6267,
+  "out": 27034
+ },
+ "cost_cny": 0.228806,
+ "peak_mult": 1.0
+}

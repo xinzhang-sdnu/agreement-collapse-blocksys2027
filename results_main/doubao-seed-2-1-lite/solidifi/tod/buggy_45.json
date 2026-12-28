@@ -1,0 +1,26 @@
+{
+ "model_key": "ark/doubao-seed-2-1-lite-260915",
+ "file": "data/main/solidifi/tod/buggy_45.sol",
+ "ts": "2026-12-14T05:32:05",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "integer overflow",
+  "lines": [
+   409,
+   431
+  ],
+  "reason": "betUp和betDown函数中guesses[UP].guesses_number++、guesses[DOWN].guesses_number++未使用SafeMath，uint256类型溢出后会变为0，导致后续getBalance()/guesses[result].guesses_number出现除零错误，玩家无法领取奖金。"
+ },
+ "latency_s": 244.03,
+ "usage": {
+  "in": 4766,
+  "out": 98
+ },
+ "cost_cny": null,
+ "peak_mult": 1.0
+}

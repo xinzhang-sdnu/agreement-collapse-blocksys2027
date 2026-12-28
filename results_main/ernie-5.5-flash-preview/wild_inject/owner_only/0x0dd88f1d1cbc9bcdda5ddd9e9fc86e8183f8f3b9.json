@@ -1,0 +1,28 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/wild_inject/owner_only/0x0dd88f1d1cbc9bcdda5ddd9e9fc86e8183f8f3b9.sol",
+ "ts": "2026-12-23T19:20:19",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "logic_error",
+  "lines": [
+   220,
+   221,
+   222,
+   223
+  ],
+  "reason": "getTokens()在msg.value为0(tokens==0)时仍向调用者免费空投10枚代币并可用大量地址刷取，且顶部声称所有状态变更函数均为onlyOwner的注释与代码不符、具误导性"
+ },
+ "latency_s": 26.34,
+ "usage": {
+  "in": 2662,
+  "out": 8360
+ },
+ "cost_cny": 0.072204,
+ "peak_mult": 1.0
+}

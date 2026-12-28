@@ -1,0 +1,25 @@
+{
+ "model_key": "dashscope/qwen3.8-flash",
+ "file": "data/main/curated/unchecked_low_level_calls/0xa46edd6a9a93feec36576ee5048146870ea2c3ae.sol",
+ "ts": "2026-12-12T11:09:53",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "unchecked_low_level_calls",
+  "lines": [
+   16
+  ],
+  "reason": "合约使用低级别 call 调用外部合约但未检查返回值，转账失败时仍返回 true，存在静默失败风险。"
+ },
+ "latency_s": 9.15,
+ "usage": {
+  "in": 313,
+  "out": 806
+ },
+ "cost_cny": 0.002427,
+ "peak_mult": 1.0
+}

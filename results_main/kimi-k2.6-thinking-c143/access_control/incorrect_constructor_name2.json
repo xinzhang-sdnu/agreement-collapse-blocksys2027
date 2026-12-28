@@ -1,0 +1,25 @@
+{
+ "model_key": "moonshot/kimi-k2.6-thinking",
+ "file": "data/main/curated/access_control/incorrect_constructor_name2.sol",
+ "ts": "2026-12-17T13:15:51",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "incorrect-constructor-name",
+  "lines": [
+   18
+  ],
+  "reason": "在Solidity 0.4.22及以上版本中，使用与合约同名的函数作为构造函数会被视为普通函数，导致任何人都能调用missing()函数将owner设为自己，从而夺取合约所有权。"
+ },
+ "latency_s": 12.15,
+ "usage": {
+  "in": 229,
+  "out": 691
+ },
+ "cost_cny": 0.020146,
+ "peak_mult": 1.0
+}

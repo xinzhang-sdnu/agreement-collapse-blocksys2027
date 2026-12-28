@@ -1,0 +1,27 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/main/curated/other/crypto_roulette.sol",
+ "ts": "2026-12-12T10:50:28",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "uninitialized storage",
+  "lines": [
+   40,
+   41,
+   42
+  ],
+  "reason": "未初始化的存储指针被写入，导致覆盖合约存储变量并破坏游戏逻辑。"
+ },
+ "latency_s": 4.97,
+ "usage": {
+  "in": 553,
+  "out": 1019
+ },
+ "cost_cny": 0.009258,
+ "peak_mult": 1.0
+}

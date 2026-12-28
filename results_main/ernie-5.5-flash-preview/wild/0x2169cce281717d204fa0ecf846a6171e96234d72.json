@@ -1,0 +1,26 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/wild_raw/0x2169cce281717d204fa0ecf846a6171e96234d72.sol",
+ "ts": "2026-12-15T12:05:36",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "erc20 approve race condition",
+  "lines": [
+   250,
+   271
+  ],
+  "reason": "approve 直接覆盖授权额度且未要求先归零，攻击者可借交易顺序竞争同时使用旧额度与新额度，导致授权被超额花费。"
+ },
+ "latency_s": 18.69,
+ "usage": {
+  "in": 3028,
+  "out": 5220
+ },
+ "cost_cny": 0.047816,
+ "peak_mult": 1.0
+}

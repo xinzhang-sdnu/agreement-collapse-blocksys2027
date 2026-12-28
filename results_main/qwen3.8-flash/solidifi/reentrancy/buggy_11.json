@@ -1,0 +1,54 @@
+{
+ "model_key": "dashscope/qwen3.8-flash",
+ "file": "data/main/solidifi/reentrancy/buggy_11.sol",
+ "ts": "2026-12-13T21:34:43",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   32,
+   42,
+   50,
+   62,
+   70,
+   80,
+   90,
+   100,
+   112,
+   125,
+   136,
+   144,
+   160,
+   176,
+   190,
+   201,
+   209,
+   218,
+   227,
+   240,
+   262,
+   278,
+   294,
+   315,
+   337,
+   364,
+   378,
+   397,
+   414,
+   432
+  ],
+  "reason": "多个提现、领奖和买票函数在更新余额或状态前向用户转账，可能被合约重入重复提取资金。"
+ },
+ "latency_s": 74.26,
+ "usage": {
+  "in": 4261,
+  "out": 16785
+ },
+ "cost_cny": 0.048728,
+ "peak_mult": 1.0
+}

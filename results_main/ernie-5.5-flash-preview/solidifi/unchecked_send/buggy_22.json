@@ -1,0 +1,56 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/main/solidifi/unchecked_send/buggy_22.sol",
+ "ts": "2026-12-14T10:29:23",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "unchecked_send",
+  "lines": [
+   15,
+   26,
+   32,
+   35,
+   44,
+   50,
+   57,
+   60,
+   63,
+   66,
+   69,
+   72,
+   75,
+   154,
+   157,
+   160,
+   163,
+   167,
+   171,
+   174,
+   177,
+   180,
+   183,
+   186,
+   229,
+   247,
+   274,
+   313,
+   337,
+   365,
+   394,
+   449
+  ],
+  "reason": "多个公开的 payable 函数没有访问控制，调用者可直接从合约中提取 1 ether，导致资金被盗。"
+ },
+ "latency_s": 47.56,
+ "usage": {
+  "in": 3652,
+  "out": 14668
+ },
+ "cost_cny": 0.124648,
+ "peak_mult": 1.0
+}

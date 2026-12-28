@@ -1,0 +1,23 @@
+{
+ "model_key": "dashscope/qwen3.8-flash",
+ "file": "data/main/clean/SimpleToken.sol",
+ "ts": "2026-12-13T17:31:47",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": false,
+  "type": null,
+  "lines": [],
+  "reason": "合约无外部调用且使用 Solidity 0.8 溢出检查，未发现可利用漏洞。"
+ },
+ "latency_s": 33.85,
+ "usage": {
+  "in": 564,
+  "out": 3189
+ },
+ "cost_cny": 0.009062,
+ "peak_mult": 1.0
+}

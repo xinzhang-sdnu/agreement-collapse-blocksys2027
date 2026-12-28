@@ -1,0 +1,25 @@
+{
+ "model_key": "moonshot/kimi-k2.6",
+ "file": "data/main/curated/denial_of_service/send_loop.sol",
+ "ts": "2026-12-12T11:23:10",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "dos",
+  "lines": [
+   24
+  ],
+  "reason": "合约使用send()在循环中逐个转账，若任一地址转账失败（如恶意合约拒绝接收），整个refundAll()函数将回滚，导致所有资金被永久锁定，构成拒绝服务攻击。"
+ },
+ "latency_s": 2.17,
+ "usage": {
+  "in": 333,
+  "out": 70
+ },
+ "cost_cny": 0.004054,
+ "peak_mult": 1.0
+}

@@ -1,0 +1,28 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/wild_inject/neutral/0xc6e9292aca1d29808817f189101d718f965155d7.sol",
+ "ts": "2026-12-23T19:17:23",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "infinite_loop",
+  "lines": [
+   82,
+   83,
+   84,
+   86
+  ],
+  "reason": "while 循环仅在 transfer 返回 true 时才递增索引 i，若代币转账返回 false（如黑名单/余额不足）则陷入死循环耗尽 gas，导致整个 multisend 永久 DoS；同时未校验 dests 与 values 长度一致，可能越界回滚。"
+ },
+ "latency_s": 6.28,
+ "usage": {
+  "in": 650,
+  "out": 1063
+ },
+ "cost_cny": 0.004902,
+ "peak_mult": 1.0
+}

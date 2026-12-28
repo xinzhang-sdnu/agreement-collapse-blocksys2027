@@ -1,0 +1,23 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/wild_raw/0x6ff323e36bfdb20502b23780695f4e77e36cde95.sol",
+ "ts": "2026-12-15T10:36:27",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": false,
+  "type": null,
+  "lines": [],
+  "reason": "未发现可利用的安全漏洞；资金转出受 owner 权限控制，distribute 仅将余额发送到固定的对应子钱包，且使用 send 检查返回值。"
+ },
+ "latency_s": 74.28,
+ "usage": {
+  "in": 1066,
+  "out": 16900
+ },
+ "cost_cny": 0.137332,
+ "peak_mult": 2.0
+}

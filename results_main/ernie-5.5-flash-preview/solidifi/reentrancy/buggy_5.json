@@ -1,0 +1,55 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/main/solidifi/reentrancy/buggy_5.sol",
+ "ts": "2026-12-13T20:45:37",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   10,
+   20,
+   39,
+   68,
+   80,
+   91,
+   97,
+   106,
+   117,
+   126,
+   138,
+   150,
+   162,
+   186,
+   216,
+   238,
+   264,
+   286,
+   313,
+   337,
+   354,
+   362,
+   373,
+   383,
+   400,
+   420,
+   438,
+   453,
+   470,
+   481,
+   496
+  ],
+  "reason": "多个提现、领奖或售票函数在更新余额或状态前先向外部地址发送以太币，可被重入攻击。"
+ },
+ "latency_s": 39.54,
+ "usage": {
+  "in": 4717,
+  "out": 10967
+ },
+ "cost_cny": 0.09717,
+ "peak_mult": 1.0
+}

@@ -1,0 +1,16 @@
+file,category,label
+data/main/clean/AssetRegistry.sol,clean,0
+data/main/clean/Ballot.sol,clean,0
+data/main/clean/Bank.sol,clean,0
+data/main/clean/Counter.sol,clean,0
+data/main/clean/Crowdfunding.sol,clean,0
+data/main/clean/Escrow.sol,clean,0
+data/main/clean/FeeSplitter.sol,clean,0
+data/main/clean/MultisigPayout.sol,clean,0
+data/main/clean/PiggyBank.sol,clean,0
+data/main/clean/SimpleAuction.sol,clean,0
+data/main/clean/SimpleStorage.sol,clean,0
+data/main/clean/SimpleToken.sol,clean,0
+data/main/clean/StakingSimple.sol,clean,0
+data/main/clean/TimeLockVault.sol,clean,0
+data/main/clean/VendingMachine.sol,clean,0

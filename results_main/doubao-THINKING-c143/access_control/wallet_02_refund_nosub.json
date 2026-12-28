@@ -1,0 +1,25 @@
+{
+ "model_key": "ark/doubao-seed-2-1-lite-THINKING",
+ "file": "data/main/curated/access_control/wallet_02_refund_nosub.sol",
+ "ts": "2026-12-17T13:27:16",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "access_control",
+  "lines": [
+   36
+  ],
+  "reason": "refund函数在向用户转账后未将其在balances映射中的余额清零，导致攻击者可反复调用该函数重复提取资金，耗尽合约内的所有以太"
+ },
+ "latency_s": 93.22,
+ "usage": {
+  "in": 607,
+  "out": 8083
+ },
+ "cost_cny": 0.02231,
+ "peak_mult": 1.0
+}

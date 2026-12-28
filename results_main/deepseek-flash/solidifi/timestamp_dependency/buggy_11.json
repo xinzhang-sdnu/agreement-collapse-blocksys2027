@@ -1,0 +1,59 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/main/solidifi/timestamp_dependency/buggy_11.sol",
+ "ts": "2026-12-13T20:34:33",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "timestamp_dependence",
+  "lines": [
+   32,
+   37,
+   45,
+   55,
+   62,
+   70,
+   75,
+   77,
+   86,
+   95,
+   99,
+   104,
+   111,
+   120,
+   126,
+   136,
+   147,
+   150,
+   154,
+   159,
+   166,
+   170,
+   191,
+   193,
+   207,
+   221,
+   223,
+   242,
+   263,
+   265,
+   287,
+   300,
+   318,
+   330,
+   341
+  ],
+  "reason": "合约使用 block.timestamp/now 作为中奖条件和时间判断，调用者或矿工可影响时间戳从而操纵结果，存在时间戳依赖/弱随机性漏洞。"
+ },
+ "latency_s": 14.73,
+ "usage": {
+  "in": 3407,
+  "out": 5249
+ },
+ "cost_cny": 0.024403,
+ "peak_mult": 1.0
+}

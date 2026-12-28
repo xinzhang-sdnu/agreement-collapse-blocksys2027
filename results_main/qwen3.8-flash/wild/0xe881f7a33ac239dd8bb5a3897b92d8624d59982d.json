@@ -1,0 +1,26 @@
+{
+ "model_key": "dashscope/qwen3.8-flash",
+ "file": "data/wild_raw/0xe881f7a33ac239dd8bb5a3897b92d8624d59982d.sol",
+ "ts": "2026-12-15T15:33:35",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   122,
+   123
+  ],
+  "reason": "approveAndCall 在设置 allowance 后调用外部合约 receiveApproval，可能被重入利用授权转移或销毁代币。"
+ },
+ "latency_s": 117.97,
+ "usage": {
+  "in": 1639,
+  "out": 10104
+ },
+ "cost_cny": 0.028592,
+ "peak_mult": 1.0
+}

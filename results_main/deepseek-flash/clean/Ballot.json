@@ -1,0 +1,23 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/main/clean/Ballot.sol",
+ "ts": "2026-12-13T17:15:11",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": false,
+  "type": null,
+  "lines": [],
+  "reason": "合约逻辑简单且无外部调用，已正确防止重复投票和越界索引，未发现安全漏洞。"
+ },
+ "latency_s": 0.95,
+ "usage": {
+  "in": 381,
+  "out": 149
+ },
+ "cost_cny": 0.000977,
+ "peak_mult": 1.0
+}

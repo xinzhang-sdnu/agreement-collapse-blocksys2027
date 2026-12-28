@@ -1,0 +1,56 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/main/solidifi_nl100/reentrancy__buggy_47.sol",
+ "ts": "2026-12-14T09:32:22",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   11,
+   13,
+   29,
+   31,
+   39,
+   42,
+   59,
+   62,
+   150,
+   154,
+   185,
+   186,
+   206,
+   207,
+   218,
+   219,
+   280,
+   282,
+   310,
+   312,
+   357,
+   361,
+   400,
+   402,
+   415,
+   417,
+   484,
+   488,
+   503,
+   507,
+   532,
+   533
+  ],
+  "reason": "多处提现、领奖和购票函数在外部调用后才更新余额或状态，攻击者可重入重复提取。"
+ },
+ "latency_s": 27.81,
+ "usage": {
+  "in": 3877,
+  "out": 8327
+ },
+ "cost_cny": 0.07437,
+ "peak_mult": 2.0
+}

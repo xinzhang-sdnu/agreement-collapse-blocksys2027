@@ -1,0 +1,47 @@
+{
+ "model_key": "zhipu/glm-5.4",
+ "file": "data/main/solidifi100_50/reentrancy__buggy_40.sol",
+ "ts": "2026-12-14T10:58:54",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "reentrancy",
+  "lines": [
+   220,
+   240,
+   256,
+   272,
+   295,
+   309,
+   329,
+   353,
+   378,
+   405,
+   436,
+   460,
+   488,
+   514,
+   531,
+   545,
+   557,
+   565,
+   586,
+   603,
+   620,
+   645,
+   657
+  ],
+  "reason": "合约中存在大量注入的可重入函数（如 withdrawFunds_re_ent17/3/38、withdrawBalance_re_ent26/33/40、withdraw_balances_re_ent8、bug_re_ent13 等），均先通过 call.value/send/transfer 向 msg.sender 发送以太坊再更新余额或状态变量，攻击者可递归调用重复提取资金。"
+ },
+ "latency_s": 90.62,
+ "usage": {
+  "in": 5654,
+  "out": 8965
+ },
+ "cost_cny": 0.296252,
+ "peak_mult": 1.0
+}

@@ -1,0 +1,25 @@
+{
+ "model_key": "moonshot/kimi-k2.6",
+ "file": "data/main/curated/arithmetic/integer_overflow_mul.sol",
+ "ts": "2026-12-12T11:14:09",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "integer_overflow",
+  "lines": [
+   17
+  ],
+  "reason": "count *= input 未做溢出检查，当 input 足够大时会导致整数溢出，使 count 值异常变小。"
+ },
+ "latency_s": 2.08,
+ "usage": {
+  "in": 212,
+  "out": 53
+ },
+ "cost_cny": 0.002809,
+ "peak_mult": 1.0
+}

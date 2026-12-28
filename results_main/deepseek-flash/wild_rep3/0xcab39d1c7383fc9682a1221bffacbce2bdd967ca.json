@@ -1,0 +1,26 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/wild_truth73/0xcab39d1c7383fc9682a1221bffacbce2bdd967ca.sol",
+ "ts": "2026-12-23T17:45:40",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "signature_replay",
+  "lines": [
+   76,
+   105
+  ],
+  "reason": "configure 与 recoverUser 的签名哈希均为两个 address 加 nonce 且未包含函数类型，tenant 签发的 recoverUser 签名可被重放用于调用 configure 篡改 tenant 和 callDestination。"
+ },
+ "latency_s": 58.69,
+ "usage": {
+  "in": 1110,
+  "out": 7596
+ },
+ "cost_cny": 0.062988,
+ "peak_mult": 2.0
+}

@@ -1,0 +1,25 @@
+{
+ "model_key": "zhipu/glm-5.3-flash",
+ "file": "data/main/curated/unchecked_low_level_calls/0xe82f0742a71a02b9e9ffc142fdcb6eb1ed06fb87.sol",
+ "ts": "2026-12-13T20:46:35",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "unchecked_low_level_calls",
+  "lines": [
+   39
+  ],
+  "reason": "Command 函数使用 adr.call.value(msg.value)(data) 执行任意低级外部调用且未检查返回值，攻击面包括任意代码执行与资金风险。"
+ },
+ "latency_s": 32.65,
+ "usage": {
+  "in": 353,
+  "out": 2074
+ },
+ "cost_cny": 0.00609,
+ "peak_mult": 1.0
+}

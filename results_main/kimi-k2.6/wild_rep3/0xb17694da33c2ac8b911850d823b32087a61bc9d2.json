@@ -1,0 +1,31 @@
+{
+ "model_key": "moonshot/kimi-k2.6",
+ "file": "data/wild_truth73/0xb17694da33c2ac8b911850d823b32087a61bc9d2.sol",
+ "ts": "2026-12-23T15:04:26",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "multiple",
+  "lines": [
+   172,
+   173,
+   174,
+   175,
+   176,
+   177,
+   178
+  ],
+  "reason": "该合约存在多个严重漏洞：1) 重入攻击：fallback函数中multiSigWallet.send(msg.value)在更新状态前执行，且使用send而非transfer，可被重入攻击；2) 整数溢出：amountRaised = amountRaised + msg.value未使用SafeMath，可能导致溢出；3) 访问控制缺陷：构造函数中multiSigWallet设为msg.sender而非owner，且setMultiSigWallet无零地址检查；4) 逻辑错误：startSale参数price与函数内price变量混淆，导致价格设置失效；5) 时间操纵：依赖now(now)进行时间判断，可被矿工操纵。"
+ },
+ "latency_s": 3.64,
+ "usage": {
+  "in": 2057,
+  "out": 177
+ },
+ "cost_cny": 0.018149,
+ "peak_mult": 1.0
+}

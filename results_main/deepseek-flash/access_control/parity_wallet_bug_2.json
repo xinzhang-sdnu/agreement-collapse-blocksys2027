@@ -1,0 +1,26 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/main/curated/access_control/parity_wallet_bug_2.sol",
+ "ts": "2026-12-12T09:37:46",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "access_control",
+  "lines": [
+   226,
+   233
+  ],
+  "reason": "initWallet 未受保护，任何人都可初始化成为 owner，随后调用 kill 自毁合约。"
+ },
+ "latency_s": 9.87,
+ "usage": {
+  "in": 3947,
+  "out": 3339
+ },
+ "cost_cny": 0.017303,
+ "peak_mult": 1.0
+}

@@ -1,0 +1,54 @@
+{
+ "model_key": "dashscope/qwen3.8-flash",
+ "file": "data/main/solidifi/timestamp_dependency/buggy_26.sol",
+ "ts": "2026-12-14T00:58:07",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "timestamp_dependence",
+  "lines": [
+   68,
+   71,
+   72,
+   73,
+   74,
+   78,
+   81,
+   82,
+   83,
+   84,
+   93,
+   96,
+   97,
+   98,
+   99,
+   145,
+   148,
+   149,
+   150,
+   151,
+   167,
+   170,
+   171,
+   172,
+   173,
+   190,
+   193,
+   194,
+   195,
+   196
+  ],
+  "reason": "合约多处使用可被矿工操控的 block.timestamp 作为中奖条件，并在 now % 15 == 0 时将合约全部 ETH 转给调用者，导致资金可被任意提取。"
+ },
+ "latency_s": 63.13,
+ "usage": {
+  "in": 3070,
+  "out": 8694
+ },
+ "cost_cny": 0.02593,
+ "peak_mult": 1.0
+}

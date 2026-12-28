@@ -1,0 +1,49 @@
+{
+ "model_key": "dashscope/qwen3.8-flash",
+ "file": "data/main/solidifi/tx_origin/buggy_50.sol",
+ "ts": "2026-12-14T06:35:07",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "tx_origin",
+  "lines": [
+   11,
+   17,
+   23,
+   29,
+   41,
+   47,
+   53,
+   59,
+   79,
+   95,
+   106,
+   114,
+   124,
+   133,
+   141,
+   150,
+   160,
+   170,
+   183,
+   191,
+   200,
+   213,
+   236,
+   257,
+   266
+  ],
+  "reason": "多个公开函数使用 tx.origin 作为权限校验且 owner 参数可由调用者任意传入，导致任意 EOA 可绕过验证并转移合约 ETH。"
+ },
+ "latency_s": 67.18,
+ "usage": {
+  "in": 2195,
+  "out": 9258
+ },
+ "cost_cny": 0.026753,
+ "peak_mult": 1.0
+}

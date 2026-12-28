@@ -1,0 +1,25 @@
+{
+ "model_key": "moonshot/kimi-k2.6",
+ "file": "data/main/curated/unchecked_low_level_calls/0x4b71ad9c1a84b9b643aa54fdd66e2dec96e8b152.sol",
+ "ts": "2026-12-13T15:13:06",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "unchecked call",
+  "lines": [
+   17
+  ],
+  "reason": "使用低级别 call 调用外部合约时未检查返回值，且未限制调用者权限，可能导致任意地址被调用且失败不被感知"
+ },
+ "latency_s": 2.2,
+ "usage": {
+  "in": 233,
+  "out": 56
+ },
+ "cost_cny": 0.003027,
+ "peak_mult": 1.0
+}

@@ -1,0 +1,60 @@
+{
+ "model_key": "dashscope/qwen3.8-flash",
+ "file": "data/main/solidifi/unhandled_exceptions/buggy_18.sol",
+ "ts": "2026-12-14T09:29:15",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "unchecked_external_call",
+  "lines": [
+   63,
+   68,
+   80,
+   90,
+   93,
+   115,
+   132,
+   140,
+   152,
+   164,
+   195,
+   224,
+   229,
+   232,
+   246,
+   254,
+   259,
+   264,
+   269,
+   274,
+   278,
+   283,
+   313,
+   367,
+   407,
+   421,
+   430,
+   438,
+   477,
+   488,
+   535,
+   554,
+   578,
+   590,
+   611,
+   643
+  ],
+  "reason": "合约多处直接使用 send 或 call 向外部地址转账但未检查返回值，转账失败时可能导致资金损失或状态不一致。"
+ },
+ "latency_s": 113.94,
+ "usage": {
+  "in": 6260,
+  "out": 12602
+ },
+ "cost_cny": 0.039033,
+ "peak_mult": 1.0
+}

@@ -1,0 +1,33 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/main/solidifi_nl100/tod__buggy_48.sol",
+ "ts": "2026-12-14T09:49:13",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "access_control",
+  "lines": [
+   56,
+   64,
+   187,
+   200,
+   211,
+   330,
+   341,
+   693,
+   704
+  ],
+  "reason": "合约中插入了大量未受保护的 play_TOD/getReward_TOD/claimReward_TOD 后门函数，任意用户可设置 winner 或领取奖励，存在访问控制漏洞。"
+ },
+ "latency_s": 59.46,
+ "usage": {
+  "in": 4753,
+  "out": 18169
+ },
+ "cost_cny": 0.154858,
+ "peak_mult": 2.0
+}

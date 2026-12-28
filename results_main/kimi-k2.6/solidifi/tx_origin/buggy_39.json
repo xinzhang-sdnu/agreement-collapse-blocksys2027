@@ -1,0 +1,39 @@
+{
+ "model_key": "moonshot/kimi-k2.6",
+ "file": "data/main/solidifi/tx_origin/buggy_39.sol",
+ "ts": "2026-12-14T02:05:48",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "txorigin",
+  "lines": [
+   6,
+   11,
+   16,
+   20,
+   29,
+   38,
+   45,
+   52,
+   59,
+   66,
+   73,
+   80,
+   87,
+   94,
+   101
+  ],
+  "reason": "合约中大量使用 tx.origin 进行身份验证，存在钓鱼攻击风险，攻击者可通过中间合约欺骗用户调用从而绕过权限检查；同时多个函数存在未检查 call/transfer 返回值以及可能的重入风险。"
+ },
+ "latency_s": 3.49,
+ "usage": {
+  "in": 843,
+  "out": 114
+ },
+ "cost_cny": 0.008557,
+ "peak_mult": 1.0
+}

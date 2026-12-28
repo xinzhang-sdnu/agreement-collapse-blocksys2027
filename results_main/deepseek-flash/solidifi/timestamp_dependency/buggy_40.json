@@ -1,0 +1,54 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/main/solidifi/timestamp_dependency/buggy_40.sol",
+ "ts": "2026-12-13T20:45:13",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "timestamp_dependence",
+  "lines": [
+   219,
+   225,
+   234,
+   235,
+   249,
+   261,
+   278,
+   289,
+   308,
+   309,
+   333,
+   357,
+   358,
+   383,
+   413,
+   414,
+   435,
+   459,
+   485,
+   499,
+   512,
+   513,
+   519,
+   527,
+   528,
+   543,
+   551,
+   560,
+   577,
+   584
+  ],
+  "reason": "合约多处使用 block.timestamp/now 作为中奖或转账条件，矿工可操纵时间戳触发转账并耗尽合约余额。"
+ },
+ "latency_s": 18.75,
+ "usage": {
+  "in": 5471,
+  "out": 7425
+ },
+ "cost_cny": 0.035171,
+ "peak_mult": 1.0
+}

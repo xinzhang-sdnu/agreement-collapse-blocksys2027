@@ -1,0 +1,33 @@
+{
+ "model_key": "dashscope/qwen3.8-flash",
+ "file": "data/main/solidifi/timestamp_dependency/buggy_46.sol",
+ "ts": "2026-12-14T01:47:30",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "timestamp_dependency",
+  "lines": [
+   21,
+   22,
+   23,
+   49,
+   73,
+   87,
+   98,
+   119,
+   139
+  ],
+  "reason": "合约使用 block.timestamp 进行关键时间判断和状态设置，时间可被矿工操纵导致逻辑不可靠。"
+ },
+ "latency_s": 65.4,
+ "usage": {
+  "in": 1499,
+  "out": 6797
+ },
+ "cost_cny": 0.019551,
+ "peak_mult": 1.0
+}

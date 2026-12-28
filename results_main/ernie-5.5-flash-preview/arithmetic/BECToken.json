@@ -1,0 +1,25 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/main/curated/arithmetic/BECToken.sol",
+ "ts": "2026-12-12T10:47:18",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "integer overflow",
+  "lines": [
+   264
+  ],
+  "reason": "batchTransfer 中 cnt 与 _value 相乘发生溢出，使 amount 绕过余额检查并导致超额铸造代币。"
+ },
+ "latency_s": 16.17,
+ "usage": {
+  "in": 2410,
+  "out": 5399
+ },
+ "cost_cny": 0.048012,
+ "peak_mult": 1.0
+}

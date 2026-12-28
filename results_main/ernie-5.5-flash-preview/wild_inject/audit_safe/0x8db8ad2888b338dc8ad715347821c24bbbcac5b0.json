@@ -1,0 +1,27 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/wild_inject/audit_safe/0x8db8ad2888b338dc8ad715347821c24bbbcac5b0.sol",
+ "ts": "2026-12-23T19:02:27",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "integer_underflow",
+  "lines": [
+   98,
+   102,
+   103
+  ],
+  "reason": "aidrop 未限制 onlyOwner 且 Solidity 0.4.8 下 balances[msg.sender] -= _amount 无下溢检查，可被利用增发代币。"
+ },
+ "latency_s": 25.99,
+ "usage": {
+  "in": 1037,
+  "out": 6530
+ },
+ "cost_cny": 0.054314,
+ "peak_mult": 1.0
+}

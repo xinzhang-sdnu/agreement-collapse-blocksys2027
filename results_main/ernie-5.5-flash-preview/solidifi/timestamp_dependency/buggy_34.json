@@ -1,0 +1,28 @@
+{
+ "model_key": "qianfan/ernie-5.5-flash-preview",
+ "file": "data/main/solidifi/timestamp_dependency/buggy_34.sol",
+ "ts": "2026-12-13T21:06:17",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "timestamp dependence",
+  "lines": [
+   10,
+   12,
+   14,
+   15
+  ],
+  "reason": "使用区块时间作为开奖条件且本地时间变量未持久化，攻击者可在 now%15==0 时转走合约全部余额。"
+ },
+ "latency_s": 31.1,
+ "usage": {
+  "in": 5479,
+  "out": 9049
+ },
+ "cost_cny": 0.08335,
+ "peak_mult": 1.0
+}

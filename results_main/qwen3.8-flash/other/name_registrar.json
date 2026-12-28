@@ -1,0 +1,25 @@
+{
+ "model_key": "dashscope/qwen3.8-flash",
+ "file": "data/main/curated/other/name_registrar.sol",
+ "ts": "2026-12-12T10:56:39",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "uninitialized-storage",
+  "lines": [
+   21
+  ],
+  "reason": "register 中局部存储指针 newRecord 未初始化即被写入，可能覆盖合约存储槽。"
+ },
+ "latency_s": 45.11,
+ "usage": {
+  "in": 398,
+  "out": 3675
+ },
+ "cost_cny": 0.010241,
+ "peak_mult": 1.0
+}

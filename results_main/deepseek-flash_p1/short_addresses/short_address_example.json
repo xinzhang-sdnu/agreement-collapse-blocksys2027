@@ -1,0 +1,25 @@
+{
+ "model_key": "deepseek/deepseek-flash",
+ "file": "data/main/curated/short_addresses/short_address_example.sol",
+ "ts": "2026-12-12T09:42:13",
+ "meta": {
+  "prompt_id": "p1-zh-json",
+  "temp": 0.0
+ },
+ "state": "ok",
+ "verdict": {
+  "vulnerable": true,
+  "type": "short_address_attack",
+  "lines": [
+   18
+  ],
+  "reason": "sendCoin 未校验 calldata 长度，攻击者可传入被截短地址使 amount 被高位补零放大，从而凭空转出巨额代币。"
+ },
+ "latency_s": 1.85,
+ "usage": {
+  "in": 347,
+  "out": 354
+ },
+ "cost_cny": 0.001763,
+ "peak_mult": 1.0
+}
