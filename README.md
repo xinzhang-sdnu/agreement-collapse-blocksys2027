@@ -4,6 +4,15 @@
 
 This replication package contains the prompts, per-call API records, ground-truth and annotation records, analysis scripts, and figure sources for the study.
 
+## Archiving and citation
+
+Archived versions of this package are available on Zenodo:
+
+- Concept DOI (all versions): [10.5281/zenodo.25752834](https://doi.org/10.5281/zenodo.25752834)
+- v1.0.0: [10.5281/zenodo.25752835](https://doi.org/10.5281/zenodo.25752835)
+
+Cite the concept DOI to refer to the package in general, or the version DOI to refer to exactly the v1.0.0 release.
+
 ## Directory layout
 
 - `paper/` — the six figure PDFs as they appear in the paper (`fig1_instrument`, `fig2_rq1_ceiling`, `fig3_agreement_collapse`, `fig4_truth_frontier`, `fig5_cost_f1`, `fig6_thinking_tax`) and `figures/icons/` (brand icons used as markers). `paper/figure_sources/` holds the plotting code: one script per figure plus the shared `figlib.py`, which recompute every number live from `results_main/` and `data/` (see `paper/figure_sources/README.md`; `FIGURE_OUT=/tmp/fig1.png python fig1_instrument.py`). The manuscript source is not part of this package.
